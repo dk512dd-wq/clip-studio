@@ -1,0 +1,12 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.22,85,480x832,4,272,ok,"quelle=2026-12-08-23h44m39s_seed42_Medium shot of the female teacher with glasses standing in front of a blackboard in a classroom, fri.mp4"
+02,talk,infinitetalk,2.53,65,480x832,4,40,ok,"quelle=2026-12-08-23h45m20s_seed42_Medium close-up of the blond boy in a blue t-shirt sitting at a school desk, arms crossed, proud. Th.mp4"
+03,talk,infinitetalk,1.56,41,480x832,4,26,ok,"quelle=2026-12-08-23h45m47s_seed42_Medium close-up of the red-haired boy with freckles in a green hoodie sitting at a school desk, chee.mp4"
+04,talk,infinitetalk,1.75,45,480x832,4,28,ok,"quelle=2026-12-08-23h46m16s_seed42_Wide shot of a colorful German primary school classroom, teacher standing at the front by the blackb.mp4"
+05,talk,infinitetalk,1.38,37,480x832,4,24,ok,"quelle=2026-12-08-23h46m41s_seed42_Medium close-up of the shy boy with dark curly hair and grey sweater sitting at a school desk, looki.mp4"
+06,talk,infinitetalk,3.66,93,480x832,4,73,ok,quelle=2026-12-08-23h47m55s_seed42_Medium close-up of the red-haired boy with freckles in a green hoodie laughing and pointing. The per.mp4
+12,talk,infinitetalk,1.28,37,480x832,4,31,ok,"quelle=2026-12-08-23h48m30s_seed42_Medium close-up of the shy boy with dark curly hair at the classroom window, now beaming with pride,.mp4"
+13,talk,infinitetalk,4.30,109,480x832,4,82,ok,quelle=2026-12-08-23h49m52s_seed42_Medium close-up of the German soldier with beard and sunglasses leaning on a camouflaged military je.mp4
+14,talk,infinitetalk,1.17,33,480x832,4,27,ok,"quelle=2026-12-08-23h50m21s_seed42_Close-up of the female teacher with glasses, extremely shocked, mouth wide open, hand on her cheek..mp4"
+08,motion,i2v,4.00,65,480x832,4,91,ok,"quelle=2026-12-08-23h52m37s_seed42_The three boys jump up from their seats and run to the big window, the teacher follows, seen from be.mp4"
+09,motion,i2v,4.00,65,480x832,4,38,ok,quelle=2026-12-08-23h53m17s_seed42_The soldier with sunglasses next to the military jeep looks up and waves to the window with a big sm.mp4
