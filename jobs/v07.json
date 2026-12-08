@@ -1,0 +1,36 @@
+{
+ "id": "v07", "title": "Mama zwingt dich zur Musterung", "hook": "POV: Mama zwingt dich zur Musterung", "hook_sec": 3.5,
+ "cast": {
+  "held": {"voice": "mann_c", "look": "German young man around eighteen, messy brown hair, grey jogging suit, relaxed lazy face"},
+  "mama": {"voice": "frau_a", "look": "German woman in her fifties, dark curly hair, red knitted cardigan, phone at her ear, strict"},
+  "berater": {"voice": "mann_b", "soldier": true, "look": "German career advisor officer around forty, short hair, glasses, sitting behind a desk"}
+ },
+ "stills": {
+  "k_draussen": {"prompt": "The young man in a grey jogging suit stands in front of a modern German military career center building, holding a smartphone to his ear, sunny day, full body", "refs": ["@held", "ref:style_totale.png"]},
+  "k_mama": {"prompt": "Medium close-up of the strict mother with dark curly hair in a red cardigan in her kitchen, holding a phone to her ear", "refs": ["@mama", "ref:style_totale.png"]},
+  "k_held_tel": {"prompt": "Medium close-up of the young man in a grey jogging suit with a smartphone at his ear, rolling his eyes, outside a military building", "refs": ["@held", "ref:style_totale.png"]},
+  "k_buero": {"prompt": "Office of a military career advisor, the officer with glasses in Flecktarn uniform sits behind a desk with papers, the young man in a grey jogging suit sits opposite, seen from behind his shoulder", "refs": ["@berater", "@held", "ref:style_totale.png"]},
+  "k_berater": {"prompt": "Medium close-up of the career advisor officer with glasses in Flecktarn uniform behind a desk, holding a form, professional", "refs": ["@berater", "ref:style_totale.png"]},
+  "k_held_buero": {"prompt": "Medium close-up of the young man in a grey jogging suit sitting in an office chair, relaxed and dry expression", "refs": ["@held", "ref:style_totale.png"]},
+  "k_berater_facepalm": {"prompt": "Close-up of the career advisor officer with glasses doing a facepalm, hand over his face", "refs": ["@berater"]},
+  "k_unterschrift": {"prompt": "Close-up of a hand signing a document with a pen on an office desk, official paper with eagle emblem, no readable text", "refs": ["ref:style_totale.png"]},
+  "k_berater_shock": {"prompt": "Close-up of the career advisor officer with glasses, surprised, eyebrows raised high", "refs": ["@berater"]},
+  "k_held_raus": {"prompt": "The young man in a grey jogging suit walks out of the career center with a folder under his arm and puts on sunglasses, full body, sunny day", "refs": ["@held", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "talk", "who": "mama", "still": "k_mama", "line": "[strict, loud] Bist du wirklich reingegangen?", "acting": "strict, phone at her ear"},
+  {"id": "02", "kind": "talk", "who": "held", "still": "k_held_tel", "line": "[annoyed, lazy] Ja Mama. Ich steh davor.", "acting": "rolls his eyes"},
+  {"id": "03", "kind": "talk", "who": "mama", "still": "k_mama", "line": "[very strict] Rein da. Sofort.", "acting": "very strict, points her finger"},
+  {"id": "04", "kind": "talk", "who": "berater", "still": "k_berater", "line": "[professional] Ihre größte Schwäche?", "acting": "professional, reads from a form"},
+  {"id": "05", "kind": "talk", "who": "held", "still": "k_held_buero", "line": "[dry] Frühstück vor fünf Uhr.", "acting": "dry, relaxed"},
+  {"id": "06", "kind": "talk", "who": "berater", "still": "k_berater", "line": "[skeptical] Und Ihre Stärke?", "acting": "skeptical, looks over his glasses"},
+  {"id": "07", "kind": "talk", "who": "held", "still": "k_held_buero", "line": "[dry] Ich kann überall schlafen. Auch im Stehen.", "acting": "dry, tiny shrug"},
+  {"id": "08", "kind": "react", "still": "k_berater_facepalm", "sec": 1.2},
+  {"id": "09", "kind": "talk", "who": "berater", "still": "k_berater", "line": "[tired] Wir zahlen Gehalt, Führerschein und Studium.", "acting": "tired, slides a contract over the desk"},
+  {"id": "10", "kind": "still", "still": "k_unterschrift", "sec": 1.2, "zoom": "in"},
+  {"id": "11", "kind": "react", "still": "k_berater_shock", "sec": 0.9},
+  {"id": "12", "kind": "motion", "still": "k_held_raus", "sec": 4, "use": 3.0, "prompt": "The young man walks out of the building toward the camera and puts on his sunglasses with both hands, confident"},
+  {"id": "13", "kind": "talk", "who": "held", "still": "k_held_tel", "line": "[cool] Mama? Ich bin jetzt Soldat. Folgt für Teil zwei.", "acting": "cool smile, phone at his ear"}
+ ],
+ "endcard": {"still": "k_held_raus", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}

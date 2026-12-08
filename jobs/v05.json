@@ -1,0 +1,33 @@
+{
+ "id": "v05", "title": "Die Diagnose", "hook": "POV: Deine Musterungsergebnisse sind da", "hook_sec": 3.5,
+ "cast": {
+  "arzt": {"voice": "mann_b", "soldier": false, "look": "German military doctor around fifty, grey hair, glasses, white doctor coat over Flecktarn uniform, stethoscope, very serious face"},
+  "bewerber": {"voice": "mann_c", "look": "German young man around eighteen, short brown hair, grey hoodie and jeans, nervous"},
+  "mama": {"voice": "frau_a", "look": "German woman in her fifties, dark curly hair, red knitted cardigan, worried face"}
+ },
+ "stills": {
+  "k_raum": {"prompt": "Wide shot of a German military medical examination room, the young man in a grey hoodie sits on an examination couch, the serious doctor in a white coat enters with a clipboard, his mother sits on a chair beside, cold fluorescent light", "refs": ["@arzt", "@bewerber", "@mama", "ref:style_totale.png"]},
+  "k_arzt": {"prompt": "Medium close-up of the serious military doctor with glasses and white coat holding a clipboard, grave expression", "refs": ["@arzt", "ref:style_totale.png"]},
+  "k_bewerber": {"prompt": "Medium close-up of the nervous young man in a grey hoodie sitting on an examination couch, swallowing", "refs": ["@bewerber", "ref:style_totale.png"]},
+  "k_mama": {"prompt": "Medium close-up of the worried mother with dark curly hair and red cardigan sitting in an examination room, hands clasped", "refs": ["@mama", "ref:style_totale.png"]},
+  "k_arzt_nah": {"prompt": "Close-up of the serious military doctor taking off his glasses slowly, dramatic grave face", "refs": ["@arzt"]},
+  "k_bewerber_grinst": {"prompt": "Medium close-up of the young man in a grey hoodie on an examination couch with a huge happy grin, fist pumping", "refs": ["@bewerber", "ref:style_totale.png"]},
+  "k_bewerber_steht": {"prompt": "The young man in a grey hoodie jumps off the examination couch and stands with arms raised in triumph, full body, examination room, doctor and mother watching", "refs": ["@bewerber", "@arzt", "ref:style_totale.png"]},
+  "k_mama_weint": {"prompt": "Close-up of the mother with dark curly hair crying tears of joy, hands on her cheeks", "refs": ["@mama"]},
+  "k_bewerber_cta": {"prompt": "Medium close-up of the young man in a grey hoodie in an examination room looking into the camera with a cocky grin, thumbs up", "refs": ["@bewerber", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "talk", "who": "arzt", "still": "k_arzt", "line": "[serious, grave] Wir haben Ihre Ergebnisse.", "acting": "grave, looks at the clipboard"},
+  {"id": "02", "kind": "talk", "who": "bewerber", "still": "k_bewerber", "line": "[nervous] Und? Ist es schlimm?", "acting": "nervous, swallowing"},
+  {"id": "03", "kind": "talk", "who": "arzt", "still": "k_arzt_nah", "line": "[very serious, slowly] Es sieht nicht gut aus.", "acting": "takes off his glasses slowly"},
+  {"id": "04", "kind": "talk", "who": "mama", "still": "k_mama", "line": "[worried, gasps] Oh Gott. Mein Junge.", "acting": "worried, gasping"},
+  {"id": "05", "kind": "still", "still": "k_raum", "sec": 1.6, "zoom": "in"},
+  {"id": "06", "kind": "talk", "who": "arzt", "still": "k_arzt_nah", "line": "[dramatic pause] Sie sind... voll tauglich.", "acting": "dramatic pause, then a tiny smile"},
+  {"id": "07", "kind": "talk", "who": "bewerber", "still": "k_bewerber_grinst", "line": "[excited, shouting] Ja. Endlich.", "acting": "huge grin, fist pump"},
+  {"id": "08", "kind": "motion", "still": "k_bewerber_steht", "sec": 4, "use": 3.0, "prompt": "The young man jumps off the couch and throws both arms in the air in triumph, the doctor smiles"},
+  {"id": "09", "kind": "react", "still": "k_mama_weint", "sec": 1.0},
+  {"id": "10", "kind": "talk", "who": "arzt", "still": "k_arzt", "line": "[dry] Die Krankheit heißt Disziplin. Leider unheilbar.", "acting": "dry, puts the clipboard down"},
+  {"id": "11", "kind": "talk", "who": "bewerber", "still": "k_bewerber_cta", "line": "[cocky] Damit kann ich leben. Folgt für Teil zwei.", "acting": "cocky grin, thumbs up"}
+ ],
+ "endcard": {"still": "k_bewerber_steht", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}
