@@ -21,7 +21,8 @@
   "sohn": {
    "voice": "held",
    "ref": "rekrut.png",
-   "soldier": true
+   "soldier": true,
+   "name": "Max Schulz"
   }
  },
  "stills": {
@@ -161,7 +162,7 @@
    "kind": "talk",
    "who": "m4",
    "still": "k_m4",
-   "line": "[shy, quietly] Meiner ist bei der Bundeswehr.",
+   "line": "[shy, quietly] Mein Max ist bei der Bundeswehr.",
    "acting": "shy, small voice, looks down"
   },
   {
@@ -226,7 +227,7 @@
    "kind": "talk",
    "who": "m4",
    "still": "k_mama_stolz",
-   "line": "[proud, tearful] Das ist mein Junge.",
+   "line": "[proud, tearful] Das ist mein Max.",
    "acting": "proud and emotional, hugging her son"
   },
   {

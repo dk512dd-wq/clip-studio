@@ -8,7 +8,8 @@
   },
   "held": {
    "voice": "held",
-   "look": "German man around twenty eight, short hair, simple white shirt, calm confident smile"
+   "look": "German man around twenty eight, short hair, simple white shirt, calm confident smile",
+   "name": "Max Schulz"
   },
   "kellner": {
    "voice": "mann_b",
@@ -155,7 +156,7 @@
    "kind": "talk",
    "who": "date",
    "still": "k_date_shock",
-   "line": "[desperate] Warte. Ich hab doch noch Zeit.",
+   "line": "[desperate] Warte, Max. Ich hab doch noch Zeit.",
    "acting": "desperate, reaching out"
   },
   {

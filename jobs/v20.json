@@ -13,7 +13,8 @@
   "held": {
    "voice": "held",
    "ref": "rekrut.png",
-   "soldier": true
+   "soldier": true,
+   "name": "Max Schulz"
   }
  },
  "stills": {
@@ -97,7 +98,7 @@
    "kind": "talk",
    "who": "s1",
    "still": "k_hof",
-   "line": "[curious] Und du, Daniel?",
+   "line": "[curious] Und du, Max?",
    "acting": "the blond turns to the quiet one"
   },
   {

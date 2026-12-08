@@ -15,7 +15,8 @@
   "held": {
    "voice": "held",
    "ref": "rekrut.png",
-   "soldier": true
+   "soldier": true,
+   "name": "Max Schulz"
   }
  },
  "stills": {
@@ -173,7 +174,7 @@
    "kind": "talk",
    "who": "held",
    "still": "k_held_cta",
-   "line": "[calm, proud] Der alte Ich ist weg. Der neue bleibt. Folgt für mehr.",
+   "line": "[calm, proud] Der alte Max ist weg. Der neue bleibt. Folgt für mehr.",
    "acting": "calm proud smile"
   }
  ],

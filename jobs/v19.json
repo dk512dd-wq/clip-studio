@@ -9,7 +9,8 @@
   "soldat": {
    "voice": "held",
    "ref": "rekrut.png",
-   "soldier": true
+   "soldier": true,
+   "name": "Max Schulz"
   },
   "kontrolle": {
    "voice": "frau_b",

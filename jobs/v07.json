@@ -6,7 +6,8 @@
  "cast": {
   "held": {
    "voice": "held",
-   "look": "German young man around eighteen, messy brown hair, grey jogging suit, relaxed lazy face"
+   "look": "German young man around eighteen, messy brown hair, grey jogging suit, relaxed lazy face",
+   "name": "Max Schulz"
   },
   "mama": {
    "voice": "frau_a",
@@ -94,7 +95,7 @@
    "kind": "talk",
    "who": "mama",
    "still": "k_mama",
-   "line": "[strict, loud] Bist du wirklich reingegangen?",
+   "line": "[strict, loud] Max! Bist du wirklich reingegangen?",
    "acting": "strict, phone at her ear"
   },
   {
