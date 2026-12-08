@@ -1,28 +1,34 @@
 {
  "hfw": {
   "library_name": "Commander Blake",
-  "stability": 0.5
+  "stability": 0.5,
+  "voice_id": "Z2yQ1EdlDmcIgh9Pn4Lw"
  },
  "rekrut": {
   "library_name": "GTA Rekrut Schulz",
   "stability": 0.5,
-  "fallback": "mann_c"
+  "fallback": "mann_c",
+  "voice_id": "0TKP5um0LcKEZpIBRXBc"
  },
  "frau_a": {
   "description": "German speaking woman in her fifties, proud loud mother voice, high pitched and exaggerated like an anime dub, very expressive, fast, comedic",
-  "stability": 0.5
+  "stability": 0.5,
+  "voice_id": "fnd4wyiONFxT4jyWx37M"
  },
  "frau_b": {
   "description": "German speaking woman around forty, snobby bragging voice, nasal and high pitched, exaggerated anime dub style, comedic",
-  "stability": 0.5
+  "stability": 0.5,
+  "voice_id": "OjsXLtUdwbWxC0K9ZoSW"
  },
  "frau_c": {
   "description": "German speaking young woman in her twenties, bright very high pitched cheerful voice, exaggerated anime dub style, giggly",
-  "stability": 0.5
+  "stability": 0.5,
+  "voice_id": "dRnWd9iIhzPR1pm5btzI"
  },
  "frau_d": {
   "description": "German speaking older woman around sixty, warm but quiet shy voice that becomes proud, slightly high pitched, anime dub style",
-  "stability": 0.5
+  "stability": 0.5,
+  "voice_id": "fhCCMxK2s0jlr9Q8Elzo"
  },
  "mann_a": {
   "description": "German speaking man in his fifties, grumpy strict father voice, slightly high and exaggerated like an anime dub, comedic outbursts",
@@ -37,16 +43,19 @@
  "mann_c": {
   "description": "German speaking young man in his twenties, cool relaxed voice but high pitched and exaggerated like an anime dub, confident and dry humor",
   "stability": 0.5,
-  "fallback": "hfw"
+  "fallback": "hfw",
+  "voice_id": "oHxJ3vG2usa4yASXnY08"
  },
  "kind": {
   "description": "Adult female voice actress doing a cartoon boy character voice in German, very high pitched, bright, excited and exaggerated like an anime dub",
   "stability": 0.5,
-  "fallback": "frau_c"
+  "fallback": "frau_c",
+  "voice_id": "dRnWd9iIhzPR1pm5btzI"
  },
  "lehrerin": {
   "description": "German speaking female teacher around thirty five, friendly but strict, high pitched exaggerated anime dub style, gasps easily",
   "stability": 0.5,
-  "fallback": "frau_c"
+  "fallback": "frau_c",
+  "voice_id": "w6WSZylHU2Zp6NdcVbP5"
  }
 }
