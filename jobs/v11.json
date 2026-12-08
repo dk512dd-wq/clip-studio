@@ -1,0 +1,33 @@
+{
+ "id": "v11", "title": "Was machst du beruflich",
+ "cast": {
+  "date": {"voice": "frau_b", "look": "German young woman around twenty six, long dark hair, elegant black evening dress, gold necklace, judgmental"},
+  "held": {"voice": "mann_c", "look": "German man around twenty eight, short hair, simple white shirt, calm confident smile"},
+  "kellner": {"voice": "mann_b", "look": "German waiter around forty, black vest and bow tie, moustache"}
+ },
+ "stills": {
+  "k_tisch": {"prompt": "Rooftop terrace restaurant at sunset, a young woman in a black evening dress and a man in a white shirt sit at a small table with candles and wine glasses, city skyline behind, warm golden light", "refs": ["@date", "@held", "ref:style_totale.png"]},
+  "k_date": {"prompt": "Medium close-up of the woman with long dark hair in a black evening dress at a candlelit rooftop table, curious judgmental look, wine glass in hand", "refs": ["@date", "ref:style_totale.png"]},
+  "k_held": {"prompt": "Medium close-up of the man in a white shirt at a candlelit rooftop table at sunset, calm relaxed smile", "refs": ["@held", "ref:style_totale.png"]},
+  "k_date_geht": {"prompt": "The woman in a black evening dress stands up from the rooftop table and walks away with her handbag, full body, the man stays seated calmly", "refs": ["@date", "@held", "ref:style_totale.png"]},
+  "k_heli": {"prompt": "A German military helicopter with camouflage paint hovers next to a rooftop terrace at sunset, wind blowing napkins and tablecloths", "refs": ["ref:style_totale.png"]},
+  "k_held_uniform": {"prompt": "The man now wears a Bundeswehr pilot flight suit in olive green with a helmet under his arm, standing at the rooftop edge in front of the helicopter, confident, medium shot", "refs": ["@held", "ref:style_totale.png"]},
+  "k_date_shock": {"prompt": "Close-up of the woman with long dark hair in a black evening dress, shocked, mouth open, hair blowing in the wind", "refs": ["@date"]},
+  "k_kellner": {"prompt": "Close-up of the waiter with moustache and bow tie saluting with a serious face, napkin over his arm", "refs": ["@kellner"]},
+  "k_held_cta": {"prompt": "Medium close-up of the man in an olive green pilot flight suit looking into the camera with a dry smile, helicopter rotor blurred behind him", "refs": ["@held", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "talk", "who": "date", "still": "k_date", "line": "[curious, judgmental] Und? Was machst du beruflich?", "acting": "judgmental, swirls her wine"},
+  {"id": "02", "kind": "talk", "who": "held", "still": "k_held", "line": "[calm] Ich bin bei der Bundeswehr.", "acting": "calm relaxed smile"},
+  {"id": "03", "kind": "talk", "who": "date", "still": "k_date", "line": "[disappointed] Oh. Also so mit Marschieren und Matsch?", "acting": "disappointed, rolls her eyes"},
+  {"id": "04", "kind": "talk", "who": "held", "still": "k_held", "line": "[dry] Manchmal. Meistens eher fliegen.", "acting": "dry, sips water"},
+  {"id": "05", "kind": "talk", "who": "date", "still": "k_date_geht", "line": "[arrogant] Ich date keine Soldaten. Tschüss.", "acting": "stands up and leaves"},
+  {"id": "06", "kind": "motion", "still": "k_heli", "sec": 4, "use": 3.0, "prompt": "The military helicopter rises next to the rooftop, napkins and tablecloths fly through the air"},
+  {"id": "07", "kind": "talk", "who": "held", "still": "k_held_uniform", "line": "[cool] Mein Taxi ist da. Schönen Abend noch.", "acting": "cool, puts on his helmet"},
+  {"id": "08", "kind": "react", "still": "k_date_shock", "sec": 1.0},
+  {"id": "09", "kind": "talk", "who": "kellner", "still": "k_kellner", "line": "[serious, proud] Guten Flug, Herr Hauptmann.", "acting": "salutes seriously"},
+  {"id": "10", "kind": "talk", "who": "date", "still": "k_date_shock", "line": "[desperate] Warte. Ich hab doch noch Zeit.", "acting": "desperate, reaching out"},
+  {"id": "11", "kind": "talk", "who": "held", "still": "k_held_cta", "line": "[dry] Ich leider nicht. Folgt für Teil zwei.", "acting": "dry smile to the camera"}
+ ],
+ "endcard": {"still": "k_held_uniform", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}

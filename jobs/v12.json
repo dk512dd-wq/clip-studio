@@ -1,0 +1,29 @@
+{
+ "id": "v12", "title": "Am Handy erwischt",
+ "cast": {
+  "hfw": {"voice": "hfw", "ref": "hfw.png", "soldier": true},
+  "rekrut": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true}
+ },
+ "stills": {
+  "k_stube": {"prompt": "Barracks room at evening, the young recruit in Flecktarn uniform lies on a bunk bed looking at his smartphone, the stern sergeant bursts through the door behind him", "refs": ["@rekrut", "@hfw", "ref:style_totale.png"]},
+  "k_hfw": {"prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, pointing angrily at something, strict face", "refs": ["@hfw", "ref:style_totale.png"]},
+  "k_rekrut": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting up on a bunk bed holding a smartphone, calm, showing the screen", "refs": ["@rekrut", "ref:style_totale.png"]},
+  "k_handy": {"prompt": "Close-up of a smartphone screen showing a simple savings plan chart going up with green bars, no readable text, barracks room background blurred", "refs": ["ref:style_totale.png"]},
+  "k_hfw_liest": {"prompt": "The stern sergeant in Flecktarn uniform leans down and squints at the smartphone screen the young recruit holds up, medium shot, barracks room", "refs": ["@hfw", "@rekrut", "ref:style_totale.png"]},
+  "k_hfw_staunt": {"prompt": "Close-up of the stern sergeant in Flecktarn uniform with raised eyebrows, impressed and surprised", "refs": ["@hfw"]},
+  "k_beide": {"prompt": "The stern sergeant in Flecktarn uniform now sits next to the young recruit on the bunk bed, both looking at the smartphone, the sergeant takes notes, friendly, medium shot", "refs": ["@hfw", "@rekrut", "ref:style_totale.png"]},
+  "k_rekrut_cta": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform on a bunk bed looking into the camera with a friendly confident smile, smartphone in hand", "refs": ["@rekrut", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "talk", "who": "hfw", "still": "k_hfw", "line": "[shouting] Handy weg. Sofort.", "acting": "shouting, pointing"},
+  {"id": "02", "kind": "talk", "who": "rekrut", "still": "k_rekrut", "line": "[calm] Ich mach nur meinen Sparplan, Herr Hauptfeldwebel.", "acting": "calm, shows the phone"},
+  {"id": "03", "kind": "talk", "who": "hfw", "still": "k_hfw", "line": "[suspicious] Sparplan? Sie sind seit drei Monaten hier.", "acting": "suspicious"},
+  {"id": "04", "kind": "still", "still": "k_handy", "sec": 1.5, "zoom": "in"},
+  {"id": "05", "kind": "talk", "who": "rekrut", "still": "k_hfw_liest", "line": "[casual] Jeden Monat ein fester Betrag. Der Rest ist abgesichert.", "acting": "sergeant reads the screen closely"},
+  {"id": "06", "kind": "react", "still": "k_hfw_staunt", "sec": 1.1},
+  {"id": "07", "kind": "talk", "who": "hfw", "still": "k_hfw_staunt", "line": "[quietly, impressed] Ich bin seit zwanzig Jahren dabei. Wie geht das?", "acting": "quietly impressed"},
+  {"id": "08", "kind": "motion", "still": "k_beide", "sec": 4, "use": 3.0, "prompt": "The sergeant sits next to the recruit on the bed and writes notes while the recruit explains on the phone, both nodding"},
+  {"id": "09", "kind": "talk", "who": "rekrut", "still": "k_rekrut_cta", "line": "[friendly] Link in Bio, Herr Hauptfeldwebel. Gilt für alle.", "acting": "friendly smile to the camera"}
+ ],
+ "endcard": {"still": "k_beide", "lines": ["FOLG FÜR", "MEHR"], "outro": ["STUBENBUDDY"]}
+}

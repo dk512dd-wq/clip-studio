@@ -1,0 +1,34 @@
+{
+ "id": "v13", "title": "Der Zivilist ist tot",
+ "cast": {
+  "fj1": {"voice": "mann_a", "soldier": true, "look": "German military police sergeant around fifty, chubby, moustache, red beret, MP armband, Flecktarn uniform"},
+  "fj2": {"voice": "mann_b", "soldier": true, "look": "German military police officer around thirty, thin, red beret, MP armband, Flecktarn uniform"},
+  "held": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true}
+ },
+ "stills": {
+  "k_tatort": {"prompt": "Barracks room at night lit by red and blue flashing lights, a white sheet covers a body shape on the floor, a pair of sneakers and a hoodie lie next to it, two military policemen with red berets stand beside it, crime scene tape", "refs": ["@fj1", "@fj2", "ref:style_totale.png"]},
+  "k_ausweis": {"prompt": "Close-up of a civilian ID card lying on a barracks floor next to an old video game controller and a bag of chips, red and blue light, no readable text", "refs": ["ref:style_totale.png"]},
+  "k_fj1": {"prompt": "Medium close-up of the chubby military policeman with moustache and red beret at a crime scene at night, solemn face, red and blue light", "refs": ["@fj1", "ref:style_totale.png"]},
+  "k_fj2": {"prompt": "Medium close-up of the thin military policeman with red beret at a crime scene at night, holding a notepad, serious, red and blue light", "refs": ["@fj2", "ref:style_totale.png"]},
+  "k_tor": {"prompt": "The young soldier in full Flecktarn uniform walks out of a German barracks gate toward the camera at sunrise, confident, full body, golden light", "refs": ["@held", "ref:style_totale.png"]},
+  "k_barett": {"prompt": "Medium close-up of the young soldier in Flecktarn uniform putting on his beret with both hands, sunrise, proud", "refs": ["@held", "ref:style_totale.png"]},
+  "k_marsch": {"prompt": "A squad of soldiers in Flecktarn uniform marching along a country road at sunrise, the young soldier in front, wide shot", "refs": ["@held", "ref:style_totale.png"]},
+  "k_schiessen": {"prompt": "The young soldier in Flecktarn uniform aiming a rifle at a sunny outdoor shooting range, focused", "refs": ["@held", "ref:style_totale.png"]},
+  "k_panzer": {"prompt": "The young soldier in Flecktarn uniform standing on top of a Leopard 2 tank at golden sunset, silhouette, epic wide shot", "refs": ["@held", "ref:style_totale.png"]},
+  "k_held_cta": {"prompt": "Medium close-up of the young soldier in Flecktarn uniform with beret at sunset in front of a tank, looking into the camera with a calm proud smile", "refs": ["@held", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "still", "still": "k_tatort", "sec": 2.2, "zoom": "in"},
+  {"id": "02", "kind": "still", "still": "k_ausweis", "sec": 1.5, "zoom": "in", "sub": "Zivilist, 19 Jahre"},
+  {"id": "03", "kind": "talk", "who": "fj1", "still": "k_fj1", "line": "[solemn] Der Zivilist hat es nicht geschafft.", "acting": "solemn, takes off his beret"},
+  {"id": "04", "kind": "talk", "who": "fj2", "still": "k_fj2", "line": "[serious] Todesursache?", "acting": "serious, writing on a notepad"},
+  {"id": "05", "kind": "talk", "who": "fj1", "still": "k_fj1", "line": "[dramatic] Grundausbildung. Er ist heute früh um fünf aufgestanden.", "acting": "dramatic, shakes his head"},
+  {"id": "06", "kind": "motion", "still": "k_tor", "sec": 4, "use": 3.0, "prompt": "The soldier walks confidently out of the barracks gate toward the camera at sunrise"},
+  {"id": "07", "kind": "motion", "still": "k_barett", "sec": 4, "use": 2.4, "prompt": "The soldier puts on his beret with both hands and adjusts it, proud smile"},
+  {"id": "08", "kind": "still", "still": "k_marsch", "sec": 2.0, "zoom": "in"},
+  {"id": "09", "kind": "still", "still": "k_schiessen", "sec": 2.0, "zoom": "in"},
+  {"id": "10", "kind": "motion", "still": "k_panzer", "sec": 4, "use": 3.0, "prompt": "Slow camera orbit around the soldier standing on the tank at sunset, wind in the flag"},
+  {"id": "11", "kind": "talk", "who": "held", "still": "k_held_cta", "line": "[calm, proud] Der alte Ich ist weg. Der neue bleibt. Folgt für mehr.", "acting": "calm proud smile"}
+ ],
+ "endcard": {"still": "k_panzer", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}

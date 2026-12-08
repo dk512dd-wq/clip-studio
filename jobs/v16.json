@@ -1,0 +1,31 @@
+{
+ "id": "v16", "title": "Der Onkel kommt mit zum Karriereberater", "hook": "POV: Dein Onkel kommt mit zur Beratung", "hook_sec": 3.5,
+ "cast": {
+  "onkel": {"voice": "mann_a", "look": "German man around fifty five, grey buzz cut, moustache, sunglasses, black leather jacket over a Bundeswehr t-shirt, relaxed veteran"},
+  "neffe": {"voice": "mann_c", "look": "German young man around eighteen, short brown hair, blue hoodie, nervous"},
+  "berater": {"voice": "mann_b", "soldier": true, "look": "German career advisor officer around forty, short hair, glasses"}
+ },
+ "stills": {
+  "k_buero": {"prompt": "Office of a military career advisor, the officer with glasses in Flecktarn uniform behind a desk, opposite sit a nervous young man in a blue hoodie and a relaxed older man with moustache and sunglasses", "refs": ["@berater", "@neffe", "@onkel", "ref:style_totale.png"]},
+  "k_berater": {"prompt": "Medium close-up of the career advisor officer with glasses in Flecktarn uniform holding a form, puzzled look", "refs": ["@berater", "ref:style_totale.png"]},
+  "k_onkel": {"prompt": "Medium close-up of the relaxed older man with grey buzz cut, moustache and sunglasses in an office chair, leaning back, confident grin", "refs": ["@onkel", "ref:style_totale.png"]},
+  "k_neffe": {"prompt": "Medium close-up of the nervous young man in a blue hoodie in an office chair, shy smile", "refs": ["@neffe", "ref:style_totale.png"]},
+  "k_highfive": {"prompt": "The older man with sunglasses and the young man in a blue hoodie give each other a high five in an office, the officer behind the desk looks puzzled", "refs": ["@onkel", "@neffe", "ref:style_totale.png"]},
+  "k_fenster": {"prompt": "View through an office window onto a parking lot where a Leopard 2 tank is parked between normal cars, sunny day", "refs": ["ref:style_totale.png"]},
+  "k_berater_shock": {"prompt": "Close-up of the career advisor officer with glasses staring out of the window in disbelief, mouth open", "refs": ["@berater"]},
+  "k_onkel_cta": {"prompt": "Medium close-up of the relaxed older man with moustache lowering his sunglasses and looking into the camera with a wink", "refs": ["@onkel", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "talk", "who": "berater", "still": "k_berater", "line": "[puzzled] Wo sind denn Ihre Eltern?", "acting": "puzzled, looks over his glasses"},
+  {"id": "02", "kind": "talk", "who": "onkel", "still": "k_onkel", "line": "[relaxed] Die arbeiten. Ich bin der Onkel. Stabsfeldwebel a. D.", "acting": "relaxed, leaning back"},
+  {"id": "03", "kind": "talk", "who": "berater", "still": "k_berater", "line": "[skeptical] Ihr Neffe hat als Wunsch Spieß eingetragen. Mit achtzehn.", "acting": "skeptical, holds up the form"},
+  {"id": "04", "kind": "talk", "who": "onkel", "still": "k_onkel", "line": "[proud] Selbst geschrieben? Stark.", "acting": "proud grin"},
+  {"id": "05", "kind": "motion", "still": "k_highfive", "sec": 4, "use": 2.2, "prompt": "The uncle and the nephew give each other a loud high five"},
+  {"id": "06", "kind": "talk", "who": "berater", "still": "k_berater", "line": "[annoyed] Und wie sind Sie überhaupt hergekommen?", "acting": "annoyed"},
+  {"id": "07", "kind": "still", "still": "k_fenster", "sec": 1.6, "zoom": "in"},
+  {"id": "08", "kind": "react", "still": "k_berater_shock", "sec": 1.1},
+  {"id": "09", "kind": "talk", "who": "neffe", "still": "k_neffe", "line": "[shy] Onkel meinte, Bus ist zu langsam.", "acting": "shy smile"},
+  {"id": "10", "kind": "talk", "who": "onkel", "still": "k_onkel_cta", "line": "[cool] Familie zuerst. Folgt für mehr.", "acting": "lowers his sunglasses and winks"}
+ ],
+ "endcard": {"still": "k_fenster", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}

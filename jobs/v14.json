@@ -1,0 +1,33 @@
+{
+ "id": "v14", "title": "Ein Tag: Student gegen Rekrut",
+ "cast": {
+  "student": {"voice": "mann_c", "look": "German student around twenty, messy hair, oversized hoodie, tired eyes, dark circles"},
+  "rekrut": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true},
+  "hfw": {"voice": "hfw", "ref": "hfw.png", "soldier": true}
+ },
+ "stills": {
+  "k_s_bett": {"prompt": "Messy student apartment bedroom at noon, the tired student in an oversized hoodie still lies in bed scrolling on his phone, pizza boxes on the floor", "refs": ["@student", "ref:style_totale.png"]},
+  "k_r_antreten": {"prompt": "Barracks corridor at dawn, the young recruit in Flecktarn uniform stands at attention in a line with comrades, the stern sergeant in front", "refs": ["@rekrut", "@hfw", "ref:style_totale.png"]},
+  "k_s_laptop": {"prompt": "The tired student in an oversized hoodie sits alone at a messy desk at night in front of a laptop, energy drink cans, cold blue light", "refs": ["@student", "ref:style_totale.png"]},
+  "k_r_sport": {"prompt": "The young recruit in a sports shirt runs on a sports field with laughing comrades in the morning sun, wide shot", "refs": ["@rekrut", "ref:style_totale.png"]},
+  "k_s_konto": {"prompt": "Close-up of the tired student in an oversized hoodie staring at his phone in shock, cold light, sad face", "refs": ["@student"]},
+  "k_r_kueche": {"prompt": "Military canteen, the young recruit in Flecktarn uniform with a full tray of food, laughing with comrades at a long table, warm light", "refs": ["@rekrut", "ref:style_totale.png"]},
+  "k_s_nah": {"prompt": "Medium close-up of the tired student in an oversized hoodie at a desk at night, exhausted, rubbing his eyes", "refs": ["@student", "ref:style_totale.png"]},
+  "k_bar": {"prompt": "Evening at a cozy bar, the tired student in a hoodie and the young recruit in casual clothes sit together with drinks, the student looks jealous, the recruit relaxed", "refs": ["@student", "@rekrut", "ref:style_totale.png"]},
+  "k_r_cta": {"prompt": "Medium close-up of the young recruit in a casual t-shirt at a cozy bar in the evening looking into the camera with a relaxed smile", "refs": ["@rekrut", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "still", "still": "k_r_antreten", "sec": 1.8, "zoom": "in", "sub": "Rekrut, 06:00 Uhr"},
+  {"id": "02", "kind": "talk", "who": "hfw", "still": "k_r_antreten", "line": "[commanding] Guten Morgen, Zug. Heute Sport, dann Frühstück.", "acting": "commanding but friendly"},
+  {"id": "03", "kind": "still", "still": "k_s_bett", "sec": 1.8, "zoom": "in", "sub": "Student, 12:00 Uhr"},
+  {"id": "04", "kind": "talk", "who": "student", "still": "k_s_bett", "line": "[tired, groaning] Schon Mittag? Die Vorlesung hab ich verpasst.", "acting": "tired, groaning in bed"},
+  {"id": "05", "kind": "motion", "still": "k_r_sport", "sec": 4, "use": 2.5, "prompt": "The recruits run across the sports field laughing together in the morning sun"},
+  {"id": "06", "kind": "still", "still": "k_s_laptop", "sec": 1.8, "zoom": "in", "sub": "Student, 23:00 Uhr"},
+  {"id": "07", "kind": "talk", "who": "student", "still": "k_s_nah", "line": "[exhausted] Hausarbeit, Nebenjob, Miete. Ich kann nicht mehr.", "acting": "exhausted, rubbing his eyes"},
+  {"id": "08", "kind": "still", "still": "k_r_kueche", "sec": 1.8, "zoom": "in", "sub": "Rekrut, 12:00 Uhr"},
+  {"id": "09", "kind": "react", "still": "k_s_konto", "sec": 1.0},
+  {"id": "10", "kind": "talk", "who": "student", "still": "k_bar", "line": "[jealous] Und du? Wie war dein Tag?", "acting": "jealous, sipping his drink"},
+  {"id": "11", "kind": "talk", "who": "rekrut", "still": "k_r_cta", "line": "[relaxed] Sport, Essen, Kameraden. Und Gehalt. Folgt für mehr.", "acting": "relaxed smile to the camera"}
+ ],
+ "endcard": {"still": "k_bar", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}
