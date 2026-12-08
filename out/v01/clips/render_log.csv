@@ -1,0 +1,12 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.50,65,480x832,4,554,ok,quelle=2026-12-08-20h58m00s_seed42_Medium close-up of the woman with dark curly hair and red cardigan sitting at a kitchen table with a.mp4
+02,talk,infinitetalk,2.47,65,480x832,4,487,ok,"quelle=2026-12-08-21h06m09s_seed42_Medium close-up of the blonde woman with pearl necklace at a kitchen table, smug bragging expression.mp4"
+03,talk,infinitetalk,4.03,105,480x832,4,872,ok,"quelle=2026-12-08-21h20m44s_seed42_Medium close-up of the woman with brown ponytail and pink blouse at a kitchen table, excited, holdin.mp4"
+04,talk,infinitetalk,1.31,37,480x832,4,245,ok,"quelle=2026-12-08-21h24m51s_seed42_Wide shot of a cozy 1990s German kitchen, four middle-aged women sitting around a wooden table with.mp4"
+05,talk,infinitetalk,1.81,49,480x832,4,336,ok,"quelle=2026-12-08-21h30m29s_seed42_Medium close-up of the grey-haired woman in a green blouse at a kitchen table, shy, looking down at.mp4"
+06,talk,infinitetalk,2.90,77,480x832,4,620,ok,"quelle=2026-12-08-21h40m49s_seed42_Medium close-up of the blonde woman with pearl necklace laughing loudly at a kitchen table, head til.mp4"
+08,talk,infinitetalk,3.44,89,480x832,4,770,ok,"quelle=2026-12-08-21h53m42s_seed42_Medium close-up of the young soldier in Flecktarn uniform standing in a cozy kitchen, confident frie.mp4"
+10,talk,infinitetalk,2.40,65,480x832,4,487,ok,"quelle=2026-12-08-22h01m50s_seed42_Medium close-up of the young soldier in Flecktarn uniform standing in a cozy kitchen, confident frie.mp4"
+14,talk,infinitetalk,1.89,49,480x832,4,338,ok,"quelle=2026-12-08-22h07m30s_seed42_The grey-haired woman in a green blouse proudly hugs her son, a young soldier in Flecktarn uniform,.mp4"
+15,talk,infinitetalk,2.36,61,480x832,4,448,ok,quelle=2026-12-08-22h15m00s_seed42_Medium close-up of the young soldier in Flecktarn uniform in a kitchen looking directly into the cam.mp4
+07,motion,i2v,4.00,65,480x832,4,489,ok,"quelle=2026-12-08-22h23m32s_seed42_The young soldier in combat boots steps confidently into the kitchen through the door and stops, the.mp4"
