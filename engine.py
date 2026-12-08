@@ -222,6 +222,8 @@ def stage_images(ctx, jobs):
     tasks_a, tasks_b = [], []
     for job in jobs:
         sd = ctx.out / job["id"] / "stills"
+        if all((sd / f"{k}.png").exists() for k in job["stills"]):
+            log("Bilder vorhanden (ChatGPT)", job["id"]); continue
         for name, c in job["cast"].items():
             if c.get("ref"):
                 continue
