@@ -1,0 +1,197 @@
+{
+ "id": "i036",
+ "idea": 36,
+ "title": "Der Einstellungstest",
+ "hook": "POV: Dein Einstellungstest bei der Bundeswehr",
+ "hook_sec": 3.5,
+ "cast": {
+  "pruefer": {
+   "voice": "mann_b",
+   "look": "German man around fifty, bald, thick black glasses, grey suit and tie, very serious examiner"
+  },
+  "bewerber": {
+   "voice": "mann_c",
+   "look": "German young man around nineteen, short dark hair, plain white shirt and dark jeans, calm confident face"
+  },
+  "bew2": {
+   "voice": "frau_c",
+   "look": "German young woman around nineteen, blonde ponytail, pink hoodie, nervous"
+  }
+ },
+ "stills": {
+  "k_raum": {
+   "prompt": "Wide shot of a bright exam room with single desks, the young man with short dark hair in a white shirt walks in and sits down at a desk, full body, the bald examiner with thick glasses stands at the front",
+   "refs": [
+    "@bewerber",
+    "@pruefer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_pruefer": {
+   "prompt": "Medium close-up of the bald examiner with thick black glasses in a grey suit holding a clipboard, dramatic serious stare",
+   "refs": [
+    "@pruefer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bewerber": {
+   "prompt": "Medium close-up of the young man with short dark hair in a white shirt sitting at an exam desk, calm and dry",
+   "refs": [
+    "@bewerber",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bew2": {
+   "prompt": "Medium close-up of the young woman with blonde ponytail in a pink hoodie at an exam desk, biting her pencil nervously",
+   "refs": [
+    "@bew2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_pruefer_shock": {
+   "prompt": "Close-up of the bald examiner with thick black glasses, shocked, clipboard slipping",
+   "refs": [
+    "@pruefer"
+   ]
+  },
+  "k_bew2_shock": {
+   "prompt": "Close-up of the young woman with blonde ponytail, jaw dropped, pencil falling from her mouth",
+   "refs": [
+    "@bew2"
+   ]
+  },
+  "k_stempel": {
+   "prompt": "Close-up of a hand slamming a rubber stamp onto a paper form on a desk",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bewerber_cta": {
+   "prompt": "Medium close-up of the young man with short dark hair in a white shirt at an exam desk looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@bewerber",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "motion",
+   "still": "k_raum",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young man walks into the exam room and sits down calmly at a desk"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "pruefer",
+   "still": "k_pruefer",
+   "line": "[serious, dramatic] Erste Frage. Wie viel ist sieben mal acht?",
+   "acting": "dramatic pause, stares over his glasses"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "bew2",
+   "still": "k_bew2",
+   "line": "[whispers, panicked] Oh nein. Mathe.",
+   "acting": "panicked, bites pencil"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "bewerber",
+   "still": "k_bewerber",
+   "line": "[dry] Sechsundfünfzig. Ganz einfach.",
+   "acting": "dry, instantly"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "pruefer",
+   "still": "k_pruefer",
+   "line": "[suspicious] Ganz ohne Taschenrechner?",
+   "acting": "suspicious, leans forward"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "bewerber",
+   "still": "k_bewerber",
+   "line": "[dry] Mit meinem Kopf.",
+   "acting": "dry, taps his forehead"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "pruefer",
+   "still": "k_pruefer",
+   "line": "[testing] Und zwölf mal zwölf?",
+   "acting": "testing, narrowed eyes"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "bewerber",
+   "still": "k_bewerber",
+   "line": "[calm] Hundertvierundvierzig. Wollen Sie noch eine?",
+   "acting": "calm, small shrug"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "pruefer",
+   "still": "k_pruefer",
+   "line": "[sweating] Und die Wurzel daraus?",
+   "acting": "sweating, flips the page"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "bewerber",
+   "still": "k_bewerber",
+   "line": "[bored] Zwölf. Hatten wir gerade.",
+   "acting": "bored, leans back"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_pruefer_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_bew2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "13",
+   "kind": "still",
+   "still": "k_stempel",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "GEEIGNET"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "bewerber",
+   "still": "k_bewerber_cta",
+   "line": "[dry] Rechnen kann ich. Marschieren lerne ich. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_bewerber_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "i086",
+ "idea": 86,
+ "title": "Vorher und nachher",
+ "hook": "Spindkontrolle in 5 Minuten",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_chaos": {
+   "prompt": "Close-up of a chaotic open military metal locker in a barracks room, clothes spilling out, socks hanging from the door, boots thrown inside, messy",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube": {
+   "prompt": "Barracks room with bunk beds and metal lockers, the stern sergeant in Flecktarn uniform stands in the open door, the young recruit in Flecktarn uniform stands next to his messy locker, full body, morning light",
+   "refs": [
+    "@hfw",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_tuer": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks doorway, holding up five fingers, strict face",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_panik": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform with panicked wide eyes in a barracks room",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wisch": {
+   "prompt": "Medium shot of the young recruit in Flecktarn uniform in front of his open locker, arm raised for a fast sweeping motion, determined face",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_perfekt": {
+   "prompt": "Close-up of a perfectly organized open military metal locker, uniforms folded with razor sharp edges, polished boots, everything aligned, barracks room",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kontrolle": {
+   "prompt": "Medium shot of the stern sergeant in Flecktarn uniform inspecting a perfect locker, running one finger along the shelf, the young recruit stands calm beside him",
+   "refs": [
+    "@hfw",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in front of a perfect locker, suspicious squinting eyes",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_react": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform looking at his clean fingertip, eyebrows raised in disbelief",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cool": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform next to his perfect locker, calm, holding a coffee mug",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in front of his perfect locker, winking into the camera with a confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_chaos",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "Vorher"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_stube",
+   "sec": 1.6,
+   "zoom": "none"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_tuer",
+   "line": "[deep, loud] Spindkontrolle in fünf Minuten.",
+   "acting": "loud, holding up five fingers"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_panik",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_wisch",
+   "sec": 4,
+   "use": 2.4,
+   "prompt": "The recruit makes one fast sweeping arm movement across the locker, quick whip pan"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_perfekt",
+   "sec": 1.8,
+   "zoom": "crash",
+   "sub": "Nachher"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_cool",
+   "sec": 1.4,
+   "zoom": "none",
+   "sub": "4 Minuten später"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_kontrolle",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The sergeant slowly runs his finger along the locker shelf and checks it"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_react",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[deep, suspicious] Schulz. Wie haben Sie das gemacht?",
+   "acting": "suspicious, squinting"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cool",
+   "line": "[dry, calm] Gute Ausbildung, Herr Hauptfeldwebel.",
+   "acting": "dry, calm, sipping coffee"
+  },
+  {
+   "id": "12",
+   "kind": "still",
+   "still": "k_perfekt",
+   "sec": 1.2,
+   "zoom": "none"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[confident] Fünf Minuten reichen völlig. Folgt für mehr.",
+   "acting": "confident wink into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_perfekt",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

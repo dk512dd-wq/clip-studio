@@ -1,0 +1,192 @@
+{
+ "id": "i065",
+ "idea": 65,
+ "title": "Der Sporttest",
+ "hook": "POV: Der Muskelprotz unterschätzt dich",
+ "hook_sec": 3.2,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young recruit around twenty, very muscular bodybuilder type, slicked back hair, tight olive sports shirt, show-off attitude"
+  }
+ },
+ "stills": {
+  "k_halle": {
+   "prompt": "Wide shot of a German military sports hall, recruits in olive sports shirts and black shorts warming up, the stern sergeant in Flecktarn uniform holds a stopwatch, full body visible, bright gym light",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the muscular recruit with slicked back hair in a tight olive sports shirt in a sports hall, flexing, arrogant grin",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a sports hall holding up a stopwatch, shouting",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in an olive sports shirt in a sports hall, calm focused, tightening his shoe laces",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lauf": {
+   "prompt": "Full body shot of the young recruit in an olive sports shirt sprinting around a running track, far ahead of the others",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_uhr": {
+   "prompt": "Close-up of a digital stopwatch display in a hand in a sports hall, glowing numbers blurred, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the muscular recruit with slicked back hair, out of breath and shocked, mouth wide open",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform staring at his stopwatch, eyebrows raised, impressed",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in an olive sports shirt in a sports hall looking directly into the camera with a dry smile, slightly sweaty",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[arrogant] Der schafft das nie. Guck dir den an.",
+   "acting": "arrogant, flexing"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[laughs] Der ist doch nach zwei Runden platt.",
+   "acting": "laughs, flexing again"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Tausend Meter. Auf mein Zeichen.",
+   "acting": "shouting, holds the stopwatch up"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Bin bereit, Herr Hauptfeldwebel.",
+   "acting": "calm, ties his shoe"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_lauf",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The young recruit sprints around the curve of the track, overtaking everyone with a steady calm face"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_uhr",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "Bestzeit"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_shock",
+   "line": "[stunned] Bestzeit. Die beste im ganzen Jahrgang.",
+   "acting": "stunned, stares at the stopwatch"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Morgens laufen. Jeden Tag ein bisschen.",
+   "acting": "casual, catches his breath"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2_shock",
+   "line": "[out of breath] Ich hab nur Arme trainiert.",
+   "acting": "out of breath, embarrassed"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Beine gehören auch dazu. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_lauf",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

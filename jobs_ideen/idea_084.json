@@ -1,0 +1,180 @@
+{
+ "id": "i084",
+ "idea": 84,
+ "title": "Einkleidung",
+ "hook": "POV: Tag 1 in der Kleiderkammer",
+ "hook_sec": 3.2,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "kammer": {
+   "voice": "mann_a",
+   "look": "German clothing store clerk around fifty, round glasses, grey cardigan over a shirt, bald head, friendly and very fast"
+  }
+ },
+ "stills": {
+  "k_leer": {
+   "prompt": "German military clothing store with long shelves full of uniforms and boots, the young recruit in a civilian hoodie stands at the counter with empty open arms, the clerk with round glasses behind it, full body",
+   "refs": [
+    "@held",
+    "@kammer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kammer": {
+   "prompt": "Medium close-up of the bald clerk with round glasses and grey cardigan behind a counter, cheerful, holding folded uniforms",
+   "refs": [
+    "@kammer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_theke": {
+   "prompt": "Medium shot of a counter in a military clothing store, uniform pieces, boots, a helmet and a sleeping bag pile up high, the young recruit in a hoodie behind it",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stapel": {
+   "prompt": "The young recruit in a civilian hoodie carries a huge stack of uniforms, boots and a helmet up to his nose, military clothing store, full body",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stapel_nah": {
+   "prompt": "Medium close-up of the young recruit peeking over a huge stack of folded uniforms, only his eyes visible, overwhelmed",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spiegel": {
+   "prompt": "The young recruit in complete Flecktarn uniform with beret stands in front of a tall mirror in a changing area, full body, proud posture, warm light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform in a doorway, nodding approvingly",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with beret in front of a mirror, turning to the camera with an amazed proud smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_leer",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Tag 1"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kammer",
+   "still": "k_kammer",
+   "line": "[cheerful, fast] Arme auf. Jetzt wird eingekleidet.",
+   "acting": "cheerful, fast hand movements"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_theke",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Uniform pieces land on the counter one after another and the stack grows higher"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_theke",
+   "sec": 1.4,
+   "zoom": "none",
+   "sub": "Teil 12"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_stapel",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Teil 37"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_stapel_nah",
+   "line": "[muffled, overwhelmed] Ich sehe nichts mehr. Ist das ein Schlafsack?",
+   "acting": "overwhelmed, peeking over the stack"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "kammer",
+   "still": "k_kammer",
+   "line": "[proud] Feldanzug, Stiefel, Barett. Alles da.",
+   "acting": "proud, counting on fingers"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_spiegel",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Eine Stunde später"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_spiegel",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow camera orbit around the soldier standing in front of the mirror"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_hfw",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[amazed, proud] Wer ist der Typ im Spiegel? Folgt für mehr.",
+   "acting": "amazed, proud smile into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_spiegel",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

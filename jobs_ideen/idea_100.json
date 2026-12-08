@@ -1,0 +1,198 @@
+{
+ "id": "i100",
+ "idea": 100,
+ "title": "Silvester-Appell",
+ "hook": "Letzter Appell des Jahres.",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hof": {
+   "prompt": "Barracks yard on New Year's Eve at night, a formation of soldiers in Flecktarn uniform stands under floodlights, the stern sergeant in front of them, the young recruit in the front row, full body, cold winter air",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks yard at night under floodlights, breath visible in the cold air, solemn",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rb1": {
+   "prompt": "The young recruit in a civilian hoodie with a sports bag arrives at a German barracks gate on a grey winter morning, full body",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rb2": {
+   "prompt": "The young recruit in Flecktarn uniform marching with comrades through a green spring forest",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rb3": {
+   "prompt": "The young recruit in Flecktarn uniform receives his beret on a sunny parade ground, comrades clapping",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in the front row at night, proud, breath visible in the cold",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_feuerwerk": {
+   "prompt": "Wide shot of colorful fireworks exploding over German barracks buildings at midnight, the formation of soldiers watching from the yard",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform at night, face lit by colorful fireworks, amazed smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at night with fireworks behind him, an almost visible smile, looking into the camera",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_hof",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "31. Dezember, 23:50 Uhr"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, formal] Letzter Appell des Jahres. Rückblick.",
+   "acting": "formal, hands behind his back"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_rb1",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Januar"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_rb2",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "April"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_rb3",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Juni"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep] Aus Zivilisten wurden Kameraden.",
+   "acting": "calm, looking over the formation"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[proud] Und aus Kameraden wurde Familie.",
+   "acting": "proud, chin up"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Um Mitternacht Feuerwerk. Um sechs Uhr Sport.",
+   "acting": "dry, checking his watch"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_rekrut",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_hof",
+   "sec": 1.4,
+   "zoom": "none",
+   "sub": "23:59 Uhr"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_feuerwerk",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow crane shot rising as fireworks explode over the barracks"
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_cta",
+   "line": "[deep, almost smiling] Frohes neues Jahr. Wegtreten.",
+   "acting": "almost smiling into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_feuerwerk",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

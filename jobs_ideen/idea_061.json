@@ -1,0 +1,205 @@
+{
+ "id": "i061",
+ "idea": 61,
+ "title": "Der Dienstplan",
+ "hook": "POV: Der neue Dienstplan hängt",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young recruit around twenty, tall and skinny, curly brown hair, Flecktarn uniform, dramatic gloomy face"
+  },
+  "r3": {
+   "voice": "frau_c",
+   "soldier": true,
+   "look": "German young female recruit around twenty, blonde braid, Flecktarn uniform, tired sarcastic face"
+  }
+ },
+ "stills": {
+  "k_brett": {
+   "prompt": "Wide shot of a German barracks corridor with a notice board on the wall, the tall skinny recruit with curly hair, the blonde female recruit and the young recruit in Flecktarn stand in front of it, full body visible, evening light",
+   "refs": [
+    "@r2",
+    "@r3",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the tall skinny recruit with curly brown hair in Flecktarn uniform in a corridor, groaning, dramatic gloomy face",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r3": {
+   "prompt": "Medium close-up of the blonde female recruit with a braid in Flecktarn uniform in a corridor, tired and sarcastic, arms crossed",
+   "refs": [
+    "@r3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a corridor, calm optimistic smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium shot of the stern sergeant in Flecktarn uniform pinning a sheet of paper to a notice board in a barracks corridor",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_plan": {
+   "prompt": "Close-up of a duty roster sheet pinned on a cork notice board with small icons of a running shoe and a target, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a corridor, dry serious expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the tall skinny recruit with curly brown hair, shocked with joy, eyes wide, mouth open",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_r3_shock": {
+   "prompt": "Close-up of the blonde female recruit with a braid, jaw dropped in surprise",
+   "refs": [
+    "@r3"
+   ]
+  },
+  "k_jubel": {
+   "prompt": "Medium wide shot of the tall skinny recruit, the blonde female recruit and the young recruit in Flecktarn cheering and high-fiving in a barracks corridor",
+   "refs": [
+    "@r2",
+    "@r3",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a corridor looking directly into the camera with a dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[groaning] Was steht morgen an? Bestimmt wieder Putzen.",
+   "acting": "groaning, slumps against the wall"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r3",
+   "still": "k_r3",
+   "line": "[sarcastic] Oder sechs Stunden Formaldienst im Regen.",
+   "acting": "sarcastic, arms crossed"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[optimistic] Wartet mal ab. Wird gut.",
+   "acting": "calm optimistic smile"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[mocking] Du findest ja auch Regen gut.",
+   "acting": "mocking"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_hfw",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The stern sergeant pins a sheet onto the notice board with a firm push and steps back"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_plan",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Sport. Schießausbildung."
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[dry] Morgen früh Sport. Danach Schießausbildung auf der Bahn.",
+   "acting": "dry, short nod"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_r3_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_jubel",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The three recruits jump and cheer and high-five each other in the corridor"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Hab ich doch gesagt. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_jubel",
+  "lines": [
+   "FOLG FÜR",
+   "MEHR"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

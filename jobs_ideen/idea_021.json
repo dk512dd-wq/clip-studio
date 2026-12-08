@@ -1,0 +1,206 @@
+{
+ "id": "i021",
+ "idea": 21,
+ "title": "Gamer-Lobby",
+ "hook": "POV: Der Gamer trifft die Realität",
+ "hook_sec": 3.5,
+ "cast": {
+  "gam": {
+   "voice": "mann_c",
+   "look": "German young man around twenty, messy blond hair, big gaming headset, black hoodie, pale, cocky grin"
+  },
+  "kumpel": {
+   "voice": "mann_b",
+   "look": "German young man around twenty, curly dark hair, round glasses, orange t-shirt, energetic"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a dark German living room lit by monitor glow and RGB light, two young gamers sit at a desk with a gaming setup, the young recruit in a plain olive t-shirt leans on the door frame",
+   "refs": [
+    "@gam",
+    "@kumpel",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gam": {
+   "prompt": "Medium close-up of the blond gamer with big headset in a dark room lit by monitor glow, bragging, cracking his knuckles",
+   "refs": [
+    "@gam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel": {
+   "prompt": "Medium close-up of the curly-haired guy with round glasses and orange t-shirt in a dark gaming room, excited, pointing at a monitor",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in a plain olive t-shirt leaning on a door frame, calm dry expression",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_halle": {
+   "prompt": "Full body shot of the young recruit in Flecktarn uniform and the two young gamers walking into a large military training hall with a big shooting simulator screen, open day visitors around, bright light",
+   "refs": [
+    "@held",
+    "@gam",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gam_sim": {
+   "prompt": "Medium shot of the blond gamer awkwardly aiming a training rifle at a big simulator screen showing round ring targets, sweating, trembling",
+   "refs": [
+    "@gam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gam_shock": {
+   "prompt": "Close-up of the blond gamer, extremely shocked and sweaty, headset hanging crooked",
+   "refs": [
+    "@gam"
+   ]
+  },
+  "k_held_sim": {
+   "prompt": "Medium shot of the young recruit in Flecktarn uniform calmly aiming a training rifle at a big simulator screen with ring targets, perfect posture, focused",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_screen": {
+   "prompt": "Close-up of a big simulator screen showing round ring targets with all hits in the center circle, blue light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_shock": {
+   "prompt": "Close-up of the curly-haired guy with round glasses, jaw dropped, glasses sliding down his nose",
+   "refs": [
+    "@kumpel"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a training hall in front of a simulator screen, looking directly into the camera with a dry confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "gam",
+   "still": "k_gam",
+   "line": "[bragging] Ich bin Top fünfhundert. Ich treffe alles.",
+   "acting": "bragging, cracks his knuckles"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel",
+   "line": "[excited] Der hat die beste Trefferquote im ganzen Server.",
+   "acting": "excited, points at the monitor"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "gam",
+   "still": "k_total",
+   "line": "[mocking] Und du? Ihr schießt doch nur auf Pappe.",
+   "acting": "the gamer smirks at the recruit"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Tag der offenen Tür. Komm mit zum Simulator.",
+   "acting": "calm, nods toward the door"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_halle",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The three walk into the big training hall toward the simulator screen, the gamers look around nervously"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_gam_sim",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "0 von 10"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_gam_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_held_sim",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier calmly aims the training rifle at the screen and holds perfectly still, focused breathing"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_screen",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "10 von 10"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_kumpel_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "gam",
+   "still": "k_gam_shock",
+   "line": "[stunned] Wo ist hier die Respawn-Taste?",
+   "acting": "stunned, looks around helplessly"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Ruhe schlägt Reflexe. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_held_sim",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

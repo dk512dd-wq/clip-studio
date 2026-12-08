@@ -1,0 +1,193 @@
+{
+ "id": "i077",
+ "idea": 77,
+ "title": "Heimaturlaub",
+ "hook": "POV: Dein Zug fährt ein",
+ "hook_sec": 3.0,
+ "cast": {
+  "mama": {
+   "voice": "frau_d",
+   "look": "German woman around fifty five, short grey-blonde hair, green rain jacket, warm emotional face"
+  },
+  "papa": {
+   "voice": "mann_a",
+   "look": "German man around sixty, grey moustache, flat cap, navy windbreaker, grumpy but soft face"
+  },
+  "kind": {
+   "voice": "kind",
+   "look": "German girl around nine, two brown pigtails, red raincoat, gap-toothed smile, holding a dog leash"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_bahnsteig": {
+   "prompt": "Wide shot of a German train station platform at dusk, the woman in a green rain jacket, the man with a flat cap and the girl with pigtails holding a golden retriever on a leash wait, full body visible",
+   "refs": [
+    "@mama",
+    "@papa",
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_papa": {
+   "prompt": "Medium close-up of the man with a grey moustache and flat cap on a train platform, doubtful grumpy look at his watch",
+   "refs": [
+    "@papa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind": {
+   "prompt": "Medium close-up of the girl with brown pigtails in a red raincoat on a train platform, impatient, jumping on the spot",
+   "refs": [
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zug": {
+   "prompt": "Wide shot of a red regional train pulling into a station platform at dusk, headlights glowing",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform stepping off a train with a duffel bag, big happy smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ticket": {
+   "prompt": "Close-up of a smartphone in a hand showing a travel confirmation with a check mark, train in the background, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lauf": {
+   "prompt": "Full body shot of the young soldier in Flecktarn uniform on a train platform, a golden retriever jumping up at him, the girl with pigtails running toward him",
+   "refs": [
+    "@rekrut",
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama_shock": {
+   "prompt": "Close-up of the woman in a green rain jacket, tears of joy, hands over her mouth",
+   "refs": [
+    "@mama"
+   ]
+  },
+  "k_papa_shock": {
+   "prompt": "Close-up of the man with a grey moustache, eyes watering, trying to look tough",
+   "refs": [
+    "@papa"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform on a train platform with the golden retriever at his side, looking directly into the camera with a warm dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "papa",
+   "still": "k_papa",
+   "line": "[grumpy] Der hat bestimmt den Zug verpasst.",
+   "acting": "grumpy, checks his watch"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kind",
+   "still": "k_kind",
+   "line": "[impatient] Wann kommt er denn endlich?",
+   "acting": "impatient, jumping"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_zug",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The red regional train rolls into the station and stops, the doors open"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[cheerful] Pünktlich wie immer. Hallo zusammen.",
+   "acting": "big happy smile"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_ticket",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "In Uniform: Bahnfahrt kostenlos"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] In Uniform fahr ich gratis. Also komm ich öfter.",
+   "acting": "casual, waves the phone"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_lauf",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The golden retriever jumps up at the soldier and the girl runs into his arms, he lifts her up"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_mama_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_papa_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "papa",
+   "still": "k_papa_shock",
+   "line": "[quietly, emotional] Ich hab nur was im Auge.",
+   "acting": "emotional, wipes his eye"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[warm, dry] Heimaturlaub. Bester Teil vom Dienst. Folgt für mehr.",
+   "acting": "warm dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_lauf",
+  "lines": [
+   "FOLG FÜR",
+   "MEHR"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": "i033",
+ "idea": 33,
+ "title": "Ausweis bitte",
+ "hook": "POV: Du kontrollierst den neuen Chef",
+ "hook_sec": 3.5,
+ "cast": {
+  "wache": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "chef": {
+   "voice": "mann_b",
+   "look": "German man around forty, short grey hair, neat beard, civilian navy jacket and jeans, calm authoritative posture"
+  },
+  "kam": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around twenty, chubby, round glasses, Flecktarn uniform, anxious"
+  }
+ },
+ "stills": {
+  "k_tor": {
+   "prompt": "Wide shot of a German barracks gate with a barrier and a small guard house, the grey-haired man with beard in a navy jacket and jeans walks toward the gate, full body, the young recruit in Flecktarn uniform stands at the barrier, morning light",
+   "refs": [
+    "@chef",
+    "@wache",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wache": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a barracks gate, firm polite expression, one hand raised",
+   "refs": [
+    "@wache",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_chef": {
+   "prompt": "Medium close-up of the grey-haired man with neat beard in a navy jacket at a barracks gate, amused raised eyebrow",
+   "refs": [
+    "@chef",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kam": {
+   "prompt": "Medium close-up of the chubby soldier with round glasses in Flecktarn uniform inside a guard house window, panicked whisper",
+   "refs": [
+    "@kam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ausweis": {
+   "prompt": "Close-up of a hand holding a military ID card with a black eagle emblem at a barracks gate, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kam_shock": {
+   "prompt": "Close-up of the chubby soldier with round glasses, sweating, eyes wide in panic",
+   "refs": [
+    "@kam"
+   ]
+  },
+  "k_kam_sinkt": {
+   "prompt": "Close-up of the chubby soldier with round glasses sliding down behind the guard house window, horrified",
+   "refs": [
+    "@kam"
+   ]
+  },
+  "k_chef_lacht": {
+   "prompt": "Medium close-up of the grey-haired man with neat beard in a navy jacket laughing warmly, impressed",
+   "refs": [
+    "@chef",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wache_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a barracks gate looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@wache",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handschlag": {
+   "prompt": "Medium shot at a barracks gate, the grey-haired man with beard in a navy jacket shakes hands with the young recruit in Flecktarn uniform, both smiling",
+   "refs": [
+    "@chef",
+    "@wache",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "motion",
+   "still": "k_tor",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The man in civilian clothes walks toward the barrier, the guard steps forward and raises his hand"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "wache",
+   "still": "k_wache",
+   "line": "[firm] Guten Morgen. Ausweis bitte.",
+   "acting": "firm, raises hand"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef",
+   "line": "[amused] Sie wissen nicht, wer ich bin?",
+   "acting": "amused, crosses arms"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "wache",
+   "still": "k_wache",
+   "line": "[polite, firm] Nein. Deshalb ja der Ausweis.",
+   "acting": "polite, holds out hand"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "kam",
+   "still": "k_kam",
+   "line": "[whispers, panicked] Das ist der neue Kompaniechef.",
+   "acting": "panicked whisper"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_ausweis",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "HAUPTMANN"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_kam_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_kam_sinkt",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "wache",
+   "still": "k_wache",
+   "line": "[calm] Foto passt. Gültig bis nächstes Jahr. Danke, Herr Hauptmann.",
+   "acting": "calm, compares photo and face, hands back the card"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef_lacht",
+   "line": "[impressed] Endlich einer, der richtig kontrolliert. Sehr gut.",
+   "acting": "laughing, impressed"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "wache",
+   "still": "k_wache_cta",
+   "line": "[dry] Regeln gelten für alle. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_handschlag",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "id": "i095",
+ "idea": 95,
+ "title": "Die Stube, Folge 2",
+ "hook": "Wer hat meinen Pudding?",
+ "hook_sec": 3.0,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "streber": {
+   "voice": "mann_b",
+   "soldier": true,
+   "look": "German recruit around twenty, thin, side parted hair, round glasses, perfectly ironed Flecktarn uniform, holding a thick binder, know-it-all"
+  },
+  "schlaefer": {
+   "voice": "mann_a",
+   "soldier": true,
+   "look": "German recruit around twenty, big and chubby, messy hair, sleepy half closed eyes, Flecktarn trousers and olive t-shirt"
+  },
+  "witzbold": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, spiky blond hair, mischievous grin, Flecktarn uniform with sleeves rolled up"
+  }
+ },
+ "stills": {
+  "k_leer": {
+   "prompt": "Close-up of an empty spot on a locker shelf with a single clean spoon lying there, barracks room",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in front of his open locker, shocked and outraged",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_verhoer": {
+   "prompt": "Barracks room at night, the young recruit questions the thin recruit with glasses, the chubby sleepy recruit and the spiky blond recruit sitting on a bench under a desk lamp, detective style, full body",
+   "refs": [
+    "@rekrut",
+    "@streber",
+    "@witzbold",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_streber": {
+   "prompt": "Medium close-up of the thin recruit with round glasses under a desk lamp, holding a meal plan, offended",
+   "refs": [
+    "@streber",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schlaefer": {
+   "prompt": "Medium close-up of the chubby sleepy recruit with messy hair under a desk lamp, yawning",
+   "refs": [
+    "@schlaefer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_witzbold": {
+   "prompt": "Medium close-up of the spiky blond recruit under a desk lamp, innocent grin",
+   "refs": [
+    "@witzbold",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_detektiv": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform squinting suspiciously like a detective, desk lamp light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "The stern sergeant in Flecktarn uniform stands in the barracks room doorway eating a pudding cup with a spoon, completely calm, the four recruits turn around",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "@streber",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform eating pudding with a spoon in a doorway, dry expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform with his mouth wide open in disbelief",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks room, holding an empty pudding cup, looking into the camera with a resigned grin",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_leer",
+   "sec": 1.6,
+   "zoom": "crash",
+   "sub": "Folge 2"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_schulz",
+   "line": "[outraged, high] Wer hat meinen Pudding gegessen?",
+   "acting": "outraged, pointing at the shelf"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_verhoer",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Die Ermittlung"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_detektiv",
+   "line": "[dramatic, detective] Einer von euch sagt nicht die Wahrheit.",
+   "acting": "dramatic, squinting"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_verhoer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow camera orbit around the three recruits on the bench under the desk lamp"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "streber",
+   "still": "k_streber",
+   "line": "[nasal] Ich esse nur nach Plan.",
+   "acting": "offended, holding up a meal plan"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "schlaefer",
+   "still": "k_schlaefer",
+   "line": "[sleepy] Ich habe geschlafen. Wie immer.",
+   "acting": "yawning"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "witzbold",
+   "still": "k_witzbold",
+   "line": "[grinning] Diesmal war ich es wirklich nicht.",
+   "acting": "innocent grin"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_detektiv",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_hfw",
+   "sec": 1.8,
+   "zoom": "crash"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_witzbold",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[deep, chewing] Vanille. Sehr gut. Weitermachen.",
+   "acting": "dry, chewing slowly"
+  },
+  {
+   "id": "13",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[resigned, to camera] Fall gelöst. Wer kauft mir einen neuen?",
+   "acting": "resigned grin into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_hfw",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

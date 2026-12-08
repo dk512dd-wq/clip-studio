@@ -1,0 +1,182 @@
+{
+ "id": "i042",
+ "idea": 42,
+ "title": "Der Schwiegervater",
+ "hook": "POV: Erstes Essen bei den Schwiegereltern",
+ "hook_sec": 3.5,
+ "cast": {
+  "vater": {
+   "voice": "mann_a",
+   "look": "German man around sixty, grey moustache, thinning grey hair, checked flannel shirt, stern suspicious face"
+  },
+  "tochter": {
+   "voice": "frau_c",
+   "look": "German young woman around twenty two, long auburn hair, yellow sundress, cheerful"
+  },
+  "freund": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_vater": {
+   "prompt": "Medium close-up of the man with grey moustache in a checked flannel shirt at a dining table, interrogating stare, fork pointed forward",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freund": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a dining table, calm polite expression",
+   "refs": [
+    "@freund",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_shock": {
+   "prompt": "Close-up of the man with grey moustache, shocked, potato falling off his fork",
+   "refs": [
+    "@vater"
+   ]
+  },
+  "k_tochter": {
+   "prompt": "Medium close-up of the young woman with long auburn hair in a yellow sundress at a dining table, giggling",
+   "refs": [
+    "@tochter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_barett": {
+   "prompt": "Full body shot of the man with grey moustache in a checked flannel shirt standing in a dining room next to a glass cabinet, putting on an old green military beret, proud",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tochter_shock": {
+   "prompt": "Close-up of the young woman with auburn hair, surprised, hands over her mouth",
+   "refs": [
+    "@tochter"
+   ]
+  },
+  "k_vater_stolz": {
+   "prompt": "Medium close-up of the man with grey moustache wearing an old green beret over his flannel shirt, proud booming smile, hand raised for a handshake",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freund_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a dining table looking directly into the camera with a dry relieved smirk",
+   "refs": [
+    "@freund",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[grumpy] Soldat also. Und davon willst du leben?",
+   "acting": "grumpy, points his fork"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[calm, polite] Ja. Festes Gehalt ab dem ersten Tag.",
+   "acting": "calm, polite"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[suspicious] Und wenn du krank wirst?",
+   "acting": "suspicious squint"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[calm] Freie Heilfürsorge. Komplett.",
+   "acting": "calm, small nod"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[interrogating] Und Urlaub? Hast du überhaupt Urlaub?",
+   "acting": "interrogating, leans forward"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[dry] Dreißig Tage im Jahr.",
+   "acting": "dry, takes a bite"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_vater_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "tochter",
+   "still": "k_tochter",
+   "line": "[giggly] Papa, du warst doch auch beim Bund.",
+   "acting": "giggling, nudges her father"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_barett",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The father stands up, takes an old green beret from the cabinet and puts it on proudly"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_tochter_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_stolz",
+   "line": "[proud, booming] Panzergrenadier. Willkommen in der Familie.",
+   "acting": "proud, offers a handshake"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund_cta",
+   "line": "[dry] Das Verhör war härter als die Grundausbildung. Folgt für mehr.",
+   "acting": "dry relieved smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_vater_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

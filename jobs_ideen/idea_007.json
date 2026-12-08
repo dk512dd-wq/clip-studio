@@ -1,0 +1,219 @@
+{
+ "id": "i007",
+ "idea": 7,
+ "title": "Klassentreffen",
+ "hook": "POV: Klassentreffen nach zehn Jahren",
+ "hook_sec": 3.5,
+ "cast": {
+  "k1": {
+   "voice": "mann_c",
+   "look": "German man around thirty, slicked back hair, expensive navy suit, gold watch, arrogant smile"
+  },
+  "k2": {
+   "voice": "frau_b",
+   "look": "German woman around thirty, sharp black bob haircut, black turtleneck, smart watch, energetic"
+  },
+  "k3": {
+   "voice": "frau_c",
+   "look": "German woman around thirty, long platinum blonde hair, sparkly pink top, holding her phone up for selfies"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a cozy German bar at night with warm string lights, a group of thirty-year-old former classmates stand around a high table with drinks, the quiet young man in a plain dark shirt at the edge",
+   "refs": [
+    "@k1",
+    "@k2",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k1": {
+   "prompt": "Medium close-up of the man in a navy suit with gold watch at a bar at night, smug bragging expression, holding a whiskey glass",
+   "refs": [
+    "@k1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k2": {
+   "prompt": "Medium close-up of the woman with black bob and turtleneck at a bar at night, excited, gesturing with both hands",
+   "refs": [
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k3": {
+   "prompt": "Medium close-up of the platinum blonde woman in a sparkly pink top at a bar, giggling, holding her phone up",
+   "refs": [
+    "@k3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k3_lacht": {
+   "prompt": "Medium close-up of the platinum blonde woman in a sparkly pink top laughing loudly at a bar, hand over her mouth",
+   "refs": [
+    "@k3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the quiet young man in a plain dark shirt at a bar at night, calm friendly expression, holding a glass of water",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_foto": {
+   "prompt": "Close-up of a smartphone screen in a hand showing a photo of a young man in a grey German army dress uniform with beret standing proudly in front of a small new family house, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k1_shock": {
+   "prompt": "Close-up of the man in a navy suit, extremely shocked, whiskey dripping from his open mouth",
+   "refs": [
+    "@k1"
+   ]
+  },
+  "k_k2_shock": {
+   "prompt": "Close-up of the woman with black bob, jaw dropped, eyes wide",
+   "refs": [
+    "@k2"
+   ]
+  },
+  "k_k3_shock": {
+   "prompt": "Close-up of the platinum blonde woman, shocked, phone slipping from her hand",
+   "refs": [
+    "@k3"
+   ]
+  },
+  "k_theke": {
+   "prompt": "Full body shot of the quiet young man in a plain dark shirt walking calmly to the bar counter, raising his hand to the bartender, former classmates staring after him, warm bar light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the quiet young man in a plain dark shirt at a bar counter looking directly into the camera with a dry confident smile, warm string lights",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_k1",
+   "line": "[smug] Ich bin jetzt Anwalt. Große Kanzlei.",
+   "acting": "smug, swirls his whiskey"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "k2",
+   "still": "k_k2",
+   "line": "[excited] Mein Start-up hat gerade Investoren gefunden.",
+   "acting": "excited, waves her hands"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "k3",
+   "still": "k_k3",
+   "line": "[giggly] Ich bin Influencerin. Hunderttausend Follower.",
+   "acting": "giggling, takes a selfie"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_total",
+   "line": "[mocking] Und du, Tobi? Immer noch so still?",
+   "acting": "the man in the suit turns to the quiet man with a grin"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Ich bin Hauptmann bei der Bundeswehr.",
+   "acting": "calm, friendly nod"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "k3",
+   "still": "k_k3_lacht",
+   "line": "[laughs] Und wovon lebst du?",
+   "acting": "laughing, hand over her mouth"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_foto",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[casual] Studium war bezahlt. Mit Gehalt. Das Haus ist meins.",
+   "acting": "casual shrug, puts the phone away"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_k1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_k2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_k3_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_theke",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The quiet man walks calmly to the bar counter and raises his hand to order a round, the classmates turn their heads"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Die Runde geht auf mich. Folgt für mehr.",
+   "acting": "dry confident smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_theke",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

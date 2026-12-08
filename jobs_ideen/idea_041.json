@@ -1,0 +1,190 @@
+{
+ "id": "i041",
+ "idea": 41,
+ "title": "Zerlegen",
+ "hook": "POV: Du kennst das G36 schon",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kam": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around twenty, tall and lanky, blond buzz cut, Flecktarn uniform, sleepy eyes"
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a military classroom holding up an assault rifle, lecturing, whiteboard behind him",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kam": {
+   "prompt": "Medium close-up of the lanky soldier with blond buzz cut in Flecktarn uniform at a classroom desk, whispering, looking around",
+   "refs": [
+    "@kam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_dreht": {
+   "prompt": "Wide shot of a military classroom, the stern sergeant in Flecktarn uniform turns from the whiteboard toward the rows of desks, full body, soldiers sitting at tables",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_teile": {
+   "prompt": "Close-up of rifle parts laid out perfectly aligned on a green cloth on a classroom desk",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting calmly at a classroom desk behind neatly laid out rifle parts",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform shocked, eyes wide, marker falling from his hand",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_zusammen": {
+   "prompt": "Close-up of the hands of the young recruit in Flecktarn uniform assembling a rifle quickly on a green cloth",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kam_shock": {
+   "prompt": "Close-up of the lanky soldier with blond buzz cut, jaw dropped, wide awake now",
+   "refs": [
+    "@kam"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a classroom desk with an assembled rifle lying in front of him, looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[commanding] Ich zeige Ihnen jetzt das G36.",
+   "acting": "commanding, holds up the rifle"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[lecturing] Zerlegen dauert am Anfang ewig. Geduld.",
+   "acting": "lecturing, raises a finger"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "kam",
+   "still": "k_kam",
+   "line": "[whispers] Wo ist eigentlich der Neue?",
+   "acting": "whispering, looks around"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_dreht",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The sergeant turns from the whiteboard and looks at the rows of desks"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_teile",
+   "sec": 1.5,
+   "zoom": "crash"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[calm] Schon zerlegt, Herr Hauptfeldwebel. Wieder zusammenbauen?",
+   "acting": "calm, polite nod"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_zusammen",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The hands assemble the rifle quickly and precisely, piece by piece"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_kam_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stunned] Woher können Sie das?",
+   "acting": "stunned, lowers the rifle"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[dry] Sie haben es gestern erklärt. Ich hab zugehört.",
+   "acting": "dry, folds his hands"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[dry] Zuhören ist die halbe Ausbildung. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_rekrut_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

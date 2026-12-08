@@ -1,0 +1,219 @@
+{
+ "id": "i025",
+ "idea": 25,
+ "title": "Profil-Vergleich",
+ "cast": {
+  "f1": {
+   "voice": "frau_b",
+   "look": "German woman around thirty, sleek black hair, red lipstick, tight black dress, smug"
+  },
+  "f2": {
+   "voice": "frau_a",
+   "look": "German woman around thirty, messy blonde bun, colorful patterned blouse, loud and bubbly"
+  },
+  "lisa": {
+   "voice": "frau_d",
+   "look": "German woman around thirty, shoulder length chestnut hair, elegant navy dress, calm warm smile"
+  },
+  "kellner": {
+   "voice": "mann_b",
+   "look": "German waiter in his forties, short grey hair, very straight posture, white shirt, black vest, apron"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of an elegant German restaurant in the evening with candlelit tables, three women sit together at a table with wine glasses, entrance door in the background",
+   "refs": [
+    "@f1",
+    "@f2",
+    "@lisa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_f1": {
+   "prompt": "Medium close-up of the woman with sleek black hair and red lipstick at a candlelit restaurant table, smug, showing her phone",
+   "refs": [
+    "@f1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_f2": {
+   "prompt": "Medium close-up of the blonde woman with messy bun and colorful blouse at a restaurant table, proud bubbly expression",
+   "refs": [
+    "@f2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_f2_lacht": {
+   "prompt": "Medium close-up of the blonde woman with messy bun laughing loudly at a restaurant table, wine glass in hand",
+   "refs": [
+    "@f2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lisa": {
+   "prompt": "Medium close-up of the woman with chestnut hair and navy dress at a candlelit table, calm confident smile",
+   "refs": [
+    "@lisa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Full body shot of the young soldier in a grey German army dress uniform with beret entering an elegant restaurant, holding a bouquet of white roses, candlelight",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kellner": {
+   "prompt": "Medium close-up of the waiter with grey hair in a black vest standing at attention very straight in a restaurant, respectful nod",
+   "refs": [
+    "@kellner",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_f1_shock": {
+   "prompt": "Close-up of the woman with sleek black hair, extremely shocked, phone slipping from her hand",
+   "refs": [
+    "@f1"
+   ]
+  },
+  "k_f2_shock": {
+   "prompt": "Close-up of the blonde woman with messy bun, jaw dropped, wine spilling",
+   "refs": [
+    "@f2"
+   ]
+  },
+  "k_held_nah": {
+   "prompt": "Medium close-up of the young soldier in grey army dress uniform at a candlelit restaurant table, charming smile, handing white roses",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_paar": {
+   "prompt": "Medium shot of the woman with chestnut hair in a navy dress holding white roses next to the young soldier in grey dress uniform at a candlelit table, both smiling",
+   "refs": [
+    "@lisa",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young soldier in grey army dress uniform in a candlelit restaurant looking directly into the camera with a dry confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "f1",
+   "still": "k_f1",
+   "line": "[smug] Mein Match ist Arzt. Chirurg sogar.",
+   "acting": "smug, shows her phone"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "f2",
+   "still": "k_f2",
+   "line": "[proudly] Meiner ist Pilot. Also fast.",
+   "acting": "proud and bubbly"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "f1",
+   "still": "k_total",
+   "line": "[mocking] Und deiner, Lisa? Ein Soldat, oder?",
+   "acting": "the black-haired woman smirks at Lisa"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "lisa",
+   "still": "k_lisa",
+   "line": "[calm] Ja. Er kommt gleich.",
+   "acting": "calm confident smile"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "f2",
+   "still": "k_f2_lacht",
+   "line": "[laughs] Hoffentlich nicht in Tarnfarbe.",
+   "acting": "laughing loudly"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier in dress uniform walks into the restaurant holding the white roses, guests turn their heads"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "kellner",
+   "still": "k_kellner",
+   "line": "[respectful] Guten Abend, Herr Leutnant. Ihr Tisch ist bereit.",
+   "acting": "stands at attention, respectful nod"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_f1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_f2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_nah",
+   "line": "[charming] Für dich. Der Kellner war mal in meinem Zug.",
+   "acting": "charming smile, hands her the roses"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "lisa",
+   "still": "k_paar",
+   "line": "[proud, dry] Mein Match hat Manieren.",
+   "acting": "proud, smells the roses"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Haltung ist das beste Profilbild. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_paar",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

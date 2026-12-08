@@ -1,0 +1,172 @@
+{
+ "id": "i045",
+ "idea": 45,
+ "title": "Die Fahrstunde",
+ "hook": "POV: Dein Kumpel hat den LKW-Schein",
+ "hook_sec": 3.5,
+ "cast": {
+  "lehrer": {
+   "voice": "mann_a",
+   "look": "German driving instructor around fifty five, bald with grey side hair, polo shirt, sunglasses on his head, smug"
+  },
+  "schueler": {
+   "voice": "mann_c",
+   "look": "German young man around eighteen, curly black hair, oversized grey hoodie, nervous"
+  },
+  "soldat": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_lehrer": {
+   "prompt": "Medium close-up of the bald driving instructor with sunglasses on his head in a car passenger seat, smug",
+   "refs": [
+    "@lehrer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schueler": {
+   "prompt": "Medium close-up of the young man with curly black hair in a grey hoodie gripping a steering wheel, sad",
+   "refs": [
+    "@schueler",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lkw": {
+   "prompt": "Wide shot of a small town street, a big olive green military truck drives past a small white driving school car, sunny day",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lehrer_shock": {
+   "prompt": "Close-up of the bald driving instructor, shocked, sunglasses falling off his head",
+   "refs": [
+    "@lehrer"
+   ]
+  },
+  "k_fenster": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform waving cheerfully from the window of an olive green military truck cab",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schueler_shock": {
+   "prompt": "Close-up of the young man with curly black hair, jaw dropped, hands off the steering wheel",
+   "refs": [
+    "@schueler"
+   ]
+  },
+  "k_aussteigen": {
+   "prompt": "Full body shot of the young recruit in Flecktarn uniform jumping down from the cab of an olive green military truck onto a sunny street",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_soldat_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform leaning against an olive green military truck, looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schueler",
+   "still": "k_schueler",
+   "line": "[whiny] Der Führerschein kostet mich ein Vermögen.",
+   "acting": "whiny, slumps over the wheel"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "lehrer",
+   "still": "k_lehrer",
+   "line": "[smug] Und LKW erst. Das kostet richtig.",
+   "acting": "smug, crosses his arms"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "schueler",
+   "still": "k_schueler",
+   "line": "[sad] Das kann sich doch keiner leisten. Niemand.",
+   "acting": "sad sigh"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_lkw",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "A big olive green military truck rolls slowly past the small driving school car"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_lehrer_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_fenster",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_fenster",
+   "line": "[cheerful] Hab ich beim Bund gemacht. Im Dienst.",
+   "acting": "cheerful wave"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_schueler_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_aussteigen",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The soldier jumps down from the truck cab and lands confidently on the street"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "lehrer",
+   "still": "k_lehrer",
+   "line": "[stunned] Und wer hat das bitte bezahlt?",
+   "acting": "stunned, leans out of the window"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat_cta",
+   "line": "[dry] Die Bundeswehr. Ich musste nur lenken. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_soldat_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

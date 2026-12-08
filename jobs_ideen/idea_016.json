@@ -1,0 +1,203 @@
+{
+ "id": "i016",
+ "idea": 16,
+ "title": "Abiball",
+ "cast": {
+  "a1": {
+   "voice": "mann_c",
+   "look": "German young man around nineteen, slicked back hair, shiny black tuxedo with bow tie, arrogant smile"
+  },
+  "a2": {
+   "voice": "frau_c",
+   "look": "German young woman around nineteen, long wavy blonde hair, glittery red ball gown, champagne glass"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a festive German school graduation ball in a decorated hall with round tables, balloons and string lights, three young graduates stand together in formal wear, evening",
+   "refs": [
+    "@a1",
+    "@a2",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_a1": {
+   "prompt": "Medium close-up of the young man in a shiny black tuxedo at a graduation ball, smug, adjusting his bow tie",
+   "refs": [
+    "@a1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_a2": {
+   "prompt": "Medium close-up of the blonde young woman in a red ball gown at a graduation ball, excited, raising a glass",
+   "refs": [
+    "@a2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_a2_lacht": {
+   "prompt": "Medium close-up of the blonde young woman in a red ball gown laughing loudly at a graduation ball",
+   "refs": [
+    "@a2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young man in a simple dark suit with a plain tie at a graduation ball, calm confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_campus": {
+   "prompt": "Full body shot of the young man in Flecktarn uniform walking across a modern university campus with books under his arm, sunny day, other cadets in the background",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hoersaal": {
+   "prompt": "The young man in Flecktarn uniform sitting in a bright modern lecture hall among other officer cadets, taking notes, focused",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_a1_shock": {
+   "prompt": "Close-up of the young man in a black tuxedo, extremely shocked, bow tie popping open, mouth wide",
+   "refs": [
+    "@a1"
+   ]
+  },
+  "k_a2_shock": {
+   "prompt": "Close-up of the blonde young woman in a red gown, jaw dropped, drink spilling from her glass",
+   "refs": [
+    "@a2"
+   ]
+  },
+  "k_a1_handy": {
+   "prompt": "Medium close-up of the young man in a black tuxedo at a graduation ball, nervous, holding his phone to his ear",
+   "refs": [
+    "@a1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young man in a simple dark suit at a graduation ball looking directly into the camera with a dry confident smile, string lights behind him",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "a1",
+   "still": "k_a1",
+   "line": "[smug] Ich studiere BWL in München. Papa zahlt.",
+   "acting": "smug, adjusts his bow tie"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "a2",
+   "still": "k_a2",
+   "line": "[excited] Ich geh nach London. Teuer, aber egal.",
+   "acting": "excited, raises her glass"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "a1",
+   "still": "k_total",
+   "line": "[mocking] Und du? Du gehst zum Bund, oder?",
+   "acting": "the guy in the tuxedo smirks at him"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Ich studiere auch. Als Offizieranwärter.",
+   "acting": "calm confident smile"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "a2",
+   "still": "k_a2_lacht",
+   "line": "[laughs] Und wer bezahlt das?",
+   "acting": "laughing"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[casual] Die Bundeswehr. Und ich bekomme Gehalt dazu.",
+   "acting": "casual shrug"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_campus",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young soldier walks across the university campus toward the camera with books under his arm"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_hoersaal",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Studium mit Gehalt"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_a1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_a2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "a1",
+   "still": "k_a1_handy",
+   "line": "[nervous] Papa? Wir müssen reden.",
+   "acting": "nervous, phone at his ear"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Lernen lohnt sich. Wörtlich. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_campus",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "id": "i050",
+ "idea": 50,
+ "title": "Mama ruft an",
+ "hook": "POV: Mama ruft in der Kaserne an",
+ "hook_sec": 3.5,
+ "cast": {
+  "mama": {
+   "voice": "frau_a",
+   "look": "German woman in her fifties, short curly red hair, flowery apron, reading glasses on a chain, loud and caring"
+  },
+  "sohn": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_mama": {
+   "prompt": "Medium close-up of the woman with short curly red hair in a flowery apron in her home kitchen, holding a smartphone to her face for a video call, worried",
+   "refs": [
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting on a barracks bed holding up a smartphone for a video call, calm smile",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kantine": {
+   "prompt": "Wide shot of a large bright military canteen with long tables, the young recruit in Flecktarn uniform walks in holding a smartphone up, filming, full body, soldiers eating in the background",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_essen": {
+   "prompt": "Close-up of a canteen tray with a schnitzel, potatoes, salad and a pudding dessert",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_kantine": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a military canteen holding a tray and a smartphone, proud smile",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama_shock": {
+   "prompt": "Close-up of the woman with short curly red hair, shocked, reading glasses falling off her nose",
+   "refs": [
+    "@mama"
+   ]
+  },
+  "k_mama_shock2": {
+   "prompt": "Close-up of the woman with short curly red hair, mouth wide open, wooden spoon dropping from her hand",
+   "refs": [
+    "@mama"
+   ]
+  },
+  "k_formular": {
+   "prompt": "Medium shot of the woman with short curly red hair in a flowery apron at her kitchen table, filling out an application form with determination, reading glasses on",
+   "refs": [
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a military canteen looking directly into the camera with a dry amused smirk",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[worried, loud] Hast du gegessen? Du bist bestimmt ganz dünn.",
+   "acting": "worried, phone close to her face"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_stube",
+   "line": "[calm] Mama, ich zeig es dir einfach.",
+   "acting": "calm, stands up"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_kantine",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier walks into the canteen holding his phone up and turns it toward the food counter"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_essen",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_kantine",
+   "line": "[proud] Schnitzel, Salat, Nachtisch. Jeden Tag warm.",
+   "acting": "proud, shows the tray"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_mama_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[suspicious] Und wenn du krank wirst?",
+   "acting": "suspicious squint"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_kantine",
+   "line": "[dry] Truppenarzt. Kostet mich nichts.",
+   "acting": "dry shrug"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_mama_shock2",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_formular",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[determined] Ich komm auch zur Bundeswehr. Ich koche für alle.",
+   "acting": "determined, waves a pen"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_cta",
+   "line": "[dry] Jetzt ruft sie die Karriereberatung an. Folgt für mehr.",
+   "acting": "dry amused smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_formular",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

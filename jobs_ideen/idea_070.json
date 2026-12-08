@@ -1,0 +1,183 @@
+{
+ "id": "i070",
+ "idea": 70,
+ "title": "Student gegen Soldat",
+ "hook": "POV: Student trifft Offizieranwärter",
+ "hook_sec": 3.0,
+ "cast": {
+  "student": {
+   "voice": "mann_c",
+   "look": "German student around twenty two, messy long hair, round glasses, faded band-less black t-shirt, tired broke face"
+  },
+  "mitbew": {
+   "voice": "frau_c",
+   "look": "German female student around twenty one, pink beanie, oversized knitted sweater, nose ring, sarcastic grin"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_kueche": {
+   "prompt": "Wide shot of a messy German shared flat kitchen with dirty dishes and instant noodles, the student with round glasses and the student with a pink beanie sit at a small table, the young soldier in Flecktarn uniform leans against the counter, full body visible",
+   "refs": [
+    "@student",
+    "@mitbew",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_student": {
+   "prompt": "Medium close-up of the student with messy long hair and round glasses in a messy kitchen, frustrated, eating instant noodles",
+   "refs": [
+    "@student",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mitbew": {
+   "prompt": "Medium close-up of the female student with a pink beanie in a messy kitchen, sarcastic laughing grin",
+   "refs": [
+    "@mitbew",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform leaning on a kitchen counter, calm relaxed smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handys": {
+   "prompt": "Close-up of two smartphones side by side on a kitchen table, the left screen shows a small red bar, the right screen shows a big green bar, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_student_shock": {
+   "prompt": "Close-up of the student with round glasses, shocked, noodles falling from his mouth",
+   "refs": [
+    "@student"
+   ]
+  },
+  "k_mitbew_shock": {
+   "prompt": "Close-up of the female student with a pink beanie, jaw dropped, eyes wide",
+   "refs": [
+    "@mitbew"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a shared flat kitchen looking directly into the camera with a dry smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "student",
+   "still": "k_student",
+   "line": "[whining] BAföG reicht nicht mal für die Miete.",
+   "acting": "whining, stirs his noodles"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Ich studiere auch. Ganz entspannt.",
+   "acting": "calm, relaxed"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "student",
+   "still": "k_student",
+   "line": "[mocking] Du? Bei der Bundeswehr?",
+   "acting": "mocking"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "mitbew",
+   "still": "k_mitbew",
+   "line": "[laughs] Was studiert man da? Marschieren?",
+   "acting": "laughing"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[dry] Informatik. An der Universität der Bundeswehr.",
+   "acting": "dry, small smile"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_kueche",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young soldier puts his smartphone on the table next to the student's phone and slides both to the center"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_handys",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "BAföG gegen Gehalt"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Als Offizieranwärter. Studium mit vollem Gehalt.",
+   "acting": "casual shrug"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_student_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_mitbew_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "student",
+   "still": "k_student_shock",
+   "line": "[quietly] Gibt es da noch Plätze?",
+   "acting": "quietly, hopeful"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Bewerben kann man sich jederzeit. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_kueche",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

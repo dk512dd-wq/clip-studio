@@ -1,0 +1,185 @@
+{
+ "id": "i089",
+ "idea": 89,
+ "title": "Panzer-Fahrschule",
+ "hook": "Erste Fahrstunde.",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "fahrlehrer": {
+   "voice": "mann_b",
+   "soldier": true,
+   "look": "German tank driving instructor around forty, staff sergeant, square jaw, short dark hair, olive tank crew coverall, headset"
+  }
+ },
+ "stills": {
+  "k_leo": {
+   "prompt": "Wide shot of a muddy military training area, a Leopard 2 tank stands in the mud, the young recruit in an olive tank crew coverall and helmet stands next to it, full body, cloudy morning",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fahrlehrer": {
+   "prompt": "Medium close-up of the square jawed tank driving instructor in an olive coverall with a headset in the commander hatch of a tank, formal",
+   "refs": [
+    "@fahrlehrer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_luke": {
+   "prompt": "Medium close-up of the young recruit with a tank crew helmet and headset in the driver hatch of a Leopard 2 tank, nervous",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fl_react": {
+   "prompt": "Close-up of the square jawed tank driving instructor with a headset raising one eyebrow",
+   "refs": [
+    "@fahrlehrer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_matsch": {
+   "prompt": "A Leopard 2 tank drives fast through a big mud puddle on a training area, mud splashing high, wide action shot",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spritzer": {
+   "prompt": "Close-up of mud splashing from tank tracks, droplets in the air",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gruss": {
+   "prompt": "Medium shot of the tank driving instructor in the commander hatch saluting toward the driver, tank on a muddy training area, sunlight breaking through clouds",
+   "refs": [
+    "@fahrlehrer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit in the driver hatch with mud on his face and a huge grin",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit with tank crew helmet and mud on his face standing on a Leopard 2 tank, looking into the camera, proud grin",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_leo",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Fahrschule, Stunde 1"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "fahrlehrer",
+   "still": "k_fahrlehrer",
+   "line": "[formal, high] Sitz einstellen. Spiegel einstellen. Und los.",
+   "acting": "formal, tapping the headset"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_luke",
+   "line": "[nervous] Wo ist hier eigentlich der Blinker?",
+   "acting": "nervous, looking around"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_fl_react",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_matsch",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The tank drives through the mud puddle toward the camera, mud splashing high"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_spritzer",
+   "sec": 1.2,
+   "zoom": "crash"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "fahrlehrer",
+   "still": "k_fahrlehrer",
+   "line": "[impressed] Sauber. Erste Stunde und schon im Gelände.",
+   "acting": "impressed, nodding"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_gruss",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The instructor salutes from the hatch, slow push-in"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_leo",
+   "sec": 1.4,
+   "zoom": "none",
+   "sub": "Stunde 1, bestanden"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[proud, muddy] Mein erster Führerschein hat Ketten. Folgt für mehr.",
+   "acting": "proud grin into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_matsch",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

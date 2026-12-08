@@ -1,0 +1,189 @@
+{
+ "id": "i034",
+ "idea": 34,
+ "title": "Der weiße Handschuh",
+ "hook": "POV: Stubendurchgang mit weißem Handschuh",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_tuer": {
+   "prompt": "Wide shot of a tidy barracks room, the stern sergeant in Flecktarn uniform stands in the doorway pulling on a white glove, full body visible, determined",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room wearing one white glove, raising his finger, suspicious",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_finger": {
+   "prompt": "Close-up of a finger in a white glove sliding along the top of a metal locker in a barracks room",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handschuh": {
+   "prompt": "Close-up of a perfectly clean white glove fingertip held up to the light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bett": {
+   "prompt": "the stern sergeant in Flecktarn uniform kneels on a shining floor looking under a barracks bed, medium shot",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform staring at his spotless white glove in disbelief",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_rekrut_kaffee": {
+   "prompt": "Medium shot of the young recruit in Flecktarn uniform standing next to a perfectly made bed, offering a coffee mug with a friendly smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_rot": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with a bright red face, veins on his forehead",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_sitzt": {
+   "prompt": "the stern sergeant in Flecktarn uniform sits defeated on a barracks bed holding a coffee mug, the young recruit in Flecktarn uniform stands next to him smiling, medium wide shot",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a spotless barracks room looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The sergeant pulls a white glove tight on his hand in the doorway and steps into the room"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[shouting] Stubendurchgang. Ich finde Staub. Ich finde immer Staub.",
+   "acting": "shouting, raises gloved finger"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_finger",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_handschuh",
+   "sec": 1.3,
+   "zoom": "crash"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[suspicious] Unter dem Bett.",
+   "acting": "suspicious squint"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_bett",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[desperate] Die Lampe. Die Lampe muss staubig sein.",
+   "acting": "desperate, looks up"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_kaffee",
+   "line": "[friendly] Kaffee, Herr Hauptfeldwebel? Die Tasse ist auch sauber.",
+   "acting": "friendly, offers the mug"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_hfw_rot",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_sitzt",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The sergeant takes the coffee mug and slowly sinks onto the bed with a deep sigh"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[dry] Staub hat bei uns Ausgangssperre. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_sitzt",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

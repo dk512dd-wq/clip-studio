@@ -1,0 +1,183 @@
+{
+ "id": "i069",
+ "idea": 69,
+ "title": "Die Zahnarztrechnung",
+ "hook": "POV: Die Zahnarztrechnung kommt",
+ "hook_sec": 3.0,
+ "cast": {
+  "empfang": {
+   "voice": "frau_b",
+   "look": "German woman around forty five, platinum blonde updo, white medical tunic, long pink fingernails, snobby expression"
+  },
+  "patient": {
+   "voice": "mann_a",
+   "look": "German man around sixty, bushy grey beard, brown corduroy jacket, holding a cheek, grumpy face"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_praxis": {
+   "prompt": "Wide shot of a bright German dental practice reception with a white counter, the platinum blonde receptionist behind the counter, the young soldier in Flecktarn uniform standing at the counter, the grey-bearded man in a waiting chair, full body visible",
+   "refs": [
+    "@empfang",
+    "@rekrut",
+    "@patient",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_empfang": {
+   "prompt": "Medium close-up of the platinum blonde receptionist in a white tunic behind a counter, snobby smile, tapping a keyboard with long pink nails",
+   "refs": [
+    "@empfang",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_patient": {
+   "prompt": "Medium close-up of the man with a bushy grey beard in a brown corduroy jacket in a waiting room chair, laughing grumpily, holding his cheek",
+   "refs": [
+    "@patient",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform at a dental reception counter, calm friendly expression",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schein": {
+   "prompt": "Close-up of an official medical referral form with a small black eagle emblem lying on a white reception counter, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_empfang_shock": {
+   "prompt": "Close-up of the platinum blonde receptionist, shocked, mouth open, pen falling from her hand",
+   "refs": [
+    "@empfang"
+   ]
+  },
+  "k_patient_shock": {
+   "prompt": "Close-up of the man with a bushy grey beard, shocked, forgetting to hold his cheek",
+   "refs": [
+    "@patient"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a dental practice looking directly into the camera with a dry bright smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "empfang",
+   "still": "k_empfang",
+   "line": "[snobby] Das macht achthundert Euro. Bar oder Karte?",
+   "acting": "snobby smile"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "patient",
+   "still": "k_patient",
+   "line": "[laughs] Achthundert. Das zahlt der nie.",
+   "acting": "grumpy laugh, holds his cheek"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Ich bin Soldat.",
+   "acting": "calm, friendly"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "empfang",
+   "still": "k_empfang",
+   "line": "[unimpressed] Und? Hier zahlt jeder selbst, junger Mann.",
+   "acting": "unimpressed, raises an eyebrow"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_praxis",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young soldier calmly places a folded form on the reception counter and slides it toward the receptionist"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_schein",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Freie Heilfürsorge"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Freie Heilfürsorge. Mit Überweisung vom Truppenarzt.",
+   "acting": "casual, taps the form"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "empfang",
+   "still": "k_empfang_shock",
+   "line": "[stunned] Dann übernimmt das die Bundeswehr.",
+   "acting": "stunned"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_empfang_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_patient_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "patient",
+   "still": "k_patient_shock",
+   "line": "[quietly] Wo kann man sich da bewerben?",
+   "acting": "quietly, amazed"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Zähne gemacht. Konto entspannt. Folgt für mehr.",
+   "acting": "dry bright smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_praxis",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "id": "i058",
+ "idea": 58,
+ "title": "Der Versicherungscheck",
+ "hook": "POV: Du bist der Einzige mit Plan",
+ "hook_sec": 3.2,
+ "cast": {
+  "k1": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young soldier around twenty, lanky, red hair, freckles, Flecktarn uniform trousers and olive t-shirt, cocky grin"
+  },
+  "k2": {
+   "voice": "frau_c",
+   "soldier": true,
+   "look": "German young female soldier around twenty two, dark hair in a tight bun, Flecktarn uniform, sharp witty expression"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_stube": {
+   "prompt": "Wide shot of a German barracks room with metal bunk beds and lockers, evening light, the lanky red-haired soldier and the female soldier with a dark bun sit on a bunk, the young recruit in Flecktarn stands by his locker, full body visible",
+   "refs": [
+    "@k1",
+    "@k2",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k1": {
+   "prompt": "Medium close-up of the lanky red-haired soldier in an olive t-shirt sitting on a bunk bed in a barracks room, cocky teasing grin",
+   "refs": [
+    "@k1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k2": {
+   "prompt": "Medium close-up of the female soldier with a dark bun in Flecktarn uniform in a barracks room, laughing, pointing",
+   "refs": [
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform standing by his locker in a barracks room, calm friendly expression, holding a smartphone",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy": {
+   "prompt": "Close-up of a smartphone screen in a hand showing a clean finished checklist with green check marks, barracks room in the background, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k1_shock": {
+   "prompt": "Close-up of the lanky red-haired soldier, extremely shocked, mouth wide open",
+   "refs": [
+    "@k1"
+   ]
+  },
+  "k_k2_shock": {
+   "prompt": "Close-up of the female soldier with a dark bun, eyes wide, jaw dropped",
+   "refs": [
+    "@k2"
+   ]
+  },
+  "k_gruppe": {
+   "prompt": "Medium shot of the lanky red-haired soldier and the female soldier with a dark bun crowding around the young recruit in Flecktarn, all looking at his phone eagerly in a barracks room",
+   "refs": [
+    "@k1",
+    "@k2",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks room looking directly into the camera with a calm dry smile, holding up his phone",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_k1",
+   "line": "[teasing] Bist du eigentlich abgesichert? Bestimmt nicht.",
+   "acting": "teasing grin, leans back"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "k2",
+   "still": "k_k2",
+   "line": "[laughs] Der weiß nicht mal, was Dienstunfähigkeit ist.",
+   "acting": "laughing, points at the recruit"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Doch. Hab alles prüfen lassen.",
+   "acting": "calm, small smile"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_k1",
+   "line": "[mocking] Ja klar. Von deiner Oma?",
+   "acting": "mocking, raises eyebrows"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_stube",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young recruit calmly pulls his smartphone out of his pocket and walks over to the bunk bed"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_handy",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Versicherungscheck: fertig"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Versicherungscheck der Soldateninitiative. Speziell für Soldaten.",
+   "acting": "casual, shows the phone"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_k1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_k2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_gruppe",
+   "line": "[whispers] Schick mir mal den Link.",
+   "acting": "whispering, eager"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Link in Bio. Für alle. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_gruppe",
+  "lines": [
+   "FOLG FÜR",
+   "MEHR"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

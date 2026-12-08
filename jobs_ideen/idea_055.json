@@ -1,0 +1,197 @@
+{
+ "id": "i055",
+ "idea": 55,
+ "title": "Die Uni-Zusage",
+ "hook": "POV: Studium ohne Geldsorgen",
+ "hook_sec": 3.5,
+ "cast": {
+  "vater": {
+   "voice": "mann_a",
+   "look": "German man in his fifties, receding dark hair, glasses, brown cardigan, grumpy"
+  },
+  "mutter": {
+   "voice": "frau_b",
+   "look": "German woman around fifty, short blonde hair, pearl earrings, white blouse, worried"
+  },
+  "tochter": {
+   "voice": "frau_c",
+   "look": "German young woman around nineteen, long dark braid, denim jacket over a white t-shirt, bright determined eyes"
+  }
+ },
+ "stills": {
+  "k_vater": {
+   "prompt": "Medium close-up of the grumpy man with glasses in a brown cardigan sitting on a sofa in a living room, holding a newspaper",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter": {
+   "prompt": "Medium close-up of the woman with short blonde hair and pearl earrings in a living room armchair, worried, counting on her fingers",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Wide shot of a cozy German living room, the young woman with a long dark braid in a denim jacket runs in through the door holding a letter, full body, parents on the sofa",
+   "refs": [
+    "@tochter",
+    "@vater",
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tochter": {
+   "prompt": "Medium close-up of the young woman with a long dark braid in a denim jacket in a living room, holding up a letter, excited and proud",
+   "refs": [
+    "@tochter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_brief": {
+   "prompt": "Close-up of an official letter with a black eagle emblem held in a hand, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_shock": {
+   "prompt": "Close-up of the grumpy man with glasses, shocked, newspaper slipping from his hands",
+   "refs": [
+    "@vater"
+   ]
+  },
+  "k_mutter_shock": {
+   "prompt": "Close-up of the woman with pearl earrings, jaw dropped, hands over her mouth",
+   "refs": [
+    "@mutter"
+   ]
+  },
+  "k_familie": {
+   "prompt": "The man in a brown cardigan and the woman with pearl earrings hug their daughter with the long dark braid in a living room, proud, medium shot",
+   "refs": [
+    "@vater",
+    "@mutter",
+    "@tochter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tochter_cta": {
+   "prompt": "Medium close-up of the young woman with a long dark braid in a denim jacket in a living room, looking directly into the camera with a confident dry smile, letter in hand",
+   "refs": [
+    "@tochter",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[grumpy] Studieren ist zu teuer. Vergiss es.",
+   "acting": "grumpy, shakes the newspaper"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[worried] Miete, Bücher, Essen. Wie soll das gehen?",
+   "acting": "worried, counting on fingers"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young woman runs into the living room waving a letter and stops in front of her parents"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "tochter",
+   "still": "k_tochter",
+   "line": "[excited] Ich bin angenommen. Offizieranwärterin bei der Bundeswehr.",
+   "acting": "excited, holds up the letter"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[skeptical] Und das Studium?",
+   "acting": "skeptical, lowers the newspaper"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "tochter",
+   "still": "k_tochter",
+   "line": "[proud] An der Bundeswehr-Uni. Mit vollem Gehalt.",
+   "acting": "proud, beaming"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_brief",
+   "sec": 1.4,
+   "zoom": "crash"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_vater_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_mutter_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[stammering] Gehalt? Fürs Lernen?",
+   "acting": "stammering, glasses askew"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "tochter",
+   "still": "k_tochter",
+   "line": "[dry] Kleine Gruppen. Trimester. Bachelor und Master.",
+   "acting": "dry, counts on fingers"
+  },
+  {
+   "id": "12",
+   "kind": "still",
+   "still": "k_familie",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "tochter",
+   "still": "k_tochter_cta",
+   "line": "[proud] Studieren und verdienen. Beides geht. Folgt für mehr.",
+   "acting": "confident smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_familie",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

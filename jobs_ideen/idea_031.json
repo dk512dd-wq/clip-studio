@@ -1,0 +1,177 @@
+{
+ "id": "i031",
+ "idea": 31,
+ "title": "Der Lebenslauf",
+ "hook": "POV: Dein Lebenslauf ist zu gut",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_tuer": {
+   "prompt": "Wide shot of a small military office with a desk and filing cabinets, the young recruit in Flecktarn uniform steps through the open door, full body visible, upright posture, the stern sergeant in Flecktarn uniform sits behind the desk with a file, warm morning light",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_akte": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform sitting behind an office desk, reading a file folder, suspicious raised eyebrow",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform standing at attention in a military office, calm polite expression",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lebenslauf": {
+   "prompt": "Close-up of a long resume document with many sections and a passport photo on an office desk, a pair of reading glasses beside it, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform extremely shocked, eyes wide, mouth open, holding a document",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_hfw_brille": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with reading glasses sliding down his nose in disbelief",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_hfw_laut": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform shouting with wide open mouth in an office",
+   "refs": [
+    "ref:hfw_laut.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a military office looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handschlag": {
+   "prompt": "the stern sergeant in Flecktarn uniform stands up behind his desk and shakes hands with the young recruit in Flecktarn uniform, both smiling, medium wide shot of the office",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_akte",
+   "line": "[suspicious] Lücke im Lebenslauf? Drei Monate. Erklären Sie das.",
+   "acting": "suspicious, taps the file"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The recruit steps into the office and stops at attention in front of the desk"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[calm] Rettungsschwimmer. Mit Abzeichen in Silber.",
+   "acting": "calm, polite"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_akte",
+   "line": "[dry] Und was kam danach?",
+   "acting": "dry, turns a page"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[calm] Erste Hilfe Kurs. Und Führerschein Klasse B.",
+   "acting": "calm, small nod"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_lebenslauf",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_akte",
+   "line": "[reading, impressed] Vereinstrainer. Blutspender. Sprachkurs Englisch.",
+   "acting": "reads slowly, eyebrows rising"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_brille",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_laut",
+   "line": "[shouting] Warum sind Sie nicht schon Feldwebel?",
+   "acting": "shouting with wide open mouth"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[dry] Erst mal Grundausbildung. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_handschlag",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "id": "i017",
+ "idea": 17,
+ "title": "Weihnachten",
+ "cast": {
+  "bruder": {
+   "voice": "mann_c",
+   "look": "German man around thirty, neat beard, ugly red Christmas sweater with reindeer, smug"
+  },
+  "schwester": {
+   "voice": "frau_c",
+   "look": "German woman in her late twenties, dark bob haircut, elegant green velvet dress, holding a laptop bag"
+  },
+  "mama": {
+   "voice": "frau_a",
+   "look": "German woman in her late fifties, short blonde hair, festive red blouse, Christmas apron, warm face"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a cozy German living room on Christmas Eve with a decorated Christmas tree, presents and candles, a family sits on a sofa and armchairs, warm golden light",
+   "refs": [
+    "@bruder",
+    "@schwester",
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bruder": {
+   "prompt": "Medium close-up of the bearded man in a red reindeer Christmas sweater on a sofa, smug bragging expression, Christmas tree behind him",
+   "refs": [
+    "@bruder",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schwester": {
+   "prompt": "Medium close-up of the woman with dark bob and green velvet dress in a festive living room, smug, patting a laptop bag",
+   "refs": [
+    "@schwester",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schwester_lacht": {
+   "prompt": "Medium close-up of the woman with dark bob and green velvet dress laughing loudly in a festive living room",
+   "refs": [
+    "@schwester",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama": {
+   "prompt": "Medium close-up of the mother with short blonde hair and Christmas apron in a festive living room, slightly sad smile",
+   "refs": [
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a cozy Christmas living room, calm warm smile, holding a cup of mulled wine",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kalender": {
+   "prompt": "Close-up of a wall calendar for December and January with many days marked with green check marks, Christmas lights around it, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bruder_shock": {
+   "prompt": "Close-up of the bearded man in a reindeer sweater, extremely shocked, cookie falling out of his mouth",
+   "refs": [
+    "@bruder"
+   ]
+  },
+  "k_schwester_shock": {
+   "prompt": "Close-up of the woman with dark bob, jaw dropped, eyes wide, laptop bag sliding off her lap",
+   "refs": [
+    "@schwester"
+   ]
+  },
+  "k_umarmung": {
+   "prompt": "Full body shot of the young recruit in Flecktarn uniform standing next to a Christmas tree while his mother in a Christmas apron runs to hug him, presents on the floor, warm golden light",
+   "refs": [
+    "@held",
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform wearing a Santa hat next to a Christmas tree, looking directly into the camera with a dry smirk",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "bruder",
+   "still": "k_bruder",
+   "line": "[proudly] Ich bin dieses Jahr befördert worden. Teamleiter.",
+   "acting": "proud, leans back on the sofa"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schwester",
+   "still": "k_schwester",
+   "line": "[smug] Ich hab Gehaltserhöhung. Und einen Firmenlaptop.",
+   "acting": "smug, pats her laptop bag"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[sad] Und am zweiten Feiertag müsst ihr wieder los?",
+   "acting": "slightly sad smile"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "bruder",
+   "still": "k_bruder",
+   "line": "[sighs] Leider. Mehr Urlaub war nicht drin.",
+   "acting": "sighs, shrugs"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Ich bleibe bis Silvester, Mama.",
+   "acting": "calm warm smile, raises his cup"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "schwester",
+   "still": "k_schwester_lacht",
+   "line": "[laughs] Bis Silvester? Wie geht das denn?",
+   "acting": "laughing"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_kalender",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "30 Tage Urlaub"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_bruder_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_schwester_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_umarmung",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The mother rushes over and hugs her son warmly next to the Christmas tree"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_umarmung",
+   "line": "[happy, tearful] Du bist mein Lieblingskind.",
+   "acting": "happy and tearful, hugging him"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Dreißig Tage Urlaub. Folgt für Teil zwei.",
+   "acting": "dry smirk, adjusts his Santa hat"
+  }
+ ],
+ "endcard": {
+  "still": "k_umarmung",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "id": "i092",
+ "idea": 92,
+ "title": "Pressekonferenz der Soldateninitiative",
+ "hook": "Wir haben eine Ankündigung.",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_saal": {
+   "prompt": "Small press room in a German barracks, the stern sergeant in Flecktarn uniform stands at a wooden lectern with microphones, the young recruit stands beside him, rows of soldiers in Flecktarn uniform on chairs, camera flashes, full body, no logos, no readable text",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at a wooden lectern with several microphones, formal and serious, camera flashes",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform next to a lectern in a press room, eager and curious, camera flashes",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_blitz": {
+   "prompt": "Close-up of press cameras flashing in a press room, bright white flashes",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_umschlag": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform holding up a sealed white envelope at a lectern, dramatic, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_publikum": {
+   "prompt": "Rows of soldiers in Flecktarn uniform in a press room raise their hands and cheer, wide shot",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform with wide excited eyes in a press room",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium shot of the stern sergeant and the young recruit in Flecktarn uniform side by side at a lectern, looking into the camera, the recruit gives a thumbs up, warm light",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_saal",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Pressekonferenz"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_blitz",
+   "sec": 1.2,
+   "zoom": "crash"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, formal] Die Soldateninitiative verlost einen kostenlosen Versicherungscheck.",
+   "acting": "formal, leaning to the microphones"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[excited, high] Für wen genau?",
+   "acting": "excited, raising his hand"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Für Soldatinnen und Soldaten. Für euch.",
+   "acting": "dry, pointing into the room"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_umschlag",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The sergeant slowly lifts the envelope, camera pushes in"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[curious] Und was wird da geprüft?",
+   "acting": "curious, head tilted"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm] Ob deine Absicherung zu deinem Dienst passt.",
+   "acting": "calm, nodding"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[eager] Wie macht man mit?",
+   "acting": "eager, leaning forward"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Kommentieren. Drei Kameraden markieren. Fertig.",
+   "acting": "dry, counting on his fingers"
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_publikum",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The soldiers in the rows raise their hands and cheer"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[cheerful] Kommentar drunter. Viel Glück, Kameraden.",
+   "acting": "cheerful thumbs up into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_cta",
+  "lines": [
+   "3 KAMERADEN",
+   "MARKIEREN"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

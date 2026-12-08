@@ -1,0 +1,187 @@
+{
+ "id": "i087",
+ "idea": 87,
+ "title": "Das Barett",
+ "hook": "POV: Du bekommst dein Barett",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hand": {
+   "prompt": "Close-up of hands in Flecktarn sleeves holding a new dark military beret with a metal badge, parade ground in the background, morning sun",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_platz": {
+   "prompt": "Wide shot of a parade ground in front of a German barracks, a formation of recruits in Flecktarn uniform stands at attention, the stern sergeant walks along the front row, full body, bright morning",
+   "refs": [
+    "@held",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform on a parade ground holding a folded beret, solemn",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_uebergabe": {
+   "prompt": "Medium shot of the stern sergeant in Flecktarn uniform handing a beret to the young recruit, a firm handshake, parade ground, morning sun",
+   "refs": [
+    "@hfw",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_nah": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform on a parade ground, moved, holding his beret",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_aufsetzen": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform putting on his beret with both hands, badge above the left eye, proud, morning sun",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_klatschen": {
+   "prompt": "Comrades in Flecktarn uniform clap and cheer for the young recruit wearing his new beret on a parade ground, wide shot",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_react": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with a tiny proud smile, parade ground",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform with his new beret on a parade ground, looking into the camera with a proud smile, golden light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_hand",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "Ende der Grundausbildung"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_platz",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow crane shot over the formation of recruits on the parade ground"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[deep, solemn] Drei Monate. Sie haben es sich verdient.",
+   "acting": "solemn, holding the beret"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_uebergabe",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_rekrut_nah",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_rekrut_nah",
+   "line": "[moved, high] Danke, Herr Hauptfeldwebel.",
+   "acting": "moved, swallowing"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_aufsetzen",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The recruit puts on the beret with both hands and pulls the fabric to the right"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_klatschen",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_react",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[deep, dry] Sitzt, passt, hat Luft. Weitermachen.",
+   "acting": "dry, nodding once"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_klatschen",
+   "sec": 1.2,
+   "zoom": "none"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[proud] Dieses Barett trage ich mit Stolz. Folgt für mehr.",
+   "acting": "proud smile into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_klatschen",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

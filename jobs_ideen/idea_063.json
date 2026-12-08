@@ -1,0 +1,191 @@
+{
+ "id": "i063",
+ "idea": 63,
+ "title": "Die Beförderung",
+ "hook": "POV: Antreten und keiner weiß warum",
+ "hook_sec": 3.2,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "chef": {
+   "voice": "mann_b",
+   "soldier": true,
+   "look": "German army captain around forty five, short grey hair, clean shaven, Flecktarn uniform with beret, upright formal posture"
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young recruit around twenty, spiky blond hair, Flecktarn uniform, loud class clown face"
+  }
+ },
+ "stills": {
+  "k_hof": {
+   "prompt": "Wide shot of a German barracks parade ground on a sunny morning, a line of soldiers in Flecktarn uniform standing at attention, the grey-haired captain and the stern sergeant stand in front, full body visible",
+   "refs": [
+    "@chef",
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium shot of the stern sergeant in Flecktarn uniform on a parade ground, shouting a command",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the recruit with spiky blond hair in Flecktarn uniform standing in formation, panicked, whispering sideways",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_chef": {
+   "prompt": "Medium close-up of the grey-haired captain in Flecktarn uniform and beret on a parade ground, formal serious expression",
+   "refs": [
+    "@chef",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vortreten": {
+   "prompt": "Full body shot of the young recruit in Flecktarn uniform stepping forward out of a line of soldiers on a parade ground, the captain waiting in front of him",
+   "refs": [
+    "@rekrut",
+    "@chef",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_abzeichen": {
+   "prompt": "Close-up of new rank insignia shoulder boards lying in the open palm of an officer, parade ground in the background, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the recruit with spiky blond hair, completely shocked, mouth wide open",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_hfw_stolz": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform on a parade ground, proud gruff half smile, arms crossed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with new rank insignia on a parade ground looking directly into the camera with a dry calm smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Antreten. Alle. Sofort.",
+   "acting": "shouting command"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[whispers, panicked] Was haben wir jetzt wieder angestellt?",
+   "acting": "panicked whisper"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[whispers] Bestimmt war es der Stille da. Der sagt nie was.",
+   "acting": "whispers, nods at the quiet recruit"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef",
+   "line": "[formal] Soldat Schulz. Vortreten.",
+   "acting": "formal, serious"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_vortreten",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young recruit steps forward out of the line with one firm step and stands at attention"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_abzeichen",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Beförderung zum Gefreiten"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef",
+   "line": "[formal, proud] Für hervorragende Leistungen. Herzlichen Glückwunsch, Gefreiter.",
+   "acting": "formal, proud nod"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_stolz",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_stolz",
+   "line": "[gruff] Der Stille. Hab ich immer gesagt.",
+   "acting": "gruff, proud"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Leise arbeiten lohnt sich. Folgt für mehr.",
+   "acting": "dry calm smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_vortreten",
+  "lines": [
+   "FOLG FÜR",
+   "MEHR"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

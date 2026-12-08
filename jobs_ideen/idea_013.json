@@ -1,0 +1,210 @@
+{
+ "id": "i013",
+ "idea": 13,
+ "title": "Er ist zurück",
+ "hook": "POV: Dein Vater wartet seit sechs Monaten",
+ "hook_sec": 3.5,
+ "cast": {
+  "v1": {
+   "voice": "mann_a",
+   "look": "German man in his fifties, round red face, flat cap, grey knitted vest, beer glass in hand"
+  },
+  "v2": {
+   "voice": "mann_b",
+   "look": "German man in his fifties, thin, grey side parting, brown leather jacket, tired eyes"
+  },
+  "v3": {
+   "voice": "mann_c",
+   "look": "German man in his fifties, short grey beard, dark blue fleece jacket, quiet calm face"
+  },
+  "sohn": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a cozy old German pub in the evening, three middle-aged men sit at a round regulars table with beer glasses, dark wood, warm lamp light, entrance door in the background",
+   "refs": [
+    "@v1",
+    "@v2",
+    "@v3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v1": {
+   "prompt": "Medium close-up of the man with flat cap and red face at a pub table, grumpy expression, beer glass in hand",
+   "refs": [
+    "@v1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v2": {
+   "prompt": "Medium close-up of the thin man in a brown leather jacket at a pub table, sighing, holding up his phone",
+   "refs": [
+    "@v2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v3": {
+   "prompt": "Medium close-up of the quiet man with grey beard and blue fleece jacket at a pub table, calm, slightly sad smile",
+   "refs": [
+    "@v3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Full body shot of the young soldier in Flecktarn uniform with a big duffel bag over his shoulder standing in the open door of a pub, backlit by evening light, the regulars table in the foreground",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_nah": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform inside a cozy pub, warm tired smile, duffel bag strap on his shoulder",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v1_shock": {
+   "prompt": "Close-up of the man with flat cap, extremely surprised, mouth wide open, beer foam on his lip",
+   "refs": [
+    "@v1"
+   ]
+  },
+  "k_v2_shock": {
+   "prompt": "Close-up of the thin man in leather jacket, jaw dropped, phone slipping from his hand",
+   "refs": [
+    "@v2"
+   ]
+  },
+  "k_umarmung": {
+   "prompt": "Medium shot of the quiet man with grey beard standing up and hugging his son, a young soldier in Flecktarn uniform, tightly in a pub, duffel bag on the floor, warm light",
+   "refs": [
+    "@v3",
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v1_handy": {
+   "prompt": "Medium close-up of the man with flat cap at a pub table, moved, holding his phone to his ear",
+   "refs": [
+    "@v1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a cozy pub, his father's hand on his shoulder, looking directly into the camera with a warm dry smile",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "v1",
+   "still": "k_v1",
+   "line": "[grumpy] Mein Sohn ruft nie an.",
+   "acting": "grumpy, sets his beer down hard"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "v2",
+   "still": "k_v2",
+   "line": "[sighs] Meiner schreibt nur Smileys. Mehr nicht.",
+   "acting": "sighs, holds up his phone"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "v1",
+   "still": "k_total",
+   "line": "[curious] Und deiner, Werner? Der ist doch im Einsatz.",
+   "acting": "the man with the cap turns to the quiet man"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "v3",
+   "still": "k_v3",
+   "line": "[quietly] Seit sechs Monaten. Er meldet sich, wenn er kann.",
+   "acting": "quiet, sad little smile"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The pub door swings open and the soldier with the duffel bag steps inside, the men at the table turn around"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_nah",
+   "line": "[warm] Hallo Papa. Ich bin wieder da.",
+   "acting": "warm tired smile"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_v1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_v2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_umarmung",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The father stands up and hugs his son tightly, the son lets the duffel bag drop to the floor"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "v3",
+   "still": "k_umarmung",
+   "line": "[tearful, proud] Mein Junge. Die Runde geht auf mich.",
+   "acting": "tearful and proud, still hugging"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "v1",
+   "still": "k_v1_handy",
+   "line": "[moved] Ich ruf meinen gleich mal an.",
+   "acting": "moved, lifts his phone to his ear"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_cta",
+   "line": "[warm, dry] Ruft eure Eltern an. Folgt für mehr.",
+   "acting": "warm dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_umarmung",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "id": "i018",
+ "idea": 18,
+ "title": "Freundinnen-Fotos",
+ "cast": {
+  "r1": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, buzz cut, freckles, Flecktarn uniform, cocky grin"
+  },
+  "r2": {
+   "voice": "mann_a",
+   "soldier": true,
+   "look": "German recruit around twenty, chubby, round face, short dark hair, Flecktarn uniform, smug"
+  },
+  "freundin": {
+   "voice": "frau_c",
+   "soldier": true,
+   "look": "German female army sergeant in her late twenties, blonde hair in a tight bun, Flecktarn uniform, upright posture, confident strict look"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a German barracks room with bunk beds and metal lockers, two recruits in Flecktarn sit on a bed showing phones, the young recruit stands by his locker, doorway in the background, daylight",
+   "refs": [
+    "@r1",
+    "@r2",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r1": {
+   "prompt": "Medium close-up of the freckled recruit with buzz cut in Flecktarn on a barracks bed, bragging, holding his phone up to show a photo",
+   "refs": [
+    "@r1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the chubby recruit in Flecktarn on a barracks bed, smug, scrolling on his phone",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn next to his locker in a barracks room, calm dry expression, nodding toward the door",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Full body shot of the female sergeant with blonde bun in Flecktarn uniform standing in a barracks room doorway with arms crossed, strict look",
+   "refs": [
+    "@freundin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freundin": {
+   "prompt": "Medium close-up of the female sergeant with blonde bun in Flecktarn uniform in a barracks room doorway, strict raised eyebrow",
+   "refs": [
+    "@freundin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r1_shock": {
+   "prompt": "Close-up of the freckled recruit with buzz cut, extremely shocked, mouth wide open",
+   "refs": [
+    "@r1"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the chubby recruit, jaw dropped, sweating",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_handys": {
+   "prompt": "Close-up of two smartphones dropping onto a perfectly made barracks bed",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freundin_laecheln": {
+   "prompt": "Medium shot of the female sergeant with blonde bun winking at the young recruit in Flecktarn in a barracks room doorway, both smiling",
+   "refs": [
+    "@freundin",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn in a barracks room looking directly into the camera with a dry confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "r1",
+   "still": "k_r1",
+   "line": "[bragging] Meine Freundin ist Model. Guck dir das an.",
+   "acting": "bragging, shows his phone"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[smug] Meine ist Fitnesstrainerin. Zwanzigtausend Follower.",
+   "acting": "smug, scrolls on his phone"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "r1",
+   "still": "k_total",
+   "line": "[mocking] Und deine? Hast du überhaupt eine?",
+   "acting": "the freckled recruit laughs at him"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Meine steht hinter euch.",
+   "acting": "calm, nods toward the door"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The female sergeant steps into the doorway and slowly crosses her arms"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "freundin",
+   "still": "k_freundin",
+   "line": "[strict] Fotos gucken? Antreten in zwei Minuten.",
+   "acting": "strict, raises an eyebrow"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_r1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_handys",
+   "sec": 1.2,
+   "zoom": "crash"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "freundin",
+   "still": "k_freundin_laecheln",
+   "line": "[sweet] Bis heute Abend, Schatz.",
+   "acting": "winks and smiles at him"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2_shock",
+   "line": "[whispers] Die ist Feldwebel.",
+   "acting": "whispering, still shocked"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Echt ist besser als Foto. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_freundin_laecheln",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

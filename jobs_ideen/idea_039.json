@@ -1,0 +1,182 @@
+{
+ "id": "i039",
+ "idea": 39,
+ "title": "Berufswunsch Soldat",
+ "hook": "POV: Elterngespräch wegen Berufswunsch",
+ "hook_sec": 3.5,
+ "cast": {
+  "lehrerin": {
+   "voice": "lehrerin",
+   "look": "German female teacher around thirty five, brown hair in a bun, round glasses, mustard cardigan, worried"
+  },
+  "kind": {
+   "voice": "kind",
+   "look": "German boy around eight, blond messy hair, green striped t-shirt, missing front tooth, big bright eyes"
+  },
+  "vater": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around thirty five, short dark hair, trimmed beard, Flecktarn uniform, warm friendly smile, athletic"
+  }
+ },
+ "stills": {
+  "k_lehrerin": {
+   "prompt": "Medium close-up of the teacher with brown bun and round glasses in a mustard cardigan in a primary school classroom, holding a sheet of paper, worried",
+   "refs": [
+    "@lehrerin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind": {
+   "prompt": "Medium close-up of the blond boy in a green striped t-shirt sitting at a small school desk, excited big eyes",
+   "refs": [
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Wide shot of a colorful primary school classroom, the soldier with trimmed beard in Flecktarn uniform stands in the open door, full body, children turn their heads",
+   "refs": [
+    "@vater",
+    "@lehrerin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater": {
+   "prompt": "Medium close-up of the soldier with trimmed beard in Flecktarn uniform in a classroom, warm friendly smile",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lehrerin_shock": {
+   "prompt": "Close-up of the teacher with round glasses, shocked, glasses slipping, hand on her cheek",
+   "refs": [
+    "@lehrerin"
+   ]
+  },
+  "k_klasse": {
+   "prompt": "Wide shot of a classroom full of children staring with open mouths in awe toward the door",
+   "refs": []
+  },
+  "k_umarmung": {
+   "prompt": "The blond boy in a green striped t-shirt runs and hugs the soldier with trimmed beard in Flecktarn uniform in a classroom, medium shot, both beaming",
+   "refs": [
+    "@kind",
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_cta": {
+   "prompt": "Medium close-up of the soldier with trimmed beard in Flecktarn uniform with the blond boy on his shoulders in a classroom, looking into the camera with a warm dry smile",
+   "refs": [
+    "@vater",
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "lehrerin",
+   "still": "k_lehrerin",
+   "line": "[worried] Ihr Sohn hat bei Berufswunsch Soldat geschrieben.",
+   "acting": "worried, holds up the paper"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "lehrerin",
+   "still": "k_lehrerin",
+   "line": "[concerned] Alle anderen wollen Influencer werden.",
+   "acting": "concerned sigh"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "kind",
+   "still": "k_kind",
+   "line": "[excited] Mein Papa sagt, Soldaten helfen beim Hochwasser.",
+   "acting": "excited, bouncing on the chair"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "lehrerin",
+   "still": "k_lehrerin",
+   "line": "[skeptical] Und wo ist dein Papa?",
+   "acting": "skeptical, looks around"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier steps into the classroom door and smiles, the children slowly turn their heads"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[friendly] Guten Tag. Oberfeldwebel Becker. Ich bin der Papa.",
+   "acting": "friendly, small wave"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_lehrerin_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_klasse",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[warm] Beim Hochwasser haben wir ganze Dörfer geschützt.",
+   "acting": "warm, proud"
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_umarmung",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "lehrerin",
+   "still": "k_lehrerin",
+   "line": "[dreamy] Vielleicht ändere ich meinen Berufswunsch auch.",
+   "acting": "dreamy, hand on her heart"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_cta",
+   "line": "[warm, dry] Berufswunsch genehmigt. Folgt für mehr.",
+   "acting": "warm dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_umarmung",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

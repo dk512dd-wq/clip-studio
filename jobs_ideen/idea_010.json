@@ -1,0 +1,215 @@
+{
+ "id": "i010",
+ "idea": 10,
+ "title": "Mein Papa fliegt",
+ "cast": {
+  "k1": {
+   "voice": "kind",
+   "look": "German boy around eight, red baseball cap, football jersey, cocky grin"
+  },
+  "k2": {
+   "voice": "kind",
+   "look": "German girl around eight, blonde pigtails, pink jacket, backpack with stars"
+  },
+  "ben": {
+   "voice": "kind",
+   "look": "German boy around eight, brown hair, round glasses, blue rain jacket, calm and quiet"
+  },
+  "papa": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German air force pilot in his thirties, short dark hair, olive green flight suit with patches, warm confident smile"
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a German primary school playground during break, three children stand together near a climbing frame, red brick school building, sunny blue sky",
+   "refs": [
+    "@k1",
+    "@k2",
+    "@ben",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k1": {
+   "prompt": "Medium close-up of the boy with red cap and football jersey on a schoolyard, proud bragging expression, thumbs at his chest",
+   "refs": [
+    "@k1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k2": {
+   "prompt": "Medium close-up of the girl with blonde pigtails and pink jacket on a schoolyard, excited, arms waving",
+   "refs": [
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k2_lacht": {
+   "prompt": "Medium close-up of the girl with blonde pigtails laughing loudly on a schoolyard, pointing",
+   "refs": [
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ben": {
+   "prompt": "Medium close-up of the quiet boy with round glasses and blue rain jacket on a schoolyard, calm confident smile, looking up at the sky",
+   "refs": [
+    "@ben",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_jet": {
+   "prompt": "Low angle wide shot from a schoolyard looking up, a grey fighter jet flies low across the blue sky above the school roof, children in the foreground looking up",
+   "refs": [
+    "@k1",
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_jet_nah": {
+   "prompt": "A grey fighter jet in the blue sky tilting its wings, seen from below, bright sun",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k1_shock": {
+   "prompt": "Close-up of the boy with red cap, extremely shocked, cap flying off his head, mouth wide open",
+   "refs": [
+    "@k1"
+   ]
+  },
+  "k_k2_shock": {
+   "prompt": "Close-up of the girl with blonde pigtails, jaw dropped, eyes huge",
+   "refs": [
+    "@k2"
+   ]
+  },
+  "k_papa_tor": {
+   "prompt": "Full body shot of the pilot father in an olive green flight suit walking through a school gate toward the camera in the afternoon, helmet bag in hand, children staring",
+   "refs": [
+    "@papa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_papa_nah": {
+   "prompt": "Medium close-up of the pilot father in an olive green flight suit kneeling down on a schoolyard, warm smile, ruffling his son's hair",
+   "refs": [
+    "@papa",
+    "@ben",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ben_cta": {
+   "prompt": "Medium close-up of the quiet boy with round glasses sitting on his father's shoulders, father in olive flight suit, looking directly into the camera with a proud dry smile",
+   "refs": [
+    "@ben",
+    "@papa",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_k1",
+   "line": "[proudly] Mein Papa ist Fußballer. Voll berühmt.",
+   "acting": "proud, thumbs at his chest"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "k2",
+   "still": "k_k2",
+   "line": "[excited] Meine Mama ist Polizistin. Mit Blaulicht.",
+   "acting": "excited, waving her arms"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_total",
+   "line": "[mocking] Und deiner, Ben? Der ist doch nur Soldat.",
+   "acting": "the boy with the cap grins at the quiet boy"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "ben",
+   "still": "k_ben",
+   "line": "[calm] Mein Papa ist Pilot. Guckt mal hoch.",
+   "acting": "calm smile, points up to the sky"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "k2",
+   "still": "k_k2_lacht",
+   "line": "[laughs] Hier ist doch gar kein Flughafen.",
+   "acting": "laughing, pointing at him"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_jet",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The grey fighter jet flies fast across the sky above the school roof from left to right, the children look up"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_jet_nah",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_k1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_k2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_papa_tor",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The pilot walks through the school gate toward the camera, the children step aside"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "papa",
+   "still": "k_papa_nah",
+   "line": "[warm] Na, Großer? Hast du mich gesehen?",
+   "acting": "warm smile, ruffles his son's hair"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "ben",
+   "still": "k_ben_cta",
+   "line": "[proud, dry] Fußball ist auch cool. Folgt für mehr.",
+   "acting": "proud dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_ben_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

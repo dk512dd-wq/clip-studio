@@ -1,0 +1,192 @@
+{
+ "id": "i035",
+ "idea": 35,
+ "title": "Zu spät",
+ "hook": "POV: Du fehlst beim Antreten",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hfw_flur": {
+   "prompt": "Medium shot of the stern sergeant in Flecktarn uniform standing in a barracks corridor with hands on hips, furious",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur": {
+   "prompt": "Long barracks corridor with linoleum floor, the young recruit in Flecktarn uniform walks calmly toward the camera holding a folded paper, full body, morning light, the sergeant waits in the foreground",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks corridor, calm friendly expression, holding a paper",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor, staring at a paper in his hand, suspicious",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schein": {
+   "prompt": "Close-up of an official leave form with a round stamp and a signature, held in a hand, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform shocked, eyes wide, mouth open",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_hfw_rot": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform blushing red with embarrassment, awkward smile",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_foto": {
+   "prompt": "Close-up of a smartphone screen showing a photo of a sleeping newborn baby in a small green blanket",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_stolz": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform smiling warmly and patting the shoulder of the young recruit in Flecktarn uniform in a corridor",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks corridor looking directly into the camera with a proud dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_flur",
+   "line": "[shouting] Wo waren Sie heute um sechs?",
+   "acting": "shouting, hands on hips"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The recruit walks calmly down the corridor toward the sergeant, holding a folded paper"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_flur",
+   "line": "[furious] Antreten war um sechs. Sie fehlten.",
+   "acting": "furious, points at his watch"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[calm] Sonderurlaub, Herr Hauptfeldwebel. Meine Tochter wurde geboren.",
+   "acting": "calm, hands over the paper"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_schein",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "GENEHMIGT"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[quietly] Wer hat das unterschrieben?",
+   "acting": "quiet, squints at the paper"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[dry] Sie, Herr Hauptfeldwebel. Gestern.",
+   "acting": "dry, tiny smile"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_rot",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_foto",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_stolz",
+   "line": "[warm, proud] Glückwunsch, Papa. Ab nach Hause.",
+   "acting": "warm smile, pats his shoulder"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[proud] Erst Papierkram, dann Papa. Folgt für mehr.",
+   "acting": "proud dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_hfw_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

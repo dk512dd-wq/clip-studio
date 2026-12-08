@@ -1,0 +1,184 @@
+{
+ "id": "i060",
+ "idea": 60,
+ "title": "Das Spind-Foto",
+ "hook": "POV: Dein Spind geht viral",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young recruit around nineteen, chubby, short black hair, round face, Flecktarn uniform, nervous eyes"
+  }
+ },
+ "stills": {
+  "k_flur": {
+   "prompt": "Wide shot of a long German barracks corridor with linoleum floor, a row of recruits in Flecktarn uniform standing at attention against the wall, the stern sergeant in Flecktarn stands in front of them, full body visible, morning light",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor, shouting, holding up a smartphone",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the chubby recruit with short black hair in Flecktarn uniform standing at attention in a corridor, sweating nervously, whispering sideways",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform standing at attention in a corridor, calm, raising his hand",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy": {
+   "prompt": "Close-up of a smartphone screen showing a photo of a perfectly organized military locker with many heart icons, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_stolz": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a corridor, proud emotional smile, holding his smartphone against his chest",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the chubby recruit with short black hair, completely shocked, mouth wide open",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform, eyebrows raised, surprised wide eyes",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks corridor looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Wer hat das gepostet?",
+   "acting": "shouting, holds up the phone"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[whispers, panicked] Oh nein. Jetzt gibt's Ärger.",
+   "acting": "panicked whisper"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Ich frage nur einmal. Wer war das?",
+   "acting": "shouting, steps closer"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The stern sergeant walks slowly along the line of recruits, staring into each face"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Ich, Herr Hauptfeldwebel. Mein Spind.",
+   "acting": "calm, raises his hand"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[suspicious] Ihr Spind? Wissen Sie, was hier steht?",
+   "acting": "suspicious, squinting"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_handy",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "1,2 Mio. Aufrufe"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_stolz",
+   "line": "[proudly, emotional] Eins Komma zwei Millionen. Mein Zug ist berühmt. Ich bin stolz.",
+   "acting": "proud, emotional, hugs his phone"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Er hat es schon fünfmal geteilt. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_hfw_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

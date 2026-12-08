@@ -1,0 +1,204 @@
+{
+ "id": "i099",
+ "idea": 99,
+ "title": "Das Weihnachtsvideo",
+ "hook": "Frohe Weihnachten, Kameraden.",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kamerad": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier in his early twenties, curly brown hair, rosy cheeks, olive t-shirt and a red Christmas hat, cheerful"
+  }
+ },
+ "stills": {
+  "k_stube": {
+   "prompt": "Cozy barracks room on Christmas evening, warm fairy lights on the lockers, a small decorated Christmas tree on the table, the young recruit and the curly haired soldier in olive t-shirts and red Christmas hats, full body",
+   "refs": [
+    "@rekrut",
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in an olive t-shirt and red Christmas hat in a barracks room with fairy lights, whispering",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "The stern sergeant in Flecktarn uniform stands in the barracks room doorway holding a big tin of Christmas cookies, warm fairy light, the two soldiers jump up",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform holding an open tin of star shaped Christmas cookies, dry expression, fairy lights",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_plaetzchen": {
+   "prompt": "Close-up of an open tin full of star shaped and heart shaped Christmas cookies with sugar icing, warm light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_essen": {
+   "prompt": "Medium close-up of the young recruit in a red Christmas hat biting into a star cookie, eyes wide with delight",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kamerad": {
+   "prompt": "Medium close-up of the curly haired soldier in a red Christmas hat with cookie crumbs on his face, happy",
+   "refs": [
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_alle": {
+   "prompt": "The stern sergeant, the young recruit and the curly haired soldier sit together at a table with the Christmas tree and cookies, fairy lights, warm, wide shot",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_react": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with a tiny warm smile in fairy light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a red Christmas hat placed on his head, fairy lights behind him, looking into the camera, dry but warm",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_stube",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "24. Dezember"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[whispers] Achtung. Er kommt.",
+   "acting": "whispering, looking at the door"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The sergeant steps into the doorway holding the cookie tin, the soldiers jump up"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Plätzchen. Selbst gebacken. Einfach essen.",
+   "acting": "dry, holding out the tin"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_plaetzchen",
+   "sec": 1.6,
+   "zoom": "crash"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_essen",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_essen",
+   "line": "[amazed, mouth full] Herr Hauptfeldwebel, die sind richtig gut.",
+   "acting": "amazed, mouth full"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, proud] Rezept von meiner Mutter. Streng geheim.",
+   "acting": "proud, tapping the tin"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "kamerad",
+   "still": "k_kamerad",
+   "line": "[high, happy] Darf ich noch eins?",
+   "acting": "happy, reaching for the tin"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_alle",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Slow push-in toward the three soldiers at the table with the Christmas tree"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_hfw_react",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_cta",
+   "line": "[deep, warm] Frohe Weihnachten, Kameraden. Markiert euren besten Kameraden.",
+   "acting": "warm, nodding into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_alle",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

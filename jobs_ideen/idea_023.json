@@ -1,0 +1,194 @@
+{
+ "id": "i023",
+ "idea": 23,
+ "title": "Die Hochzeit",
+ "cast": {
+  "g1": {
+   "voice": "frau_b",
+   "look": "German woman in her fifties, huge feathered lilac hat, lilac dress, pearl necklace, gossipy face"
+  },
+  "g2": {
+   "voice": "frau_a",
+   "look": "German woman in her fifties, dark curly hair, emerald green dress, big earrings, curious face"
+  },
+  "braut": {
+   "voice": "frau_c",
+   "look": "German bride in her late twenties, long brown hair with veil, white wedding dress, radiant smile"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of the inside of a German village church during a wedding, guests in festive clothes sit in wooden pews, two women in big hats whisper in the back row, warm light through stained glass",
+   "refs": [
+    "@g1",
+    "@g2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g1": {
+   "prompt": "Medium close-up of the woman with huge lilac feathered hat in a church pew, whispering gossip behind her hand",
+   "refs": [
+    "@g1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g2": {
+   "prompt": "Medium close-up of the woman with dark curly hair and emerald dress in a church pew, whispering, curious eyes",
+   "refs": [
+    "@g2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Full body shot of the bride in a white dress and the groom, the young soldier in a grey German army dress uniform with beret, walking out of big church doors arm in arm into sunlight",
+   "refs": [
+    "@braut",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spalier": {
+   "prompt": "Wide shot of two rows of German soldiers in grey army dress uniforms with berets forming an honor lane in front of a church, the bride and groom walking between them, confetti, sunny",
+   "refs": [
+    "@held",
+    "@braut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g1_shock": {
+   "prompt": "Close-up of the woman with huge lilac hat, extremely shocked, hat feathers trembling, mouth wide open",
+   "refs": [
+    "@g1"
+   ]
+  },
+  "k_g2_shock": {
+   "prompt": "Close-up of the woman with dark curly hair, jaw dropped, hand on her heart",
+   "refs": [
+    "@g2"
+   ]
+  },
+  "k_braut": {
+   "prompt": "Medium close-up of the bride with veil in front of a church, radiant proud smile, holding the arm of the groom in grey dress uniform",
+   "refs": [
+    "@braut",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g1_seufz": {
+   "prompt": "Medium close-up of the woman with huge lilac hat in front of a church, dreamy sigh, hand on her cheek",
+   "refs": [
+    "@g1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young soldier in grey army dress uniform with beret in front of a church, confetti in the air, looking directly into the camera with a warm dry smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "g1",
+   "still": "k_g1",
+   "line": "[whispers, gossipy] Was macht der Bräutigam eigentlich beruflich?",
+   "acting": "whispering behind her hand"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "g2",
+   "still": "k_g2",
+   "line": "[whispers] Keine Ahnung. Er redet ja kaum.",
+   "acting": "whispering, curious"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "g1",
+   "still": "k_g1",
+   "line": "[smug, whispers] Meine Tochter hat einen Zahnarzt.",
+   "acting": "smug, adjusts her hat"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "g2",
+   "still": "k_total",
+   "line": "[whispers] Vielleicht hat der gar keinen Job.",
+   "acting": "the two women lean their heads together"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The church doors swing open and the bride and groom in dress uniform walk out arm in arm into the sunlight"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_spalier",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The couple walks slowly through the honor lane of soldiers, confetti falls"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_g1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_g2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "braut",
+   "still": "k_braut",
+   "line": "[proud, happy] Mein Mann ist Oberfeldwebel. Das sind seine Kameraden.",
+   "acting": "radiant, squeezes his arm"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "g1",
+   "still": "k_g1_seufz",
+   "line": "[dreamy] So einen will meine Tochter auch.",
+   "acting": "dreamy sigh"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[warm, dry] Kameraden sind Familie. Folgt für mehr.",
+   "acting": "warm dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_spalier",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "id": "i098",
+ "idea": 98,
+ "title": "Der Teaser",
+ "hook": "Morgen kommt was Großes.",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_flur": {
+   "prompt": "Dark German barracks corridor at night, only an emergency exit glow and moonlight, a huge shadow of a man falls on the wall at the far end, the young recruit stands in the foreground in pajamas, full body, mysterious",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stiefel": {
+   "prompt": "Close-up of polished combat boots stepping slowly onto a linoleum floor in a dark corridor, moonlight",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in an olive t-shirt in a dark corridor holding a flashlight, whispering, nervous",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ruecken": {
+   "prompt": "The stern sergeant in Flecktarn uniform stands with his back to the camera at the end of a dark barracks corridor, silhouette against the moonlit window, full body",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_dreh": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform half turned toward the camera in a dark corridor, face half lit by moonlight, mysterious slight smile",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit in a dark corridor, flashlight under his chin, wide eyes",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in a dark barracks corridor lit by a flashlight, whispering into the camera with an excited grin",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_flur",
+   "sec": 2.2,
+   "zoom": "in",
+   "sub": "Kaserne, 23:00 Uhr"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[whispers] Da hinten ist jemand. Ganz groß.",
+   "acting": "whispering, pointing the flashlight"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_stiefel",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_ruecken",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Very slow push-in toward the silhouette at the end of the corridor"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[whispers, nervous] Herr Hauptfeldwebel? Sind Sie das?",
+   "acting": "nervous whisper, flashlight shaking"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_rekrut",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_hfw_dreh",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The sergeant slowly turns his head toward the camera"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_dreh",
+   "line": "[deep, slow] Morgen kommt etwas Großes.",
+   "acting": "slow, mysterious"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_dreh",
+   "line": "[deep, dry] Sechs Uhr. Seien Sie pünktlich.",
+   "acting": "dry, turns away again"
+  },
+  {
+   "id": "12",
+   "kind": "still",
+   "still": "k_flur",
+   "sec": 1.4,
+   "zoom": "none"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[excited whisper] Folgt jetzt. Morgen seht ihr es zuerst.",
+   "acting": "excited whisper into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_ruecken",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

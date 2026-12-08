@@ -1,0 +1,202 @@
+{
+ "id": "i014",
+ "idea": 14,
+ "title": "Gewichte",
+ "cast": {
+  "g1": {
+   "voice": "mann_c",
+   "look": "German young man in his twenties, huge biceps, black tank top, backwards cap, cocky grin"
+  },
+  "g2": {
+   "voice": "mann_b",
+   "look": "German man around thirty, bodybuilder, shaved head, red headband, tight grey gym shirt, smug"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a busy German gym with weight racks and mirrors, two muscular men stand next to a bench press, the young recruit in a plain olive sports shirt nearby, bright fluorescent light",
+   "refs": [
+    "@g1",
+    "@g2",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g1": {
+   "prompt": "Medium close-up of the muscular young man in a black tank top and backwards cap at a bench press, bragging, flexing one arm",
+   "refs": [
+    "@g1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g2": {
+   "prompt": "Medium close-up of the bald bodybuilder with red headband in a gym, smug, chalk on his hands",
+   "refs": [
+    "@g2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g2_lacht": {
+   "prompt": "Medium close-up of the bald bodybuilder with red headband laughing loudly in a gym, holding his belly",
+   "refs": [
+    "@g2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in a plain olive sports shirt in a gym, calm dry expression, drinking from a water bottle",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hof": {
+   "prompt": "Wide shot of an empty German barracks yard at dawn with red brick buildings and a flag pole, mist on the ground",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tragen": {
+   "prompt": "Full body shot of the young recruit in Flecktarn uniform carrying another soldier in full gear over his shoulders in a fireman's carry, running across a barracks yard toward the camera at dawn",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ziel": {
+   "prompt": "The young recruit in Flecktarn uniform crossing a white finish line on a barracks yard with a soldier on his shoulders, steady and calm, dawn light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_g1_shock": {
+   "prompt": "Close-up of the muscular young man with backwards cap, extremely shocked, staring at a smartphone, mouth wide open",
+   "refs": [
+    "@g1"
+   ]
+  },
+  "k_g2_shock": {
+   "prompt": "Close-up of the bald bodybuilder with red headband, jaw dropped, dumbbell slipping from his hand",
+   "refs": [
+    "@g2"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform on a barracks yard at dawn, slightly sweaty, looking directly into the camera with a dry confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "g1",
+   "still": "k_g1",
+   "line": "[bragging] Ich drück hundertzwanzig Kilo. Locker.",
+   "acting": "bragging, flexes his biceps"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "g2",
+   "still": "k_g2",
+   "line": "[smug] Ich mach Kreuzheben mit zweihundert.",
+   "acting": "smug, claps chalk off his hands"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "g1",
+   "still": "k_total",
+   "line": "[mocking] Und du, Soldat? Wie viel drückst du?",
+   "acting": "the guy in the tank top grins at the recruit"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Ich trag lieber. Im Laufschritt.",
+   "acting": "calm, sips water"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "g2",
+   "still": "k_g2_lacht",
+   "line": "[laughs] Was denn? Etwa Einkaufstüten?",
+   "acting": "laughing loudly"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_hof",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "Kasernenhof, 06:00"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_tragen",
+   "sec": 4,
+   "use": 3.5,
+   "prompt": "The soldier runs steadily across the yard toward the camera carrying the other soldier over his shoulders"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_ziel",
+   "sec": 1.6,
+   "zoom": "crash",
+   "sub": "300 Meter"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_g1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_g2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "g1",
+   "still": "k_g1_shock",
+   "line": "[stunned] Der Kamerad wiegt doch neunzig Kilo.",
+   "acting": "stunned, still staring at the phone"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Plus Ausrüstung. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tragen",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

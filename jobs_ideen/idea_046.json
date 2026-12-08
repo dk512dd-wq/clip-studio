@@ -1,0 +1,197 @@
+{
+ "id": "i046",
+ "idea": 46,
+ "title": "Die Abschlussprüfung",
+ "hook": "POV: Die Fangfrage in der Prüfung",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kam": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around twenty, stocky, dark buzz cut, Flecktarn uniform, scared eyes"
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform standing at the front of a military classroom holding an exam sheet, sly grin",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kam": {
+   "prompt": "Medium close-up of the stocky soldier with dark buzz cut in Flecktarn uniform at an exam desk, scared, whispering sideways",
+   "refs": [
+    "@kam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at an exam desk, calm and focused",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_paeckchen": {
+   "prompt": "Close-up of a hand placing two olive green field dressing packages on a classroom desk",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform shocked, eyes wide, exam sheet crumpling in his hand",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_kam_shock": {
+   "prompt": "Close-up of the stocky soldier with dark buzz cut, jaw dropped, eyes wide",
+   "refs": [
+    "@kam"
+   ]
+  },
+  "k_stempel": {
+   "prompt": "Close-up of a hand slamming a rubber stamp onto an exam sheet on a desk",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_aufstehen": {
+   "prompt": "Wide shot of a military classroom with exam desks, the young recruit in Flecktarn uniform stands up straight from his desk, full body, the sergeant at the front",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform standing in a classroom, looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[sly] Letzte Frage. Und die schafft keiner.",
+   "acting": "sly grin, waves the sheet"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kam",
+   "still": "k_kam",
+   "line": "[whispers, scared] Das ist die Fangfrage.",
+   "acting": "scared whisper"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[sly] Kamerad verletzt. Was machen Sie zuerst?",
+   "acting": "sly, leans on the desk"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[calm] Eigenschutz. Dann Lage prüfen. Dann helfen und melden.",
+   "acting": "calm, counts on fingers"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[sly] Und wenn kein Verbandpäckchen da ist?",
+   "acting": "sly, raises an eyebrow"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[dry] Ich hab immer zwei dabei. Eins für Sie.",
+   "acting": "dry, reaches into his pocket"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_paeckchen",
+   "sec": 1.5,
+   "zoom": "crash"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_kam_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_stempel",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "BESTANDEN"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_aufstehen",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The recruit stands up straight from his desk and nods to the sergeant"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[grudging respect] Bestanden. Leider ohne einen Fehler.",
+   "acting": "grudging respect, nods"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[dry] Fangfragen fangen nur Unvorbereitete. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_rekrut_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

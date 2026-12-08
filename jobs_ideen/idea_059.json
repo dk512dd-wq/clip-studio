@@ -1,0 +1,175 @@
+{
+ "id": "i059",
+ "idea": 59,
+ "title": "Das Dienstzeitende",
+ "hook": "POV: Dein Vater fragt nach Plan B",
+ "hook_sec": 3.2,
+ "cast": {
+  "vater": {
+   "voice": "mann_a",
+   "look": "German man in his early sixties, bald with grey side hair, thick glasses, brown knitted vest over a checked shirt, grumpy face"
+  },
+  "oma": {
+   "voice": "frau_d",
+   "look": "German grandmother around seventy five, white curly hair, lilac cardigan, round glasses, warm worried face"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_tisch": {
+   "prompt": "Wide shot of a German dining room in the evening, the bald man with glasses and the white-haired grandmother sit at a set dinner table, the young soldier in Flecktarn uniform sits opposite, full body visible, warm lamp light",
+   "refs": [
+    "@vater",
+    "@oma",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater": {
+   "prompt": "Medium close-up of the bald man with thick glasses and brown knitted vest at a dinner table, skeptical, pointing with his fork",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_oma": {
+   "prompt": "Medium close-up of the white-haired grandmother in a lilac cardigan at a dinner table, worried, hands folded",
+   "refs": [
+    "@oma",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform at a dinner table, calm confident expression",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_plan": {
+   "prompt": "Close-up of a neatly drawn colorful life plan with arrows and boxes spread on a dinner table between plates, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_shock": {
+   "prompt": "Close-up of the bald man with thick glasses, shocked, glasses sliding down his nose, fork falling",
+   "refs": [
+    "@vater"
+   ]
+  },
+  "k_oma_shock": {
+   "prompt": "Close-up of the white-haired grandmother in a lilac cardigan, delighted shock, hands on her cheeks",
+   "refs": [
+    "@oma"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform at a dinner table looking directly into the camera with a dry smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[skeptical] Und nach der Bundeswehr? Was dann?",
+   "acting": "skeptical, points with his fork"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "oma",
+   "still": "k_oma",
+   "line": "[worried] Junge, hast du überhaupt einen Plan?",
+   "acting": "worried, hands folded"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Hab ich. Seit dem ersten Tag.",
+   "acting": "calm, nods"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[mocking] Ein Plan. Auf einer Serviette, oder?",
+   "acting": "mocking laugh"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_tisch",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young soldier calmly unfolds a large paper plan and spreads it across the dinner table, the others lean in"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_plan",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Übergangsgebührnisse + Berufsförderung"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Übergangsgebührnisse nach der Dienstzeit. Dazu Weiterbildung über den Berufsförderungsdienst.",
+   "acting": "casual, taps on the plan"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_vater_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_oma_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_shock",
+   "line": "[quietly] Kann ich mich da noch bewerben?",
+   "acting": "quiet, stunned"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Papa, du bist zweiundsechzig. Folgt für Teil zwei.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tisch",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "id": "i056",
+ "idea": 56,
+ "title": "Die Zulage",
+ "hook": "POV: Deine Kumpels sehen dein Auto",
+ "hook_sec": 3.5,
+ "cast": {
+  "freund": {
+   "voice": "mann_c",
+   "look": "German young man around twenty two, bleached blond hair, oversized black hoodie, gold chain, jealous"
+  },
+  "freundin": {
+   "voice": "frau_c",
+   "look": "German young woman around twenty two, pink dyed hair in two buns, white puffer jacket, curious"
+  },
+  "soldat": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_parkplatz": {
+   "prompt": "Wide shot of a sunny supermarket parking lot, the young recruit in Flecktarn uniform steps out of a clean silver compact car, full body, two friends in streetwear stare from the side",
+   "refs": [
+    "@soldat",
+    "@freund",
+    "@freundin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freund": {
+   "prompt": "Medium close-up of the young man with bleached blond hair in a black hoodie and gold chain on a parking lot, jealous squint",
+   "refs": [
+    "@freund",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freundin": {
+   "prompt": "Medium close-up of the young woman with pink hair buns in a white puffer jacket on a parking lot, giggling",
+   "refs": [
+    "@freundin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_soldat": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform leaning on a silver compact car on a parking lot, calm smile",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_abrechnung": {
+   "prompt": "Close-up of a pay slip with columns and numbers lying on the hood of a silver car in sunlight, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freund_shock": {
+   "prompt": "Close-up of the young man with bleached blond hair, shocked, jaw dropped",
+   "refs": [
+    "@freund"
+   ]
+  },
+  "k_freundin_shock": {
+   "prompt": "Close-up of the young woman with pink hair buns, eyes wide, hands on her cheeks",
+   "refs": [
+    "@freundin"
+   ]
+  },
+  "k_soldat_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform on a parking lot next to his silver car, looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[jealous] Neues Auto? Wie kannst du dir das leisten?",
+   "acting": "jealous, crosses arms"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_parkplatz",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier steps out of the car, closes the door and walks toward his friends"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "freundin",
+   "still": "k_freundin",
+   "line": "[giggly] Hast du im Lotto gewonnen?",
+   "acting": "giggling"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat",
+   "line": "[calm] Gebraucht gekauft. Bar bezahlt. Gespart.",
+   "acting": "calm, pats the car roof"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[suspicious] Gespart? Als Soldat?",
+   "acting": "suspicious squint"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_abrechnung",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "ZULAGEN"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat",
+   "line": "[dry] Grundgehalt plus Zulagen. Jeden Monat pünktlich.",
+   "acting": "dry, taps the pay slip"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_freund_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_freundin_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat",
+   "line": "[calm] Arzt frei. Bahn in Uniform frei. Der Rest wird gespart.",
+   "acting": "calm, counts on fingers"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[desperate] Habt ihr noch Plätze frei?",
+   "acting": "desperate, grabs his arm"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat_cta",
+   "line": "[dry] Frag die Karriereberatung. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_soldat_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

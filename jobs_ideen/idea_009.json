@@ -1,0 +1,209 @@
+{
+ "id": "i009",
+ "idea": 9,
+ "title": "Das Wartezimmer",
+ "hook": "POV: Wartezimmer im Karrierecenter",
+ "hook_sec": 3.5,
+ "cast": {
+  "inf": {
+   "voice": "mann_c",
+   "look": "German young man around twenty, bleached blonde hair, oversized white designer hoodie, gold chain, phone in hand"
+  },
+  "gam": {
+   "voice": "mann_b",
+   "look": "German young man around twenty, messy dark hair, gaming headset around his neck, black hoodie, energy drink can"
+  },
+  "ruhig": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a plain German military career center waiting room with grey chairs, posters without text, a water dispenser, three young men waiting, morning light",
+   "refs": [
+    "@inf",
+    "@gam",
+    "@ruhig",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_inf": {
+   "prompt": "Medium close-up of the young man with bleached hair and white hoodie in a waiting room, smug, filming himself with his phone",
+   "refs": [
+    "@inf",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gam": {
+   "prompt": "Medium close-up of the young man with gaming headset and black hoodie in a waiting room, cocky grin, holding an energy drink can",
+   "refs": [
+    "@gam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gam_lacht": {
+   "prompt": "Medium close-up of the young man with gaming headset laughing loudly in a waiting room, pointing sideways",
+   "refs": [
+    "@gam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ruhig": {
+   "prompt": "Medium close-up of the young recruit in a plain grey shirt sitting upright in a waiting room, calm, hands folded",
+   "refs": [
+    "@ruhig",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Full body shot of the stern sergeant in Flecktarn uniform opening a door into a waiting room, holding a folder, upright posture",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform standing in a doorway holding a folder, commanding expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mappe": {
+   "prompt": "Close-up of a dark blue folder with a black eagle emblem held in a hand, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_inf_shock": {
+   "prompt": "Close-up of the young man with bleached hair, extremely shocked, phone falling from his hand",
+   "refs": [
+    "@inf"
+   ]
+  },
+  "k_gam_shock": {
+   "prompt": "Close-up of the young man with gaming headset, jaw dropped, energy drink spilling",
+   "refs": [
+    "@gam"
+   ]
+  },
+  "k_ruhig_cta": {
+   "prompt": "Medium close-up of the young recruit in a plain grey shirt standing in a doorway of a waiting room, looking directly into the camera with a dry confident smile",
+   "refs": [
+    "@ruhig",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "inf",
+   "still": "k_inf",
+   "line": "[smug] Ich mach hier nur Content. Für meine Follower.",
+   "acting": "smug, films himself"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "gam",
+   "still": "k_gam",
+   "line": "[cocky] Tausend Stunden Shooter. Ich bin quasi Profi.",
+   "acting": "cocky grin, taps his headset"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "inf",
+   "still": "k_total",
+   "line": "[mocking] Und du? Hast du dich verlaufen?",
+   "acting": "the bleached-hair guy leans toward the quiet one"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "ruhig",
+   "still": "k_ruhig",
+   "line": "[calm] Ich warte auf meinen Termin.",
+   "acting": "calm, hands folded"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "gam",
+   "still": "k_gam_lacht",
+   "line": "[laughs] Der traut sich ja kaum zu reden.",
+   "acting": "laughing, points at him"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The stern sergeant opens the door, steps into the waiting room and looks around with the folder in his hand"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[commanding] Herr Schulz. Offizierlaufbahn. Sie sind dran.",
+   "acting": "commanding, nods to the quiet recruit"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_mappe",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "Offizieranwärter"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_inf_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_gam_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Die Herren mit den Followern warten bitte noch.",
+   "acting": "dry, closes the folder"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "ruhig",
+   "still": "k_ruhig_cta",
+   "line": "[dry] Reden kann ich auch. Wenn es zählt. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_ruhig_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

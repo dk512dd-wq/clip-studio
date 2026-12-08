@@ -1,0 +1,206 @@
+{
+ "id": "i015",
+ "idea": 15,
+ "title": "Dorffest",
+ "cast": {
+  "d1": {
+   "voice": "mann_a",
+   "look": "German man in his fifties, bushy moustache, traditional green vest over a checked shirt, beer mug in hand"
+  },
+  "d2": {
+   "voice": "mann_b",
+   "look": "German man in his forties, gelled grey hair, white polo shirt, car key on a lanyard, proud and vain"
+  },
+  "kind": {
+   "voice": "kind",
+   "look": "German boy around seven, blond messy hair, striped t-shirt, ice cream cone in hand, curious"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a German village square during a summer fair with colorful bunting, food stalls and a polished red convertible on display, two men stand proudly next to it, a little boy nearby, sunny afternoon",
+   "refs": [
+    "@d1",
+    "@d2",
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_d1": {
+   "prompt": "Medium close-up of the man with bushy moustache and green vest at a village fair, smug, raising his beer mug",
+   "refs": [
+    "@d1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_d2": {
+   "prompt": "Medium close-up of the vain man in a white polo shirt at a village fair, polishing a car with a cloth, proud smile",
+   "refs": [
+    "@d2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind": {
+   "prompt": "Medium close-up of the blond boy in a striped t-shirt at a village fair, curious, looking down the street with an ice cream cone",
+   "refs": [
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_dingo": {
+   "prompt": "Wide shot of an armored military patrol vehicle in camouflage rolling onto a German village square between festive stalls and bunting, crowd turning, sunny afternoon",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_aussteigen": {
+   "prompt": "Full body shot of the young soldier in Flecktarn uniform climbing down from the side door of an armored camouflage patrol vehicle on a village square, friendly wave",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_nah": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in front of an armored camouflage vehicle at a village fair, cheerful inviting smile, waving people over",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_d2_shock": {
+   "prompt": "Close-up of the vain man in a white polo shirt, extremely shocked, polishing cloth falling from his hand",
+   "refs": [
+    "@d2"
+   ]
+  },
+  "k_d1_shock": {
+   "prompt": "Close-up of the man with bushy moustache, jaw dropped, beer foam spilling from his mug",
+   "refs": [
+    "@d1"
+   ]
+  },
+  "k_kinder": {
+   "prompt": "Happy children climbing on an armored camouflage military vehicle at a village fair, the young soldier in Flecktarn helping a child up, sunny",
+   "refs": [
+    "@held",
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform at a village fair, children waving from the vehicle behind him, looking directly into the camera with a dry smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "d2",
+   "still": "k_d2",
+   "line": "[proudly] Wer hat das schönste Auto im Dorf? Ich.",
+   "acting": "proud, polishes the car"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "d1",
+   "still": "k_d1",
+   "line": "[smug] Frisch poliert. Seit heute früh um sechs.",
+   "acting": "smug, raises his beer mug"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "d2",
+   "still": "k_total",
+   "line": "[mocking] Unser Soldat kommt bestimmt mit dem Bus.",
+   "acting": "the vain man laughs, the moustache man nods"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "kind",
+   "still": "k_kind",
+   "line": "[excited] Papa, was ist das für ein Geräusch?",
+   "acting": "curious, ice cream in hand, looks down the street"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_dingo",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The armored vehicle rolls slowly onto the village square and stops between the stalls"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_aussteigen",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The soldier climbs out of the vehicle, jumps down and waves to the crowd"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_nah",
+   "line": "[cheerful] Tag der offenen Tür. Wer will mal reinschauen?",
+   "acting": "cheerful, waves people over"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_d2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_d1_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_kinder",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "kind",
+   "still": "k_kinder",
+   "line": "[excited] Das ist das schönste Auto im Dorf.",
+   "acting": "excited, sitting on the vehicle"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Dafür hat es Fans. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_kinder",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

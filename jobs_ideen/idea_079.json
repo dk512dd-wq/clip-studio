@@ -1,0 +1,194 @@
+{
+ "id": "i079",
+ "idea": 79,
+ "title": "Freitagabend",
+ "hook": "POV: Freitag, der Spind geht zu",
+ "hook_sec": 3.0,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "freund": {
+   "voice": "mann_c",
+   "look": "German young man around twenty, dark undercut hair, black bomber jacket, white sneakers, cheeky grin"
+  },
+  "freundin": {
+   "voice": "frau_c",
+   "look": "German young woman around twenty, blonde bob with bangs, denim jacket, hoop earrings, bubbly face"
+  }
+ },
+ "stills": {
+  "k_spind": {
+   "prompt": "Medium shot of the young soldier in Flecktarn uniform closing his metal locker in a barracks room, duffel bag over his shoulder, afternoon sun",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freund": {
+   "prompt": "Medium close-up of the young man with a dark undercut in a black bomber jacket on the phone, doubtful teasing grin, city street at evening",
+   "refs": [
+    "@freund",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform with a duffel bag, cheerful, talking on his phone",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zug": {
+   "prompt": "Medium shot of the young soldier in Flecktarn uniform sitting by a train window, golden evening light passing by, relaxed smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ankunft": {
+   "prompt": "Wide shot of a German train station platform at night, the young man in a bomber jacket and the young woman with a blonde bob waiting with a small cake, the soldier in Flecktarn uniform stepping off the train, full body visible",
+   "refs": [
+    "@freund",
+    "@freundin",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freund_shock": {
+   "prompt": "Close-up of the young man with a dark undercut, surprised, mouth open, then grinning",
+   "refs": [
+    "@freund"
+   ]
+  },
+  "k_freundin_shock": {
+   "prompt": "Close-up of the young woman with a blonde bob, squealing with joy, hands up",
+   "refs": [
+    "@freundin"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform on a night train platform with his friends cheering behind him, looking directly into the camera with a dry smile",
+   "refs": [
+    "@rekrut",
+    "@freund",
+    "@freundin",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_spind",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Freitag  15:30"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[teasing] Schaffst du es heute überhaupt nach Hause?",
+   "acting": "teasing grin on the phone"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[cheerful] Bin um acht bei euch.",
+   "acting": "cheerful"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "freund",
+   "still": "k_freund",
+   "line": "[laughs] Mit dem Zug? Das kostet doch ein Vermögen.",
+   "acting": "laughs"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[dry] In Uniform fahr ich Bahn kostenlos.",
+   "acting": "dry smile"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_zug",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier leans back in the train seat and smiles as golden evening light flickers across his face"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_zug",
+   "sec": 1.2,
+   "zoom": "none",
+   "sub": "17:10  Zug nach Hause"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_ankunft",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The soldier steps off the train and his two friends run toward him cheering"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_ankunft",
+   "sec": 1.2,
+   "zoom": "none",
+   "sub": "19:58  Angekommen"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_freund_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_freundin_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "freundin",
+   "still": "k_freundin_shock",
+   "line": "[squealing] Zwei Minuten zu früh. Typisch.",
+   "acting": "squealing with joy"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Wochenende ist eingeplant. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_ankunft",
+  "lines": [
+   "FOLG FÜR",
+   "MEHR"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

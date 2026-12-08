@@ -1,0 +1,194 @@
+{
+ "id": "i073",
+ "idea": 73,
+ "title": "Letzter Tag",
+ "hook": "POV: Dein letzter Tag nach acht Jahren",
+ "hook_sec": 3.4,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kamerad": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around twenty eight, short dark beard, Flecktarn uniform, warm loyal face"
+  }
+ },
+ "stills": {
+  "k_ausweis": {
+   "prompt": "Close-up of a military ID card held in a hand in front of a barracks gate at sunrise, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at a barracks gate, gruff doubtful expression, arms crossed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform at a barracks gate, calm confident smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spind": {
+   "prompt": "Medium shot of an empty open metal locker in a barracks room, a neatly folded Flecktarn uniform lying on top of a box, morning light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bescheid": {
+   "prompt": "Close-up of an official letter with a black eagle emblem on a table next to a coffee mug, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hoersaal": {
+   "prompt": "Medium shot of a bright modern training classroom with empty desks and a big window, morning light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tor": {
+   "prompt": "Full body shot of the young man in civilian clothes, jeans and white shirt with a backpack, walking out of a barracks gate toward the camera at sunrise",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_traene": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with one tear in his eye, proud",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_kamerad": {
+   "prompt": "Close-up of the soldier with a short dark beard in Flecktarn uniform, emotional proud smile, saluting",
+   "refs": [
+    "@kamerad"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young man in jeans and white shirt with a backpack outside a barracks gate looking directly into the camera with a calm proud smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_ausweis",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "SaZ 8"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[gruff, doubtful] Acht Jahre. Und jetzt? Ganz allein da draußen?",
+   "acting": "gruff, doubtful"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Mit Plan, Herr Hauptfeldwebel. Wie immer.",
+   "acting": "calm confident smile"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_spind",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "07:30  Spind leer"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_bescheid",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Übergangsgebührnisse"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_hoersaal",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Berufsförderungsdienst"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Übergangsgebührnisse und Weiterbildung. Alles geregelt.",
+   "acting": "casual nod"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_tor",
+   "sec": 4,
+   "use": 3.4,
+   "prompt": "The young man in civilian clothes walks out of the barracks gate toward the camera, turns once and waves back"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_traene",
+   "sec": 1.1
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_kamerad",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_traene",
+   "line": "[gruff, emotional] Machen Sie's gut, Schulz.",
+   "acting": "gruff, emotional, nods"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[proud] Acht Jahre gedient. Jetzt kommt Teil zwei. Folgt für Teil zwei.",
+   "acting": "calm proud smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tor",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

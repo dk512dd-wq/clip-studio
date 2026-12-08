@@ -1,0 +1,216 @@
+{
+ "id": "i004",
+ "idea": 4,
+ "title": "Er fährt vor",
+ "cast": {
+  "anna": {
+   "voice": "frau_b",
+   "look": "German woman around thirty, sleek blonde hair, white blazer, big sunglasses on her head, arrogant smile"
+  },
+  "sina": {
+   "voice": "frau_a",
+   "look": "German woman around thirty, red curly hair, yellow summer dress, loud and expressive"
+  },
+  "lea": {
+   "voice": "frau_c",
+   "look": "German woman in her twenties, dark brown hair in a low ponytail, simple light blue blouse, calm kind face"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a sunny German street café terrace, three young women sit at a small round table with cappuccinos and cake, parasols, cobblestone street in the background, warm afternoon light",
+   "refs": [
+    "@anna",
+    "@sina",
+    "@lea",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_anna": {
+   "prompt": "Medium close-up of the blonde woman in a white blazer at a café table, smug bragging expression, stirring her cappuccino",
+   "refs": [
+    "@anna",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sina": {
+   "prompt": "Medium close-up of the red-haired woman in a yellow summer dress at a café table, proud excited expression, hands spread wide",
+   "refs": [
+    "@sina",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sina_lacht": {
+   "prompt": "Medium close-up of the red-haired woman in a yellow summer dress laughing loudly at a café table, head thrown back",
+   "refs": [
+    "@sina",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lea": {
+   "prompt": "Medium close-up of the dark-haired woman in a light blue blouse at a café table, calm confident little smile, holding her cup",
+   "refs": [
+    "@lea",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wolf": {
+   "prompt": "Wide shot of a cobblestone street in front of a café terrace, an olive green military off-road vehicle pulls up at the curb, the three women at their table in the foreground, sunny afternoon",
+   "refs": [
+    "@anna",
+    "@sina",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_aussteigen": {
+   "prompt": "Full body shot of the young soldier in a grey German army dress uniform jacket, black trousers and beret stepping out of an olive green military off-road vehicle at a café, holding a bouquet of red roses, confident posture",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_nah": {
+   "prompt": "Medium close-up of the young soldier in a grey army dress uniform with beret at a café terrace, warm charming smile, holding out red roses",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_anna_shock": {
+   "prompt": "Close-up of the blonde woman in a white blazer, extremely shocked, mouth wide open, sunglasses sliding off her head",
+   "refs": [
+    "@anna"
+   ]
+  },
+  "k_sina_shock": {
+   "prompt": "Close-up of the red-haired woman in a yellow dress, jaw dropped, cappuccino foam on her lip, eyes wide",
+   "refs": [
+    "@sina"
+   ]
+  },
+  "k_lea_stolz": {
+   "prompt": "Medium shot of the dark-haired woman in a light blue blouse proudly holding red roses next to the young soldier in grey dress uniform at a café table, both smiling",
+   "refs": [
+    "@lea",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young soldier in a grey army dress uniform with beret on a sunny café terrace looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "anna",
+   "still": "k_anna",
+   "line": "[smug] Meiner fährt Sportwagen. Cabrio natürlich.",
+   "acting": "smug, stirs her cappuccino slowly"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "sina",
+   "still": "k_sina",
+   "line": "[proudly] Und meiner hat ein Boot am See.",
+   "acting": "proud, spreads her hands wide"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "anna",
+   "still": "k_total",
+   "line": "[mocking] Und deiner, Lea? Der Soldat?",
+   "acting": "the blonde woman turns to the dark-haired woman with a fake smile"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "lea",
+   "still": "k_lea",
+   "line": "[calm] Der holt mich gleich ab.",
+   "acting": "calm little smile, sips her coffee"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "sina",
+   "still": "k_sina_lacht",
+   "line": "[laughs loudly] Mit dem Fahrrad?",
+   "acting": "laughing loudly, slaps the table"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_wolf",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The olive green military off-road vehicle drives into frame and stops at the curb right in front of the café table"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_aussteigen",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The soldier steps out of the vehicle, closes the door and walks toward the café table holding the roses"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_nah",
+   "line": "[warm] Hallo Schatz. Die sind für dich.",
+   "acting": "warm smile, holds out the roses"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_anna_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_sina_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "lea",
+   "still": "k_lea_stolz",
+   "line": "[proud, dry] Und er kommt immer pünktlich.",
+   "acting": "proud, smells the roses"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Cabrio ist schön. Pünktlich ist schöner. Folgt für mehr.",
+   "acting": "dry smirk, nods to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_lea_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

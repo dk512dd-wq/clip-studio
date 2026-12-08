@@ -1,0 +1,176 @@
+{
+ "id": "i044",
+ "idea": 44,
+ "title": "Der Bankberater",
+ "hook": "POV: Du gehst als Soldat zur Bank",
+ "hook_sec": 3.5,
+ "cast": {
+  "berater": {
+   "voice": "mann_b",
+   "look": "German bank advisor around forty, slicked back hair, navy suit, red tie, smug smile"
+  },
+  "soldat": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_bank": {
+   "prompt": "Wide shot of a bright modern bank hall with counters and plants, the young recruit in Flecktarn uniform walks in through glass doors, full body, the slick advisor in a navy suit waits at his desk",
+   "refs": [
+    "@soldat",
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_berater": {
+   "prompt": "Medium close-up of the bank advisor with slicked back hair in a navy suit and red tie at his desk, smug condescending smile",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_soldat": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting at a bank advisor desk, calm and confident",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_plan": {
+   "prompt": "Close-up of an open notebook on a bank desk with a neat handwritten budget plan and colorful pie charts, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_berater_shock": {
+   "prompt": "Close-up of the bank advisor with slicked back hair, shocked, mouth open, pen dropping",
+   "refs": [
+    "@berater"
+   ]
+  },
+  "k_berater_haar": {
+   "prompt": "Close-up of the bank advisor in a navy suit, one strand of his slicked hair falling into his face in disbelief",
+   "refs": [
+    "@berater"
+   ]
+  },
+  "k_notiz": {
+   "prompt": "Medium shot of the bank advisor in a navy suit eagerly taking notes in a small notebook, leaning toward the client",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_soldat_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a bank looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "motion",
+   "still": "k_bank",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier walks through the glass doors into the bank hall toward the desk"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater",
+   "line": "[smug] Na, Sie brauchen bestimmt einen Kredit?",
+   "acting": "smug, rubs his hands"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat",
+   "line": "[calm] Nein. Ich will sparen. Ich hab einen Plan.",
+   "acting": "calm, sits down"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater",
+   "line": "[condescending] Einen Plan. Wie süß. Zeigen Sie mal.",
+   "acting": "condescending smile"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_plan",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat",
+   "line": "[calm] Notgroschen steht. Altersvorsorge läuft. Sparrate jeden Monat.",
+   "acting": "calm, taps the notebook"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_berater_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_berater_haar",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater",
+   "line": "[whispering, leaning in] Wie machen Sie das?",
+   "acting": "whispering, leans in"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat",
+   "line": "[dry] Festes Gehalt. Und weniger ausgeben, als reinkommt.",
+   "acting": "dry shrug"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_notiz",
+   "sec": 1.6,
+   "zoom": "none"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat_cta",
+   "line": "[dry] Die Beratung heute war gratis. Für ihn. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_notiz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

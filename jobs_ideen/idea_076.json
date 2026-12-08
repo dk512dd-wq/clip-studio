@@ -1,0 +1,177 @@
+{
+ "id": "i076",
+ "idea": 76,
+ "title": "Vom Zocker zum Soldaten",
+ "hook": "POV: Der Controller fällt",
+ "hook_sec": 3.0,
+ "cast": {
+  "mama": {
+   "voice": "frau_a",
+   "look": "German woman in her early fifties, curly blonde hair, pink bathrobe, hands on her hips, loud nagging mother"
+  },
+  "held": {
+   "voice": "mann_c",
+   "look": "German young man around nineteen, messy brown hair, wrinkled black hoodie, headset around his neck, pale but determined face"
+  }
+ },
+ "stills": {
+  "k_zimmer": {
+   "prompt": "Wide shot of a dark messy German teenage bedroom lit by a glowing monitor, the young man in a black hoodie sits in a gaming chair, the curly blonde woman in a pink bathrobe stands in the doorway, full body visible",
+   "refs": [
+    "@held",
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama": {
+   "prompt": "Medium close-up of the curly blonde woman in a pink bathrobe in a bedroom doorway, nagging, hands on her hips",
+   "refs": [
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young man with messy brown hair and a black hoodie in a gaming chair, monitor glow on his face, suddenly serious and determined",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_controller": {
+   "prompt": "Close-up of a game controller falling onto a carpet floor in slow motion, monitor glow",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schuhe": {
+   "prompt": "Close-up of hands tying the laces of new running shoes on a doorstep at dawn",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lauf": {
+   "prompt": "Full body shot of the young man in a grey sports shirt jogging along a field path at sunrise",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_uniform": {
+   "prompt": "Medium shot of the young man with short brown hair now in Flecktarn uniform looking at himself in a mirror in a barracks room, proud",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama_stolz": {
+   "prompt": "Close-up of the curly blonde woman, tearful and proud, hands clasped",
+   "refs": [
+    "@mama"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young man with short brown hair in Flecktarn uniform and beret in front of a barracks building, looking directly into the camera with a proud dry smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[nagging] Seit sechs Stunden zockst du. Steh endlich mal auf.",
+   "acting": "nagging, hands on hips"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm, serious] Mama. Ich hab grad was Großes entschieden.",
+   "acting": "calm and suddenly serious"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_controller",
+   "sec": 1.4,
+   "zoom": "crash"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_schuhe",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Tag 1  2 km"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_lauf",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The young man jogs steadily along the field path toward the rising sun, breathing hard but smiling"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_lauf",
+   "sec": 1.2,
+   "zoom": "none",
+   "sub": "Woche 8  8 km"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_uniform",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Monat 5  Grundausbildung"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_uniform",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The young man in uniform straightens his collar in the mirror and nods to himself"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_mama_stolz",
+   "sec": 1.1
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama_stolz",
+   "line": "[tearful, proud] Mein kleiner Zocker ist jetzt ein richtiger Soldat.",
+   "acting": "tearful and proud"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[dry] Neues Level freigeschaltet. Folgt für Teil zwei.",
+   "acting": "proud dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "id": "i085",
+ "idea": 85,
+ "title": "Zurück im Dorf",
+ "hook": "POV: Erster Heimaturlaub im Dorf",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "opa": {
+   "voice": "mann_a",
+   "look": "German grandfather around eighty, white moustache, flat cap, brown cardigan, walking cane, sitting on a bench, proud old man"
+  },
+  "nachbarin": {
+   "voice": "frau_d",
+   "look": "German woman around sixty, curly grey hair, flowered apron, watering can, curious village neighbor"
+  },
+  "kind": {
+   "voice": "kind",
+   "look": "German boy around eight, blond messy hair, striped t-shirt, shorts, gap-toothed smile"
+  }
+ },
+ "stills": {
+  "k_schild": {
+   "prompt": "A small German village entrance with a yellow town sign at the roadside, the young soldier in Flecktarn uniform with a duffel bag walks past it, full body, sunny afternoon, no readable text",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_strasse": {
+   "prompt": "A sunny German village street with half-timbered houses, the young soldier in Flecktarn uniform with a duffel bag walks along, villagers turn their heads",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_nachbarin": {
+   "prompt": "Medium close-up of the curly grey haired woman in a flowered apron at a window with geraniums, holding a watering can, gasping",
+   "refs": [
+    "@nachbarin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_opa": {
+   "prompt": "Medium close-up of the old grandfather with white moustache and flat cap on a village bench, rising with his cane, proud",
+   "refs": [
+    "@opa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_salut": {
+   "prompt": "The old grandfather with flat cap stands by a bench and salutes, the young soldier in Flecktarn uniform salutes back, village street, warm light",
+   "refs": [
+    "@opa",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform on a village street, warm smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kinder": {
+   "prompt": "A group of village children runs laughing behind the young soldier in Flecktarn uniform on a sunny village street, the blond boy in front",
+   "refs": [
+    "@kind",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind": {
+   "prompt": "Close-up of the blond boy in a striped t-shirt looking up with huge excited eyes, gap-toothed smile",
+   "refs": [
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform on a sunny village street, children waving behind him, looking into the camera with a happy smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_schild",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Erster Heimaturlaub"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_nachbarin",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Samstag, 14:00 Uhr"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_strasse",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier walks down the village street toward the camera as villagers turn around"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "nachbarin",
+   "still": "k_nachbarin",
+   "line": "[gasps, high] Ist das der kleine Jonas von nebenan?",
+   "acting": "gasps, drops the watering can"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "opa",
+   "still": "k_opa",
+   "line": "[proud, shaky] Haltung, Junge. Genau wie früher.",
+   "acting": "proud, standing up with his cane"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "nachbarin",
+   "still": "k_nachbarin",
+   "line": "[swooning, high] So ein stattlicher Soldat.",
+   "acting": "swooning, fanning herself"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_kind",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_salut",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_rekrut",
+   "line": "[warm] Danke, Opa. Rührt euch.",
+   "acting": "warm, smiling"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_kinder",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The children run after the soldier, laughing and waving"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "kind",
+   "still": "k_kind",
+   "line": "[excited, very high] Wenn ich groß bin, werde ich wie du.",
+   "acting": "excited, jumping"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[smiling] Das ganze Dorf ist stolz. Folgt für mehr.",
+   "acting": "happy smile into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_strasse",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

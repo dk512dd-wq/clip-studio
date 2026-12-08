@@ -1,0 +1,209 @@
+{
+ "id": "i094",
+ "idea": 94,
+ "title": "Die Stube, Folge 1",
+ "hook": "Neue Stube, neue Leute.",
+ "hook_sec": 3.0,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "streber": {
+   "voice": "mann_b",
+   "soldier": true,
+   "look": "German recruit around twenty, thin, side parted hair, round glasses, perfectly ironed Flecktarn uniform, holding a thick binder, know-it-all"
+  },
+  "schlaefer": {
+   "voice": "mann_a",
+   "soldier": true,
+   "look": "German recruit around twenty, big and chubby, messy hair, sleepy half closed eyes, Flecktarn trousers and olive t-shirt"
+  },
+  "witzbold": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, spiky blond hair, mischievous grin, Flecktarn uniform with sleeves rolled up"
+  }
+ },
+ "stills": {
+  "k_stube": {
+   "prompt": "German barracks room for four with two bunk beds, metal lockers and a table, the young recruit, the thin recruit with glasses, the chubby sleepy recruit and the spiky blond recruit, full body, morning light",
+   "refs": [
+    "@rekrut",
+    "@streber",
+    "@witzbold",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks room, friendly confident smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_streber": {
+   "prompt": "Medium close-up of the thin recruit with round glasses in a perfectly ironed Flecktarn uniform holding a thick binder, proud",
+   "refs": [
+    "@streber",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_streber_react": {
+   "prompt": "Close-up of the thin recruit with round glasses staring in horror, glasses slipping down his nose",
+   "refs": [
+    "@streber",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schlaefer": {
+   "prompt": "Medium close-up of the chubby recruit with messy hair asleep on a bottom bunk, mouth open, hugging a pillow",
+   "refs": [
+    "@schlaefer",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_witzbold": {
+   "prompt": "Medium close-up of the spiky blond recruit in Flecktarn uniform leaning on a locker, mischievous grin",
+   "refs": [
+    "@witzbold",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "The stern sergeant in Flecktarn uniform opens the door of a barracks room, the four recruits jump to attention in front of their beds, full body",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "@streber",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks doorway, arms crossed, dry expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks room, the other three recruits behind him, looking into the camera with a grin",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_stube",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Folge 1"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_schulz",
+   "line": "[cheerful] Ich bin Schulz. Und das ist meine Stube.",
+   "acting": "cheerful, spreading his arms"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_streber",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Der Streber"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "streber",
+   "still": "k_streber",
+   "line": "[nasal, proud] Ich habe die Vorschriften schon zweimal gelesen.",
+   "acting": "proud, tapping the binder"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_schlaefer",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Der Schläfer"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "schlaefer",
+   "still": "k_schlaefer",
+   "line": "[mumbling, sleepy] Fünf Minuten noch.",
+   "acting": "mumbling in his sleep"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_witzbold",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Der Witzbold"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "witzbold",
+   "still": "k_witzbold",
+   "line": "[grinning] Ich habe seinen Spind nach Farben sortiert.",
+   "acting": "grinning, pointing at the glasses guy"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_streber_react",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The sergeant opens the door and the recruits jump to attention"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Vier Typen, eine Stube. Ab heute ein Team.",
+   "acting": "dry, arms crossed"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[to camera, grinning] Wer von uns bist du? Schreib es in die Kommentare.",
+   "acting": "grinning into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_stube",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "id": "i020",
+ "idea": 20,
+ "title": "Urlaubsplanung",
+ "cast": {
+  "c1": {
+   "voice": "frau_b",
+   "look": "German woman around forty, sharp blonde bob, navy blazer, reading glasses on a chain, smug"
+  },
+  "c2": {
+   "voice": "mann_b",
+   "look": "German man around forty, thin, rimless glasses, light blue shirt with tie, coffee mug, smug"
+  },
+  "lea": {
+   "voice": "frau_c",
+   "look": "German woman in her twenties, dark brown hair in a low ponytail, white blouse, calm kind face"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a bright open-plan German office with desks, monitors and plants, three colleagues stand at a wall calendar with vacation planning, glass door at the back, daylight",
+   "refs": [
+    "@c1",
+    "@c2",
+    "@lea",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_c1": {
+   "prompt": "Medium close-up of the blonde woman in a navy blazer in an office, smug bragging expression, pointing at a wall calendar",
+   "refs": [
+    "@c1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_c2": {
+   "prompt": "Medium close-up of the thin man with rimless glasses and tie in an office, smug, holding a coffee mug",
+   "refs": [
+    "@c2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lea": {
+   "prompt": "Medium close-up of the dark-haired woman in a white blouse in an office, calm confident smile, glancing at the glass door",
+   "refs": [
+    "@lea",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Full body shot of the young soldier in Flecktarn uniform walking through the glass door into a bright office, holding two coffee cups, friendly smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a bright office, cheerful relaxed smile, holding two coffee cups",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kalender": {
+   "prompt": "Close-up of an office wall calendar with a long row of days marked in green across several weeks, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_c1_shock": {
+   "prompt": "Close-up of the blonde woman in a navy blazer, extremely shocked, reading glasses falling off her nose",
+   "refs": [
+    "@c1"
+   ]
+  },
+  "k_c2_shock": {
+   "prompt": "Close-up of the thin man with rimless glasses, jaw dropped, coffee spilling from his mug",
+   "refs": [
+    "@c2"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform next to the dark-haired woman in a white blouse in an office, looking directly into the camera with a dry smirk",
+   "refs": [
+    "@held",
+    "@lea",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "c1",
+   "still": "k_c1",
+   "line": "[bragging] Ich hab achtundzwanzig Tage Urlaub. Gut verhandelt.",
+   "acting": "bragging, taps the calendar"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "c2",
+   "still": "k_c2",
+   "line": "[smug] Ich hab sechsundzwanzig. Plus Brückentage.",
+   "acting": "smug, sips his coffee"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "c1",
+   "still": "k_total",
+   "line": "[mocking] Und dein Soldat, Lea? Der hat doch nie frei.",
+   "acting": "the blonde woman smirks at the dark-haired woman"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "lea",
+   "still": "k_lea",
+   "line": "[calm] Frag ihn selbst. Da kommt er.",
+   "acting": "calm smile, nods toward the door"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier walks through the glass door into the office holding two coffee cups"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[cheerful] Hi Schatz. Unser Urlaub ist eingereicht.",
+   "acting": "cheerful, hands her a coffee"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "c2",
+   "still": "k_c2",
+   "line": "[curious] Wie viele Tage hast du denn?",
+   "acting": "curious, squints"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[casual] Dreißig. Plus Sonderurlaub für Hochzeit oder Umzug.",
+   "acting": "casual shrug"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_kalender",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "30 Tage"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_c1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_c2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Der Strand wartet schon. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_held_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

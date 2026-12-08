@@ -1,0 +1,184 @@
+{
+ "id": "i067",
+ "idea": 67,
+ "title": "Kontostand",
+ "hook": "POV: Sie zweifelt an deinem Konto",
+ "hook_sec": 3.0,
+ "cast": {
+  "freundin": {
+   "voice": "frau_c",
+   "look": "German young woman around twenty three, long wavy chestnut hair, white summer dress, sunglasses pushed up in her hair, playful teasing face"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_wohn": {
+   "prompt": "Wide shot of a bright modern German living room, the young woman with chestnut hair in a white summer dress holds a colorful travel brochure, the young soldier in Flecktarn uniform sits relaxed on the sofa, full body visible, afternoon sun",
+   "refs": [
+    "@freundin",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sie": {
+   "prompt": "Medium close-up of the young woman with long chestnut hair in a white summer dress in a living room, teasing doubtful look, waving a travel brochure",
+   "refs": [
+    "@freundin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform on a sofa, calm confident smile, holding his smartphone",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy": {
+   "prompt": "Close-up of a smartphone banking app screen with a big green balance bar and a check mark, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_urlaub": {
+   "prompt": "Close-up of a smartphone screen showing a calendar with many days highlighted in green and a check mark, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sie_shock": {
+   "prompt": "Close-up of the young woman with chestnut hair, shocked, mouth wide open, brochure slipping from her hand",
+   "refs": [
+    "@freundin"
+   ]
+  },
+  "k_sie_freude": {
+   "prompt": "Close-up of the young woman with chestnut hair, overjoyed, squealing, hands on her cheeks",
+   "refs": [
+    "@freundin"
+   ]
+  },
+  "k_koffer": {
+   "prompt": "Full body shot of the young woman in a white summer dress hastily throwing clothes into an open suitcase on the living room floor, excited",
+   "refs": [
+    "@freundin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform on a sofa looking directly into the camera with a dry smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "freundin",
+   "still": "k_sie",
+   "line": "[teasing] Zwei Wochen Sonne? Kannst du dir das überhaupt leisten?",
+   "acting": "teasing, waves the brochure"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "freundin",
+   "still": "k_sie",
+   "line": "[laughs] Soldaten sind doch immer knapp bei Kasse.",
+   "acting": "laughs"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Lass mich kurz nachschauen.",
+   "acting": "calm, unlocks his phone"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "freundin",
+   "still": "k_sie",
+   "line": "[mocking] Oh, jetzt wird gerechnet.",
+   "acting": "mocking, arms crossed"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_handy",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "Kontostand: passt"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Festes Gehalt. Jeden Monat pünktlich.",
+   "acting": "casual shrug"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_sie_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_urlaub",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Urlaub: genehmigt"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[dry] Und den Urlaub hab ich auch schon.",
+   "acting": "dry smile, shows the phone again"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_sie_freude",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_koffer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young woman rushes around and throws clothes into the suitcase, then slams it shut with a big smile"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Dreißig Tage Urlaub im Jahr. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_koffer",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

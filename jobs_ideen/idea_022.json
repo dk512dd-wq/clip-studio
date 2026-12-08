@@ -1,0 +1,208 @@
+{
+ "id": "i022",
+ "idea": 22,
+ "title": "Der Opa auf der Bank",
+ "cast": {
+  "r1": {
+   "voice": "mann_a",
+   "look": "German pensioner around seventy, flat cap, beige windbreaker, round belly, grumpy face"
+  },
+  "r2": {
+   "voice": "mann_b",
+   "look": "German pensioner around seventy, thin, thick glasses, brown cardigan, walking cane, complaining face"
+  },
+  "opa": {
+   "voice": "hfw",
+   "soldier": true,
+   "look": "German pensioner around seventy-five, white crew cut, very straight posture, olive green jacket, calm stern face, former company sergeant major"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a park bench in a German city park in the morning, three pensioners sit side by side, autumn leaves, a gravel path in front of them",
+   "refs": [
+    "@r1",
+    "@r2",
+    "@opa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r1": {
+   "prompt": "Medium close-up of the pensioner with flat cap and beige windbreaker on a park bench, grumpy, shaking his head",
+   "refs": [
+    "@r1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the thin pensioner with thick glasses and cane on a park bench, complaining, raising a finger",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_opa": {
+   "prompt": "Medium close-up of the old man with white crew cut and olive jacket sitting very upright on a park bench, calm, tiny knowing smile",
+   "refs": [
+    "@opa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_trupp": {
+   "prompt": "Full body shot of a group of young recruits in Flecktarn uniform jogging in formation along a park gravel path toward a bench with pensioners, morning light, autumn leaves",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform jogging past a park bench, turning his head with a respectful friendly greeting",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gruss": {
+   "prompt": "Medium shot of recruits in Flecktarn jogging past a park bench, all turning their heads respectfully toward the upright old man with white crew cut, who nods back",
+   "refs": [
+    "@opa",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r1_shock": {
+   "prompt": "Close-up of the pensioner with flat cap, extremely shocked, cap sliding off his head",
+   "refs": [
+    "@r1"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the thin pensioner with thick glasses, jaw dropped, cane falling over",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_r2_gerade": {
+   "prompt": "Medium close-up of the thin pensioner with thick glasses suddenly sitting very straight on a park bench, chest out, serious",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_opa_cta": {
+   "prompt": "Medium close-up of the old man with white crew cut and olive jacket on a park bench looking directly into the camera with a dry proud smile",
+   "refs": [
+    "@opa",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "r1",
+   "still": "k_r1",
+   "line": "[grumpy] Früher war alles besser. Die Jugend heute.",
+   "acting": "grumpy, shakes his head"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[complaining] Keiner grüßt mehr. Keiner steht gerade.",
+   "acting": "complaining, raises a finger"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "r1",
+   "still": "k_total",
+   "line": "[mocking] Stimmt's, Heinz? Du sagst ja nie was.",
+   "acting": "the man with the cap nudges the quiet old man"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "opa",
+   "still": "k_opa",
+   "line": "[calm] Wartet mal ab.",
+   "acting": "calm, tiny knowing smile"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_trupp",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The group of recruits jogs in formation along the gravel path toward the bench"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[cheerful, loud] Guten Morgen, Herr Hauptfeldwebel.",
+   "acting": "cheerful, respectful nod while jogging"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_gruss",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_r1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "opa",
+   "still": "k_opa",
+   "line": "[dry] Dreißig Jahre Spieß. Die Jugend ist in Ordnung.",
+   "acting": "dry, proud little smile"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2_gerade",
+   "line": "[stunned] Ich sitz ab jetzt gerade.",
+   "acting": "sits up very straight"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "opa",
+   "still": "k_opa_cta",
+   "line": "[dry] Respekt verdient man. Folgt für mehr.",
+   "acting": "dry proud smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_gruss",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

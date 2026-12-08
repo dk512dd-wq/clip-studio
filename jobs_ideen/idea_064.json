@@ -1,0 +1,176 @@
+{
+ "id": "i064",
+ "idea": 64,
+ "title": "Der Monitor",
+ "hook": "POV: Alle zweifeln an deiner Trefferquote",
+ "hook_sec": 3.3,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young recruit around twenty two, muscular, shaved head, Flecktarn uniform, arrogant smirk"
+  }
+ },
+ "stills": {
+  "k_stand": {
+   "prompt": "Wide shot of an indoor military shooting range with paper targets at the far end, the young recruit in Flecktarn uniform with ear protection lies in prone position, the stern sergeant stands behind him, full body visible",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at a shooting range with ear protection around his neck, doubtful, arms crossed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the muscular recruit with a shaved head in Flecktarn uniform at a shooting range, arrogant laughing smirk",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with ear protection at a shooting range, calm focused expression",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_monitor": {
+   "prompt": "Close-up of a range control monitor showing a paper target with all hits grouped in the center, glowing screen, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform, stunned, eyes wide, mouth open",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the muscular recruit with a shaved head, shocked, jaw dropped",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with ear protection around his neck at a shooting range looking directly into the camera with a dry smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[doubtful] Mal sehen, ob Sie überhaupt treffen.",
+   "acting": "doubtful, arms crossed"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[laughs] Der trifft nicht mal die Scheibe.",
+   "acting": "arrogant laugh"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Ich geb mein Bestes, Herr Hauptfeldwebel.",
+   "acting": "calm and focused"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Dreißig Schuss. Ich will Ergebnisse sehen.",
+   "acting": "shouting command"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_stand",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The young recruit lies calmly in prone position, breathes out slowly and focuses on the target"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_monitor",
+   "sec": 1.6,
+   "zoom": "crash",
+   "sub": "30 von 30"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_shock",
+   "line": "[stunned] Dreißig von dreißig? Das hatte ich noch nie.",
+   "acting": "stunned"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2_shock",
+   "line": "[quietly] Ich hab die Scheibe nebenan getroffen.",
+   "acting": "quietly embarrassed"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Ruhe und ein gutes Frühstück. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_stand",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

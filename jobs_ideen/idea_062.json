@@ -1,0 +1,189 @@
+{
+ "id": "i062",
+ "idea": 62,
+ "title": "Status eingeplant",
+ "hook": "POV: Alle sagen, die melden sich nie",
+ "hook_sec": 3.3,
+ "cast": {
+  "mutter": {
+   "voice": "frau_a",
+   "look": "German woman in her late forties, short red dyed hair, leopard print blouse, big hoop earrings, loud dramatic personality"
+  },
+  "schwester": {
+   "voice": "frau_c",
+   "look": "German teenage girl around sixteen, purple streaks in her hair, cropped denim jacket, smug face"
+  },
+  "held": {
+   "voice": "mann_c",
+   "look": "German young man around nineteen, short brown hair, clean grey hoodie, athletic build, calm determined face"
+  }
+ },
+ "stills": {
+  "k_wohn": {
+   "prompt": "Wide shot of a cozy German living room in the afternoon, the woman with short red hair and the teenage girl with purple streaks sit on a sofa, the young man in a grey hoodie stands next to the coffee table, full body visible",
+   "refs": [
+    "@mutter",
+    "@schwester",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter": {
+   "prompt": "Medium close-up of the woman with short red hair and leopard blouse on a sofa, skeptical, eyebrows raised",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schwester": {
+   "prompt": "Medium close-up of the teenage girl with purple streaks on a sofa, smug mocking grin, chewing gum",
+   "refs": [
+    "@schwester",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young man with short brown hair in a grey hoodie in a living room, calm determined expression, holding his phone",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy": {
+   "prompt": "Close-up of a smartphone screen in a hand lighting up with a new notification and a green check mark, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_shock": {
+   "prompt": "Close-up of the woman with short red hair and leopard blouse, extremely shocked, both hands over her mouth",
+   "refs": [
+    "@mutter"
+   ]
+  },
+  "k_schwester_shock": {
+   "prompt": "Close-up of the teenage girl with purple streaks, jaw dropped, gum falling out of her mouth",
+   "refs": [
+    "@schwester"
+   ]
+  },
+  "k_uniform": {
+   "prompt": "Full body shot of the young man with short brown hair now wearing a Flecktarn uniform and beret, standing proudly in front of a barracks building in morning sun",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young man with short brown hair in Flecktarn uniform and beret looking directly into the camera with a dry confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[skeptical] Die Bundeswehr hat sich nie gemeldet, oder?",
+   "acting": "skeptical, eyebrows raised"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schwester",
+   "still": "k_schwester",
+   "line": "[mocking] Die haben dich bestimmt vergessen.",
+   "acting": "mocking grin"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Abwarten. Die melden sich.",
+   "acting": "calm, looks at his phone"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[sighs dramatically] Such dir lieber was Richtiges.",
+   "acting": "dramatic sigh"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "schwester",
+   "still": "k_schwester",
+   "line": "[laughs] Die haben bestimmt schon wen Besseren.",
+   "acting": "laughs, waves him off"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_handy",
+   "sec": 1.6,
+   "zoom": "crash",
+   "sub": "Status: eingeplant"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[proudly] Status eingeplant. Ich fange im Juli an.",
+   "acting": "proud smile, holds up the phone"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_mutter_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_schwester_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_shock",
+   "line": "[tearful, proud] Mein Junge wird Soldat.",
+   "acting": "tearful and proud"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_uniform",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young man in Flecktarn uniform puts on his beret and straightens his back proudly"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[dry] Die haben sich gemeldet. Folgt für Teil zwei.",
+   "acting": "dry confident smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_uniform",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

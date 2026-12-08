@@ -1,0 +1,179 @@
+{
+ "id": "i093",
+ "idea": 93,
+ "title": "Hauptfeldwebel antwortet",
+ "hook": "Ihr habt gefragt.",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_buero": {
+   "prompt": "German barracks orderly room with a desk, filing cabinets and a laptop, the stern sergeant in Flecktarn uniform sits at the desk, the young recruit stands at attention beside it, full body, morning light",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at a desk reading from a laptop through reading glasses, dry expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_laptop": {
+   "prompt": "Close-up of a laptop screen glowing on an office desk in a barracks orderly room, blurred scrolling comments, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in an orderly room, trying hard to keep a straight face",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_react": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform biting his lip to hold back laughter",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_react": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform looking over his reading glasses, completely straight face",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at his desk, closing the laptop and looking directly into the camera",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_buero",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Geschäftszimmer"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_buero",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Slow push-in toward the sergeant at the desk as he opens the laptop"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, reading] Erste Frage. Schläft der Hauptfeldwebel eigentlich?",
+   "acting": "reading slowly from the laptop"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_react",
+   "line": "[deep, dry] Ja. Mit einem Auge offen.",
+   "acting": "dry, looking over his glasses"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_rekrut_react",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, reading] Zweite Frage. Ist die Grundausbildung schwer?",
+   "acting": "reading, scrolling"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_react",
+   "line": "[deep, dry] Am Anfang. Danach sind Sie stolz.",
+   "acting": "dry, a tiny nod"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, reading] Dritte Frage. Haben Sie Humor?",
+   "acting": "reading, pausing"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_rekrut",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_react",
+   "line": "[deep, flat] Ich lache innerlich. Seit zwanzig Jahren.",
+   "acting": "completely flat face"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_rekrut_react",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_hfw_react",
+   "sec": 1.0
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_cta",
+   "line": "[deep, commanding] Neue Fragen in die Kommentare. Wegtreten.",
+   "acting": "closes the laptop, looks into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_buero",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

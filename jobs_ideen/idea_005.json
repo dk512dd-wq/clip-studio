@@ -1,0 +1,228 @@
+{
+ "id": "i005",
+ "idea": 5,
+ "title": "Grillabend der Väter",
+ "cast": {
+  "v1": {
+   "voice": "mann_a",
+   "look": "German man in his fifties, bald head, big belly, loud Hawaiian shirt, apron, holding grill tongs"
+  },
+  "v2": {
+   "voice": "mann_b",
+   "look": "German man in his late forties, slicked back grey hair, pink polo shirt, sunglasses on his head, holding a beer glass"
+  },
+  "v3": {
+   "voice": "mann_c",
+   "look": "German man in his fifties, short grey hair, simple dark green checked shirt, quiet friendly face"
+  },
+  "sohn": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a suburban German backyard barbecue at golden hour, three middle-aged men stand around a smoking charcoal grill, garden table with salads, low wooden fence and street behind them",
+   "refs": [
+    "@v1",
+    "@v2",
+    "@v3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v1": {
+   "prompt": "Medium close-up of the bald man in a Hawaiian shirt at a smoking grill, proud bragging expression, pointing with grill tongs",
+   "refs": [
+    "@v1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v2": {
+   "prompt": "Medium close-up of the grey-haired man in a pink polo shirt in a backyard, smug expression, holding a beer glass",
+   "refs": [
+    "@v2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v2_lacht": {
+   "prompt": "Medium close-up of the grey-haired man in a pink polo shirt laughing loudly in a backyard, beer glass raised",
+   "refs": [
+    "@v2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v3": {
+   "prompt": "Medium close-up of the quiet grey-haired man in a green checked shirt in a backyard, calm knowing smile",
+   "refs": [
+    "@v3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_grill": {
+   "prompt": "Close-up of a charcoal grill with sausages bouncing on the grate and beer glasses trembling on a garden table, ground shaking",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_panzer": {
+   "prompt": "Wide shot of a camouflaged Leopard 2 tank stopped on the street right behind a low wooden garden fence, the young soldier in Flecktarn uniform waving from the open commander hatch, barbecue in the foreground, golden hour",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_garten": {
+   "prompt": "Full body shot of the young soldier in Flecktarn uniform walking through a garden gate onto the lawn holding a paper bag of bread rolls, a tank parked behind the fence, golden hour",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_nah": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a backyard, cheerful friendly smile, holding up a paper bag of bread rolls",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_v1_shock": {
+   "prompt": "Close-up of the bald man in a Hawaiian shirt, extremely shocked, mouth wide open, a sausage falling from his grill tongs",
+   "refs": [
+    "@v1"
+   ]
+  },
+  "k_v2_shock": {
+   "prompt": "Close-up of the grey-haired man in a pink polo shirt, jaw dropped, beer spilling from his glass",
+   "refs": [
+    "@v2"
+   ]
+  },
+  "k_stolz": {
+   "prompt": "Medium shot of the quiet grey-haired man in a green checked shirt proudly putting his arm around his son, a young soldier in Flecktarn uniform, at a backyard grill, both smiling",
+   "refs": [
+    "@v3",
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a backyard at golden hour looking directly into the camera with a dry smirk, tank behind the fence",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "v1",
+   "still": "k_v1",
+   "line": "[proudly] Mein Sohn hat sich ein neues Auto gekauft.",
+   "acting": "proud, points with the grill tongs"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "v2",
+   "still": "k_v2",
+   "line": "[smug] Meiner fährt Motorrad. Tausend Kubik.",
+   "acting": "smug, raises his beer glass"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "v1",
+   "still": "k_total",
+   "line": "[mocking] Und deiner, Jürgen? Immer noch Bundeswehr?",
+   "acting": "the bald man grins at the quiet man"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "v3",
+   "still": "k_v3",
+   "line": "[calm] Der kommt gleich vorbei.",
+   "acting": "calm knowing smile"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "v2",
+   "still": "k_v2_lacht",
+   "line": "[laughs] Kommt der zu Fuß?",
+   "acting": "laughing loudly"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_grill",
+   "sec": 1.4,
+   "zoom": "crash"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_panzer",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The tank rolls slowly along the street behind the garden fence and stops, the soldier in the hatch waves to the garden"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_sohn_garten",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The soldier walks through the garden gate onto the lawn holding the bag of bread rolls"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_nah",
+   "line": "[cheerful] Hi Papa. Ich hab Brötchen mitgebracht.",
+   "acting": "cheerful, lifts the paper bag"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_v1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_v2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "v3",
+   "still": "k_stolz",
+   "line": "[dry, proud] Seiner wiegt über sechzig Tonnen.",
+   "acting": "proud dry smile, arm around his son"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_cta",
+   "line": "[dry] Parken war schwierig. Folgt für Teil zwei.",
+   "acting": "dry smirk, thumb over his shoulder to the tank"
+  }
+ ],
+ "endcard": {
+  "still": "k_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

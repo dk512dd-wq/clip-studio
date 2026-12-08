@@ -1,0 +1,185 @@
+{
+ "id": "i037",
+ "idea": 37,
+ "title": "Wo tut es weh",
+ "hook": "POV: Nach dem 15-Kilometer-Marsch",
+ "hook_sec": 3.5,
+ "cast": {
+  "arzt": {
+   "voice": "mann_b",
+   "soldier": true,
+   "look": "German military doctor around forty, rimless glasses, short brown hair, white coat over Flecktarn uniform, stethoscope around his neck"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_arzt": {
+   "prompt": "Medium close-up of the military doctor with rimless glasses in a white coat over Flecktarn uniform in a medical room, concerned look, stethoscope",
+   "refs": [
+    "@arzt",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_humpeln": {
+   "prompt": "Wide shot of a military medical room with an examination couch, the young recruit in Flecktarn uniform limps through the door very stiffly, full body, the doctor in a white coat watches",
+   "refs": [
+    "@rekrut",
+    "@arzt",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting on an examination couch, exhausted, sweaty hair, rubbing his calf",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_arzt_shock": {
+   "prompt": "Close-up of the military doctor with rimless glasses, shocked, eyebrows high, mouth open",
+   "refs": [
+    "@arzt"
+   ]
+  },
+  "k_hfw_tuer": {
+   "prompt": "the stern sergeant in Flecktarn uniform enters the medical room holding a clipboard, proud chest out, medium wide shot",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a medical room holding up a clipboard, proud booming expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_arzt_steto": {
+   "prompt": "Close-up of the military doctor with rimless glasses, stethoscope slipping from his neck in disbelief",
+   "refs": [
+    "@arzt"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform on an examination couch looking directly into the camera with a tired but proud dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "arzt",
+   "still": "k_arzt",
+   "line": "[concerned] Wo tut es weh?",
+   "acting": "concerned, leans forward"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_humpeln",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The recruit limps very stiffly into the room and slowly lowers himself onto the couch"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[exhausted, whiny] Überall. Waden, Rücken, sogar die Ohrläppchen.",
+   "acting": "exhausted, rubs his calf"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "arzt",
+   "still": "k_arzt",
+   "line": "[dry] Auch die Ohrläppchen?",
+   "acting": "dry, raises an eyebrow"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[exhausted] Fünfzehn Kilometer Marsch. Mit vollem Gepäck.",
+   "acting": "exhausted sigh"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "arzt",
+   "still": "k_arzt",
+   "line": "[pitying] Ach, Sie Armer. Und?",
+   "acting": "pitying, pats his knee"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[dry] Erster. Mit großem Vorsprung.",
+   "acting": "dry, deadpan"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_arzt_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_hfw_tuer",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The sergeant walks into the room and holds up a clipboard proudly"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[proud, booming] Bestzeit der ganzen Kompanie. Seit Jahren.",
+   "acting": "proud, taps the clipboard"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_arzt_steto",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry, smiling] Tut weh. Lohnt sich aber. Folgt für mehr.",
+   "acting": "tired proud smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

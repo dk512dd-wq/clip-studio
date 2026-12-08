@@ -1,0 +1,185 @@
+{
+ "id": "i080",
+ "idea": 80,
+ "title": "Das Gelöbnis",
+ "hook": "POV: Deine Familie auf der Tribüne",
+ "hook_sec": 3.2,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "mutter": {
+   "voice": "frau_a",
+   "look": "German mother in her fifties, short blonde hair, elegant blue coat, holding a tissue, emotional and proud"
+  },
+  "vater": {
+   "voice": "mann_a",
+   "look": "German father in his fifties, grey moustache, grey suit jacket, stiff posture, tough guy trying to hide emotions"
+  }
+ },
+ "stills": {
+  "k_platz": {
+   "prompt": "Wide shot of a sunny parade ground in front of a German barracks, rows of recruits in Flecktarn uniform with helmets stand at attention, a grandstand full of families in the background, German flag, full body, festive",
+   "refs": [
+    "@held",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kran": {
+   "prompt": "High wide shot above the rows of recruits on the parade ground, families on the grandstand, flags in the wind, bright afternoon light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter": {
+   "prompt": "Medium close-up of the blonde mother in an elegant blue coat on a grandstand, tears of pride, pointing forward with a tissue",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_react": {
+   "prompt": "Close-up of the blonde mother in a blue coat sobbing with pride, hands over her mouth, grandstand",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater": {
+   "prompt": "Medium close-up of the father with grey moustache in a grey suit jacket on a grandstand, stiff face, one tear running down his cheek",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_reihe": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with helmet standing at attention in a row on a parade ground, raising his right hand for the oath, proud",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in front of the rows of recruits on a parade ground, serious, commanding",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_umarmung": {
+   "prompt": "The young soldier in Flecktarn uniform and the blonde mother in a blue coat hug on the parade ground after the ceremony, the father with moustache beside them, full body, warm sunlight",
+   "refs": [
+    "@held",
+    "@mutter",
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform on the parade ground in warm sunlight, his family blurred behind him, looking into the camera with a proud smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_platz",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Feierliches Gelöbnis"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_kran",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow crane shot rising over the rows of recruits toward the grandstand"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_reihe",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Drei Monate Ausbildung"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[sobbing, proud] Das ist meiner. Dritte Reihe, ganz links.",
+   "acting": "sobbing proudly, pointing with her tissue"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[gruff, sniffing] Ich weine gar nicht. Das ist Heuschnupfen.",
+   "acting": "gruff, wiping a tear secretly"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, commanding] Sprechen Sie mir nach.",
+   "acting": "commanding, calm"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_reihe",
+   "line": "[proud, loud] Ich gelobe, der Bundesrepublik Deutschland treu zu dienen.",
+   "acting": "proud, right hand raised"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_mutter_react",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_umarmung",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The mother runs into the soldier's arms and hugs him tightly"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[warm, proud] Für diesen Moment hat sich alles gelohnt. Folgt für mehr.",
+   "acting": "warm proud smile into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_platz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "id": "i053",
+ "idea": 53,
+ "title": "Der Brief",
+ "hook": "POV: Du sagst Mama, dass du gehst",
+ "hook_sec": 3.5,
+ "cast": {
+  "mama": {
+   "voice": "frau_d",
+   "look": "German woman around fifty five, grey blonde hair in a ponytail, lilac blouse, strict face that turns warm"
+  },
+  "sohn": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_mama": {
+   "prompt": "Medium close-up of the woman with grey blonde ponytail in a lilac blouse standing in a cozy kitchen, arms crossed, strict",
+   "refs": [
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a cozy kitchen holding an envelope, calm confident smile",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_brief": {
+   "prompt": "Close-up of an opened official envelope with a black eagle emblem and a letter on a wooden kitchen table, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama_shock": {
+   "prompt": "Close-up of the woman with grey blonde ponytail, shocked, letter trembling in her hands",
+   "refs": [
+    "@mama"
+   ]
+  },
+  "k_mama_shock2": {
+   "prompt": "Close-up of the woman with grey blonde ponytail, hand on her chest, eyes wide and teary",
+   "refs": [
+    "@mama"
+   ]
+  },
+  "k_tasse": {
+   "prompt": "Full body shot of the woman with grey blonde ponytail in a lilac blouse at a kitchen counter, taking a coffee mug with a black eagle emblem from the shelf and pouring coffee, proud smile",
+   "refs": [
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama_stolz": {
+   "prompt": "The woman with grey blonde ponytail holds a mug with a black eagle emblem and hugs the young recruit in Flecktarn uniform in a cozy kitchen, both smiling, medium shot",
+   "refs": [
+    "@mama",
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a cozy kitchen looking directly into the camera with a dry happy smirk",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[strict, loud] Du gehst da nicht hin. Ende der Diskussion.",
+   "acting": "strict, arms crossed"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn",
+   "line": "[calm] Mama. Lies erst mal.",
+   "acting": "calm, slides the envelope over"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_brief",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[skeptical] Was soll da schon Gutes drinstehen?",
+   "acting": "skeptical, picks up the letter"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn",
+   "line": "[proud] Ausbildung zum Feldwebel. Mit Gehalt ab Tag eins.",
+   "acting": "proud, stands straight"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_mama_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn",
+   "line": "[calm] Freie Heilfürsorge. Dreißig Tage Urlaub.",
+   "acting": "calm, small smile"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_mama_shock2",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[quietly] Du hast dich ja richtig informiert.",
+   "acting": "quiet, softening"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_tasse",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The mother takes a mug with an eagle emblem from the shelf and proudly pours coffee into it"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama_stolz",
+   "line": "[proud] Mein Sohn wird Feldwebel. Das erzähl ich allen.",
+   "acting": "proud, raises the mug"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_cta",
+   "line": "[dry] Gestern dagegen. Heute Fanclub. Folgt für mehr.",
+   "acting": "dry happy smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_mama_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

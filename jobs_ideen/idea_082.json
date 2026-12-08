@@ -1,0 +1,190 @@
+{
+ "id": "i082",
+ "idea": 82,
+ "title": "Der Marsch",
+ "hook": "POV: Dein erster großer Marsch",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "kamerad": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier in his early twenties, broad shoulders, dark buzz cut, friendly face, Flecktarn uniform, big backpack"
+  }
+ },
+ "stills": {
+  "k_start": {
+   "prompt": "Wide shot of a squad of soldiers in Flecktarn uniform with big backpacks lined up on an empty country road at dawn, the young recruit in front, the stern sergeant beside them, full body, misty fields",
+   "refs": [
+    "@held",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a backpack marching on a country road at dawn, calm and focused",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stiefel": {
+   "prompt": "Close-up of combat boots marching on asphalt in rhythm, morning sun, dust",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a heavy backpack marching in the midday sun, sweating but smiling",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_abend": {
+   "prompt": "A squad of soldiers in Flecktarn uniform with backpacks marches along a country road through golden fields at sunset, tired but singing, wide shot",
+   "refs": [
+    "@held",
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kamerad": {
+   "prompt": "Medium close-up of the broad shouldered soldier with dark buzz cut in Flecktarn uniform marching at sunset, encouraging smile, hand on a comrade's shoulder",
+   "refs": [
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ziel": {
+   "prompt": "The squad of soldiers in Flecktarn uniform arrives at a barracks gate at dusk and hugs each other, backpacks on the ground, the young recruit in the middle, full body, warm light",
+   "refs": [
+    "@held",
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_react": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform at dusk with a tiny proud smile",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a barracks gate at dusk, sweaty and happy, looking into the camera",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_start",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Kilometer 1"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm] Gemeinsam los. Gemeinsam an.",
+   "acting": "calm, marching"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_stiefel",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Kilometer 10"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_rekrut",
+   "line": "[panting, cheerful] Meine Beine fragen, wo wir eigentlich hinlaufen.",
+   "acting": "panting but cheerful"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_rekrut",
+   "sec": 1.4,
+   "zoom": "none",
+   "sub": "Kilometer 15"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_abend",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The squad marches toward the camera through the golden fields at sunset"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_abend",
+   "sec": 1.4,
+   "zoom": "none",
+   "sub": "Kilometer 20"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "kamerad",
+   "still": "k_kamerad",
+   "line": "[encouraging] Letzte Kilometer. Wir ziehen dich mit.",
+   "acting": "encouraging, patting the shoulder"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_ziel",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldiers cross the gate and hug each other, throwing their arms up"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_hfw_react",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[proud, out of breath] Zusammen angekommen. Das bleibt für immer. Folgt für mehr.",
+   "acting": "proud, out of breath, smiling into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_ziel",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "id": "i090",
+ "idea": 90,
+ "title": "Dienstzeitende-Party",
+ "hook": "POV: Dein letzter Tag beim Bund",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "kameradin": {
+   "voice": "frau_c",
+   "soldier": true,
+   "look": "German female soldier in her twenties, brown hair in a tight bun, freckles, Flecktarn uniform, cheerful and emotional"
+  }
+ },
+ "stills": {
+  "k_kalender": {
+   "prompt": "Close-up of a wall calendar in a barracks room, the last day circled with a thick red marker, no readable text",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hof": {
+   "prompt": "Barracks yard at golden evening with a grill, string lights and a long table, soldiers in Flecktarn uniform celebrate, the young soldier in the middle, the stern sergeant at the grill, full body",
+   "refs": [
+    "@held",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hoch": {
+   "prompt": "Soldiers in Flecktarn uniform lift the young soldier on their shoulders in a barracks yard at golden evening, cheering",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_grill": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at a grill holding tongs, smoke rising, dry expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kameradin": {
+   "prompt": "Medium close-up of the female soldier with a brown bun and freckles in Flecktarn uniform at an evening party in a barracks yard, teary smile",
+   "refs": [
+    "@kameradin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_umarmung": {
+   "prompt": "The young soldier and the female soldier with a brown bun hug in a barracks yard under string lights, comrades around them",
+   "refs": [
+    "@held",
+    "@kameradin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_nah": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform under string lights in the evening, moved",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_react": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform at the grill wiping his eye, smoke around him",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tor": {
+   "prompt": "The young soldier with a duffel bag walks out of the barracks gate into the sunset, turns and waves, full body",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier with a duffel bag at the barracks gate at sunset, looking into the camera with a calm happy smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_kalender",
+   "sec": 1.6,
+   "zoom": "crash",
+   "sub": "Letzter Diensttag"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_hof",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_hoch",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The comrades lift the soldier onto their shoulders and cheer"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_grill",
+   "line": "[deep, dry] Ihre Wurst ist fertig. Genau wie Ihre Dienstzeit.",
+   "acting": "dry, holding up a sausage with the tongs"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "kameradin",
+   "still": "k_kameradin",
+   "line": "[high, emotional] Du warst der beste Stubenkamerad.",
+   "acting": "emotional, teary smile"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_umarmung",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_rekrut_nah",
+   "line": "[moved] Danke für alles. Ihr seid meine Familie.",
+   "acting": "moved, smiling"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_hfw_react",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_grill",
+   "line": "[deep, gruff] Das ist nur der Rauch vom Grill.",
+   "acting": "gruff, looking away"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_tor",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier walks out of the gate into the sunset, turns around and waves"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[smiling] Ende einer Zeit. Anfang von allem. Folgt für mehr.",
+   "acting": "calm happy smile into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tor",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "id": "i097",
+ "idea": 97,
+ "title": "Die Wahl",
+ "hook": "Stimmt ab: Welche Stube ist sauberer?",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "rivale": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, slicked back dark hair, confident smirk, Flecktarn uniform, arms crossed"
+  }
+ },
+ "stills": {
+  "k_flur": {
+   "prompt": "Long German barracks corridor with two open room doors facing each other, the young recruit stands at one door, the recruit with slicked back hair at the other, the stern sergeant between them, full body, morning light",
+   "refs": [
+    "@rekrut",
+    "@rivale",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube1": {
+   "prompt": "Wide shot of a perfectly tidy barracks room, beds made with sharp edges, boots aligned in a row, shining floor, morning sun",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube2": {
+   "prompt": "Wide shot of a perfectly tidy barracks room, towels folded into swans on the beds, a small plant on the table, shining floor, morning sun",
+   "refs": [
+    "@rivale",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks doorway, proud chin up",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rivale": {
+   "prompt": "Medium close-up of the recruit with slicked back hair in Flecktarn uniform in a barracks doorway, confident smirk",
+   "refs": [
+    "@rivale",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handschuh": {
+   "prompt": "Close-up of the stern sergeant's hand in a white glove sliding over a door frame, perfectly clean",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor wearing one white glove, undecided, dry",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit and the recruit with slicked back hair glaring at each other with friendly rivalry",
+   "refs": [
+    "@rekrut",
+    "@rivale",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor between two open doors, pointing into the camera",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_flur",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Stubenduell"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Zwei Stuben. Ein Sieger. Heute entscheidet ihr.",
+   "acting": "dry, pulling on a white glove"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_stube1",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Slow camera push into the tidy room along the perfectly made beds"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[proud] Stube eins. Stiefel auf Linie. Kanten wie Lineale.",
+   "acting": "proud, chin up"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_stube2",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Slow camera push into the tidy room toward the towel swans"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rivale",
+   "still": "k_rivale",
+   "line": "[smug] Stube zwei. Wir haben Schwäne. Und eine Pflanze.",
+   "acting": "smug, arms crossed"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_handschuh",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, flat] Beide sauber. Das ist ein Problem.",
+   "acting": "flat, looking at the clean glove"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_cta",
+   "line": "[deep, commanding] Stube eins oder Stube zwei? Ab in die Kommentare.",
+   "acting": "pointing into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_flur",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

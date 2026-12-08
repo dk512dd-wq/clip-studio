@@ -1,0 +1,221 @@
+{
+ "id": "i008",
+ "idea": 8,
+ "title": "Omas Kaffeetafel",
+ "cast": {
+  "o1": {
+   "voice": "frau_a",
+   "look": "German grandmother in her seventies, white permed hair, flowery dress, big glasses, proud loud expression"
+  },
+  "o2": {
+   "voice": "frau_b",
+   "look": "German grandmother in her seventies, lilac tinted hair, pearl necklace, beige cardigan with fur collar, snobby face"
+  },
+  "o3": {
+   "voice": "frau_d",
+   "look": "German grandmother in her seventies, grey hair in a bun, simple green knitted cardigan, kind shy face"
+  },
+  "enkel": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a cozy 1990s German living room with a festive coffee table, three grandmothers sit with porcelain cups, cake plates and a lace tablecloth, warm afternoon light through net curtains",
+   "refs": [
+    "@o1",
+    "@o2",
+    "@o3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_o1": {
+   "prompt": "Medium close-up of the grandmother with white permed hair and flowery dress at a coffee table, proud expression, holding a porcelain cup",
+   "refs": [
+    "@o1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_o2": {
+   "prompt": "Medium close-up of the grandmother with lilac hair and pearl necklace at a coffee table, smug snobby expression, pinky raised",
+   "refs": [
+    "@o2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_o2_lacht": {
+   "prompt": "Medium close-up of the grandmother with lilac hair and pearl necklace laughing loudly at a coffee table, hand on her chest",
+   "refs": [
+    "@o2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_o3": {
+   "prompt": "Medium close-up of the grandmother with grey bun and green cardigan at a coffee table, shy, looking down at her cake plate",
+   "refs": [
+    "@o3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Full body shot of the young soldier in Flecktarn uniform standing in a living room doorway, carrying a big strawberry cream cake on a plate with both hands, warm light, the coffee table with grandmothers in the foreground",
+   "refs": [
+    "@enkel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_enkel_nah": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a cozy living room, cheerful smile, holding a big strawberry cream cake",
+   "refs": [
+    "@enkel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_torte": {
+   "prompt": "Close-up of a big homemade strawberry cream cake on a festive porcelain plate on a lace tablecloth, perfectly decorated",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_o1_shock": {
+   "prompt": "Close-up of the grandmother with white permed hair, extremely shocked, glasses sliding down her nose, mouth wide open",
+   "refs": [
+    "@o1"
+   ]
+  },
+  "k_o2_shock": {
+   "prompt": "Close-up of the grandmother with lilac hair, jaw dropped, coffee spilling from her porcelain cup",
+   "refs": [
+    "@o2"
+   ]
+  },
+  "k_stolz": {
+   "prompt": "Medium shot of the grandmother with grey bun and green cardigan hugging her grandson, a young soldier in Flecktarn uniform, in a cozy living room, cake on the table, both smiling",
+   "refs": [
+    "@o3",
+    "@enkel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_enkel_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a cozy living room looking directly into the camera with a dry smirk, cake fork in his hand",
+   "refs": [
+    "@enkel",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "o1",
+   "still": "k_o1",
+   "line": "[proudly] Mein Enkel studiert Jura. Bestnoten.",
+   "acting": "proud, lifts her cup"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "o2",
+   "still": "k_o2",
+   "line": "[smug] Meiner ist Zahnarzt. Eigene Praxis.",
+   "acting": "smug, pinky raised"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "o1",
+   "still": "k_total",
+   "line": "[curious] Und deiner, Erna? Der bei der Bundeswehr?",
+   "acting": "the grandmother with white perm leans toward the shy grandmother"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "o3",
+   "still": "k_o3",
+   "line": "[shy, quietly] Der hat heute Dienst.",
+   "acting": "shy, looks down at her plate"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "o2",
+   "still": "k_o2_lacht",
+   "line": "[laughs] Dann gibt es wohl keinen Besuch.",
+   "acting": "laughing, hand on her chest"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The soldier steps into the living room through the doorway carrying the big cake, the grandmothers turn their heads"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "enkel",
+   "still": "k_enkel_nah",
+   "line": "[cheerful] Hallo Oma. Dienst ist vorbei.",
+   "acting": "cheerful, lifts the cake slightly"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_torte",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "enkel",
+   "still": "k_enkel_nah",
+   "line": "[proud] Bin jetzt Feldwebel. Und die Torte ist selbst gebacken.",
+   "acting": "proud smile"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_o1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_o2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "o3",
+   "still": "k_stolz",
+   "line": "[proud, tearful] Das ist mein Feldwebel.",
+   "acting": "proud and emotional, hugging her grandson"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "enkel",
+   "still": "k_enkel_cta",
+   "line": "[dry] Wer will das erste Stück? Folgt für mehr.",
+   "acting": "dry smirk, raises the cake fork"
+  }
+ ],
+ "endcard": {
+  "still": "k_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

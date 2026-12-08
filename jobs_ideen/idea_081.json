@@ -1,0 +1,180 @@
+{
+ "id": "i081",
+ "idea": 81,
+ "title": "Biwak",
+ "hook": "POV: Erste Nacht im Biwak",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "kamerad": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier in his early twenties, red hair, freckles, big grin, Flecktarn uniform, always relaxed"
+  }
+ },
+ "stills": {
+  "k_regen": {
+   "prompt": "Dark rainy forest at dusk, small two-man military tents in Flecktarn camouflage, the young recruit in a rain poncho crawls into a tent, full body, heavy rain",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_nass": {
+   "prompt": "Medium close-up of the young recruit in a wet rain poncho inside a small tent, soaking wet hair, miserable face, dim light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kamerad": {
+   "prompt": "Medium close-up of the red haired freckled soldier in Flecktarn uniform in a rainy forest, big grin, holding a metal mess tin",
+   "refs": [
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_feuer": {
+   "prompt": "Wide shot of a campfire in a forest clearing at night, soldiers in Flecktarn uniform sit around it laughing, the young recruit and the red haired soldier among them, warm orange light",
+   "refs": [
+    "@held",
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at a campfire at night holding a metal kettle, dry expression, orange firelight",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_topf": {
+   "prompt": "Close-up of a steaming metal mess tin with hot stew above a campfire at night, sparks",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sterne": {
+   "prompt": "Wide shot of a clear starry night sky with the milky way above a forest clearing with small military tents and a glowing campfire",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform looking up at the stars in amazement, face lit by firelight",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting by a campfire under the stars, wrapped in a blanket, looking into the camera with a happy smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_regen",
+   "sec": 2.0,
+   "zoom": "in",
+   "sub": "Biwak, 18:00 Uhr"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_nass",
+   "line": "[miserable, whiny] Alles nass. Sogar meine Socken haben Socken.",
+   "acting": "miserable, dripping water"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "kamerad",
+   "still": "k_kamerad",
+   "line": "[grinning] Warte ab. Gleich wird es richtig schön.",
+   "acting": "grinning, tapping the mess tin"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_feuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow push-in toward the campfire as the soldiers laugh together"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Wer friert, holt Holz. Wer lacht, bleibt sitzen.",
+   "acting": "dry, pouring tea from the kettle"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_topf",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "20:00 Uhr"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "kamerad",
+   "still": "k_kamerad",
+   "line": "[laughing] Siehst du? Biwak ist Urlaub mit Zelt.",
+   "acting": "laughing, raising his mess tin"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_sterne",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow camera tilt up from the tents and the campfire to the starry sky"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[quiet, happy] Bester Ausblick meines Lebens. Folgt für mehr.",
+   "acting": "quiet happy smile into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_sterne",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "id": "i047",
+ "idea": 47,
+ "title": "Nachtruhe",
+ "hook": "POV: Nachtruhe in der Grundausbildung",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kam": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around twenty, round face, messy brown hair, olive green sports shirt, sleepy"
+  }
+ },
+ "stills": {
+  "k_flur": {
+   "prompt": "Dark barracks corridor at night, the stern sergeant in Flecktarn uniform walks toward the camera with a flashlight, full body, blue moonlight",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a dark barracks room holding a flashlight under his chin, suspicious, night",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube": {
+   "prompt": "Dark barracks room at night, a flashlight beam sweeps over four bunk beds, every soldier lies perfectly straight on his back like a statue, arms at the sides, blankets perfectly folded",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_bett": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform lying in a bunk bed at night with eyes closed, serene face lit by a flashlight beam, blanket edge perfectly straight",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform lit by his flashlight at night, startled, eyes wide",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_kam_bett": {
+   "prompt": "Medium close-up of the round-faced soldier with messy brown hair asleep in a bunk bed at night, mumbling in his sleep",
+   "refs": [
+    "@kam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_verwirrt": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform at night lit by a flashlight, deeply confused, scratching his head",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_hfw_geht": {
+   "prompt": "the stern sergeant in Flecktarn uniform tiptoes out of a dark barracks room and quietly closes the door, medium wide shot, night",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform lying in a bunk bed at night, opening one eye and looking directly into the camera with a dry smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The sergeant walks slowly down the dark corridor, sweeping his flashlight left and right"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Nachtruhe. Licht aus. Ich kontrolliere.",
+   "acting": "shouting, flashlight under chin"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_stube",
+   "sec": 2.0,
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[suspicious, whispering] Zu ruhig. Viel zu ruhig.",
+   "acting": "suspicious whisper"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_rekrut_bett",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[whispering] Ich weiß genau, dass Sie wach sind.",
+   "acting": "whispering, leans over the bed"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bett",
+   "line": "[whispers, calm] Nein, Herr Hauptfeldwebel.",
+   "acting": "eyes stay closed, calm whisper"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[confused, whispering] Wer hat das gerade gesagt?",
+   "acting": "confused whisper"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "kam",
+   "still": "k_kam_bett",
+   "line": "[sleep talking] Gute Nacht, Herr Hauptfeldwebel.",
+   "acting": "mumbling in his sleep"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_hfw_verwirrt",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_hfw_geht",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The sergeant tiptoes out of the room and closes the door very quietly"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[whispers] Disziplin bis in den Schlaf. Folgt für mehr.",
+   "acting": "opens one eye, dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_stube",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

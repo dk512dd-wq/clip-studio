@@ -1,0 +1,205 @@
+{
+ "id": "i078",
+ "idea": 78,
+ "title": "4:45 Uhr",
+ "hook": "POV: Dein Wecker klingelt um 4:45",
+ "hook_sec": 3.2,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young recruit around nineteen, messy red hair, olive t-shirt, sleepy puffy face, blanket over his head"
+  }
+ },
+ "stills": {
+  "k_wecker": {
+   "prompt": "Close-up of a small alarm clock ringing on a metal locker shelf in a dark barracks room",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the sleepy recruit with messy red hair under a blanket on a bunk bed in a dark barracks room, groaning",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in an olive t-shirt sitting up on a bunk bed in a dark barracks room, wide awake, cheerful",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bett": {
+   "prompt": "Close-up of a perfectly made military bed with a razor sharp folded blanket edge, dim lamp light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rasur": {
+   "prompt": "Medium shot of the young recruit shaving at a barracks washroom mirror, neon light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stiefel": {
+   "prompt": "Close-up of hands lacing up polished black combat boots on a barracks floor",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hof": {
+   "prompt": "Wide shot of a German barracks parade ground before dawn, the young recruit in Flecktarn uniform stands alone and ready in formation position, the stern sergeant approaches, full body visible",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform on a dark parade ground, surprised, checking his watch",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sonne": {
+   "prompt": "Wide shot of a barracks parade ground at sunrise, golden light, a line of soldiers in Flecktarn uniform standing at attention",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the recruit with messy red hair running out of a building half dressed, shocked, shirt inside out",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform on a parade ground at sunrise looking directly into the camera with a dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_wecker",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "04:45"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[groaning] Viertel vor fünf? Das ist doch keine Uhrzeit.",
+   "acting": "groaning under the blanket"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[cheerful] Doch. Meine Lieblingszeit.",
+   "acting": "cheerful, jumps up"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_bett",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "04:50  Bett auf Kante"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_rasur",
+   "sec": 1.3,
+   "zoom": "none",
+   "sub": "04:58  Rasur"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_stiefel",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "05:05  Stiefel"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_hof",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The stern sergeant walks across the dark parade ground and stops in front of the ready recruit, checking his watch"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[surprised] Schulz, Sie sind schon fertig? Antreten ist erst halb sechs.",
+   "acting": "surprised, checks his watch"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_sonne",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "06:00  Sonnenaufgang"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[gruff, impressed] Pünktlich wie die Sonne. Weiter so.",
+   "acting": "gruff, impressed nod"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Wer früh aufsteht, sieht das hier. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_sonne",
+  "lines": [
+   "FOLG FÜR",
+   "MEHR"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

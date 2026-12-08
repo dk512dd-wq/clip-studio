@@ -1,0 +1,175 @@
+{
+ "id": "i066",
+ "idea": 66,
+ "title": "Das Haushaltsbuch",
+ "hook": "POV: Papa erklärt dir das Sparen",
+ "hook_sec": 3.0,
+ "cast": {
+  "vater": {
+   "voice": "mann_a",
+   "look": "German man in his late fifties, grey moustache, receding hairline, beige cardigan, reading glasses on his nose, know-it-all expression"
+  },
+  "mutter": {
+   "voice": "frau_b",
+   "look": "German woman in her mid fifties, blonde short perm, turquoise blouse, golden necklace, curious gossipy face"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_tisch": {
+   "prompt": "Wide shot of a German dining room, the man with a grey moustache sits at the table with a thick old notebook, the blonde woman stands behind him, the young soldier in Flecktarn uniform sits opposite, full body visible, warm evening light",
+   "refs": [
+    "@vater",
+    "@mutter",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater": {
+   "prompt": "Medium close-up of the man with a grey moustache and beige cardigan at a dining table, lecturing, tapping a thick old notebook",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter": {
+   "prompt": "Medium close-up of the blonde woman with a turquoise blouse in a dining room, curious, leaning forward",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform at a dining table, calm friendly expression, holding a smartphone",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy": {
+   "prompt": "Close-up of a smartphone screen showing a rising green savings chart, dining table in the background, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_shock": {
+   "prompt": "Close-up of the man with a grey moustache, shocked, reading glasses falling off his nose",
+   "refs": [
+    "@vater"
+   ]
+  },
+  "k_mutter_shock": {
+   "prompt": "Close-up of the blonde woman with a turquoise blouse, gasping, hand on her chest",
+   "refs": [
+    "@mutter"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform at a dining table looking directly into the camera with a dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[lecturing] Ich spare seit zwanzig Jahren. Und du?",
+   "acting": "lecturing, taps the notebook"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[calm] Ich spare auch, Papa.",
+   "acting": "calm, friendly"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[laughs] Du? Seit wann denn? Du kaufst doch nur Turnschuhe.",
+   "acting": "laughs"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Seit einem Jahr. Mit festem Plan.",
+   "acting": "casual shrug"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_tisch",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The father proudly opens his thick old notebook while the son slides his smartphone across the table"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_handy",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Nach einem Jahr: mehr als Papa"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[gasps] Gerd, der hat nach einem Jahr mehr als du.",
+   "acting": "gasps, points at the phone"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_vater_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_mutter_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_shock",
+   "line": "[quietly] Kannst du mir das mal zeigen? Ganz langsam?",
+   "acting": "quiet, humbled"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Festes Gehalt, fester Plan. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tisch",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

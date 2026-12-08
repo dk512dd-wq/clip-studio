@@ -1,0 +1,193 @@
+{
+ "id": "i083",
+ "idea": 83,
+ "title": "Truppenküche",
+ "hook": "POV: Mittag in der Truppenküche",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "koechin": {
+   "voice": "frau_a",
+   "look": "German canteen cook woman around fifty, white chef jacket, hairnet, rosy cheeks, big warm smile, holding a ladle"
+  }
+ },
+ "stills": {
+  "k_tablett": {
+   "prompt": "Close-up of an empty grey canteen tray held by hands in Flecktarn sleeves, military canteen in the background",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schlange": {
+   "prompt": "Wide shot of a German military canteen at noon, a queue of soldiers in Flecktarn uniform with trays, the young recruit in the queue, the smiling cook behind the counter, full body",
+   "refs": [
+    "@held",
+    "@koechin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_koechin": {
+   "prompt": "Medium close-up of the smiling cook in white chef jacket and hairnet behind a canteen counter, holding a ladle proudly",
+   "refs": [
+    "@koechin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_react": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform with wide eyes and an open mouth, canteen light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schnitzel": {
+   "prompt": "Close-up of a canteen tray with a huge golden schnitzel, fries and salad, steam rising",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a canteen counter holding his tray, shy hopeful look",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_nachschlag": {
+   "prompt": "Medium shot of the smiling cook in white chef jacket placing a second schnitzel on the tray of the young recruit in Flecktarn uniform",
+   "refs": [
+    "@koechin",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tisch": {
+   "prompt": "Long table in a military canteen, soldiers in Flecktarn uniform eat and laugh together, the young recruit in the middle with a full tray, warm light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform sitting at a canteen table with a tray, fork in hand, dry expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a canteen table with a full tray, cheeks full, happy, looking into the camera",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_tablett",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "12:00 Uhr"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_schlange",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The camera tracks slowly along the queue of soldiers holding trays"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "koechin",
+   "still": "k_koechin",
+   "line": "[cheerful, loud] Heute Schnitzel. Für meine Jungs und Mädels.",
+   "acting": "cheerful, raising the ladle"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_react",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_schnitzel",
+   "sec": 1.6,
+   "zoom": "crash"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_rekrut",
+   "line": "[shy, hopeful] Gibt es vielleicht auch Nachschlag?",
+   "acting": "shy, holding out the tray"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_nachschlag",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The cook places a second schnitzel on the tray and winks"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "koechin",
+   "still": "k_koechin",
+   "line": "[warm, motherly] Iss, Junge. Du brauchst Kraft.",
+   "acting": "warm, motherly smile"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_tisch",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Wer gut isst, marschiert gut. Weiteressen.",
+   "acting": "dry, pointing with the fork"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[happy, mouth full] Volle Teller, gute Laune. Folgt für mehr.",
+   "acting": "happy with full cheeks, into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tisch",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

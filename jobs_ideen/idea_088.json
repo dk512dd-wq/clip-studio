@@ -1,0 +1,194 @@
+{
+ "id": "i088",
+ "idea": 88,
+ "title": "Nachtwache",
+ "hook": "POV: Nachtwache um 3 Uhr",
+ "hook_sec": 3.0,
+ "cast": {
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "kamerad": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier in his early twenties, curly black hair, round friendly face, Flecktarn uniform, carrying a thermos flask"
+  }
+ },
+ "stills": {
+  "k_uhr": {
+   "prompt": "Close-up of a simple round wall clock showing three o'clock in a dim guardhouse at night",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wache": {
+   "prompt": "The young recruit in Flecktarn uniform walks along a barracks fence at night with a flashlight, guardhouse lights behind him, full body, blue night light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_nah": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at night holding a flashlight, whispering, blue light",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_igel": {
+   "prompt": "Close-up of a cute hedgehog on grass in the beam of a flashlight at night",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kamerad": {
+   "prompt": "Medium close-up of the curly haired soldier in Flecktarn uniform at night in front of a guardhouse, holding a thermos and a pack of cookies, cheerful",
+   "refs": [
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kaffee": {
+   "prompt": "The young recruit and the curly haired soldier in Flecktarn uniform drink steaming coffee from metal cups in front of the guardhouse at night, laughing",
+   "refs": [
+    "@held",
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sterne": {
+   "prompt": "The young recruit in Flecktarn uniform stands by a barracks fence and looks up at a clear starry sky, silhouette",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sonne": {
+   "prompt": "Wide shot of the sun rising over German barracks buildings and a guardhouse, the young recruit standing at the gate, orange sky",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform at a barracks gate at sunrise holding a paper bag of bread rolls, dry expression",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a barracks gate at sunrise, tired but proud, looking into the camera",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_uhr",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "03:00 Uhr"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_wache",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The guard walks slowly along the fence, the flashlight beam sweeps across the grass"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_rekrut_nah",
+   "line": "[whispers] Alles ruhig. Nur ich und ein Igel.",
+   "acting": "whispering, alert"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_igel",
+   "sec": 1.4,
+   "zoom": "crash"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "kamerad",
+   "still": "k_kamerad",
+   "line": "[cheerful whisper] Ablösung bringt Kaffee. Und Kekse.",
+   "acting": "cheerful, holding up the thermos"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_kaffee",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "03:30 Uhr"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_sterne",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "04:30 Uhr"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_sonne",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow push-in as the sun rises over the barracks"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Gute Wache. Die Brötchen sind noch warm.",
+   "acting": "dry, holding up the paper bag"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_rekrut_nah",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_cta",
+   "line": "[tired but proud] Ich habe heute den Sonnenaufgang bewacht. Folgt für mehr.",
+   "acting": "tired proud smile into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_sonne",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

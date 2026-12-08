@@ -1,0 +1,182 @@
+{
+ "id": "i074",
+ "idea": 74,
+ "title": "Tag der offenen Tür",
+ "hook": "POV: Der Onkel, den du kaum siehst",
+ "hook_sec": 3.4,
+ "cast": {
+  "onkel": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around thirty five, short dark blond hair, three-day beard, Flecktarn uniform with beret, warm big-brother smile"
+  },
+  "kind": {
+   "voice": "kind",
+   "look": "German boy around eight, messy blond hair, blue dinosaur t-shirt, missing front tooth, big curious eyes"
+  },
+  "mama": {
+   "voice": "frau_b",
+   "look": "German woman around thirty five, dark brown ponytail, beige trench coat, skeptical raised eyebrow"
+  }
+ },
+ "stills": {
+  "k_flur": {
+   "prompt": "Medium shot of a German apartment hallway, the woman with a dark ponytail in a beige coat looks down at the blond boy in a blue dinosaur t-shirt, morning light",
+   "refs": [
+    "@mama",
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mama": {
+   "prompt": "Medium close-up of the woman with a dark ponytail in a beige trench coat, skeptical, raised eyebrow",
+   "refs": [
+    "@mama",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind": {
+   "prompt": "Medium close-up of the blond boy in a blue dinosaur t-shirt, sad hopeful eyes, holding a toy tank",
+   "refs": [
+    "@kind",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_onkel": {
+   "prompt": "Medium close-up of the soldier with a three-day beard in Flecktarn uniform and beret in an apartment doorway, big warm smile, waving",
+   "refs": [
+    "@onkel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_panzer": {
+   "prompt": "Wide shot of a German barracks open day with families walking, a large green tank in the center, the blond boy sits on top of the tank next to the soldier in Flecktarn uniform, full body visible, sunny day",
+   "refs": [
+    "@kind",
+    "@onkel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_heli": {
+   "prompt": "Wide shot of a military helicopter parked on a grass field at a barracks open day, families watching, sunny day",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind_shock": {
+   "prompt": "Close-up of the blond boy in a blue dinosaur t-shirt, overjoyed shock, mouth wide open, eyes sparkling",
+   "refs": [
+    "@kind"
+   ]
+  },
+  "k_mama_shock": {
+   "prompt": "Close-up of the woman with a dark ponytail, surprised and touched, hand on her chest",
+   "refs": [
+    "@mama"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the soldier with a three-day beard in Flecktarn uniform and beret in front of a tank, looking directly into the camera with a warm dry smile",
+   "refs": [
+    "@onkel",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[skeptical] Dein Onkel? Der hat doch nie Zeit.",
+   "acting": "skeptical, raised eyebrow"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kind",
+   "still": "k_kind",
+   "line": "[sad, hopeful] Vielleicht kommt er ja heute.",
+   "acting": "sad but hopeful, hugs his toy tank"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama",
+   "line": "[sighs] Schatz, der ist doch immer irgendwo im Einsatz.",
+   "acting": "sighs"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "onkel",
+   "still": "k_onkel",
+   "line": "[cheerful] Na, Großer? Heute ist Tag der offenen Tür. Kommst du?",
+   "acting": "cheerful, waving"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_kind_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_heli",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Hubschrauber"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_panzer",
+   "sec": 4,
+   "use": 3.4,
+   "prompt": "The tank drives slowly in a circle while the boy on top cheers and waves both arms"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "kind",
+   "still": "k_kind_shock",
+   "line": "[squealing, excited] Onkel, du bist der Beste der Welt.",
+   "acting": "squealing with joy"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_mama_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "mama",
+   "still": "k_mama_shock",
+   "line": "[touched] Okay. Nächstes Jahr komm ich auch mit.",
+   "acting": "touched, smiling"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "onkel",
+   "still": "k_cta",
+   "line": "[dry] Onkel sein kann ich auch. Folgt für mehr.",
+   "acting": "warm dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_panzer",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

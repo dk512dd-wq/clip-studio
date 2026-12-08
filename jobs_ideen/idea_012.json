@@ -1,0 +1,212 @@
+{
+ "id": "i012",
+ "idea": 12,
+ "title": "Schwiegereltern-Essen",
+ "cast": {
+  "vater": {
+   "voice": "mann_a",
+   "look": "German man in his late fifties, grey moustache, brown cardigan over a shirt, strict reading glasses"
+  },
+  "mutter": {
+   "voice": "frau_a",
+   "look": "German woman in her fifties, auburn short hair, elegant burgundy blouse, friendly curious face"
+  },
+  "banker": {
+   "voice": "mann_c",
+   "look": "German man around thirty, slicked back blond hair, tailored grey three-piece suit, arrogant smile"
+  },
+  "held": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a German dining room at dinner time, parents sit at the head of a set table with roast and candles, two young men sit opposite each other, warm lamp light",
+   "refs": [
+    "@vater",
+    "@banker",
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater": {
+   "prompt": "Medium close-up of the strict man with grey moustache and cardigan at a dinner table, peering over his reading glasses",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter": {
+   "prompt": "Medium close-up of the woman with auburn hair and burgundy blouse at a dinner table, impressed smile, hands folded",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_banker": {
+   "prompt": "Medium close-up of the blond man in a grey three-piece suit at a dinner table, smug expression, adjusting his cufflinks",
+   "refs": [
+    "@banker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_banker_lacht": {
+   "prompt": "Medium close-up of the blond man in a grey suit laughing arrogantly at a dinner table, wine glass in hand",
+   "refs": [
+    "@banker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young man in a neat white shirt at a dinner table, calm friendly expression",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ordner": {
+   "prompt": "Full body shot of the young man in a neat white shirt standing next to a set dinner table, placing a thick blue binder on the table, the family watching",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_plan": {
+   "prompt": "Close-up of an open binder on a dinner tablecloth with colorful pie charts, bar graphs and neat colored tabs, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_banker_shock": {
+   "prompt": "Close-up of the blond man in a grey suit, extremely shocked, red wine spilling on his shirt",
+   "refs": [
+    "@banker"
+   ]
+  },
+  "k_mutter_shock": {
+   "prompt": "Close-up of the woman with auburn hair, jaw dropped, fork frozen in the air",
+   "refs": [
+    "@mutter"
+   ]
+  },
+  "k_vater_begeistert": {
+   "prompt": "Medium close-up of the strict man with grey moustache at a dinner table, beaming with excitement, holding the open binder with both hands",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young man in a neat white shirt at a dinner table looking directly into the camera with a dry confident smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[strict] So. Und was machen Sie beruflich?",
+   "acting": "strict, peers over his glasses"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "banker",
+   "still": "k_banker",
+   "line": "[smug] Ich bin Banker. Investment. Sehr anspruchsvoll.",
+   "acting": "smug, adjusts his cufflinks"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[impressed] Wie schön. Und Sie, junger Mann?",
+   "acting": "friendly, turns to the young man"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Ich bin Soldat. Bundeswehr.",
+   "acting": "calm friendly nod"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "banker",
+   "still": "k_banker_lacht",
+   "line": "[laughs] Soldat? Und die Altersvorsorge?",
+   "acting": "arrogant laugh, wine glass raised"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_ordner",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The young man stands calmly and places a thick blue binder on the dinner table and opens it"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_plan",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm] Vorsorge, Rücklagen, Wohnung. Alles durchgerechnet.",
+   "acting": "calm, points at the binder"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_banker_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_mutter_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_begeistert",
+   "line": "[excited] Den nehmen wir. Ich will eine Kopie.",
+   "acting": "beaming, holds the binder up"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[dry] Ordnung gilt auch beim Geld. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_vater_begeistert",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

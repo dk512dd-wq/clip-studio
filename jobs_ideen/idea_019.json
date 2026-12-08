@@ -1,0 +1,205 @@
+{
+ "id": "i019",
+ "idea": 19,
+ "title": "Spielplatz",
+ "cast": {
+  "k1": {
+   "voice": "kind",
+   "look": "German boy around six, spiky brown hair, green dinosaur t-shirt, cocky"
+  },
+  "k2": {
+   "voice": "kind",
+   "look": "German girl around six, curly red hair, yellow raincoat, excited"
+  },
+  "mia": {
+   "voice": "kind",
+   "look": "German girl around six, dark braids, purple hoodie, calm and confident"
+  },
+  "papa2": {
+   "voice": "mann_a",
+   "look": "German father in his thirties, beard, beanie, grey hoodie, coffee cup in hand"
+  },
+  "papa": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier father in his thirties, short dark hair, athletic, Flecktarn uniform, warm friendly smile"
+  }
+ },
+ "stills": {
+  "k_total": {
+   "prompt": "Wide shot of a sunny German playground with a sandpit and slide, three small children stand together, parents on a bench in the background",
+   "refs": [
+    "@k1",
+    "@k2",
+    "@mia",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k1": {
+   "prompt": "Medium close-up of the boy with spiky hair and dinosaur t-shirt on a playground, proud bragging expression, arms crossed",
+   "refs": [
+    "@k1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_k2": {
+   "prompt": "Medium close-up of the girl with curly red hair and yellow raincoat on a playground, excited, jumping",
+   "refs": [
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mia": {
+   "prompt": "Medium close-up of the girl with dark braids and purple hoodie on a playground, calm confident smile, turning toward a bench",
+   "refs": [
+    "@mia",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_papa_kommt": {
+   "prompt": "Full body shot of the soldier father in Flecktarn uniform walking across a playground toward the children, friendly smile, sunny afternoon",
+   "refs": [
+    "@papa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_papa_nah": {
+   "prompt": "Medium close-up of the soldier father in Flecktarn uniform crouching on a playground, cheerful smile, arms open",
+   "refs": [
+    "@papa",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tragen": {
+   "prompt": "Medium wide shot of the soldier father in Flecktarn uniform on a playground carrying three laughing small children at once, one on his shoulders and one on each arm",
+   "refs": [
+    "@papa",
+    "@k1",
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_papa2_shock": {
+   "prompt": "Close-up of the bearded father with beanie, extremely shocked, coffee spilling from his cup",
+   "refs": [
+    "@papa2"
+   ]
+  },
+  "k_k1_shock": {
+   "prompt": "Close-up of the boy with spiky hair, jaw dropped, hanging on the soldier's arm, eyes huge",
+   "refs": [
+    "@k1"
+   ]
+  },
+  "k_k1_staunt": {
+   "prompt": "Medium close-up of the boy with spiky hair and dinosaur t-shirt sitting on the soldier's arm, amazed and happy",
+   "refs": [
+    "@k1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_papa_cta": {
+   "prompt": "Medium close-up of the soldier father in Flecktarn uniform with three children on him on a playground, looking directly into the camera with a dry smile",
+   "refs": [
+    "@papa",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_k1",
+   "line": "[proudly] Mein Papa ist der Stärkste. Der hebt Autos.",
+   "acting": "proud, arms crossed"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "k2",
+   "still": "k_k2",
+   "line": "[excited] Meiner springt bis zum Dach.",
+   "acting": "excited, jumping"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_total",
+   "line": "[mocking] Und deiner, Mia? Der ist doch nur Soldat.",
+   "acting": "the boy grins at the girl with braids"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "mia",
+   "still": "k_mia",
+   "line": "[calm] Papa, kannst du mal kurz?",
+   "acting": "calm smile, calls toward the bench"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_papa_kommt",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier father walks across the playground toward the children with a friendly smile"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "papa",
+   "still": "k_papa_nah",
+   "line": "[cheerful] Alle drei auf einmal? Festhalten.",
+   "acting": "cheerful, opens his arms"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_tragen",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The soldier father lifts the three laughing children at once and turns slowly in a circle"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_papa2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_k1_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_k1_staunt",
+   "line": "[amazed] Okay. Deiner ist der Stärkste.",
+   "acting": "amazed and happy"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "papa",
+   "still": "k_papa_cta",
+   "line": "[dry] Grundausbildung zahlt sich aus. Folgt für mehr.",
+   "acting": "dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tragen",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

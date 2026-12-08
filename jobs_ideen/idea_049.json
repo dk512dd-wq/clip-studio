@@ -1,0 +1,183 @@
+{
+ "id": "i049",
+ "idea": 49,
+ "title": "Sanitätsausbildung",
+ "hook": "POV: Der Ruhigste kann es am besten",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kam": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German soldier around twenty, muscular, spiky gel hair, Flecktarn uniform with rolled up sleeves, cocky grin"
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a military classroom with a training dummy on a table, holding a bandage roll, commanding",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kam": {
+   "prompt": "Medium close-up of the muscular soldier with spiky gel hair in Flecktarn uniform raising his hand, cocky grin",
+   "refs": [
+    "@kam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_chaos": {
+   "prompt": "Medium shot of the muscular soldier with spiky gel hair wrapping a bandage chaotically around the arm of a training dummy on a classroom table, bandage roll unrolling across the floor",
+   "refs": [
+    "@kam",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a military classroom, quiet calm expression, raising his hand slightly",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vor": {
+   "prompt": "Wide shot of a military classroom, the young recruit in Flecktarn uniform steps forward to the table with the training dummy and quickly applies a pressure bandage, full body, other soldiers watching",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stoppuhr": {
+   "prompt": "Close-up of a stopwatch held in a hand in a classroom",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kam_shock": {
+   "prompt": "Close-up of the muscular soldier with spiky gel hair, shocked, mouth open, holding a tangled bandage",
+   "refs": [
+    "@kam"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform shocked, eyes wide, staring at a stopwatch",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform next to a training dummy with a perfect bandage, looking directly into the camera with a calm dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[commanding] Wer kann einen Druckverband? Freiwillige vor.",
+   "acting": "commanding, holds up the bandage"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kam",
+   "still": "k_kam",
+   "line": "[cocky, loud] Ich. Hab ich schon tausendmal gemacht.",
+   "acting": "cocky, jumps up"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_chaos",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The muscular soldier wraps the bandage wildly around the dummy arm while the roll unrolls across the floor"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Das ist ein Geschenk, kein Verband. Sonst noch jemand?",
+   "acting": "dry, rubs his forehead"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[quietly] Darf ich, Herr Hauptfeldwebel?",
+   "acting": "quiet, slightly raised hand"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_vor",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The quiet recruit steps forward and applies a pressure bandage quickly and precisely to the dummy arm"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_stoppuhr",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "00:10"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_kam_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[impressed] Zehn Sekunden. Wo haben Sie das gelernt?",
+   "acting": "impressed, shows the stopwatch"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[calm] Sanitätsdienst im Ehrenamt. Folgt für mehr.",
+   "acting": "calm dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_rekrut_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

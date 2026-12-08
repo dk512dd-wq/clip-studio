@@ -1,0 +1,197 @@
+{
+ "id": "i057",
+ "idea": 57,
+ "title": "Der Führerschein",
+ "hook": "POV: Der Bus kommt erst in einer Stunde",
+ "hook_sec": 3.4,
+ "cast": {
+  "f1": {
+   "voice": "mann_c",
+   "look": "German young man around twenty, bleached blond messy hair, oversized grey hoodie, baggy jeans, bored slacker attitude"
+  },
+  "f2": {
+   "voice": "frau_c",
+   "look": "German young woman around twenty, long red braids, bright yellow raincoat, freckles, dramatic expressive face"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_halt": {
+   "prompt": "Wide shot of a small German village bus stop at dusk, light drizzle, the young man in a grey hoodie and the young woman in a yellow raincoat stand bored under the shelter, full body visible, orange street lights",
+   "refs": [
+    "@f1",
+    "@f2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_f1": {
+   "prompt": "Medium close-up of the young man with bleached hair and grey hoodie at a bus stop at dusk, annoyed, staring at his smartphone",
+   "refs": [
+    "@f1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_f2": {
+   "prompt": "Medium close-up of the young woman with red braids and yellow raincoat at a bus stop at dusk, rolling her eyes, arms crossed",
+   "refs": [
+    "@f2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lkw": {
+   "prompt": "Wide shot of a large white box truck without logos pulling up at a village bus stop at dusk, headlights on, wet road reflecting the lights",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform sitting behind the steering wheel of a truck cabin, leaning out of the open window, confident friendly grin",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fs": {
+   "prompt": "Close-up of a hand holding a German driving licence card in front of a truck dashboard at dusk, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_f1_shock": {
+   "prompt": "Close-up of the young man with bleached hair and grey hoodie, extremely shocked, mouth wide open, smartphone slipping from his hand",
+   "refs": [
+    "@f1"
+   ]
+  },
+  "k_f2_shock": {
+   "prompt": "Close-up of the young woman with red braids and yellow raincoat, jaw dropped, eyes wide",
+   "refs": [
+    "@f2"
+   ]
+  },
+  "k_kabine": {
+   "prompt": "Medium shot inside a truck cabin at night, the young soldier in Flecktarn uniform driving, the young man in a grey hoodie and the young woman in a yellow raincoat sit next to him, both grinning and amazed",
+   "refs": [
+    "@rekrut",
+    "@f1",
+    "@f2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform behind the wheel of a truck looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "f1",
+   "still": "k_f1",
+   "line": "[annoyed] Bus fährt erst in einer Stunde. Super.",
+   "acting": "annoyed, waves his phone"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "f2",
+   "still": "k_f2",
+   "line": "[mocking] Ruf doch deinen Kumpel vom Bund an.",
+   "acting": "mocking, rolls her eyes"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "f1",
+   "still": "k_f1",
+   "line": "[laughs] Der? Der fährt höchstens Fahrrad.",
+   "acting": "laughs dismissively"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_lkw",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The large white truck rolls slowly into the bus stop and stops, headlights flashing twice"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[cheerful] Na, ihr zwei? Steigt ein.",
+   "acting": "cheerful, taps the door from outside"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "f2",
+   "still": "k_f2",
+   "line": "[suspicious] Darfst du so ein Ding überhaupt fahren?",
+   "acting": "suspicious, squinting"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_fs",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Führerschein Klasse C"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[casual] Klasse C. Bei der Bundeswehr gemacht.",
+   "acting": "casual shrug, holds up the card"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_f1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_f2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "f1",
+   "still": "k_kabine",
+   "line": "[quietly, impressed] Ich will auch zum Bund.",
+   "acting": "quietly impressed, looks around the cabin"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[dry] Euer Bus kommt gleich. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_kabine",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

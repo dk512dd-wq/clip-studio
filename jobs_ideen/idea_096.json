@@ -1,0 +1,176 @@
+{
+ "id": "i096",
+ "idea": 96,
+ "title": "Kommentar des Tages",
+ "hook": "Kommentar: Soldaten verdienen nichts",
+ "hook_sec": 3.2,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_buero": {
+   "prompt": "German barracks orderly room with a large whiteboard, the stern sergeant in Flecktarn uniform stands next to it with a pointer, the young recruit holds a marker, full body, bright light, no readable text",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy": {
+   "prompt": "Close-up of a smartphone in the hand of the stern sergeant in Flecktarn uniform, glowing screen with blurred comments, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in front of a whiteboard, raising one finger, dry and calm",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a whiteboard holding a marker, eager",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tafel": {
+   "prompt": "Close-up of a whiteboard covered with drawn checkmarks and simple doodles of a train, a red cross and a steering wheel, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_react": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform with raised eyebrows, impressed, holding a marker",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in front of a full whiteboard, arms crossed, looking directly into the camera",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_handy",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Kommentar des Tages"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry] Jemand schreibt, Soldaten verdienen nichts. Schulz, Tafel.",
+   "acting": "dry, putting the phone away"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[eager] Bereit, Herr Hauptfeldwebel.",
+   "acting": "eager, uncapping the marker"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep] Erstens. Jeden Monat pünktlich Gehalt.",
+   "acting": "raising one finger"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep] Zweitens. Ärztliche Versorgung inklusive.",
+   "acting": "raising two fingers"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_buero",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The recruit writes quickly on the whiteboard while the sergeant points with his pointer"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep] Drittens. In Uniform kostenlos Bahn fahren.",
+   "acting": "raising three fingers"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep] Viertens. Ausbildung und Führerscheine.",
+   "acting": "raising four fingers"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_tafel",
+   "sec": 1.6,
+   "zoom": "crash"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_rekrut_react",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[amazed, high] Die Tafel ist voll, Herr Hauptfeldwebel.",
+   "acting": "amazed, holding up the marker"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_cta",
+   "line": "[deep, dry] Nächster Kommentar. Ich warte.",
+   "acting": "arms crossed, staring into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tafel",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

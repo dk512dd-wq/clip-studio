@@ -1,0 +1,177 @@
+{
+ "id": "i038",
+ "idea": 38,
+ "title": "Personalgespräch",
+ "hook": "POV: Personalgespräch beim Spieß",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform sitting behind an office desk with folded hands, stern look",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_buero": {
+   "prompt": "Wide shot of a military office, the young recruit in Flecktarn uniform walks to the desk and sits down perfectly upright on the chair, full body, the sergeant behind the desk",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting upright in front of an office desk, confident and focused",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ordner": {
+   "prompt": "Close-up of a thick binder with many colored tabs placed on an office desk, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform shocked, eyes wide, leaning back",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_hfw_augen": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with teary eyes, lips trembling with pride",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_facepalm": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform behind his desk covering his face with one hand, smiling proudly",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a military office looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stern] Setzen Sie sich. Wo sehen Sie sich in fünf Jahren?",
+   "acting": "stern, points at the chair"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_buero",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The recruit walks to the desk and sits down perfectly upright"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[confident] Erst Grundausbildung. Dann Unteroffizierlehrgang.",
+   "acting": "confident, counts on his fingers"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[confident] Dann Feldwebellehrgang. Fachausbildung. Fertig.",
+   "acting": "confident, nods"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_ordner",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[surprised] Sie haben einen Ordner dabei?",
+   "acting": "surprised, blinks"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[dry] Mit Zeitplan. Und Plan B.",
+   "acting": "dry, opens the binder"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_augen",
+   "sec": 0.9
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_facepalm",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[proud, emotional] So einen hatte ich seit Jahren nicht.",
+   "acting": "proud, wipes an eye"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[dry] Danach werde ich Ihr Nachfolger. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_facepalm",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}

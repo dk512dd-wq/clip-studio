@@ -1,0 +1,186 @@
+{
+ "id": "i075",
+ "idea": 75,
+ "title": "Erste Woche in 30 Sekunden",
+ "hook": "Tag 1: Haare ab",
+ "hook_sec": 3.0,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in front of a barracks building, doubtful, looking someone up and down",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a fresh short haircut in front of a barracks building, determined smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_friseur": {
+   "prompt": "Medium shot of a barracks barber chair, electric clippers and a pile of cut long hair on the floor, bright light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kleidung": {
+   "prompt": "Medium shot of a clothing issue counter in a barracks warehouse, a tall stack of folded Flecktarn uniforms and boots on the counter",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spind": {
+   "prompt": "Close-up of a perfectly organized open military metal locker, uniforms folded with sharp edges, boots polished",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_marsch": {
+   "prompt": "Wide shot of a column of recruits in Flecktarn uniform with backpacks marching on a forest path at sunrise, the young recruit at the front, full body visible",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lachen": {
+   "prompt": "Medium shot of a group of young recruits in Flecktarn uniform laughing together on bunk beds in a barracks room in the evening",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_staunt": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform, eyebrows raised, impressed",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks room looking directly into the camera with a proud dry smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[doubtful] Sie wollen Soldat werden? Mit der Frisur?",
+   "acting": "doubtful, looks him up and down"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_held",
+   "line": "[determined] Jawohl, Herr Hauptfeldwebel. Ab heute.",
+   "acting": "determined"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_friseur",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "Tag 1  Haare ab"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_kleidung",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Tag 1  Einkleidung"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_spind",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Tag 2  Spind"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_marsch",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The column of recruits marches toward the camera along the forest path, the young recruit at the front keeps a steady pace"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_marsch",
+   "sec": 1.2,
+   "zoom": "none",
+   "sub": "Tag 4  12 km"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_lachen",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The recruits on the bunk beds burst out laughing together and one throws a pillow"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_lachen",
+   "sec": 1.2,
+   "zoom": "none",
+   "sub": "Tag 5  Erstes Lachen"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_hfw_staunt",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_staunt",
+   "line": "[gruff, impressed] Nicht schlecht für die erste Woche.",
+   "acting": "gruff, impressed"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_cta",
+   "line": "[proud] Woche eins geschafft. Folgt für Teil zwei.",
+   "acting": "proud dry smile to the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_marsch",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}
