@@ -1,31 +1,168 @@
 {
- "id": "v20", "title": "Der IT-Soldat",
+ "id": "v20",
+ "title": "Der IT-Soldat",
  "cast": {
-  "s1": {"voice": "mann_c", "look": "German teenager around eighteen, blond hair, polo shirt, smug"},
-  "s2": {"voice": "frau_c", "look": "German teenage girl around eighteen, long red hair, denim jacket, confident"},
-  "held": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true}
+  "s1": {
+   "voice": "mann_c",
+   "look": "German teenager around eighteen, blond hair, polo shirt, smug"
+  },
+  "s2": {
+   "voice": "frau_c",
+   "look": "German teenage girl around eighteen, long red hair, denim jacket, confident"
+  },
+  "held": {
+   "voice": "held",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
  },
  "stills": {
-  "k_hof": {"prompt": "German high school yard after graduation, three teenagers stand together, a blond boy in a polo shirt, a red-haired girl in a denim jacket and a quiet young man, sunny day, brick school building", "refs": ["@s1", "@s2", "ref:style_totale.png"]},
-  "k_s1": {"prompt": "Medium close-up of the smug blond teenager in a polo shirt in a school yard, bragging", "refs": ["@s1", "ref:style_totale.png"]},
-  "k_s2": {"prompt": "Medium close-up of the confident red-haired girl in a denim jacket in a school yard, proud", "refs": ["@s2", "ref:style_totale.png"]},
-  "k_lachen": {"prompt": "The blond teenager and the red-haired girl laugh in a school yard, pointing", "refs": ["@s1", "@s2", "ref:style_totale.png"]},
-  "k_rechenzentrum": {"prompt": "Modern military server room with blue lights and rows of server racks, the young soldier in Flecktarn uniform works confidently at a laptop, cool atmosphere", "refs": ["@held", "ref:style_totale.png"]},
-  "k_held": {"prompt": "Medium close-up of the young soldier in Flecktarn uniform in a server room with blue lights, confident calm smile", "refs": ["@held", "ref:style_totale.png"]},
-  "k_s1_shock": {"prompt": "Close-up of the blond teenager in a polo shirt, mouth open, shocked", "refs": ["@s1"]},
-  "k_held_cta": {"prompt": "Medium close-up of the young soldier in Flecktarn uniform in a server room looking into the camera with a friendly smile", "refs": ["@held", "ref:style_totale.png"]}
+  "k_hof": {
+   "prompt": "German high school yard after graduation, three teenagers stand together, a blond boy in a polo shirt, a red-haired girl in a denim jacket and a quiet young man, sunny day, brick school building",
+   "refs": [
+    "@s1",
+    "@s2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_s1": {
+   "prompt": "Medium close-up of the smug blond teenager in a polo shirt in a school yard, bragging",
+   "refs": [
+    "@s1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_s2": {
+   "prompt": "Medium close-up of the confident red-haired girl in a denim jacket in a school yard, proud",
+   "refs": [
+    "@s2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lachen": {
+   "prompt": "The blond teenager and the red-haired girl laugh in a school yard, pointing",
+   "refs": [
+    "@s1",
+    "@s2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rechenzentrum": {
+   "prompt": "Modern military server room with blue lights and rows of server racks, the young soldier in Flecktarn uniform works confidently at a laptop, cool atmosphere",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_held": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a server room with blue lights, confident calm smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_s1_shock": {
+   "prompt": "Close-up of the blond teenager in a polo shirt, mouth open, shocked",
+   "refs": [
+    "@s1"
+   ]
+  },
+  "k_held_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a server room looking into the camera with a friendly smile",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
+  }
  },
  "shots": [
-  {"id": "01", "kind": "talk", "who": "s1", "still": "k_s1", "line": "[smug] Ich mach Ausbildung bei einem Autokonzern.", "acting": "smug, bragging"},
-  {"id": "02", "kind": "talk", "who": "s2", "still": "k_s2", "line": "[proud] Ich studiere Informatik. Mit Nebenjob.", "acting": "proud"},
-  {"id": "03", "kind": "talk", "who": "s1", "still": "k_hof", "line": "[curious] Und du, Daniel?", "acting": "the blond turns to the quiet one"},
-  {"id": "04", "kind": "talk", "who": "held", "still": "k_hof", "line": "[calm] Fachinformatiker. Bei der Bundeswehr.", "acting": "calm"},
-  {"id": "05", "kind": "talk", "who": "s1", "still": "k_lachen", "line": "[laughing] Bundeswehr? Programmierst du Panzer?", "acting": "laughing, pointing"},
-  {"id": "06", "kind": "motion", "still": "k_rechenzentrum", "sec": 4, "use": 3.0, "prompt": "Slow camera push-in through the server room toward the soldier typing on a laptop, blue lights blinking"},
-  {"id": "07", "kind": "talk", "who": "held", "still": "k_held", "line": "[calm, confident] IHK-Abschluss, Gehalt ab Tag eins und null Euro Schulden.", "acting": "calm, confident"},
-  {"id": "08", "kind": "react", "still": "k_s1_shock", "sec": 1.0},
-  {"id": "09", "kind": "talk", "who": "s2", "still": "k_s2", "line": "[jealous] Wo bewirbt man sich da?", "acting": "jealous, curious"},
-  {"id": "10", "kind": "talk", "who": "held", "still": "k_held_cta", "line": "[friendly] Ich zeig's euch. Folgt für Teil zwei.", "acting": "friendly smile to the camera"}
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "s1",
+   "still": "k_s1",
+   "line": "[smug] Ich mach Ausbildung bei einem Autokonzern.",
+   "acting": "smug, bragging"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "s2",
+   "still": "k_s2",
+   "line": "[proud] Ich studiere Informatik. Mit Nebenjob.",
+   "acting": "proud"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "s1",
+   "still": "k_hof",
+   "line": "[curious] Und du, Daniel?",
+   "acting": "the blond turns to the quiet one"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_hof",
+   "line": "[calm] Fachinformatiker. Bei der Bundeswehr.",
+   "acting": "calm"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "s1",
+   "still": "k_lachen",
+   "line": "[laughing] Bundeswehr? Programmierst du Panzer?",
+   "acting": "laughing, pointing"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_rechenzentrum",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Slow camera push-in through the server room toward the soldier typing on a laptop, blue lights blinking"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held",
+   "line": "[calm, confident] IHK-Abschluss, Gehalt ab Tag eins und null Euro Schulden.",
+   "acting": "calm, confident"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_s1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "s2",
+   "still": "k_s2",
+   "line": "[jealous] Wo bewirbt man sich da?",
+   "acting": "jealous, curious"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "held",
+   "still": "k_held_cta",
+   "line": "[friendly] Ich zeig's euch. Folgt für Teil zwei.",
+   "acting": "friendly smile to the camera"
+  }
  ],
- "endcard": {"still": "k_rechenzentrum", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_rechenzentrum",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }

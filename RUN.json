@@ -9,17 +9,7 @@
   "v12",
   "v17",
   "v18",
-  "v19",
-  "v13",
-  "v16",
-  "v03",
-  "v04",
-  "v05",
-  "v09",
-  "v10",
-  "v14",
-  "v15",
-  "v20"
+  "v19"
  ],
  "stages": [
   "voices",
@@ -29,6 +19,6 @@
   "assemble"
  ],
  "max_hours": 10,
- "wait_stills": true,
+ "wait_stills": false,
  "wait_minutes": 120
 }

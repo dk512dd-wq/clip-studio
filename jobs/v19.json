@@ -1,29 +1,153 @@
 {
- "id": "v19", "title": "Zugfahren in Uniform",
+ "id": "v19",
+ "title": "Zugfahren in Uniform",
  "cast": {
-  "student": {"voice": "mann_c", "look": "German student around twenty, messy hair, oversized hoodie, backpack, stressed"},
-  "soldat": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true},
-  "kontrolle": {"voice": "frau_b", "look": "German train conductor woman around forty five, red uniform jacket and cap, ticket scanner"}
+  "student": {
+   "voice": "mann_c",
+   "look": "German student around twenty, messy hair, oversized hoodie, backpack, stressed"
+  },
+  "soldat": {
+   "voice": "held",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kontrolle": {
+   "voice": "frau_b",
+   "look": "German train conductor woman around forty five, red uniform jacket and cap, ticket scanner"
+  }
  },
  "stills": {
-  "k_automat": {"prompt": "German train station platform, the stressed student in an oversized hoodie stands in front of a red ticket machine, staring at the screen in horror", "refs": ["@student", "ref:style_totale.png"]},
-  "k_student": {"prompt": "Medium close-up of the stressed student in an oversized hoodie at a train station, holding his wallet open, empty", "refs": ["@student", "ref:style_totale.png"]},
-  "k_soldat": {"prompt": "The young soldier in Flecktarn uniform walks past on the platform with a duffel bag and steps into a red regional train, full body", "refs": ["@soldat", "ref:style_totale.png"]},
-  "k_zug": {"prompt": "Inside a German regional train, the young soldier in Flecktarn uniform sits relaxed by the window, the conductor woman in a red jacket stands in the aisle with a ticket scanner", "refs": ["@soldat", "@kontrolle", "ref:style_totale.png"]},
-  "k_kontrolle": {"prompt": "Medium close-up of the train conductor woman in a red jacket and cap smiling warmly, giving a small salute", "refs": ["@kontrolle", "ref:style_totale.png"]},
-  "k_student_fenster": {"prompt": "The stressed student in a hoodie stands on the platform pressing his face against the window of the departing train, sad", "refs": ["@student", "ref:style_totale.png"]},
-  "k_soldat_cta": {"prompt": "Medium close-up of the young soldier in Flecktarn uniform sitting by a train window, looking into the camera with a relaxed smile, landscape passing outside", "refs": ["@soldat", "ref:style_totale.png"]}
+  "k_automat": {
+   "prompt": "German train station platform, the stressed student in an oversized hoodie stands in front of a red ticket machine, staring at the screen in horror",
+   "refs": [
+    "@student",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_student": {
+   "prompt": "Medium close-up of the stressed student in an oversized hoodie at a train station, holding his wallet open, empty",
+   "refs": [
+    "@student",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_soldat": {
+   "prompt": "The young soldier in Flecktarn uniform walks past on the platform with a duffel bag and steps into a red regional train, full body",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zug": {
+   "prompt": "Inside a German regional train, the young soldier in Flecktarn uniform sits relaxed by the window, the conductor woman in a red jacket stands in the aisle with a ticket scanner",
+   "refs": [
+    "@soldat",
+    "@kontrolle",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kontrolle": {
+   "prompt": "Medium close-up of the train conductor woman in a red jacket and cap smiling warmly, giving a small salute",
+   "refs": [
+    "@kontrolle",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_student_fenster": {
+   "prompt": "The stressed student in a hoodie stands on the platform pressing his face against the window of the departing train, sad",
+   "refs": [
+    "@student",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_soldat_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform sitting by a train window, looking into the camera with a relaxed smile, landscape passing outside",
+   "refs": [
+    "@soldat",
+    "ref:style_totale.png"
+   ]
+  }
  },
  "shots": [
-  {"id": "01", "kind": "talk", "who": "student", "still": "k_student", "line": "[shocked] Neunundachtzig Euro? Für einmal Heimfahren?", "acting": "shocked, looks into his empty wallet"},
-  {"id": "02", "kind": "still", "still": "k_automat", "sec": 1.5, "zoom": "in"},
-  {"id": "03", "kind": "motion", "still": "k_soldat", "sec": 4, "use": 3.0, "prompt": "The soldier walks calmly along the platform and steps into the train"},
-  {"id": "04", "kind": "talk", "who": "kontrolle", "still": "k_zug", "line": "[friendly] Die Fahrkarten, bitte.", "acting": "friendly, holds up the scanner"},
-  {"id": "05", "kind": "talk", "who": "soldat", "still": "k_soldat_cta", "line": "[relaxed] Ich fahr in Uniform.", "acting": "relaxed, points at his uniform"},
-  {"id": "06", "kind": "talk", "who": "kontrolle", "still": "k_kontrolle", "line": "[warm] Dann gute Fahrt, Soldat.", "acting": "warm smile, small salute"},
-  {"id": "07", "kind": "still", "still": "k_student_fenster", "sec": 1.6, "zoom": "in"},
-  {"id": "08", "kind": "talk", "who": "student", "still": "k_student_fenster", "line": "[desperate] Wo kann man sich da bewerben?", "acting": "desperate, hands on the glass"},
-  {"id": "09", "kind": "talk", "who": "soldat", "still": "k_soldat_cta", "line": "[dry] In Uniform fährst du bei der Bahn umsonst. Folgt für mehr.", "acting": "relaxed smile to the camera"}
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "student",
+   "still": "k_student",
+   "line": "[shocked] Neunundachtzig Euro? Für einmal Heimfahren?",
+   "acting": "shocked, looks into his empty wallet"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_automat",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_soldat",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier walks calmly along the platform and steps into the train"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "kontrolle",
+   "still": "k_zug",
+   "line": "[friendly] Die Fahrkarten, bitte.",
+   "acting": "friendly, holds up the scanner"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat_cta",
+   "line": "[relaxed] Ich fahr in Uniform.",
+   "acting": "relaxed, points at his uniform"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "kontrolle",
+   "still": "k_kontrolle",
+   "line": "[warm] Dann gute Fahrt, Soldat.",
+   "acting": "warm smile, small salute"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_student_fenster",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "student",
+   "still": "k_student_fenster",
+   "line": "[desperate] Wo kann man sich da bewerben?",
+   "acting": "desperate, hands on the glass"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "soldat",
+   "still": "k_soldat_cta",
+   "line": "[dry] In Uniform fährst du bei der Bahn umsonst. Folgt für mehr.",
+   "acting": "relaxed smile to the camera"
+  }
  ],
- "endcard": {"still": "k_zug", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_zug",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }

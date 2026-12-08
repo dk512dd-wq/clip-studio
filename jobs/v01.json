@@ -1,44 +1,251 @@
 {
- "id": "v01", "title": "Mein Sohn ist Soldat",
+ "id": "v01",
+ "title": "Mein Sohn ist Soldat",
  "cast": {
-  "m1": {"voice": "frau_a", "look": "German woman in her fifties, dark curly hair, red knitted cardigan, gold earrings"},
-  "m2": {"voice": "frau_b", "look": "German woman in her late forties, blonde bob haircut, pearl necklace, beige silk blouse, arrogant expression"},
-  "m3": {"voice": "frau_c", "look": "German woman in her forties, long brown ponytail, pink blouse, lots of makeup"},
-  "m4": {"voice": "frau_d", "look": "German woman around sixty, grey hair in a bun, simple green blouse, kind shy face"},
-  "sohn": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true}
+  "m1": {
+   "voice": "frau_a",
+   "look": "German woman in her fifties, dark curly hair, red knitted cardigan, gold earrings"
+  },
+  "m2": {
+   "voice": "frau_b",
+   "look": "German woman in her late forties, blonde bob haircut, pearl necklace, beige silk blouse, arrogant expression"
+  },
+  "m3": {
+   "voice": "frau_c",
+   "look": "German woman in her forties, long brown ponytail, pink blouse, lots of makeup"
+  },
+  "m4": {
+   "voice": "frau_d",
+   "look": "German woman around sixty, grey hair in a bun, simple green blouse, kind shy face"
+  },
+  "sohn": {
+   "voice": "held",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
  },
  "stills": {
-  "k_total": {"prompt": "Wide shot of a cozy 1990s German kitchen, four middle-aged women sitting around a wooden table with coffee cups and cake, warm afternoon light through a window with floral curtains", "refs": ["@m1", "@m2", "@m4", "ref:style_totale.png"]},
-  "k_m1": {"prompt": "Medium close-up of the woman with dark curly hair and red cardigan sitting at a kitchen table with a coffee cup, speaking proudly, hand on her chest", "refs": ["@m1", "ref:style_totale.png"]},
-  "k_m2": {"prompt": "Medium close-up of the blonde woman with pearl necklace at a kitchen table, smug bragging expression, holding a coffee cup", "refs": ["@m2", "ref:style_totale.png"]},
-  "k_m3": {"prompt": "Medium close-up of the woman with brown ponytail and pink blouse at a kitchen table, excited, holding her smartphone up", "refs": ["@m3", "ref:style_totale.png"]},
-  "k_m4": {"prompt": "Medium close-up of the grey-haired woman in a green blouse at a kitchen table, shy, looking down at her coffee cup", "refs": ["@m4", "ref:style_totale.png"]},
-  "k_m2_lacht": {"prompt": "Medium close-up of the blonde woman with pearl necklace laughing loudly at a kitchen table, head tilted back", "refs": ["@m2", "ref:style_totale.png"]},
-  "k_tuer": {"prompt": "Low angle shot from the floor of a kitchen doorway, a young German soldier in full Flecktarn uniform and black combat boots stands in the open door, full body visible, confident posture, the table with women in the foreground", "refs": ["@sohn", "ref:style_totale.png"]},
-  "k_sohn_nah": {"prompt": "Medium close-up of the young soldier in Flecktarn uniform standing in a cozy kitchen, confident friendly smile, holding a folded document", "refs": ["@sohn", "ref:style_totale.png"]},
-  "k_urkunde": {"prompt": "Close-up of an official German certificate with a black eagle emblem lying on a wooden kitchen table next to coffee cups, no readable text", "refs": ["ref:style_totale.png"]},
-  "k_m1_shock": {"prompt": "Close-up of the woman with dark curly hair and red cardigan, extremely shocked, mouth wide open, eyes wide", "refs": ["@m1"]},
-  "k_m2_shock": {"prompt": "Close-up of the blonde woman with pearl necklace, shocked and jealous, coffee spilling from her cup", "refs": ["@m2"]},
-  "k_m3_shock": {"prompt": "Close-up of the woman with brown ponytail, jaw dropped, smartphone falling from her hand", "refs": ["@m3"]},
-  "k_mama_stolz": {"prompt": "The grey-haired woman in a green blouse proudly hugs her son, a young soldier in Flecktarn uniform, in a cozy kitchen, both smiling, medium shot", "refs": ["@m4", "@sohn", "ref:style_totale.png"]},
-  "k_sohn_cta": {"prompt": "Medium close-up of the young soldier in Flecktarn uniform in a kitchen looking directly into the camera with a dry confident smirk", "refs": ["@sohn", "ref:style_totale.png"]}
+  "k_total": {
+   "prompt": "Wide shot of a cozy 1990s German kitchen, four middle-aged women sitting around a wooden table with coffee cups and cake, warm afternoon light through a window with floral curtains",
+   "refs": [
+    "@m1",
+    "@m2",
+    "@m4",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_m1": {
+   "prompt": "Medium close-up of the woman with dark curly hair and red cardigan sitting at a kitchen table with a coffee cup, speaking proudly, hand on her chest",
+   "refs": [
+    "@m1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_m2": {
+   "prompt": "Medium close-up of the blonde woman with pearl necklace at a kitchen table, smug bragging expression, holding a coffee cup",
+   "refs": [
+    "@m2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_m3": {
+   "prompt": "Medium close-up of the woman with brown ponytail and pink blouse at a kitchen table, excited, holding her smartphone up",
+   "refs": [
+    "@m3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_m4": {
+   "prompt": "Medium close-up of the grey-haired woman in a green blouse at a kitchen table, shy, looking down at her coffee cup",
+   "refs": [
+    "@m4",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_m2_lacht": {
+   "prompt": "Medium close-up of the blonde woman with pearl necklace laughing loudly at a kitchen table, head tilted back",
+   "refs": [
+    "@m2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Low angle shot from the floor of a kitchen doorway, a young German soldier in full Flecktarn uniform and black combat boots stands in the open door, full body visible, confident posture, the table with women in the foreground",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_nah": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform standing in a cozy kitchen, confident friendly smile, holding a folded document",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_urkunde": {
+   "prompt": "Close-up of an official German certificate with a black eagle emblem lying on a wooden kitchen table next to coffee cups, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_m1_shock": {
+   "prompt": "Close-up of the woman with dark curly hair and red cardigan, extremely shocked, mouth wide open, eyes wide",
+   "refs": [
+    "@m1"
+   ]
+  },
+  "k_m2_shock": {
+   "prompt": "Close-up of the blonde woman with pearl necklace, shocked and jealous, coffee spilling from her cup",
+   "refs": [
+    "@m2"
+   ]
+  },
+  "k_m3_shock": {
+   "prompt": "Close-up of the woman with brown ponytail, jaw dropped, smartphone falling from her hand",
+   "refs": [
+    "@m3"
+   ]
+  },
+  "k_mama_stolz": {
+   "prompt": "The grey-haired woman in a green blouse proudly hugs her son, a young soldier in Flecktarn uniform, in a cozy kitchen, both smiling, medium shot",
+   "refs": [
+    "@m4",
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_cta": {
+   "prompt": "Medium close-up of the young soldier in Flecktarn uniform in a kitchen looking directly into the camera with a dry confident smirk",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  }
  },
  "shots": [
-  {"id": "01", "kind": "talk", "who": "m1", "still": "k_m1", "line": "[proudly] Mein Sohn ist Arzt. Oberarzt sogar.", "acting": "proud, hand on chest"},
-  {"id": "02", "kind": "talk", "who": "m2", "still": "k_m2", "line": "[smug] Meiner ist Anwalt. Eigene Kanzlei.", "acting": "smug, raises her eyebrows"},
-  {"id": "03", "kind": "talk", "who": "m3", "still": "k_m3", "line": "[excited] Und meiner ist Influencer. Zwei Millionen Follower.", "acting": "excited, waves her phone"},
-  {"id": "04", "kind": "talk", "who": "m1", "still": "k_total", "line": "[curious] Und deiner, Helga?", "acting": "the woman with curly hair turns to the grey-haired woman"},
-  {"id": "05", "kind": "talk", "who": "m4", "still": "k_m4", "line": "[shy, quietly] Meiner ist bei der Bundeswehr.", "acting": "shy, small voice, looks down"},
-  {"id": "06", "kind": "talk", "who": "m2", "still": "k_m2_lacht", "line": "[laughs loudly] Bundeswehr? Der Arme.", "acting": "laughing loudly"},
-  {"id": "07", "kind": "motion", "still": "k_tuer", "sec": 4, "use": 3.5, "prompt": "The young soldier in combat boots steps confidently into the kitchen through the door and stops, the camera slowly tilts up from his boots to his face, the women turn their heads"},
-  {"id": "08", "kind": "talk", "who": "sohn", "still": "k_sohn_nah", "line": "[confident, cheerful] Hi Mama. Ich hab's geschafft. Offizieranwärter.", "acting": "confident smile, lifts the document"},
-  {"id": "09", "kind": "still", "still": "k_urkunde", "sec": 1.4, "zoom": "in"},
-  {"id": "10", "kind": "talk", "who": "sohn", "still": "k_sohn_nah", "line": "[casual] Studium ist bezahlt. Mit vollem Gehalt.", "acting": "casual shrug"},
-  {"id": "11", "kind": "react", "still": "k_m1_shock", "sec": 1.0},
-  {"id": "12", "kind": "react", "still": "k_m2_shock", "sec": 0.9},
-  {"id": "13", "kind": "react", "still": "k_m3_shock", "sec": 0.9},
-  {"id": "14", "kind": "talk", "who": "m4", "still": "k_mama_stolz", "line": "[proud, tearful] Das ist mein Junge.", "acting": "proud and emotional, hugging her son"},
-  {"id": "15", "kind": "talk", "who": "sohn", "still": "k_sohn_cta", "line": "[dry] Und eure? Folgt für Teil zwei.", "acting": "dry smirk, nods to the camera"}
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "m1",
+   "still": "k_m1",
+   "line": "[proudly] Mein Sohn ist Arzt. Oberarzt sogar.",
+   "acting": "proud, hand on chest"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "m2",
+   "still": "k_m2",
+   "line": "[smug] Meiner ist Anwalt. Eigene Kanzlei.",
+   "acting": "smug, raises her eyebrows"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "m3",
+   "still": "k_m3",
+   "line": "[excited] Und meiner ist Influencer. Zwei Millionen Follower.",
+   "acting": "excited, waves her phone"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "m1",
+   "still": "k_total",
+   "line": "[curious] Und deiner, Helga?",
+   "acting": "the woman with curly hair turns to the grey-haired woman"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "m4",
+   "still": "k_m4",
+   "line": "[shy, quietly] Meiner ist bei der Bundeswehr.",
+   "acting": "shy, small voice, looks down"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "m2",
+   "still": "k_m2_lacht",
+   "line": "[laughs loudly] Bundeswehr? Der Arme.",
+   "acting": "laughing loudly"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 3.5,
+   "prompt": "The young soldier in combat boots steps confidently into the kitchen through the door and stops, the camera slowly tilts up from his boots to his face, the women turn their heads"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_nah",
+   "line": "[deep, proud, calm] Hi Mama. Ich hab's geschafft. Offizieranwärter.",
+   "acting": "confident smile, lifts the document"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_urkunde",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_nah",
+   "line": "[deep, relaxed, proud] Studium ist bezahlt. Mit vollem Gehalt.",
+   "acting": "casual shrug"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_m1_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_m2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "13",
+   "kind": "react",
+   "still": "k_m3_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "m4",
+   "still": "k_mama_stolz",
+   "line": "[proud, tearful] Das ist mein Junge.",
+   "acting": "proud and emotional, hugging her son"
+  },
+  {
+   "id": "15",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_cta",
+   "line": "[deep, dry, confident] Und eure? Folgt für Teil zwei.",
+   "acting": "dry smirk, nods to the camera"
+  }
  ],
- "endcard": {"still": "k_mama_stolz", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_mama_stolz",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }
