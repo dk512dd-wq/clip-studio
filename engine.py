@@ -15,9 +15,10 @@ HERE = Path(__file__).resolve().parent
 FONT_SUB = HERE / "fonts" / "VT323-Regular.ttf"
 FONT_END = HERE / "fonts" / "PressStart2P-Regular.ttf"
 W, H, FPS = 1080, 1920, 30
-STYLE = ("GTA San Andreas PlayStation 2 cutscene still from 2004, low-poly 3D game characters with simple faces, "
-         "blurry low-resolution washed-out textures, warm golden hazy lighting, slightly soft focus, "
-         "vertical 9:16 frame, no text, no letters, no watermark")
+STYLE = ("in-game cutscene screenshot from the video game GTA San Andreas (PlayStation 2, 2004), "
+         "low-poly 3D game characters with realistic adult proportions, small realistic eyes, angular simplified faces, "
+         "low-resolution muddy textures, flat simple lighting with soft shadows, slightly desaturated colors, "
+         "not Pixar, not cartoon, not anime, no big eyes, no HUD, no minimap, no text, no letters, no watermark, vertical 9:16 frame")
 BUNDESWEHR = ("German Bundeswehr soldier in Flecktarn camouflage uniform (green, brown and black spots), "
               "small German flag patch on the upper arm, rank insignia on both shoulder straps")
 NEG = "text, letters, watermark, logo, modern photorealistic, blurry face, extra fingers"
