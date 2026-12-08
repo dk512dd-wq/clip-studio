@@ -510,6 +510,15 @@ def main():
     for j in jobs:
         if (ctx.out / j["id"] / f"{j['id']}.mp4").exists() and not run.get("redo"):
             log("schon fertig", j["id"]); continue
+        if run.get("wait_stills"):
+            sd = ctx.out / j["id"] / "stills"
+            t1 = time.time()
+            while not all((sd / f"{k}.png").exists() for k in j["stills"]):
+                if time.time() - t1 > float(run.get("wait_minutes", 120)) * 60:
+                    break
+                log("warte auf ChatGPT-Bilder", j["id"])
+                time.sleep(120)
+                sh(["git", "-C", str(ctx.repo), "pull", "-q", "--rebase", "-X", "theirs", "origin", ctx.branch], check=False)
         try:
             if "tts" in stages:
                 stage_tts(ctx, j)
