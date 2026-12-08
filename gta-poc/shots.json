@@ -1,0 +1,7 @@
+[
+ {"id":"s02","image":"s02.jpg","audio":"s02.mp3","prompt":"A stern German army sergeant in Flecktarn uniform in a barracks room, GTA San Andreas PS2 cutscene style, speaking firmly, slight head movements, hands behind his back"},
+ {"id":"s03","image":"s03.jpg","audio":"s03.mp3","prompt":"A nervous young German army recruit in Flecktarn uniform in a barracks room, GTA San Andreas PS2 cutscene style, speaking fast and exaggerated, out of breath, expressive face"},
+ {"id":"s04","image":"s04.jpg","audio":"s04.mp3","prompt":"An angry German army sergeant in Flecktarn uniform in a barracks room, GTA San Andreas PS2 cutscene style, first quietly then shouting loudly, leaning forward, intense facial expression"},
+ {"id":"s05","image":"s05.jpg","audio":"s05.mp3","prompt":"A scared young German army recruit in Flecktarn uniform in a barracks room, GTA San Andreas PS2 cutscene style, swallowing and answering nervously, standing at attention"},
+ {"id":"s01","image":"s01.jpg","type":"motion","seconds":3,"prompt":"Wide shot of a barracks room at dawn, GTA San Andreas PS2 cutscene style. The young recruit hurries in through the open door, out of breath, and stops. The sergeant stands still with hands behind his back and turns his head toward the recruit. Static camera, slow push-in."}
+]
