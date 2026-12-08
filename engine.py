@@ -78,7 +78,10 @@ def stage_voices(ctx, jobs):
     reg = json.loads(reg_path.read_text(encoding="utf-8"))
     el = ctx.eleven
     needed = sorted({c["voice"] for j in jobs for c in j["cast"].values()})
-    mine = None
+    mine = el.get("/v2/voices?page_size=100")["voices"]
+    by_name = {x["name"].lower(): x["voice_id"] for x in mine}
+    def save():
+        reg_path.write_text(json.dumps(reg, indent=1, ensure_ascii=False), encoding="utf-8")
     for key in needed:
         v = reg.get(key)
         if v is None:
@@ -86,25 +89,28 @@ def stage_voices(ctx, jobs):
         if v.get("voice_id"):
             continue
         if v.get("library_name"):
-            if mine is None:
-                mine = el.get("/v1/voices", params={"page_size": 100})["voices"] if False else el.get("/v2/voices?page_size=100")["voices"]
-            hit = [x for x in mine if x["name"].lower().startswith(v["library_name"].lower())]
-            if not hit:
-                raise RuntimeError(f"Stimme '{v['library_name']}' nicht in Meine Stimmen gefunden")
-            v["voice_id"] = hit[0]["voice_id"]
-            log("Stimme gefunden", key, v["voice_id"])
-            continue
-        # neue Stimme per Voice Design
-        d = el.post("/v1/text-to-voice/design", {
-            "voice_description": v["description"], "model_id": "eleven_ttv_v3",
-            "text": v.get("sample", "Na super, das ist ja wohl der beste Tag meines Lebens. Ich kann es gar nicht glauben, ehrlich jetzt, das ist doch verrueckt."),
-            "auto_generate_text": False})
-        gid = d["previews"][0]["generated_voice_id"]
-        c = el.post("/v1/text-to-voice", {"voice_name": "GTA " + key, "voice_description": v["description"],
-                                          "generated_voice_id": gid})
-        v["voice_id"] = c["voice_id"]
-        log("Stimme erstellt", key, v["voice_id"])
-    reg_path.write_text(json.dumps(reg, indent=1, ensure_ascii=False), encoding="utf-8")
+            hit = [vid for n, vid in by_name.items() if n.startswith(v["library_name"].lower())]
+            if hit:
+                v["voice_id"] = hit[0]; log("Stimme gefunden", key, v["voice_id"]); save(); continue
+            log("WARNUNG: Stimme nicht gefunden", v["library_name"])
+        elif ("gta " + key).lower() in by_name:
+            v["voice_id"] = by_name[("gta " + key).lower()]; log("Stimme vorhanden", key); save(); continue
+        else:
+            try:
+                d = el.post("/v1/text-to-voice/design", {
+                    "voice_description": v["description"], "model_id": "eleven_ttv_v3",
+                    "text": v.get("sample", "Na super, das ist ja wohl der beste Tag meines Lebens. Ich kann es gar nicht glauben, ehrlich jetzt, das ist doch verrueckt."),
+                    "auto_generate_text": False})
+                gid = d["previews"][0]["generated_voice_id"]
+                c = el.post("/v1/text-to-voice", {"voice_name": "GTA " + key, "voice_description": v["description"],
+                                                  "generated_voice_id": gid})
+                v["voice_id"] = c["voice_id"]; log("Stimme erstellt", key, v["voice_id"]); save(); continue
+            except Exception as e:
+                log("WARNUNG: Stimme nicht erstellt", key, str(e)[:200])
+        fb = v.get("fallback")
+        if fb and reg.get(fb, {}).get("voice_id"):
+            v["voice_id"] = reg[fb]["voice_id"]; log("Ersatzstimme", key, "->", fb); save()
+    save()
     ctx.voices = reg
 
 
