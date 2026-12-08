@@ -494,15 +494,14 @@ def main():
     t0 = time.time()
     if "voices" in stages or "tts" in stages:
         stage_voices(ctx, jobs); push(ctx, "Stimmen")
-    if "tts" in stages:
-        for j in jobs:
-            try: stage_tts(ctx, j)
-            except Exception: traceback.print_exc()
-        push(ctx, "Audio")
-    if "images" in stages:
-        stage_images(ctx, jobs); push(ctx, "Standbilder")
     for j in jobs:
+        if (ctx.out / j["id"] / f"{j['id']}.mp4").exists() and not run.get("redo"):
+            log("schon fertig", j["id"]); continue
         try:
+            if "tts" in stages:
+                stage_tts(ctx, j)
+            if "images" in stages:
+                stage_images(ctx, [j]); push(ctx, f"Standbilder {j['id']}")
             if "render" in stages:
                 stage_render(ctx, j)
             if "assemble" in stages:
@@ -511,6 +510,8 @@ def main():
             traceback.print_exc()
         push(ctx, f"Video {j['id']}")
         log(f"Zeit bisher {(time.time()-t0)/60:.0f} min")
+        if time.time() - t0 > float(run.get("max_hours", 10)) * 3600:
+            log("Zeitlimit erreicht, Rest im naechsten Lauf"); break
     log("ALLES FERTIG")
 
 
