@@ -1,8 +1,0 @@
-{"id":"t01","title":"Stiltest","cast":{"m1":{"voice":"frau_a","look":"German woman in her fifties, dark curly hair, red knitted cardigan, gold earrings"},"sohn":{"voice":"rekrut","ref":"rekrut.png","soldier":true},"hfw":{"voice":"hfw","ref":"hfw.png","soldier":true}},
-"stills":{
-"k_m1":{"prompt":"Medium close-up of the woman with dark curly hair and red cardigan sitting at a kitchen table with a coffee cup, speaking proudly, hand on her chest","refs":["@m1","ref:style_totale.png"]},
-"k_m1_b":{"prompt":"Medium close-up of the woman with dark curly hair and red cardigan sitting at a kitchen table with a coffee cup, speaking proudly, hand on her chest","refs":["@m1","ref:hfw.png"]},
-"k_sohn":{"prompt":"Medium close-up of the young soldier in Flecktarn uniform standing in a cozy kitchen, confident friendly smile, holding a folded document","refs":["@sohn","ref:style_totale.png"]},
-"k_total":{"prompt":"Wide shot of a 1990s German kitchen, four middle-aged women sitting around a wooden table with coffee cups and cake","refs":["@m1","ref:style_totale.png"]},
-"k_hfw":{"prompt":"Medium close-up of the stern sergeant in Flecktarn uniform standing in the open door of a barracks room, shouting","refs":["@hfw","ref:style_totale.png"]}},
-"shots":[{"id":"01","kind":"still","still":"k_m1","sec":1}],"endcard":{"still":"k_m1"}}

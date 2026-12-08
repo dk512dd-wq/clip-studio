@@ -174,6 +174,15 @@ from pathlib import Path
 from PIL import Image
 from diffusers import Flux2KleinPipeline
 tasks = json.loads(Path(sys.argv[1]).read_text())
+import io
+from PIL import ImageEnhance
+def ps2(im, f=0.36, c=80):
+    im = im.convert("RGB"); w, h = im.size
+    small = im.resize((int(w*f), int(h*f)), Image.BILINEAR)
+    small = small.quantize(colors=c, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
+    im2 = small.resize((w, h), Image.BILINEAR)
+    im2 = ImageEnhance.Color(im2).enhance(0.88); im2 = ImageEnhance.Contrast(im2).enhance(1.06)
+    b = io.BytesIO(); im2.save(b, "JPEG", quality=50); return Image.open(b).convert("RGB")
 dtype = torch.float16 if sys.argv[2] == "fp16" else torch.bfloat16
 pipe = Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-4B", torch_dtype=dtype)
 pipe.enable_model_cpu_offload()
@@ -191,6 +200,7 @@ for t in tasks:
     if a.mean() < 3:
         print("SCHWARZBILD", dst.name, flush=True); sys.exit(3)
     dst.parent.mkdir(parents=True, exist_ok=True)
+    img = ps2(img)
     img.save(dst)
     print("BILD", dst.name, f"{time.time()-t0:.1f}s", flush=True)
 '''
