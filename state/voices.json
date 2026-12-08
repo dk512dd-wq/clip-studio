@@ -1,0 +1,13 @@
+{
+ "hfw": {"library_name": "Commander Blake", "stability": 0.5},
+ "rekrut": {"library_name": "GTA Rekrut Schulz", "stability": 0.5},
+ "frau_a": {"description": "German speaking woman in her fifties, proud loud mother voice, high pitched and exaggerated like an anime dub, very expressive, fast, comedic", "stability": 0.5},
+ "frau_b": {"description": "German speaking woman around forty, snobby bragging voice, nasal and high pitched, exaggerated anime dub style, comedic", "stability": 0.5},
+ "frau_c": {"description": "German speaking young woman in her twenties, bright very high pitched cheerful voice, exaggerated anime dub style, giggly", "stability": 0.5},
+ "frau_d": {"description": "German speaking older woman around sixty, warm but quiet shy voice that becomes proud, slightly high pitched, anime dub style", "stability": 0.5},
+ "mann_a": {"description": "German speaking man in his fifties, grumpy strict father voice, slightly high and exaggerated like an anime dub, comedic outbursts", "stability": 0.5},
+ "mann_b": {"description": "German speaking man around forty, very serious formal official voice, slightly high pitched and exaggerated like an anime dub, dramatic pauses", "stability": 0.5},
+ "mann_c": {"description": "German speaking young man in his twenties, cool relaxed voice but high pitched and exaggerated like an anime dub, confident and dry humor", "stability": 0.5},
+ "kind": {"description": "German speaking boy about eight years old, very high pitched excited child voice, exaggerated anime dub style", "stability": 0.5},
+ "lehrerin": {"description": "German speaking female teacher around thirty five, friendly but strict, high pitched exaggerated anime dub style, gasps easily", "stability": 0.5}
+}
