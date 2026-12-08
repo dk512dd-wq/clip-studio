@@ -1,0 +1,33 @@
+{
+ "id": "v09", "title": "Die Feldjäger überwachen dich", "hook": "POV: Du bist zu perfekt", "hook_sec": 3.5,
+ "cast": {
+  "fj1": {"voice": "mann_a", "soldier": true, "look": "German military police sergeant around fifty, chubby, moustache, red beret, MP armband, Flecktarn uniform"},
+  "fj2": {"voice": "mann_b", "soldier": true, "look": "German military police officer around thirty, thin, nervous, red beret, MP armband, Flecktarn uniform"},
+  "rekrut": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true}
+ },
+ "stills": {
+  "k_buero": {"prompt": "Dim investigation office in a barracks, two military policemen with red berets stand in front of a pin board with photos connected by red string, desk lamp, warm light", "refs": ["@fj1", "@fj2", "ref:style_totale.png"]},
+  "k_fj1": {"prompt": "Medium close-up of the chubby military policeman with moustache and red beret in front of a pin board with photos, serious frown", "refs": ["@fj1", "ref:style_totale.png"]},
+  "k_fj2": {"prompt": "Medium close-up of the thin nervous military policeman with red beret holding a file folder, sweating", "refs": ["@fj2", "ref:style_totale.png"]},
+  "k_cam1": {"prompt": "Security camera view from a high corner of a barracks room at night, the young recruit sleeping perfectly straight in a perfectly made bed, fisheye distortion, green night tint", "refs": ["@rekrut"]},
+  "k_cam2": {"prompt": "Security camera view from a high corner, the young recruit in Flecktarn uniform folding a shirt with a ruler on a bed, fisheye distortion", "refs": ["@rekrut"]},
+  "k_cam3": {"prompt": "Security camera view from a high corner of a barracks corridor, the young recruit polishing his boots until they shine, fisheye distortion", "refs": ["@rekrut"]},
+  "k_cam4": {"prompt": "Security camera view of a sports field at dawn, the young recruit running laps alone, fisheye distortion", "refs": ["@rekrut"]},
+  "k_fj1_wut": {"prompt": "Close-up of the chubby military policeman with moustache slamming his fist on a desk, red face, frustrated", "refs": ["@fj1"]},
+  "k_rekrut": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting on a perfectly made barracks bed, relaxed, looking up at a hidden camera in the corner with a dry smile", "refs": ["@rekrut", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "talk", "who": "fj1", "still": "k_fj1", "line": "[suspicious] Kein einziger Fehltag. Seit sechs Monaten.", "acting": "suspicious, taps on a photo"},
+  {"id": "02", "kind": "talk", "who": "fj2", "still": "k_fj2", "line": "[nervous] Der Spind ist immer perfekt. Da stimmt was nicht.", "acting": "nervous, flips through a file"},
+  {"id": "03", "kind": "still", "still": "k_cam1", "sec": 1.8, "zoom": "none", "sub": "KAMERA 03  22:00"},
+  {"id": "04", "kind": "still", "still": "k_cam2", "sec": 1.8, "zoom": "none", "sub": "KAMERA 03  05:30"},
+  {"id": "05", "kind": "still", "still": "k_cam3", "sec": 1.8, "zoom": "none", "sub": "KAMERA 07  06:10"},
+  {"id": "06", "kind": "still", "still": "k_cam4", "sec": 1.8, "zoom": "none", "sub": "KAMERA 11  06:45"},
+  {"id": "07", "kind": "talk", "who": "fj1", "still": "k_buero", "line": "[frustrated] Wir haben alles überwacht. Nichts.", "acting": "frustrated, throws the file on the desk"},
+  {"id": "08", "kind": "react", "still": "k_fj1_wut", "sec": 1.1},
+  {"id": "09", "kind": "talk", "who": "fj2", "still": "k_fj2", "line": "[desperate] Vielleicht ist er einfach ein guter Soldat?", "acting": "desperate shrug"},
+  {"id": "10", "kind": "talk", "who": "fj1", "still": "k_fj1", "line": "[outraged] Unmöglich.", "acting": "outraged"},
+  {"id": "11", "kind": "talk", "who": "rekrut", "still": "k_rekrut", "line": "[dry] Sechs Monate Überwachung, um einen ordentlichen Spind zu bestätigen. Folgt für mehr.", "acting": "dry smile, looks at the camera"}
+ ],
+ "endcard": {"still": "k_rekrut", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}

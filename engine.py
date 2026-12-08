@@ -456,7 +456,7 @@ def push(ctx, msg):
     if not ctx.token:
         log("kein GITHUB_TOKEN, ueberspringe push"); return
     g = ["git", "-C", str(ctx.repo)]
-    sh(g + ["add", "-A", "out", "state"])
+    sh(g + ["add", "-A"])
     if sh(g + ["diff", "--cached", "--quiet"], check=False).returncode == 0:
         return
     sh(g + ["-c", "user.name=kaggle-engine", "-c", "user.email=engine@users.noreply.github.com", "commit", "-q", "-m", msg])

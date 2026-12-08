@@ -1,0 +1,36 @@
+{
+ "id": "v10", "title": "Mein Freund ist bei der Bundeswehr",
+ "cast": {
+  "f1": {"voice": "frau_b", "look": "German young woman around twenty five, blonde long hair, pink top, lots of jewelry, bragging"},
+  "f2": {"voice": "frau_c", "look": "German young woman around twenty five, black bob haircut, beige blazer, arrogant"},
+  "f3": {"voice": "frau_d", "look": "German young woman around twenty five, brown hair in a braid, simple black sweater, quiet and kind"},
+  "freund": {"voice": "mann_c", "soldier": true, "look": "German soldier around twenty seven, short dark hair, clean shaven, athletic, confident smile"}
+ },
+ "stills": {
+  "k_sofa": {"prompt": "Three young women sitting on a sofa in a bright living room with coffee mugs, chatting, big window with a view of a green meadow, warm daylight", "refs": ["@f1", "@f2", "@f3", "ref:style_totale.png"]},
+  "k_f1": {"prompt": "Medium close-up of the blonde woman in a pink top on a sofa, bragging, flipping her hair", "refs": ["@f1", "ref:style_totale.png"]},
+  "k_f2": {"prompt": "Medium close-up of the woman with black bob and beige blazer on a sofa, arrogant smile, holding a coffee mug", "refs": ["@f2", "ref:style_totale.png"]},
+  "k_f3": {"prompt": "Medium close-up of the quiet woman with brown braid and black sweater on a sofa, calm modest smile", "refs": ["@f3", "ref:style_totale.png"]},
+  "k_lachen": {"prompt": "The blonde woman and the woman with black bob laughing loudly on the sofa, pointing at their friend", "refs": ["@f1", "@f2", "ref:style_totale.png"]},
+  "k_heli": {"prompt": "Wide shot of a green meadow behind a house, a German military transport helicopter with camouflage paint lands, grass blowing, sunny day", "refs": ["ref:style_totale.png"]},
+  "k_freund": {"prompt": "The athletic soldier in Flecktarn uniform walks from a landed military helicopter across a meadow toward the house, full body, confident", "refs": ["@freund", "ref:style_totale.png"]},
+  "k_freund_nah": {"prompt": "Medium close-up of the athletic soldier in Flecktarn uniform standing in the doorway of a living room, warm smile, helmet under his arm", "refs": ["@freund", "ref:style_totale.png"]},
+  "k_f1_shock": {"prompt": "Close-up of the blonde woman in a pink top, jaw dropped, coffee mug tilted", "refs": ["@f1"]},
+  "k_f2_shock": {"prompt": "Close-up of the woman with black bob, eyes wide open in disbelief", "refs": ["@f2"]},
+  "k_f3_cta": {"prompt": "Medium close-up of the quiet woman with brown braid standing up from the sofa, looking back into the camera with a sweet confident smile, holding the soldier's hand", "refs": ["@f3", "ref:style_totale.png"]}
+ },
+ "shots": [
+  {"id": "01", "kind": "talk", "who": "f1", "still": "k_f1", "line": "[bragging] Mein Freund ist Anwalt. Er kauft mir alles.", "acting": "bragging, flips her hair"},
+  {"id": "02", "kind": "talk", "who": "f2", "still": "k_f2", "line": "[arrogant] Meiner hat ein Start-up. Fünf Mitarbeiter.", "acting": "arrogant smile"},
+  {"id": "03", "kind": "talk", "who": "f1", "still": "k_sofa", "line": "[curious] Und deiner, Lena?", "acting": "the blonde turns to the quiet woman"},
+  {"id": "04", "kind": "talk", "who": "f3", "still": "k_f3", "line": "[calm] Der ist bei der Bundeswehr.", "acting": "calm modest smile"},
+  {"id": "05", "kind": "talk", "who": "f2", "still": "k_lachen", "line": "[laughing] Bundeswehr? Sieht man den überhaupt mal?", "acting": "laughing and pointing"},
+  {"id": "06", "kind": "motion", "still": "k_heli", "sec": 4, "use": 3.0, "prompt": "A military helicopter slowly lands on the meadow, rotor spinning, grass blowing wildly"},
+  {"id": "07", "kind": "motion", "still": "k_freund", "sec": 4, "use": 3.0, "prompt": "The soldier walks confidently across the meadow toward the camera, helicopter behind him"},
+  {"id": "08", "kind": "talk", "who": "freund", "still": "k_freund_nah", "line": "[warm, confident] Hey Schatz. Urlaub ist genehmigt. Steig ein.", "acting": "warm smile, nods toward the helicopter"},
+  {"id": "09", "kind": "react", "still": "k_f1_shock", "sec": 1.0},
+  {"id": "10", "kind": "react", "still": "k_f2_shock", "sec": 0.9},
+  {"id": "11", "kind": "talk", "who": "f3", "still": "k_f3_cta", "line": "[sweet, dry] Man sieht ihn. Wenn er landet. Folgt für mehr.", "acting": "sweet confident smile"}
+ ],
+ "endcard": {"still": "k_freund", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+}
