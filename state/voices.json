@@ -33,12 +33,14 @@
  "mann_a": {
   "description": "German speaking man in his fifties, grumpy strict father voice, slightly high and exaggerated like an anime dub, comedic outbursts",
   "stability": 0.5,
-  "fallback": "hfw"
+  "fallback": "hfw",
+  "voice_id": "mivp7xzlNYYl9sIU16qB"
  },
  "mann_b": {
   "description": "German speaking man around forty, very serious formal official voice, slightly high pitched and exaggerated like an anime dub, dramatic pauses",
   "stability": 0.5,
-  "fallback": "hfw"
+  "fallback": "hfw",
+  "voice_id": "PEHuwa7EtHgz6rHWjvH9"
  },
  "mann_c": {
   "description": "German speaking young man in his twenties, cool relaxed voice but high pitched and exaggerated like an anime dub, confident and dry humor",
