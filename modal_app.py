@@ -5,6 +5,7 @@ Secrets in Modal: 'elevenlabs' (ELEVENLABS_API_KEY) und 'github' (GITHUB_TOKEN).
 Ergebnisse gehen per git push auf den Zweig gta-engine, wie bei Kaggle.
 """
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -59,7 +60,9 @@ secrets = [modal.Secret.from_name("elevenlabs"), modal.Secret.from_name("github"
 
 
 def sh(cmd, check=True, cwd=None, env=None):
-    print("$", cmd if isinstance(cmd, str) else " ".join(map(str, cmd))[:300], flush=True)
+    shown = cmd if isinstance(cmd, str) else " ".join(map(str, cmd))[:300]
+    shown = re.sub(r"x-access-token:[^@]+@", "x-access-token:***@", shown)
+    print("$", shown, flush=True)
     r = subprocess.run(cmd, shell=isinstance(cmd, str), cwd=cwd, env=env)
     if check and r.returncode != 0:
         raise RuntimeError(f"Befehl fehlgeschlagen (Code {r.returncode})")
