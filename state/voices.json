@@ -63,6 +63,7 @@
  "held": {
   "library_name": "Dylan Carter",
   "stability": 0.5,
-  "fallback": "mann_c"
+  "fallback": "mann_c",
+  "voice_id": "5Axpbpycg8qWQ7LexavI"
  }
 }
