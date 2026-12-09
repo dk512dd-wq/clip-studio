@@ -386,6 +386,20 @@ def vdur(path):
         return dur(path)
 
 
+def loudness(path):
+    """Integrierte Lautheit (LUFS) einer Sprachzeile."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(path), "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    vals = re.findall(r"I:\s*(-?[0-9.]+) LUFS", r)
+    try:
+        return float(vals[-1])
+    except (IndexError, ValueError):
+        return SPEECH_LUFS
+
+
+SPEECH_LUFS = -16.0   # alle Stimmen gleich laut
+
+
 def stage_assemble(ctx, job):
     jd = ctx.out / job["id"]; tmp = ctx.work / f"asm_{job['id']}"
     shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
@@ -466,7 +480,9 @@ def stage_assemble(ctx, job):
     for k, (st, a) in enumerate(speech):
         inputs += ["-i", a]
         ms = int(round(st * 1000))
-        fc.append(f"[{si+k}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms}[s{k}]")
+        gain = max(-12.0, min(24.0, SPEECH_LUFS - loudness(a)))
+        fc.append(f"[{si+k}:a]aresample=44100,aformat=channel_layouts=stereo,volume={gain:.1f}dB,"
+                  f"adelay={ms}|{ms}[s{k}]")
     fc.append("".join(f"[s{k}]" for k in range(len(speech))) +
               f"amix=inputs={len(speech)}:duration=longest:normalize=0,apad,atrim=0:{total:.3f}[sp]")
     music = ctx.repo / "music" / "ps2.mp3"
