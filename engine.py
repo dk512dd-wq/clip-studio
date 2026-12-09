@@ -377,10 +377,19 @@ def seg_still(img, dst, seconds, zoom="slow", darken=0.0):
        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", dst)
 
 
+def vdur(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration",
+                          "-of", "csv=p=0", str(path)], capture_output=True, text=True).stdout.strip()
+    try:
+        return float(out)
+    except ValueError:
+        return dur(path)
+
+
 def stage_assemble(ctx, job):
     jd = ctx.out / job["id"]; tmp = ctx.work / f"asm_{job['id']}"
     shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
-    segs, subs, t = [], [], 0.0
+    segs, subs, speech, t = [], [], [], 0.0
     for s in job["shots"]:
         k, sid = s["kind"], s["id"]
         dst = tmp / f"{sid}.mp4"
@@ -394,7 +403,8 @@ def stage_assemble(ctx, job):
             else:   # Notfall: Standbild mit leichtem Zoom
                 log("WARNUNG: Clip fehlt, nutze Standbild", sid)
                 seg_still(still, tmp / "s.mp4", sec, "in"); seg_video(tmp / "s.mp4", dst, audio=a)
-            sec = dur(dst)
+            sec = vdur(dst)
+            speech.append((t, a))
             text = clean_line(s["line"])
             parts = chunks(text)
             total = sum(len(p) for p in parts)
@@ -409,7 +419,7 @@ def stage_assemble(ctx, job):
             else:
                 log("WARNUNG: Motion-Clip fehlt, nutze Standbild", sid)
                 seg_still(still, dst, sec, "in")
-            sec = dur(dst)
+            sec = vdur(dst)
             if s.get("sub"):
                 subs.append((t, t + sec, s["sub"]))
         else:   # still / react / insert
@@ -417,7 +427,7 @@ def stage_assemble(ctx, job):
             seg_still(still, dst, sec, s.get("zoom", "crash" if k == "react" else "in"))
             if s.get("sub"):
                 subs.append((t, t + sec, s["sub"]))
-        segs.append(dst); t += dur(dst)
+        segs.append(dst); t += vdur(dst)
     story_end = t
     # Endcard + Abspann
     ec = job.get("endcard", {})
@@ -427,8 +437,8 @@ def stage_assemble(ctx, job):
     # zusammenfuegen
     lst = tmp / "list.txt"
     lst.write_text("".join(f"file '{p}'\n" for p in segs))
-    ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", tmp / "story.mp4")
-    total = dur(tmp / "story.mp4")
+    ff("-f", "concat", "-safe", "0", "-i", lst, "-an", "-c", "copy", tmp / "story.mp4")
+    total = vdur(tmp / "story.mp4")
     # Text-Overlays
     ovs = []
     for i, (a, b, txt) in enumerate(subs):
@@ -451,9 +461,17 @@ def stage_assemble(ctx, job):
         inputs += ["-i", p]
         fc.append(f"{last}[{i+1}:v]overlay=0:{y}:enable='between(t,{a:.3f},{b:.3f})'[v{i}]")
         last = f"[v{i}]"
+    # Sprache: jede Zeile exakt an die Startzeit ihres Bildes legen (kein Drift durch Segment-Ton)
+    si = len(ovs) + 1
+    for k, (st, a) in enumerate(speech):
+        inputs += ["-i", a]
+        ms = int(round(st * 1000))
+        fc.append(f"[{si+k}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms}[s{k}]")
+    fc.append("".join(f"[s{k}]" for k in range(len(speech))) +
+              f"amix=inputs={len(speech)}:duration=longest:normalize=0,apad,atrim=0:{total:.3f}[sp]")
     music = ctx.repo / "music" / "ps2.mp3"
-    mi = len(ovs) + 1
-    fc.append(f"[0:a]volume=1.0[sp];[{mi}:a]volume={job.get('music_volume', 0.25)},"
+    mi = si + len(speech)
+    fc.append(f"[{mi}:a]volume={job.get('music_volume', 0.25)},"
               f"afade=t=out:st={max(0,total-1.5):.2f}:d=1.5[mu];[sp][mu]amix=inputs=2:duration=first:normalize=0,"
               f"alimiter=limit=0.95[a]")
     final = jd / f"{job['id']}.mp4"
