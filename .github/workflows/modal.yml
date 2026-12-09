@@ -21,10 +21,12 @@ jobs:
       - run: pip install -q modal
       - name: Videos starten
         env:
-          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
-          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          MODAL_CMD: ${{ secrets.MODAL_TOKEN_CMD }}
           MODAL_IMAGE_BUILDER_VERSION: "2025.06"
         run: |
+          export MODAL_TOKEN_ID=$(echo "$MODAL_CMD" | grep -o 'ak-[A-Za-z0-9]*' | head -1)
+          export MODAL_TOKEN_SECRET=$(echo "$MODAL_CMD" | grep -o 'as-[A-Za-z0-9]*' | head -1)
+          echo "::add-mask::$MODAL_TOKEN_SECRET"
           JOBS=$(tr -d ' \n' < MODAL_JOBS.txt)
           echo "Videos: $JOBS"
           modal run --detach modal_app.py --jobs "$JOBS" --spawn
