@@ -1,0 +1,8 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.10,81,480x832,4,67,ok,quelle=2026-12-09-07h48m14s_seed42_Medium close-up of the blond recruit with undercut in Flecktarn uniform on a bunk bed holding an env.mp4
+02,talk,infinitetalk,2.35,61,480x832,4,33,ok,quelle=2026-12-09-07h48m48s_seed42_Medium close-up of the female recruit with a tight bun in Flecktarn uniform on a bunk bed holding an.mp4
+03,talk,infinitetalk,1.62,45,480x832,4,24,ok,"quelle=2026-12-09-07h49m13s_seed42_Medium close-up of the young recruit in Flecktarn uniform on a bunk bed slowly opening an envelope,.mp4"
+06,talk,infinitetalk,3.48,89,480x832,4,57,ok,"quelle=2026-12-09-07h50m10s_seed42_Medium close-up of the young recruit in Flecktarn uniform on a bunk bed slowly opening an envelope,.mp4"
+08,talk,infinitetalk,2.88,77,480x832,4,44,ok,"quelle=2026-12-09-07h50m55s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks doorway, one eyebrow raised.mp4"
+09,talk,infinitetalk,2.95,77,480x832,4,44,ok,"quelle=2026-12-09-07h51m40s_seed42_Medium close-up of the young recruit in Flecktarn uniform holding a salary statement, looking into t.mp4"
+07,motion,i2v,4.00,65,480x832,4,51,ok,"quelle=2026-12-09-07h52m41s_seed42_All three recruits jump up and cheer, throwing papers in the air. GTA San Andreas PS2 cutscene style.mp4"
