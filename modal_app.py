@@ -147,10 +147,14 @@ def run_engine(jobs: list[str]):
 
 
 @app.local_entrypoint()
-def main(jobs: str = "v01", setup: bool = False):
-    """modal run modal_app.py --jobs v01,v02   (mit --setup nur Gewichte laden)"""
+def main(jobs: str = "v01", setup: bool = False, spawn: bool = False):
+    """modal run modal_app.py --jobs v01,v02   (mit --setup nur Gewichte laden, mit --spawn ohne Warten)"""
     if setup:
         setup_weights.remote()
         return
     liste = [j.strip() for j in jobs.split(",") if j.strip()]
+    if spawn:
+        call = run_engine.spawn(liste)
+        print("Gestartet:", liste, call.object_id)
+        return
     print(run_engine.remote(liste))

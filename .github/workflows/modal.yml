@@ -1,0 +1,30 @@
+name: Modal-Videos
+on:
+  push:
+    branches: [gta-engine]
+    paths: [MODAL_JOBS.txt]
+  workflow_dispatch:
+concurrency:
+  group: modal
+  cancel-in-progress: false
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gta-engine
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q modal
+      - name: Videos starten
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          MODAL_IMAGE_BUILDER_VERSION: "2025.06"
+        run: |
+          JOBS=$(tr -d ' \n' < MODAL_JOBS.txt)
+          echo "Videos: $JOBS"
+          modal run --detach modal_app.py --jobs "$JOBS" --spawn
