@@ -131,6 +131,13 @@ def pick_model(ctx):
     return ctx.tts_model
 
 
+def max_volume(path):
+    r = subprocess.run(["ffmpeg", "-i", str(path), "-af", "volumedetect", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    m = re.findall(r"max_volume: (-?[0-9.]+) dB", r)
+    return float(m[-1]) if m else -99.0
+
+
 def stage_tts(ctx, job):
     od = ctx.out / job["id"] / "audio"; od.mkdir(parents=True, exist_ok=True)
     model = pick_model(ctx)
@@ -148,17 +155,22 @@ def stage_tts(ctx, job):
                                    "style": v.get("style", 0.0), "use_speaker_boost": True}}
         if model != "eleven_multilingual_v2":
             body["language_code"] = "de"
-        try:
-            audio = ctx.eleven.post(f"/v1/text-to-speech/{v['voice_id']}", body, raw=True,
-                                    params={"output_format": "mp3_44100_128"})
-        except RuntimeError as e:
-            if "language_code" in str(e):
-                body.pop("language_code"); audio = ctx.eleven.post(f"/v1/text-to-speech/{v['voice_id']}", body, raw=True,
-                                                                     params={"output_format": "mp3_44100_128"})
-            else:
-                raise
         raw = od / f"{s['id']}_raw.mp3"
-        raw.write_bytes(audio)
+        for attempt in range(4):   # fast stumme Aufnahmen neu holen
+            try:
+                audio = ctx.eleven.post(f"/v1/text-to-speech/{v['voice_id']}", body, raw=True,
+                                        params={"output_format": "mp3_44100_128"})
+            except RuntimeError as e:
+                if "language_code" in str(e):
+                    body.pop("language_code"); audio = ctx.eleven.post(f"/v1/text-to-speech/{v['voice_id']}", body, raw=True,
+                                                                         params={"output_format": "mp3_44100_128"})
+                else:
+                    raise
+            raw.write_bytes(audio)
+            peak = max_volume(raw)
+            if peak > -30:
+                break
+            log("WARNUNG: TTS fast stumm, neuer Versuch", job["id"], s["id"], f"{peak:.1f} dB")
         # Stille vorne/hinten kuerzen, Lautheit angleichen
         ff("-i", raw, "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
            "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,"
