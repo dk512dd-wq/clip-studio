@@ -1,0 +1,8 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.93,53,480x832,4,93,ok,"quelle=2026-12-09-07h34m53s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, pointing angrily at s.mp4"
+02,talk,infinitetalk,2.69,69,480x832,4,39,ok,quelle=2026-12-09-07h35m33s_seed42_Medium close-up of the young recruit in Flecktarn uniform sitting up on a bunk bed holding a smartph.mp4
+03,talk,infinitetalk,3.47,89,480x832,4,57,ok,"quelle=2026-12-09-07h36m30s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, pointing angrily at s.mp4"
+05,talk,infinitetalk,3.39,89,480x832,4,57,ok,"quelle=2026-12-09-07h37m28s_seed42_Medium close-up of the young recruit in Flecktarn uniform sitting in a barracks room, only one perso.mp4"
+07,talk,infinitetalk,3.51,89,480x832,4,57,ok,"quelle=2026-12-09-07h38m26s_seed42_Close-up of the stern sergeant in Flecktarn uniform with raised eyebrows, impressed and surprised. T.mp4"
+09,talk,infinitetalk,2.94,77,480x832,4,44,ok,quelle=2026-12-09-07h39m11s_seed42_Medium close-up of the young recruit in Flecktarn uniform on a bunk bed looking into the camera with.mp4
+08,motion,i2v,4.00,65,480x832,4,53,ok,quelle=2026-12-09-07h40m14s_seed42_The sergeant sits next to the recruit on the bed and writes notes while the recruit explains on the.mp4
