@@ -10,3 +10,9 @@ id,mode,model,audio_s,frames,res,steps,render_s,status,note
 14,talk,infinitetalk,1.89,49,480x832,4,338,ok,"quelle=2026-12-08-22h07m30s_seed42_The grey-haired woman in a green blouse proudly hugs her son, a young soldier in Flecktarn uniform,.mp4"
 15,talk,infinitetalk,2.36,61,480x832,4,448,ok,quelle=2026-12-08-22h15m00s_seed42_Medium close-up of the young soldier in Flecktarn uniform in a kitchen looking directly into the cam.mp4
 07,motion,i2v,4.00,65,480x832,4,489,ok,"quelle=2026-12-08-22h23m32s_seed42_The young soldier in combat boots steps confidently into the kitchen through the door and stops, the.mp4"
+04,talk,infinitetalk,1.31,37,480x832,4,74,ok,quelle=2026-12-09-07h55m25s_seed42_Medium close-up of the woman with dark curly hair and red cardigan sitting at a kitchen table with a.mp4
+05,talk,infinitetalk,2.03,53,480x832,4,29,ok,"quelle=2026-12-09-07h55m55s_seed42_Medium close-up of the grey-haired woman in a green blouse at a kitchen table, shy, looking down at.mp4"
+08,talk,infinitetalk,3.67,93,480x832,4,60,ok,"quelle=2026-12-09-07h56m56s_seed42_Medium close-up of the young soldier in Flecktarn uniform standing in a cozy kitchen, confident frie.mp4"
+10,talk,infinitetalk,3.30,85,480x832,4,59,ok,"quelle=2026-12-09-07h57m55s_seed42_Medium close-up of the young soldier in Flecktarn uniform standing in a cozy kitchen, confident frie.mp4"
+14,talk,infinitetalk,1.84,49,480x832,4,27,ok,"quelle=2026-12-09-07h58m23s_seed42_Close-up of the grey-haired woman in a green blouse smiling proudly with teary eyes, cozy kitchen, o.mp4"
+15,talk,infinitetalk,2.60,69,480x832,4,39,ok,quelle=2026-12-09-07h59m03s_seed42_Medium close-up of the young soldier in Flecktarn uniform in a kitchen looking directly into the cam.mp4
