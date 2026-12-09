@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.11,81,480x832,4,69,ok,quelle=2026-12-09-08h09m28s_seed42_Medium close-up of the woman with long dark hair in a black evening dress at a candlelit rooftop tab.mp4
+02,talk,infinitetalk,1.37,37,480x832,4,20,ok,"quelle=2026-12-09-08h09m49s_seed42_Medium close-up of the man in a white shirt at a candlelit rooftop table at sunset, calm relaxed smi.mp4"
+03,talk,infinitetalk,3.30,85,480x832,4,58,ok,quelle=2026-12-09-08h10m48s_seed42_Medium close-up of the woman with long dark hair in a black evening dress at a candlelit rooftop tab.mp4
+04,talk,infinitetalk,2.65,69,480x832,4,39,ok,"quelle=2026-12-09-08h11m28s_seed42_Medium close-up of the man in a white shirt at a candlelit rooftop table at sunset, calm relaxed smi.mp4"
+05,talk,infinitetalk,2.51,65,480x832,4,36,ok,"quelle=2026-12-09-08h12m04s_seed42_Medium close-up of the woman in a black evening dress standing on a rooftop terrace at sunset, arrog.mp4"
+07,talk,infinitetalk,2.24,57,480x832,4,31,ok,"quelle=2026-12-09-08h12m37s_seed42_The man now wears a Bundeswehr pilot flight suit in olive green with a helmet under his arm, standin.mp4"
+09,talk,infinitetalk,1.83,49,480x832,4,26,ok,"quelle=2026-12-09-08h13m04s_seed42_Close-up of the waiter with moustache and bow tie saluting with a serious face, napkin over his arm..mp4"
+10,talk,infinitetalk,2.65,69,480x832,4,39,ok,"quelle=2026-12-09-08h13m43s_seed42_Close-up of the woman with long dark hair in a black evening dress, shocked, mouth open, hair blowin.mp4"
+11,talk,infinitetalk,2.85,73,480x832,4,42,ok,quelle=2026-12-09-08h14m25s_seed42_Medium close-up of the man in an olive green pilot flight suit looking into the camera with a dry sm.mp4
+06,motion,i2v,4.00,65,480x832,4,52,ok,"quelle=2026-12-09-08h15m28s_seed42_The military helicopter rises next to the rooftop, napkins and tablecloths fly through the air. GTA.mp4"
