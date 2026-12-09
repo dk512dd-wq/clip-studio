@@ -1,0 +1,8 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.62,93,480x832,4,109,ok,"quelle=2026-12-09-08h18m38s_seed42_Medium close-up of the stressed student in an oversized hoodie at a train station, holding his walle.mp4"
+04,talk,infinitetalk,1.34,37,480x832,4,21,ok,"quelle=2026-12-09-08h19m00s_seed42_Medium close-up of the conductor woman in a red jacket and red cap standing in a train aisle, friend.mp4"
+05,talk,infinitetalk,1.28,37,480x832,4,20,ok,"quelle=2026-12-09-08h19m21s_seed42_Medium close-up of the young soldier in Flecktarn uniform sitting by a train window, looking into th.mp4"
+06,talk,infinitetalk,2.08,53,480x832,4,29,ok,"quelle=2026-12-09-08h19m50s_seed42_Medium close-up of the train conductor woman in a red jacket and cap smiling warmly, giving a small.mp4"
+08,talk,infinitetalk,1.79,49,480x832,4,26,ok,quelle=2026-12-09-08h20m17s_seed42_The stressed student in a hoodie stands on the platform pressing his face against the window of the.mp4
+09,talk,infinitetalk,3.69,97,480x832,4,61,ok,"quelle=2026-12-09-08h21m19s_seed42_Medium close-up of the young soldier in Flecktarn uniform sitting by a train window, looking into th.mp4"
+03,motion,i2v,4.00,65,480x832,4,54,ok,quelle=2026-12-09-08h22m26s_seed42_The soldier walks calmly along the platform and steps into the train. GTA San Andreas PS2 cutscene s.mp4
