@@ -1,31 +1,171 @@
 {
- "id": "v18", "title": "Die erste Gehaltsabrechnung", "hook": "POV: Erster Monat bei der Bundeswehr", "hook_sec": 3.5,
+ "id": "v18",
+ "title": "Die erste Gehaltsabrechnung",
+ "hook": "POV: Erster Monat bei der Bundeswehr",
+ "hook_sec": 3.5,
  "cast": {
-  "rekrut": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true},
-  "r1": {"voice": "mann_c", "soldier": true, "look": "German recruit around twenty, blond undercut, cheeky"},
-  "r2": {"voice": "frau_c", "soldier": true, "look": "German female recruit around twenty, dark hair in a tight bun, energetic"},
-  "hfw": {"voice": "hfw", "ref": "hfw.png", "soldier": true}
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r1": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, blond undercut, cheeky"
+  },
+  "r2": {
+   "voice": "frau_c",
+   "soldier": true,
+   "look": "German female recruit around twenty, dark hair in a tight bun, energetic"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
  },
  "stills": {
-  "k_stube": {"prompt": "Barracks room, three recruits in Flecktarn uniform sit on their bunk beds each holding a closed white envelope, nervous tension, evening light", "refs": ["@rekrut", "@r1", "@r2", "ref:style_totale.png"]},
-  "k_r1": {"prompt": "Medium close-up of the blond recruit with undercut in Flecktarn uniform on a bunk bed holding an envelope, nervous grin", "refs": ["@r1", "ref:style_totale.png"]},
-  "k_r2": {"prompt": "Medium close-up of the female recruit with a tight bun in Flecktarn uniform on a bunk bed holding an envelope to her chest, excited", "refs": ["@r2", "ref:style_totale.png"]},
-  "k_rekrut": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform on a bunk bed slowly opening an envelope, focused", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_zettel": {"prompt": "Close-up of a salary statement paper with columns of numbers and an eagle emblem, the bottom total highlighted with a yellow marker, no readable text", "refs": ["ref:style_totale.png"]},
-  "k_jubel": {"prompt": "Three recruits in Flecktarn uniform jump up from their bunk beds cheering with arms raised, papers flying, barracks room", "refs": ["@rekrut", "@r1", "@r2", "ref:style_totale.png"]},
-  "k_hfw": {"prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks doorway, one eyebrow raised, tiny smile", "refs": ["@hfw", "ref:style_totale.png"]},
-  "k_rekrut_cta": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform holding a salary statement, looking into the camera with a happy grin", "refs": ["@rekrut", "ref:style_totale.png"]}
+  "k_stube": {
+   "prompt": "Barracks room, three recruits in Flecktarn uniform sit on their bunk beds each holding a closed white envelope, nervous tension, evening light",
+   "refs": [
+    "@rekrut",
+    "@r1",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r1": {
+   "prompt": "Medium close-up of the blond recruit with undercut in Flecktarn uniform on a bunk bed holding an envelope, nervous grin",
+   "refs": [
+    "@r1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the female recruit with a tight bun in Flecktarn uniform on a bunk bed holding an envelope to her chest, excited",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform on a bunk bed slowly opening an envelope, focused",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zettel": {
+   "prompt": "Close-up of a salary statement paper with columns of numbers and an eagle emblem, the bottom total highlighted with a yellow marker, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_jubel": {
+   "prompt": "Three recruits in Flecktarn uniform jump up from their bunk beds cheering with arms raised, papers flying, barracks room",
+   "refs": [
+    "@rekrut",
+    "@r1",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks doorway, one eyebrow raised, tiny smile",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform holding a salary statement, looking into the camera with a happy grin",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
  },
  "shots": [
-  {"id": "01", "kind": "talk", "who": "r1", "still": "k_r1", "line": "[nervous] Erster Monat. Wer traut sich zuerst?", "acting": "nervous grin, waves the envelope"},
-  {"id": "02", "kind": "talk", "who": "r2", "still": "k_r2", "line": "[excited] Ich nicht. Ich hab Angst.", "acting": "excited, clutching the envelope"},
-  {"id": "03", "kind": "talk", "who": "rekrut", "still": "k_rekrut", "line": "[calm] Okay. Ich mach's.", "acting": "calm, opens the envelope"},
-  {"id": "04", "kind": "still", "still": "k_stube", "sec": 1.4, "zoom": "in"},
-  {"id": "05", "kind": "still", "still": "k_zettel", "sec": 1.6, "zoom": "in"},
-  {"id": "06", "kind": "talk", "who": "rekrut", "still": "k_rekrut", "line": "[shocked, happy] Moment. Und Unterkunft und Essen sind schon drin?", "acting": "shocked and happy"},
-  {"id": "07", "kind": "motion", "still": "k_jubel", "sec": 4, "use": 2.8, "prompt": "All three recruits jump up and cheer, throwing papers in the air"},
-  {"id": "08", "kind": "talk", "who": "hfw", "still": "k_hfw", "line": "[dry] Ruhe. Und dann alle zum Sparplan.", "acting": "dry, tiny smile"},
-  {"id": "09", "kind": "talk", "who": "rekrut", "still": "k_rekrut_cta", "line": "[happy] Bester Monat ever. Folgt für mehr.", "acting": "happy grin to the camera"}
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "r1",
+   "still": "k_r1",
+   "line": "[nervous] Erster Monat. Wer traut sich zuerst?",
+   "acting": "nervous grin, waves the envelope"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[nervous] Ich nicht. Ich hab echt Angst.",
+   "acting": "excited, clutching the envelope"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[calm] Okay. Ich mach's.",
+   "acting": "calm, opens the envelope"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_stube",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_zettel",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[shocked, happy] Moment. Und Unterkunft und Essen sind schon drin?",
+   "acting": "shocked and happy"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_jubel",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "All three recruits jump up and cheer, throwing papers in the air"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Ruhe. Und dann alle zum Sparplan.",
+   "acting": "dry, tiny smile"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[happy] Bester Monat ever. Folgt für mehr.",
+   "acting": "happy grin to the camera"
+  }
  ],
- "endcard": {"still": "k_jubel", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_jubel",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }
