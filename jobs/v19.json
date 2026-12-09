@@ -67,6 +67,15 @@
     "@soldat",
     "ref:style_totale.png"
    ]
+  },
+  "k_kontrolle_solo": {
+   "prompt": "Medium close-up of the conductor woman in a red jacket and red cap standing in a train aisle, friendly, only one person in frame",
+   "refs": [
+    "@soldat",
+    "@kontrolle",
+    "ref:style_totale.png"
+   ],
+   "solo_crop_of": "k_zug"
   }
  },
  "shots": [
@@ -97,7 +106,7 @@
    "id": "04",
    "kind": "talk",
    "who": "kontrolle",
-   "still": "k_zug",
+   "still": "k_kontrolle_solo",
    "line": "[friendly] Die Fahrkarten, bitte.",
    "acting": "friendly, holds up the scanner"
   },

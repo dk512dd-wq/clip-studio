@@ -122,6 +122,15 @@
     "@sohn",
     "ref:style_totale.png"
    ]
+  },
+  "k_mama_stolz_solo": {
+   "prompt": "Close-up of the grey-haired woman in a green blouse smiling proudly with teary eyes, cozy kitchen, only one person in frame",
+   "refs": [
+    "@m4",
+    "@sohn",
+    "ref:style_totale.png"
+   ],
+   "solo_crop_of": "k_mama_stolz"
   }
  },
  "shots": [
@@ -150,10 +159,17 @@
    "acting": "excited, waves her phone"
   },
   {
+   "id": "04a",
+   "kind": "still",
+   "still": "k_total",
+   "sec": "0.9",
+   "zoom": "in"
+  },
+  {
    "id": "04",
    "kind": "talk",
    "who": "m1",
-   "still": "k_total",
+   "still": "k_m1",
    "line": "[curious] Und deiner, Helga?",
    "acting": "the woman with curly hair turns to the grey-haired woman"
   },
@@ -226,7 +242,7 @@
    "id": "14",
    "kind": "talk",
    "who": "m4",
-   "still": "k_mama_stolz",
+   "still": "k_mama_stolz_solo",
    "line": "[proud, tearful] Das ist mein Max.",
    "acting": "proud and emotional, hugging her son"
   },

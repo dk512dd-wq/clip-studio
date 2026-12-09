@@ -1,31 +1,205 @@
 {
- "id": "v06", "title": "Such dir einen richtigen Job",
+ "id": "v06",
+ "title": "Such dir einen richtigen Job",
  "cast": {
-  "vater": {"voice": "mann_a", "look": "German man around fifty five, grey hair, grey work overalls with a name tag, strict face"},
-  "sohn": {"voice": "mann_c", "look": "German young man around nineteen, short dark hair, black hoodie, calm confident"}
+  "vater": {
+   "voice": "mann_a",
+   "look": "German man around fifty five, grey hair, grey work overalls with a name tag, strict face"
+  },
+  "sohn": {
+   "voice": "mann_c",
+   "look": "German young man around nineteen, short dark hair, black hoodie, calm confident"
+  }
  },
  "stills": {
-  "k_zimmer": {"prompt": "Teenager bedroom at evening, the young man in a black hoodie sits at a desk with a laptop, his strict father in grey overalls stands in the open door behind him, warm lamp light", "refs": ["@sohn", "@vater", "ref:style_totale.png"]},
-  "k_vater": {"prompt": "Medium close-up of the strict father in grey work overalls standing in a bedroom doorway, arms crossed, annoyed", "refs": ["@vater", "ref:style_totale.png"]},
-  "k_sohn": {"prompt": "Medium close-up of the calm young man in a black hoodie at a desk with a laptop, turning around to look over his shoulder", "refs": ["@sohn", "ref:style_totale.png"]},
-  "k_laptop": {"prompt": "Close-up of a laptop screen showing an official acceptance letter with a black eagle emblem and a green check mark, no readable text, dark bedroom", "refs": ["ref:style_totale.png"]},
-  "k_vater_schulter": {"prompt": "The strict father in grey overalls leans over his son's shoulder and stares at the laptop screen, medium shot, bedroom", "refs": ["@vater", "@sohn", "ref:style_totale.png"]},
-  "k_vater_shock": {"prompt": "Close-up of the father in grey overalls, eyes wide, completely speechless, lit by a laptop screen", "refs": ["@vater"]},
-  "k_esstisch": {"prompt": "Next morning, the father now wears a Bundeswehr Flecktarn hoodie and sits proudly next to his son at a breakfast table, both drinking coffee, medium shot", "refs": ["@vater", "@sohn", "ref:style_totale.png"]},
-  "k_sohn_cta": {"prompt": "Medium close-up of the calm young man in a black hoodie at a breakfast table looking into the camera with a dry smirk", "refs": ["@sohn", "ref:style_totale.png"]}
+  "k_zimmer": {
+   "prompt": "Teenager bedroom at evening, the young man in a black hoodie sits at a desk with a laptop, his strict father in grey overalls stands in the open door behind him, warm lamp light",
+   "refs": [
+    "@sohn",
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater": {
+   "prompt": "Medium close-up of the strict father in grey work overalls standing in a bedroom doorway, arms crossed, annoyed",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn": {
+   "prompt": "Medium close-up of the calm young man in a black hoodie at a desk with a laptop, turning around to look over his shoulder",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_laptop": {
+   "prompt": "Close-up of a laptop screen showing an official acceptance letter with a black eagle emblem and a green check mark, no readable text, dark bedroom",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_schulter": {
+   "prompt": "The strict father in grey overalls leans over his son's shoulder and stares at the laptop screen, medium shot, bedroom",
+   "refs": [
+    "@vater",
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_shock": {
+   "prompt": "Close-up of the father in grey overalls, eyes wide, completely speechless, lit by a laptop screen",
+   "refs": [
+    "@vater"
+   ]
+  },
+  "k_esstisch": {
+   "prompt": "Next morning, the father now wears a Bundeswehr Flecktarn hoodie and sits proudly next to his son at a breakfast table, both drinking coffee, medium shot",
+   "refs": [
+    "@vater",
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_cta": {
+   "prompt": "Medium close-up of the calm young man in a black hoodie at a breakfast table looking into the camera with a dry smirk",
+   "refs": [
+    "@sohn",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_laptop_solo": {
+   "prompt": "Medium close-up of the calm young man in a black hoodie sitting at a desk looking at a laptop, bedroom at evening, only one person in frame, mouth closed",
+   "refs": [
+    "@vater",
+    "@sohn",
+    "ref:style_totale.png"
+   ],
+   "solo_crop_of": "k_vater_schulter"
+  },
+  "k_vater_laptop_solo": {
+   "prompt": "Medium close-up of the strict grey-haired father in grey work overalls leaning forward and staring down at a screen, bedroom at evening, only one person in frame",
+   "refs": [
+    "@vater",
+    "@sohn",
+    "ref:style_totale.png"
+   ],
+   "solo_crop_of": "k_vater_schulter"
+  },
+  "k_vater_esstisch_solo": {
+   "prompt": "Medium close-up of the grey-haired father in a Flecktarn hoodie holding a coffee cup at a breakfast table, proud, only one person in frame",
+   "refs": [
+    "@vater",
+    "@sohn",
+    "ref:style_totale.png"
+   ],
+   "solo_crop_of": "k_esstisch"
+  }
  },
  "shots": [
-  {"id": "01", "kind": "talk", "who": "vater", "still": "k_vater", "line": "[annoyed, loud] Sitzt du schon wieder am Laptop?", "acting": "annoyed, arms crossed"},
-  {"id": "02", "kind": "talk", "who": "vater", "still": "k_zimmer", "line": "[annoyed] Such dir endlich einen richtigen Job.", "acting": "father points at the laptop"},
-  {"id": "03", "kind": "talk", "who": "sohn", "still": "k_sohn", "line": "[calm] Komm mal her, Papa.", "acting": "calm, turns around"},
-  {"id": "04", "kind": "still", "still": "k_laptop", "sec": 1.5, "zoom": "in", "sub": "Zusage: Bundeswehr"},
-  {"id": "05", "kind": "talk", "who": "sohn", "still": "k_vater_schulter", "line": "[casual] Ausbildung, Führerschein und Gehalt ab dem ersten Tag.", "acting": "father reads the screen over the shoulder"},
-  {"id": "06", "kind": "talk", "who": "vater", "still": "k_vater_schulter", "line": "[surprised] Moment. Das ist ja mehr als ich verdiene.", "acting": "surprised, leans closer"},
-  {"id": "07", "kind": "react", "still": "k_vater_shock", "sec": 1.1},
-  {"id": "08", "kind": "still", "still": "k_esstisch", "sec": 1.0, "zoom": "in", "sub": "Am nächsten Morgen"},
-  {"id": "09", "kind": "motion", "still": "k_esstisch", "sec": 4, "use": 2.5, "prompt": "The father in the camouflage hoodie raises his coffee cup proudly and pats his son on the shoulder"},
-  {"id": "10", "kind": "talk", "who": "vater", "still": "k_esstisch", "line": "[proud] Mein Sohn ist bei der Bundeswehr. Hab ich immer gesagt.", "acting": "proud, chest out"},
-  {"id": "11", "kind": "talk", "who": "sohn", "still": "k_sohn_cta", "line": "[dry] Klar, Papa. Folgt für mehr.", "acting": "dry smirk to the camera"}
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[annoyed, loud] Sitzt du schon wieder am Laptop?",
+   "acting": "annoyed, arms crossed"
+  },
+  {
+   "id": "02a",
+   "kind": "still",
+   "still": "k_zimmer",
+   "sec": "0.9",
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[annoyed] Such dir endlich einen richtigen Job.",
+   "acting": "father points at the laptop"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn",
+   "line": "[calm] Komm mal her, Papa.",
+   "acting": "calm, turns around"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_laptop",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Zusage: Bundeswehr"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_laptop_solo",
+   "line": "[casual] Ausbildung, Führerschein und Gehalt ab dem ersten Tag.",
+   "acting": "father reads the screen over the shoulder"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_laptop_solo",
+   "line": "[surprised] Moment. Das ist ja mehr als ich verdiene.",
+   "acting": "surprised, leans closer"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_vater_shock",
+   "sec": 1.1
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_esstisch",
+   "sec": 1.0,
+   "zoom": "in",
+   "sub": "Am nächsten Morgen"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_esstisch",
+   "sec": 4,
+   "use": 2.5,
+   "prompt": "The father in the camouflage hoodie raises his coffee cup proudly and pats his son on the shoulder"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_esstisch_solo",
+   "line": "[proud] Mein Sohn ist bei der Bundeswehr. Hab ich immer gesagt.",
+   "acting": "proud, chest out"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "sohn",
+   "still": "k_sohn_cta",
+   "line": "[dry] Klar, Papa. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  }
  ],
- "endcard": {"still": "k_esstisch", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_esstisch",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }

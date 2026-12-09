@@ -78,6 +78,15 @@
     "@held",
     "ref:style_totale.png"
    ]
+  },
+  "k_date_geht_solo": {
+   "prompt": "Medium close-up of the woman in a black evening dress standing on a rooftop terrace at sunset, arrogant look, only one person in frame",
+   "refs": [
+    "@date",
+    "@held",
+    "ref:style_totale.png"
+   ],
+   "solo_crop_of": "k_date_geht"
   }
  },
  "shots": [
@@ -117,7 +126,7 @@
    "id": "05",
    "kind": "talk",
    "who": "date",
-   "still": "k_date_geht",
+   "still": "k_date_geht_solo",
    "line": "[arrogant] Ich date keine Soldaten. Tschüss.",
    "acting": "stands up and leaves"
   },

@@ -1,41 +1,244 @@
 {
- "id": "v02", "title": "Dein Onkel ist Soldat", "hook": "POV: Dein Onkel ist Soldat", "hook_sec": 3.5,
+ "id": "v02",
+ "title": "Dein Onkel ist Soldat",
+ "hook": "POV: Dein Onkel ist Soldat",
+ "hook_sec": 3.5,
  "cast": {
-  "lehrerin": {"voice": "lehrerin", "look": "German female school teacher around thirty five, glasses, brown hair in a ponytail, white blouse"},
-  "k1": {"voice": "kind", "look": "German boy about eight years old, short blond hair, blue t-shirt"},
-  "k2": {"voice": "kind", "look": "German boy about eight years old, red hair, freckles, green hoodie, cheeky face"},
-  "k3": {"voice": "kind", "look": "German boy about eight years old, dark curly hair, grey sweater, quiet shy face"},
-  "onkel": {"voice": "mann_c", "soldier": true, "look": "German man in his early thirties, short dark beard, sunglasses, muscular, confident smile"}
+  "lehrerin": {
+   "voice": "lehrerin",
+   "look": "German female school teacher around thirty five, glasses, brown hair in a ponytail, white blouse"
+  },
+  "k1": {
+   "voice": "kind",
+   "look": "German boy about eight years old, short blond hair, blue t-shirt"
+  },
+  "k2": {
+   "voice": "kind",
+   "look": "German boy about eight years old, red hair, freckles, green hoodie, cheeky face"
+  },
+  "k3": {
+   "voice": "kind",
+   "look": "German boy about eight years old, dark curly hair, grey sweater, quiet shy face"
+  },
+  "onkel": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German man in his early thirties, short dark beard, sunglasses, muscular, confident smile"
+  }
  },
  "stills": {
-  "k_klasse": {"prompt": "Wide shot of a colorful German primary school classroom, teacher standing at the front by the blackboard, three boys sitting at small desks, kids drawings on the wall, large windows, warm afternoon light", "refs": ["@lehrerin", "@k1", "@k3", "ref:style_totale.png"]},
-  "k_lehrerin": {"prompt": "Medium shot of the female teacher with glasses standing in front of a blackboard in a classroom, friendly, gesturing with both hands", "refs": ["@lehrerin", "ref:style_totale.png"]},
-  "k_kind1": {"prompt": "Medium close-up of the blond boy in a blue t-shirt sitting at a school desk, arms crossed, proud", "refs": ["@k1", "ref:style_totale.png"]},
-  "k_kind2": {"prompt": "Medium close-up of the red-haired boy with freckles in a green hoodie sitting at a school desk, cheeky smug grin", "refs": ["@k2", "ref:style_totale.png"]},
-  "k_kind3": {"prompt": "Medium close-up of the shy boy with dark curly hair and grey sweater sitting at a school desk, looking down", "refs": ["@k3", "ref:style_totale.png"]},
-  "k_kind2_lacht": {"prompt": "Medium close-up of the red-haired boy with freckles in a green hoodie laughing and pointing", "refs": ["@k2", "ref:style_totale.png"]},
-  "k_fenster": {"prompt": "View from behind: three boys and a female teacher standing at the big classroom window looking outside, full bodies visible, classroom desks in the foreground", "refs": ["@lehrerin", "@k1", "@k2", "ref:style_totale.png"]},
-  "k_draussen": {"prompt": "Sunny school yard seen through a window, a German soldier with beard and sunglasses stands next to a camouflaged military jeep, full body, waving up to the window, palm trees and power lines like Los Santos", "refs": ["@onkel", "ref:style_totale.png"]},
-  "k_lehrerin_shock": {"prompt": "Close-up of the female teacher with glasses, extremely shocked, mouth wide open, hand on her cheek", "refs": ["@lehrerin"]},
-  "k_kind2_shock": {"prompt": "Close-up of the red-haired boy with freckles, jaw dropped in disbelief", "refs": ["@k2"]},
-  "k_kind3_stolz": {"prompt": "Medium close-up of the shy boy with dark curly hair at the classroom window, now beaming with pride, big smile", "refs": ["@k3", "ref:style_totale.png"]},
-  "k_onkel_nah": {"prompt": "Medium close-up of the German soldier with beard and sunglasses leaning on a camouflaged military jeep in a sunny school yard, relaxed confident smile", "refs": ["@onkel", "ref:style_totale.png"]}
+  "k_klasse": {
+   "prompt": "Wide shot of a colorful German primary school classroom, teacher standing at the front by the blackboard, three boys sitting at small desks, kids drawings on the wall, large windows, warm afternoon light",
+   "refs": [
+    "@lehrerin",
+    "@k1",
+    "@k3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lehrerin": {
+   "prompt": "Medium shot of the female teacher with glasses standing in front of a blackboard in a classroom, friendly, gesturing with both hands",
+   "refs": [
+    "@lehrerin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind1": {
+   "prompt": "Medium close-up of the blond boy in a blue t-shirt sitting at a school desk, arms crossed, proud",
+   "refs": [
+    "@k1",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind2": {
+   "prompt": "Medium close-up of the red-haired boy with freckles in a green hoodie sitting at a school desk, cheeky smug grin",
+   "refs": [
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind3": {
+   "prompt": "Medium close-up of the shy boy with dark curly hair and grey sweater sitting at a school desk, looking down",
+   "refs": [
+    "@k3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kind2_lacht": {
+   "prompt": "Medium close-up of the red-haired boy with freckles in a green hoodie laughing and pointing",
+   "refs": [
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fenster": {
+   "prompt": "View from behind: three boys and a female teacher standing at the big classroom window looking outside, full bodies visible, classroom desks in the foreground",
+   "refs": [
+    "@lehrerin",
+    "@k1",
+    "@k2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_draussen": {
+   "prompt": "Sunny school yard seen through a window, a German soldier with beard and sunglasses stands next to a camouflaged military jeep, full body, waving up to the window, palm trees and power lines like Los Santos",
+   "refs": [
+    "@onkel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lehrerin_shock": {
+   "prompt": "Close-up of the female teacher with glasses, extremely shocked, mouth wide open, hand on her cheek",
+   "refs": [
+    "@lehrerin"
+   ]
+  },
+  "k_kind2_shock": {
+   "prompt": "Close-up of the red-haired boy with freckles, jaw dropped in disbelief",
+   "refs": [
+    "@k2"
+   ]
+  },
+  "k_kind3_stolz": {
+   "prompt": "Medium close-up of the shy boy with dark curly hair at the classroom window, now beaming with pride, big smile",
+   "refs": [
+    "@k3",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_onkel_nah": {
+   "prompt": "Medium close-up of the German soldier with beard and sunglasses leaning on a camouflaged military jeep in a sunny school yard, relaxed confident smile",
+   "refs": [
+    "@onkel",
+    "ref:style_totale.png"
+   ]
+  }
  },
  "shots": [
-  {"id": "01", "kind": "talk", "who": "lehrerin", "still": "k_lehrerin", "line": "[friendly] So, Kinder. Was machen eure Onkel beruflich?", "acting": "friendly, gesturing to the class"},
-  {"id": "02", "kind": "talk", "who": "k1", "still": "k_kind1", "line": "[proudly] Mein Onkel ist Pilot. Bei Lufthansa.", "acting": "proud, arms crossed"},
-  {"id": "03", "kind": "talk", "who": "k2", "still": "k_kind2", "line": "[smug] Meiner fährt Porsche.", "acting": "smug grin"},
-  {"id": "04", "kind": "talk", "who": "lehrerin", "still": "k_klasse", "line": "[curious] Und dein Onkel, Ben?", "acting": "teacher looks at the shy boy"},
-  {"id": "05", "kind": "talk", "who": "k3", "still": "k_kind3", "line": "[quietly] Der ist Soldat.", "acting": "shy, quiet"},
-  {"id": "06", "kind": "talk", "who": "k2", "still": "k_kind2_lacht", "line": "[laughs] Soldat? Der muss bestimmt nur putzen.", "acting": "laughing and pointing"},
-  {"id": "07", "kind": "still", "still": "k_kind3", "sec": 0.8, "zoom": "crash", "sub": "*Motorengeräusch*"},
-  {"id": "08", "kind": "motion", "still": "k_fenster", "sec": 4, "use": 3.2, "prompt": "The three boys jump up from their seats and run to the big window, the teacher follows, seen from behind, they press their hands against the glass"},
-  {"id": "09", "kind": "motion", "still": "k_draussen", "sec": 4, "use": 3.0, "prompt": "The soldier with sunglasses next to the military jeep looks up and waves to the window with a big smile, slow push-in"},
-  {"id": "10", "kind": "react", "still": "k_lehrerin_shock", "sec": 1.0},
-  {"id": "11", "kind": "react", "still": "k_kind2_shock", "sec": 0.9},
-  {"id": "12", "kind": "talk", "who": "k3", "still": "k_kind3_stolz", "line": "[proud, excited] Das ist mein Onkel.", "acting": "beaming with pride"},
-  {"id": "13", "kind": "talk", "who": "onkel", "still": "k_onkel_nah", "line": "[cool, relaxed] Na Kleiner? Tag der offenen Tür. Kommt alle mit.", "acting": "relaxed, waves the kids over"},
-  {"id": "14", "kind": "talk", "who": "lehrerin", "still": "k_lehrerin_shock", "line": "[stunned, breathless] Darf ich auch mit?", "acting": "stunned, fixing her hair"}
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "lehrerin",
+   "still": "k_lehrerin",
+   "line": "[friendly] So, Kinder. Was machen eure Onkel beruflich?",
+   "acting": "friendly, gesturing to the class"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "k1",
+   "still": "k_kind1",
+   "line": "[proudly] Mein Onkel ist Pilot. Bei Lufthansa.",
+   "acting": "proud, arms crossed"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "k2",
+   "still": "k_kind2",
+   "line": "[smug] Meiner fährt Porsche.",
+   "acting": "smug grin"
+  },
+  {
+   "id": "04a",
+   "kind": "still",
+   "still": "k_klasse",
+   "sec": "0.9",
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "lehrerin",
+   "still": "k_lehrerin",
+   "line": "[curious] Und dein Onkel, Ben?",
+   "acting": "teacher looks at the shy boy"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "k3",
+   "still": "k_kind3",
+   "line": "[quietly] Der ist Soldat.",
+   "acting": "shy, quiet"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "k2",
+   "still": "k_kind2_lacht",
+   "line": "[laughs] Soldat? Der muss bestimmt nur putzen.",
+   "acting": "laughing and pointing"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_kind3",
+   "sec": 0.8,
+   "zoom": "crash",
+   "sub": "*Motorengeräusch*"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_fenster",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The three boys jump up from their seats and run to the big window, the teacher follows, seen from behind, they press their hands against the glass"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_draussen",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier with sunglasses next to the military jeep looks up and waves to the window with a big smile, slow push-in"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_lehrerin_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_kind2_shock",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "k3",
+   "still": "k_kind3_stolz",
+   "line": "[proud, excited] Das ist mein Onkel.",
+   "acting": "beaming with pride"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "onkel",
+   "still": "k_onkel_nah",
+   "line": "[cool, relaxed] Na Kleiner? Tag der offenen Tür. Kommt alle mit.",
+   "acting": "relaxed, waves the kids over"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "lehrerin",
+   "still": "k_lehrerin_shock",
+   "line": "[stunned, breathless] Darf ich auch mit?",
+   "acting": "stunned, fixing her hair"
+  }
  ],
- "endcard": {"still": "k_onkel_nah", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_onkel_nah",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }

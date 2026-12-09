@@ -1,32 +1,186 @@
 {
- "id": "v17", "title": "Freitag, 16:30 Uhr",
+ "id": "v17",
+ "title": "Freitag, 16:30 Uhr",
  "cast": {
-  "hfw": {"voice": "hfw", "ref": "hfw.png", "soldier": true},
-  "rekrut": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true},
-  "kamerad": {"voice": "mann_c", "look": "German man around thirty, short beard, sunglasses, Hawaiian shirt, shorts, relaxed, holding a cold drink"}
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "kamerad": {
+   "voice": "mann_c",
+   "look": "German man around thirty, short beard, sunglasses, Hawaiian shirt, shorts, relaxed, holding a cold drink"
+  }
  },
  "stills": {
-  "k_flur": {"prompt": "Barracks corridor on a Friday afternoon, the stern sergeant drops a bucket and a mop in front of the young recruit in Flecktarn uniform, the clock on the wall shows half past four", "refs": ["@hfw", "@rekrut", "ref:style_totale.png"]},
-  "k_hfw": {"prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor, strict smug face, pointing at the floor", "refs": ["@hfw", "ref:style_totale.png"]},
-  "k_rekrut": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform holding a mop in a barracks corridor, looking out of a window, longing face", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_draussen": {"prompt": "View through a barracks window onto a sunny lawn, a relaxed man in a Hawaiian shirt and sunglasses lies on a sun lounger with a cold drink, a small grill next to him", "refs": ["@kamerad", "ref:style_totale.png"]},
-  "k_kamerad": {"prompt": "Medium close-up of the relaxed man in a Hawaiian shirt and sunglasses on a sun lounger, raising his drink with a big grin", "refs": ["@kamerad", "ref:style_totale.png"]},
-  "k_rekrut_grinst": {"prompt": "Close-up of the young recruit in Flecktarn uniform, slowly starting to grin, mischievous eyes", "refs": ["@rekrut"]},
-  "k_geht": {"prompt": "View from behind: the young recruit in Flecktarn uniform leaves the mop leaning on the wall and walks down the corridor toward a bright open door, full body", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_liegen": {"prompt": "Sunny lawn, the young recruit in Flecktarn uniform and the relaxed man in a Hawaiian shirt lie on two sun loungers clinking cold drinks, the stern sergeant stares angrily through a window in the background", "refs": ["@rekrut", "@kamerad", "@hfw", "ref:style_totale.png"]}
+  "k_flur": {
+   "prompt": "Barracks corridor on a Friday afternoon, the stern sergeant drops a bucket and a mop in front of the young recruit in Flecktarn uniform, the clock on the wall shows half past four",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor, strict smug face, pointing at the floor",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform holding a mop in a barracks corridor, looking out of a window, longing face",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_draussen": {
+   "prompt": "View through a barracks window onto a sunny lawn, a relaxed man in a Hawaiian shirt and sunglasses lies on a sun lounger with a cold drink, a small grill next to him",
+   "refs": [
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kamerad": {
+   "prompt": "Medium close-up of the relaxed man in a Hawaiian shirt and sunglasses on a sun lounger, raising his drink with a big grin",
+   "refs": [
+    "@kamerad",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_grinst": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform, slowly starting to grin, mischievous eyes",
+   "refs": [
+    "@rekrut"
+   ]
+  },
+  "k_geht": {
+   "prompt": "View from behind: the young recruit in Flecktarn uniform leaves the mop leaning on the wall and walks down the corridor toward a bright open door, full body",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_liegen": {
+   "prompt": "Sunny lawn, the young recruit in Flecktarn uniform and the relaxed man in a Hawaiian shirt lie on two sun loungers clinking cold drinks, the stern sergeant stares angrily through a window in the background",
+   "refs": [
+    "@rekrut",
+    "@kamerad",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_liege_solo": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform relaxing on a sun lounger on a sunny lawn, only one person in frame",
+   "refs": [
+    "@rekrut",
+    "@kamerad",
+    "@hfw",
+    "ref:style_totale.png"
+   ],
+   "solo_crop_of": "k_liegen"
+  }
  },
  "shots": [
-  {"id": "01", "kind": "talk", "who": "hfw", "still": "k_hfw", "line": "[smug, commanding] Vor dem Wochenende wird alles blitzblank. Revierreinigen.", "acting": "smug, points at the floor"},
-  {"id": "02", "kind": "still", "still": "k_flur", "sec": 1.5, "zoom": "in", "sub": "Freitag, 16:30 Uhr"},
-  {"id": "03", "kind": "still", "still": "k_rekrut", "sec": 1.6, "zoom": "in"},
-  {"id": "04", "kind": "still", "still": "k_draussen", "sec": 1.8, "zoom": "in"},
-  {"id": "05", "kind": "talk", "who": "kamerad", "still": "k_kamerad", "line": "[cheerful] Dienstzeitende, Kollege. Seit heute Mittag.", "acting": "raises his drink with a big grin"},
-  {"id": "06", "kind": "react", "still": "k_rekrut_grinst", "sec": 1.3},
-  {"id": "07", "kind": "talk", "who": "rekrut", "still": "k_rekrut_grinst", "line": "[mischievous] Herr Hauptfeldwebel, ich hab heute Gleitzeit.", "acting": "mischievous grin"},
-  {"id": "08", "kind": "motion", "still": "k_geht", "sec": 4, "use": 3.0, "prompt": "The recruit leans the mop against the wall and walks calmly down the corridor toward the bright door"},
-  {"id": "09", "kind": "talk", "who": "hfw", "still": "k_hfw", "line": "[shouting] Wir haben keine Gleitzeit.", "acting": "shouting, red face"},
-  {"id": "10", "kind": "motion", "still": "k_liegen", "sec": 4, "use": 3.0, "prompt": "The two men on the sun loungers clink their drinks and laugh, the sergeant behind the window bangs on the glass"},
-  {"id": "11", "kind": "talk", "who": "rekrut", "still": "k_liegen", "line": "[relaxed] Jetzt schon. Folgt für mehr.", "acting": "relaxed, lifts his drink"}
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[smug, commanding] Vor dem Wochenende wird alles blitzblank. Revierreinigen.",
+   "acting": "smug, points at the floor"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_flur",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Freitag, 16:30 Uhr"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_rekrut",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_draussen",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "kamerad",
+   "still": "k_kamerad",
+   "line": "[cheerful] Dienstzeitende, Kollege. Seit heute Mittag.",
+   "acting": "raises his drink with a big grin"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_rekrut_grinst",
+   "sec": 1.3
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_grinst",
+   "line": "[mischievous] Herr Hauptfeldwebel, ich hab heute Gleitzeit.",
+   "acting": "mischievous grin"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_geht",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The recruit leans the mop against the wall and walks calmly down the corridor toward the bright door"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Wir haben keine Gleitzeit.",
+   "acting": "shouting, red face"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_liegen",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The two men on the sun loungers clink their drinks and laugh, the sergeant behind the window bangs on the glass"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_liege_solo",
+   "line": "[relaxed] Jetzt schon. Folgt für mehr.",
+   "acting": "relaxed, lifts his drink"
+  }
  ],
- "endcard": {"still": "k_liegen", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_liegen",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }
