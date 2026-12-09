@@ -1,0 +1,50 @@
+{
+ "id": "v03",
+ "uploads": [
+  "totale.jpg",
+  "rekrut_nah.jpg",
+  "hfw_ruhig.jpg"
+ ],
+ "messages": [
+  {
+   "key": "k_flur",
+   "text": "I will ask you for 10 images for one short video, one image per message. Keep every character identical in all images. Exact same art style as the attached reference images: GTA San Andreas PlayStation 2 cutscene from 2004, low-poly characters, washed-out low-res textures, warm light. Vertical 9:16 portrait image. No text, no letters, no HUD.\nCharacters:\n- hfw: the bald stern sergeant (Hauptfeldwebel) from the reference image hfw_ruhig (same face, same uniform)\n- rekrut: the young recruit from the reference image rekrut_nah (same face, same uniform)\n\nImage 1 (k_flur): Long German barracks corridor with linoleum floor and doors on both sides, a stern sergeant in Flecktarn uniform walks toward the camera, full body, morning light. Characters in this image: hfw. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_hfw_tuer",
+   "text": "Image 2 (k_hfw_tuer): Medium shot of the stern sergeant in Flecktarn uniform standing in the open door of a barracks room, shouting, one hand on the door frame. Characters in this image: hfw. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_rekrut_kaffee",
+   "text": "Image 3 (k_rekrut_kaffee): Medium shot of the young recruit in Flecktarn uniform standing relaxed next to his open metal locker in a barracks room, holding a coffee mug, calm friendly smile. Characters in this image: rekrut. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_spind",
+   "text": "Image 4 (k_spind): Close-up of a perfectly organized open military metal locker, uniforms folded with razor sharp edges, boots polished, everything aligned perfectly, barracks room. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_hfw_nah",
+   "text": "Image 5 (k_hfw_nah): Medium close-up of the stern sergeant in Flecktarn uniform inspecting a locker, suspicious squinting eyes, holding up a folded sock. Characters in this image: hfw. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_rekrut_nah",
+   "text": "Image 6 (k_rekrut_nah): Medium close-up of the young recruit in Flecktarn uniform in a barracks room, calm dry expression, sipping coffee. Characters in this image: rekrut. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_hfw_rot",
+   "text": "Image 7 (k_hfw_rot): Close-up of the stern sergeant in Flecktarn uniform with a bright red furious face, veins on his forehead, about to explode. Characters in this image: hfw. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_hfw_laut",
+   "text": "Image 8 (k_hfw_laut): Medium close-up of the stern sergeant in Flecktarn uniform shouting with wide open mouth in a barracks room. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_rekrut_cta",
+   "text": "Image 9 (k_rekrut_cta): Medium close-up of the young recruit in Flecktarn uniform next to his perfect locker looking directly into the camera with a dry confident smirk, coffee mug in hand. Characters in this image: rekrut. Same style as the reference images, vertical 9:16, no text."
+  },
+  {
+   "key": "k_hfw_sitzt",
+   "text": "Image 10 (k_hfw_sitzt): The stern sergeant in Flecktarn uniform sits on a barracks bed taking notes in a small notebook while the young recruit stands and explains his locker, both in Flecktarn, medium wide shot. Characters in this image: hfw, rekrut. Same style as the reference images, vertical 9:16, no text."
+  }
+ ]
+}
