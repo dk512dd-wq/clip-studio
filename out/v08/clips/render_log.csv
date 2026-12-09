@@ -8,3 +8,4 @@ id,mode,model,audio_s,frames,res,steps,render_s,status,note
 10,talk,infinitetalk,2.32,61,480x832,4,35,ok,"quelle=2026-12-09-00h11m23s_seed42_Medium close-up of the grey-haired father in a beige jacket at the steering wheel of a car, emotiona.mp4"
 11,talk,infinitetalk,3.39,89,480x832,4,63,ok,quelle=2026-12-09-00h12m27s_seed42_Medium close-up of the young recruit in Flecktarn uniform at a barracks gate looking into the camera.mp4
 03,motion,i2v,4.00,65,480x832,4,62,ok,quelle=2026-12-09-00h13m42s_seed42_The young recruit gets out of the car with his duffel bag and walks toward the barracks gate. GTA Sa.mp4
+02,talk,infinitetalk,1.36,37,480x832,4,44,ok,"quelle=2026-12-09-07h31m55s_seed42_Close-up of the young recruit in Flecktarn uniform sitting in the passenger seat of a car, only one.mp4"
