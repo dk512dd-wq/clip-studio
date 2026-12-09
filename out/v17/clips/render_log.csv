@@ -1,0 +1,8 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.96,101,480x832,4,83,ok,"quelle=2026-12-09-07h42m18s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor, strict smug face,.mp4"
+05,talk,infinitetalk,2.71,69,480x832,4,38,ok,"quelle=2026-12-09-07h42m58s_seed42_Medium close-up of the relaxed man in a Hawaiian shirt and sunglasses on a sun lounger, raising his.mp4"
+07,talk,infinitetalk,3.00,77,480x832,4,44,ok,"quelle=2026-12-09-07h43m43s_seed42_Close-up of the young recruit in Flecktarn uniform, slowly starting to grin, mischievous eyes. The p.mp4"
+09,talk,infinitetalk,2.17,57,480x832,4,31,ok,"quelle=2026-12-09-07h44m14s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks corridor, strict smug face,.mp4"
+11,talk,infinitetalk,2.11,57,480x832,4,30,ok,"quelle=2026-12-09-07h44m45s_seed42_Medium close-up of the young recruit in Flecktarn uniform relaxing on a sun lounger on a sunny lawn,.mp4"
+08,motion,i2v,4.00,65,480x832,4,51,ok,quelle=2026-12-09-07h45m46s_seed42_The recruit leans the mop against the wall and walks calmly down the corridor toward the bright door.mp4
+10,motion,i2v,4.00,65,480x832,4,33,ok,"quelle=2026-12-09-07h46m20s_seed42_The two men on the sun loungers clink their drinks and laugh, the sergeant behind the window bangs o.mp4"
