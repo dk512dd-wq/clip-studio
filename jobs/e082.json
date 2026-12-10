@@ -1,0 +1,222 @@
+{
+ "id": "e082",
+ "title": "Nachts auf Stube 114",
+ "hook": "Erste Woche. 23 Uhr. Licht aus.",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true,
+   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young recruit around twenty, blond messy hair, relaxed amused face, olive green t-shirt, by day Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  },
+  "grosser": {
+   "voice": "held",
+   "soldier": true,
+   "look": "tall German recruit in his early twenties, short dark hair, strong jaw, calm face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  },
+  "stiller": {
+   "voice": "entspannter",
+   "soldier": true,
+   "look": "German recruit around twenty one, slightly longer dark hair, sleepy relaxed face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  }
+ },
+ "stills": {
+  "k_stube_tag": {
+   "prompt": "Wide shot of a German barracks room in daylight, four young recruits in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, laughing loudly together, one balancing a boot on his head, metal lockers and bunk beds, no readable text",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "@grosser",
+    "@stiller",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube_nacht": {
+   "prompt": "Wide shot of a dark German barracks room at night with two metal bunk beds, four young men lying awake under grey blankets, blue moonlight through the window, total silence, all in olive green t-shirts, no rank insignia visible",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_bett": {
+   "prompt": "The blond young recruit lying on his back in a metal bunk bed in a dark barracks room, olive green t-shirt, grey blanket up to the chest, cold blue moonlight on his face, head turned toward the camera, eyes wide open, cheeky half grin, medium close-up from head to chest, face toward the camera, mouth closed, no rank insignia visible, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_grosser_bett": {
+   "prompt": "The tall recruit with a strong jaw lying on his back in a metal bunk bed in a dark barracks room, olive green t-shirt, grey blanket up to the chest, cold blue moonlight on his face, arms folded behind his head, eyes open, serious face turned toward the camera, medium close-up from head to chest, face toward the camera, mouth closed, no rank insignia visible, only one person in the picture",
+   "refs": [
+    "@grosser",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_bett": {
+   "prompt": "The slim nineteen year old recruit lying on his back in a metal bunk bed in a dark barracks room, olive green t-shirt, grey blanket up to the chest, cold blue moonlight on his face, blanket pulled up to his chin with both hands, big thoughtful eyes toward the camera, medium close-up from head to chest, face toward the camera, mouth closed, no rank insignia visible, only one person in the picture",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stiller_bett": {
+   "prompt": "The recruit with slightly longer dark hair lying on his back in a metal bunk bed in a dark barracks room, olive green t-shirt, grey blanket up to the chest, cold blue moonlight on his face, hugging his pillow, sleepy soft face turned toward the camera, medium close-up from head to chest, face toward the camera, mouth closed, no rank insignia visible, only one person in the picture",
+   "refs": [
+    "@stiller",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_decke": {
+   "prompt": "Low angle view of a dark barracks room ceiling at night, the shadow of a window frame in pale moonlight, the edge of a metal bunk bed in the corner of the frame",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_alle_grinsen": {
+   "prompt": "Top down wide shot of two bunk beds at night, four young recruits lying under grey blankets, all grinning quietly into the dark, blue moonlight, all in olive green t-shirts, no rank insignia visible",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_bett",
+   "line": "[dramatic whisper] Jungs. Schläft schon einer?",
+   "acting": "whispers, eyes darting left and right"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "grosser",
+   "still": "k_grosser_bett",
+   "line": "[deep, whispering, deadpan] Ich schlafe. Tief und fest.",
+   "acting": "stares at the ceiling, completely still, deadpan"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_stube_tag",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Tagsüber: nur Sprüche"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_stube_nacht",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "23 Uhr. Licht aus. Alle wach."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bett",
+   "line": "[high-pitched whisper, hesitant] Vermisst noch jemand sein Zuhause?",
+   "acting": "pulls the blanket higher, hesitant look"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_decke",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Slow push toward the dark ceiling, the moonlit shadow of the window frame drifts slightly, complete stillness, nobody moves"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "grosser",
+   "still": "k_grosser_bett",
+   "line": "[deep, quiet, soft] Ja. Jeden Abend.",
+   "acting": "swallows, eyes stay on the ceiling"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_bett",
+   "line": "[whispering, soft] Ja. Ich auch.",
+   "acting": "grin fades into an honest look, small nod"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "stiller",
+   "still": "k_stiller_bett",
+   "line": "[sleepy whisper, warm] Ich vermisse sogar meine kleine Schwester.",
+   "acting": "hugs the pillow tighter, sleepy smile"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_alle_grinsen",
+   "sec": 1.1
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bett",
+   "line": "[relieved whisper, bright] Okay. Dann bin ich ja normal.",
+   "acting": "lets the blanket sink, relieved smile"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "grosser",
+   "still": "k_grosser_bett",
+   "line": "[deep, dry whisper] Normal ist hier keiner. Gute Nacht.",
+   "acting": "closes his eyes, tiny smirk"
+  },
+  {
+   "id": "13",
+   "kind": "still",
+   "still": "k_stube_nacht",
+   "sec": 1.4,
+   "zoom": "out",
+   "sub": "Alle fühlen dasselbe."
+  }
+ ],
+ "endcard": {
+  "still": "k_stube_nacht",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "082",
+  "original_titel": "Nachts auf Stube 114",
+  "kategorie": "G",
+  "format": "Emotionale Story",
+  "ziel": "Emotion",
+  "logline": "Tagsüber reißen vier Rekruten Sprüche, nachts liegen alle wach. Einer flüstert die Frage nach Zuhause, und aus jedem Bett kommt ein leises Ja.",
+  "wissenskern": "Perspektivwechsel: Heimweh in der ersten Woche haben fast alle. Wer es ausspricht, ist damit in guter Gesellschaft.",
+  "cta": "Check, Link in der Bio (nur Endcard)",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [
+   "entspannter"
+  ],
+  "caption": "Erste Woche, 23 Uhr. Was hat dir damals geholfen?",
+  "aenderung": "Der Tag mit den Sprüchen läuft nur als kurzes Gegenbild, die Nacht trägt das Video, und der Große bekommt die trockene Schlusszeile."
+ }
+}

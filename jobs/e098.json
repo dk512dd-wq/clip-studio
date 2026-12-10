@@ -1,0 +1,222 @@
+{
+ "id": "e098",
+ "title": "Was uns damals keiner gesagt hat",
+ "hook": "Erster Tag. Null Ahnung.",
+ "hook_sec": 3.5,
+ "cast": {
+  "berater": {
+   "voice": "berater",
+   "soldier": false,
+   "look": "German man around thirty in a navy polo shirt without any logo, short hair, open friendly face, former soldier, today in civilian clothes at a kitchen table"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true,
+   "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+  },
+  "ehemaliger": {
+   "voice": "erfahrener",
+   "soldier": false,
+   "look": "German man in his late twenties, short brown hair, light stubble, olive green hoodie, friendly knowing smile, former soldier in civilian clothes"
+  }
+ },
+ "stills": {
+  "k_jung": {
+   "prompt": "The same man as a nineteen year old recruit, very short hair, in a brand new Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, hugging a huge pile of gear with a helmet on top, overwhelmed wide eyes, faded warm light like a memory, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, arms behind his back in a barracks corridor, strict look into the camera, faded warm light like a memory, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kammer_wide": {
+   "prompt": "Wide shot of a military clothing store room in faded warm light like a memory, a line of young recruits in Flecktarn uniform holding huge piles of gear, one of them dropping a boot, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, all recruits without rank insignia on the shoulder straps, no readable text",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ehem": {
+   "prompt": "A German man in his late twenties with short brown hair, light stubble and an olive green hoodie sitting at a kitchen table, counting on his fingers, cheerful open face, a coffee mug in front of him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@ehemaliger",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_notizbuch": {
+   "prompt": "Close-up of an open notebook on a kitchen table with three lines of wavy scribbles and three check marks, a pen and two coffee mugs next to it, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_berater_heute": {
+   "prompt": "The man around thirty in a navy polo shirt sitting at a kitchen table, coffee mug in one hand, remembering smile, warm daylight, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kueche": {
+   "prompt": "Wide shot of a bright kitchen, two men in their late twenties and thirties sitting at a kitchen table with a laptop, a notebook and coffee mugs, one in a navy polo shirt, one in an olive green hoodie, no readable text",
+   "refs": [
+    "@berater",
+    "@ehemaliger",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_berater_kamera": {
+   "prompt": "The man around thirty in a navy polo shirt at a kitchen table, leaning toward the camera, one open hand raised invitingly, bright friendly look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_jung",
+   "line": "[high-pitched, panicking] Erster Tag. Ich wusste gar nichts.",
+   "acting": "peeks over the pile of gear, eyes darting"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stern, commanding] Welchen Dienstgrad habe ich?",
+   "acting": "chin up, strict stare"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_jung",
+   "line": "[nervous, high-pitched] Äh. Einen hohen?",
+   "acting": "helpless smile, the helmet on the pile wobbles"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_kammer_wide",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Damals. Null Ahnung."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "ehemaliger",
+   "still": "k_ehem",
+   "line": "[cheerful, fast] Bei mir genauso. Drei Dinge fehlten mir.",
+   "acting": "laughs, holds up three fingers"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_notizbuch",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "1. Dienstgrade vorher lernen"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_notizbuch",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "2. Pflicht: nur Pflegeversicherung"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater_heute",
+   "line": "[warm, dry] Drittens: Alle anderen sind genauso nervös.",
+   "acting": "raises the mug, dry smile"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_ehem",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "ehemaliger",
+   "still": "k_ehem",
+   "line": "[warm, bright] Wir waren selbst Soldaten.",
+   "acting": "hand on his chest, honest nod"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater_heute",
+   "line": "[warm, fast] Darum schreiben wir das für euch auf.",
+   "acting": "taps the notebook next to him"
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_kueche",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Both men lean over the notebook, one writes, the other points at the page and laughs"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater_kamera",
+   "line": "[cheerful, bright] Was hat euch vorher keiner gesagt?",
+   "acting": "leans in, open hand toward the camera"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater_kamera",
+   "line": "[cheerful, inviting] Wo stehst du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_kueche",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "098",
+  "original_titel": "Was uns damals keiner gesagt hat",
+  "kategorie": "I",
+  "format": "Zeitraffer",
+  "ziel": "Vertrauen",
+  "logline": "Ein ehemaliger Soldat erinnert sich an seinen ersten Tag ohne jede Ahnung. Heute sitzt er mit einem Kameraden am Küchentisch und schreibt für die Nächsten auf, was ihnen damals fehlte.",
+  "wissenskern": "Stubenbuddy kommt von ehemaligen Soldaten: Dienstgrade vorher lernen, Pflicht ist nur die Pflegepflichtversicherung, und nervös sind am ersten Tag alle.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Allgemein gehalten, ohne Gründungsgeschichte und ohne Jahreszahl. Daniel, Afsal und Levin bestätigen vorab die Aussage, selbst Soldaten gewesen zu sein, und liefern ihre drei echten Punkte. Die Figuren sind stilisierte Erzähler. Werbekennzeichnung prüfen.",
+  "neue_stimmen": [
+   "berater",
+   "erfahrener"
+  ],
+  "caption": "Wir waren selbst Soldaten. Was hat dir vorher keiner gesagt?",
+  "aenderung": "Drei konkrete Punkte bilden den Kern, die Rückblende liefert den Lacher, und die Herkunft bleibt allgemein bei einem ehrlichen Satz."
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "id": "e045",
+ "title": "Jetzt klingt er wie sein Ausbilder",
+ "hook": "Mit 19 hat er das gehasst",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "look": "the same stern German sergeant as the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "hfw_jung": {
+   "voice": "mann_c",
+   "ref": "hfw.png",
+   "look": "the same man as the reference but twenty years younger, nineteen, smooth face, slim, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "alter_ausbilder": {
+   "voice": "mann_a",
+   "look": "German sergeant in his fifties, grey moustache, weathered face, Flecktarn uniform, rank Hauptfeldwebel",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_alt": {
+   "prompt": "Medium close-up from head to chest of a German sergeant in his fifties with a grey moustache and a weathered face in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, face toward the camera, index finger pointing forward, booming strict expression, mouth closed, on a German army barracks parade ground in 2006, slightly faded colors, overcast sky",
+   "refs": [
+    "@alter_ausbilder",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_jung": {
+   "prompt": "Medium close-up from head to chest of the man from the reference as a nineteen year old recruit with a smooth young face in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, eyes rolled upward, mocking pout, chin pulled back in a secret imitation, mouth closed, on a German army barracks parade ground in 2006, slightly faded colors, overcast sky",
+   "refs": [
+    "@hfw_jung",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_platz_alt": {
+   "prompt": "Wide shot of a parade ground in 2006, an old sergeant with a grey moustache standing in front of a row of young recruits in Flecktarn uniforms, one recruit in the front row pulling a face, slightly faded colors, overcast sky",
+   "refs": [
+    "@alter_ausbilder",
+    "@hfw_jung",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_platz": {
+   "prompt": "Wide shot of an empty German army parade ground with a flagpole and barracks buildings, big sky with stretched clouds, long shadows on the ground",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_platz": {
+   "prompt": "Wide shot of the stern sergeant from the reference in Flecktarn uniform standing with his arms behind his back in front of a row of young recruits on a parade ground, seen from the side, clear morning light",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, hopeful begging smile, eyebrows up, hands pressed together, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, face toward the camera, index finger pointing forward, strict booming expression, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_stockt": {
+   "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, face toward the camera, finger frozen in mid air, eyes slightly widened, staring into the distance in sudden realization, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_schmunzelt": {
+   "prompt": "Close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, looking down at the ground, the corner of his lips lifted in a tiny hidden smile, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "alter_ausbilder",
+   "still": "k_alt",
+   "line": "[shouting] Hier ist nicht Wünsch dir was.",
+   "acting": "booming, jabs his finger forward"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw_jung",
+   "still": "k_jung",
+   "line": "[mocking whisper, high-pitched] Hier ist nicht Wünsch dir was. Peinlich.",
+   "acting": "mimics him secretly, rolls his eyes"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw_jung",
+   "still": "k_jung",
+   "line": "[smug whisper] So rede ich niemals. Niemals.",
+   "acting": "shakes his head, very sure of himself"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_platz_alt",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "2006. Er ist 19."
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_platz",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "Time lapse: clouds race across the sky, shadows of the flagpole spin over the parade ground, light changes from summer to winter and back several times"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_hfw_platz",
+   "sec": 1.2,
+   "zoom": "crash",
+   "sub": "20 Jahre später"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[high-pitched, hopeful] Herr Hauptfeldwebel, heute früher Schluss? Bitte.",
+   "acting": "begging smile, hands pressed together"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[shouting] Schulz. Hier ist nicht Wünsch dir was.",
+   "acting": "booming, jabs his finger forward exactly like the old sergeant"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_stockt",
+   "sec": 1.2
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_stockt",
+   "line": "[deep, calm, dry] Moment. Der Satz gehört gar nicht mir.",
+   "acting": "freezes, lowers the finger slowly, stares into the distance"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[mocking whisper, high-pitched] Hier ist nicht Wünsch dir was. Peinlich.",
+   "acting": "mimics him secretly to the side, rolls his eyes"
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_hfw_schmunzelt",
+   "sec": 1.0
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Warten Sie zwanzig Jahre, Schulz.",
+   "acting": "dry, lowers his finger, the smallest smile"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Bereit für den Alltag beim Bund? Check in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_hfw_platz",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "045",
+  "original_titel": "Jetzt klingt er wie sein Ausbilder",
+  "kategorie": "C",
+  "format": "Zeitraffer",
+  "ziel": "Unterhaltung",
+  "logline": "Mit 19 äfft er heimlich den Lieblingsspruch seines Ausbilders nach. Zwanzig Jahre später steht er selbst als Hauptfeldwebel vor Rekruten, sagt exakt denselben Satz und stockt.",
+  "wissenskern": "Perspektivwechsel: Dein Ausbilder war auch mal Rekrut. Was dich heute nervt, sagst du später vielleicht selbst.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Junge Version des Hauptfeldwebels teilt sich das Figurenbild mit Idee 020, zusammen produzieren.",
+  "neue_stimmen": [],
+  "caption": "Mit 19 fand er den Spruch peinlich. Zwanzig Jahre später gehört er ihm.",
+  "aenderung": "Schulz äfft den Hauptfeldwebel am Ende genauso nach, so schließt sich der Kreis und die Pointe sitzt im letzten Satz."
+ }
+}

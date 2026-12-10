@@ -1,0 +1,199 @@
+{
+ "id": "e053",
+ "title": "Mit 67 oder jetzt",
+ "cast": {
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  },
+  "familienvater": {
+   "voice": "familienvater",
+   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn uniform, rank Oberfeldwebel",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_entsp_karte": {
+   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, holding up a folded world map with little colored pins, no readable text, dreamy happy grin, mouth closed, at a small table in a German army barracks room, grey lockers behind, warm afternoon light, only one person in the picture",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv_rechner": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, face toward the camera, a pocket calculator in one hand and a pencil behind his ear, warm teasing smile, mouth closed, at a small table in a German army barracks room, grey lockers behind, warm afternoon light, only one person in the picture, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tisch": {
+   "prompt": "Wide shot of two soldiers in Flecktarn uniforms sitting across from each other at a small table in a barracks room, one with a colorful world map and a handwritten list, the other with a calculator and a tidy notebook, no readable text, warm afternoon light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with longer dark hair is an Obergefreiter with two black diagonal stripes on both shoulder straps, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps",
+   "refs": [
+    "@entspannter",
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_haende": {
+   "prompt": "Close-up from above of two hands sliding two sheets of paper past each other across a table, one sheet colorful with little drawings of palm trees and waves, the other with neat columns of boxes, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv_staunt": {
+   "prompt": "Close-up of a German soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, a colorful sheet of paper in his hand, looking up from it with raised eyebrows and a slowly growing impressed smile, at a small table in a German army barracks room, grey lockers behind, warm afternoon light, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_entsp_glas": {
+   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, holding a glass jar with a few coins in it, one coin between his fingers above the jar, proud little grin, mouth closed, at a small table in a German army barracks room, grey lockers behind, warm afternoon light, only one person in the picture, no readable text",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv_koffer": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, face toward the camera, holding a small travel bag in one hand and a straw sun hat in the other, excited boyish smile, mouth closed, at a small table in a German army barracks room, grey lockers behind, warm afternoon light, only one person in the picture, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_karte",
+   "line": "[cheerful] Ich lebe jetzt. Nicht mit 67.",
+   "acting": "waves the map, dreamy grin"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_rechner",
+   "line": "[warm, teasing] Und mit 67 lebst du wovon?",
+   "acting": "tilts his head, taps the calculator"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_karte",
+   "line": "[smug] Von Erinnerungen. Surfen, Bro.",
+   "acting": "smug, mimes a wave with his hand"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_tisch",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Zwei Listen. Zwei Pläne."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_rechner",
+   "line": "[deadpan] Meine Liste hat auch Strand. Später.",
+   "acting": "dry, points at his notebook"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_tisch",
+   "sec": 3.5,
+   "use": 3.0,
+   "prompt": "Both soldiers push their sheets of paper across the table to each other at the same time, pick up the other one's sheet and start reading, heads tilting"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_haende",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Heute leben. Und an später denken."
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_koffer",
+   "line": "[excited] Ich buche ein Wochenende am Meer.",
+   "acting": "excited, lifts the travel bag, puts the hat on his head"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_glas",
+   "line": "[conceding, cheerful] Und ich lege was zur Seite. Bisschen.",
+   "acting": "drops a coin into the jar, proud nod"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_fv_staunt",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_koffer",
+   "line": "[warm] Beides geht. Jeder mischt anders.",
+   "acting": "warm smile, small shrug"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_glas",
+   "line": "[cheerful] Jetzt oder später? Wie siehst du das?",
+   "acting": "shakes the jar gently, looks into the camera"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_glas",
+   "line": "[cheerful, playful] Heute und später sortieren? Mach den Check. Link in der Bio.",
+   "acting": "shakes the coin jar once, grins into the camera"
+  }
+ ],
+ "endcard": {
+  "still": "k_tisch",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "053",
+  "original_titel": "Mit 67 oder jetzt",
+  "kategorie": "D",
+  "format": "Perspektivdialog",
+  "ziel": "Vertrauen",
+  "logline": "Der Entspannte plant seine Weltreise, der Familienvater rechnet an später, und beide necken sich mit ihren Listen. Dann tauschen sie die Zettel und jeder nimmt einen Punkt vom anderen mit.",
+  "wissenskern": "Perspektivwechsel: Heute leben und an später denken passen zusammen. Jeder mischt anders.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Reines Haltungsvideo. Produkte, Beträge und Renditen bleiben draußen.",
+  "neue_stimmen": [
+   "entspannter",
+   "familienvater"
+  ],
+  "caption": "Jetzt leben oder für später planen? Die beiden tauschen einfach die Zettel.",
+  "aenderung": "Der Planer ist der Familienvater mit eigener Strandliste, der Zetteltausch ist das Bewegungsbild in der Mitte."
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "id": "e037",
+ "title": "Der Hauptfeldwebel lächelt",
+ "hook": "Der Hauptfeldwebel ist heute nett",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference image, around forty, strict face",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+   "soldier": true
+  },
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hfw_laechelt": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in the doorway of a barracks room, an unusually friendly gentle closed-lip smile on his strict face, hands relaxed, mouth closed, soft morning light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_starr": {
+   "prompt": "Wide shot of a German army barracks room in the morning with bunk beds and lockers, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps and the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps frozen in the middle of making their beds and staring at the door in shock, soft morning light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, half hidden behind a pillow he is holding, whispering posture, wide alarmed eyes looking to the side, mouth closed, barracks room, morning light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, holding a folded blanket, leaning sideways in a whispering posture, sleepy confident look, mouth closed, barracks room, morning light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep": {
+   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, arms crossed, leaning sideways in a whispering posture, suspicious narrowed eyes, mouth closed, barracks room, morning light",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_blick": {
+   "prompt": "Close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, slow disbelieving look straight into the camera, one eyebrow raised, mouth closed",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in the doorway of a barracks room, back to his usual strict stone face, hands behind his back, mouth closed, morning light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_chaos": {
+   "prompt": "Wide shot of the same barracks room, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps and the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps scrambling for big olive rucksacks and boots, blankets flying, the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps standing calmly in the doorway with a gentle closed-lip smile, morning light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "@skeptiker",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_laechelt",
+   "line": "[cheerful, unusually friendly] Guten Morgen, die Herren.",
+   "acting": "gentle smile, friendly small nod"
+  },
+  {
+   "id": "02",
+   "kind": "react",
+   "still": "k_starr",
+   "sec": 1.1
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[dramatic whisper, squeaky] Er lächelt. Warum lächelt er?",
+   "acting": "whispers behind the pillow, eyes dart to the door"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[whisper, sleepy] Lottogewinn. Ganz klar.",
+   "acting": "whispers, slow confident nod"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep",
+   "line": "[whisper, sarcastic] Oder wir werden alle versetzt.",
+   "acting": "whispers from the corner of his mouth, eyes narrowed"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_hfw_laechelt",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Lächeln: seit 14 Sekunden"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[panicking whisper] Vielleicht mag er uns einfach.",
+   "acting": "hopeful and scared at once, hugs the pillow"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_skep_blick",
+   "sec": 0.9
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_laechelt",
+   "line": "[warm, friendly] Schönes Wetter heute. Ideal.",
+   "acting": "looks toward the window, content sigh"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[hopeful, high-pitched] Ideal wofür, Herr Hauptfeldwebel?",
+   "acting": "peeks over the pillow, hopeful"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Marschgepäck. In fünf Minuten.",
+   "acting": "stone face, tiny nod"
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_chaos",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The three soldiers scramble in panic for rucksacks and boots, a blanket flies through the air, the sergeant in the doorway keeps smiling calmly"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[breathless, deadpan] Sein Lächeln war eine Warnung.",
+   "acting": "out of breath, deadpan into the camera"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[cheerful, inviting] Bereit für den Alltag beim Bund? Check in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_chaos",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "037",
+  "original_titel": "Der Hauptfeldwebel lächelt",
+  "kategorie": "C",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Der Hauptfeldwebel sagt freundlich Guten Morgen und die Stube erstarrt. Drei Soldaten flüstern Theorien, bis er ergänzt: Marschgepäck in fünf Minuten.",
+  "wissenskern": "Perspektivwechsel mit Humor: Gute Laune beim Ausbilder ist auch nur eine Lage, auf die man sich einstellt.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Braucht ein neues Bild des Hauptfeldwebels mit Lächeln bei geschlossenem Mund.",
+  "neue_stimmen": [
+   "skeptiker",
+   "entspannter"
+  ],
+  "caption": "Der Hauptfeldwebel lächelt. Die Stube hat drei Theorien. Alle falsch.",
+  "aenderung": "Drei Flüstertheorien als Dreierregel, das Wetter als falsche Fährte und der Skeptiker als dritte Stimme ergänzt."
+ }
+}

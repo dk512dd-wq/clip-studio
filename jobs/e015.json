@@ -1,0 +1,196 @@
+{
+ "id": "e015",
+ "title": "NATO-Alphabet im Voice-Chat",
+ "hook": "NATO-Alphabet beim Zocken?",
+ "hook_sec": 3.5,
+ "cast": {
+  "kumpel": {
+   "voice": "mann_c",
+   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
+   "soldier": false
+  },
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  }
+ },
+ "stills": {
+  "k_kumpel_headset": {
+   "prompt": "Medium close-up of the blond young man in a black t-shirt with a big gaming headset in his own dark gaming room, face lit green by a monitor, laughing eyes, one hand on the microphone arm, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_headset": {
+   "prompt": "Medium close-up of the young man in a grey hoodie with a gaming headset in a dark bedroom, face lit blue by a monitor, sitting very upright like a radio operator, focused cheerful look, a few index cards taped to the monitor edge without readable text, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_monitor": {
+   "prompt": "Close-up of a gaming monitor in a dark room showing a colourful shooter game lobby with six player slots and avatars, no readable text, a keyboard with blue lights in front, index cards with single large letter icons taped to the monitor edge",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_zockt": {
+   "prompt": "Wide shot from the side of the young man in a grey hoodie with a headset at a gaming desk in a dark bedroom, leaning forward, hands on mouse and keyboard, screen flashing bright colours over his face",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_karte": {
+   "prompt": "Close-up of a gaming monitor showing a top down game map divided into a simple grid of squares, two squares glowing, small team markers moving, no readable text, dark room",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_grinst": {
+   "prompt": "Close-up of the young man in a grey hoodie with a headset, lit blue by the monitor, slow satisfied grin with closed lips, eyes narrowed like a mastermind",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sieg": {
+   "prompt": "Close-up of a gaming monitor showing a golden victory screen with confetti and a trophy icon, no readable text, two raised fists in a grey hoodie in front of the screen",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_headset",
+   "line": "[laughs] Bro. Was buchstabierst du da?",
+   "acting": "laughing, taps his headset"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_headset",
+   "line": "[cheerful, fast] Sierra, Charlie, Hotel, Uniform, Lima, Zulu.",
+   "acting": "proud, counts the letters with one finger in the air"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_monitor",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "NATO-Alphabet: S C H U L Z"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_headset",
+   "line": "[teasing] Das ist ein Spiel, Herr General.",
+   "acting": "teasing, mock salute with two fingers"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_headset",
+   "line": "[smug, focused] Abwarten. Gegner bei Bravo vier.",
+   "acting": "focused, eyes locked on the screen"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_schulz_zockt",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The young man clicks fast, leans left and right with the game, the screen flashes, he nods sharply as if confirming a radio call"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_karte",
+   "sec": 1.6,
+   "zoom": "crash",
+   "sub": "B oder D? Bravo oder Delta."
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_headset",
+   "line": "[excited, fast] Verstanden. Ich nehm Delta zwei.",
+   "acting": "suddenly serious, leans into the screen"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_schulz_grinst",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_sieg",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Runde gewonnen"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_headset",
+   "line": "[sheepish, cheerful] Okay. Bring mir das bei.",
+   "acting": "sheepish grin, scratches his neck"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_headset",
+   "line": "[cheerful, to camera] Buchstabier deinen Namen in die Kommentare.",
+   "acting": "turns to the camera, points down toward the comments"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_headset",
+   "line": "[cheerful, inviting] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_sieg",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "015",
+  "original_titel": "Lernst du das echt freiwillig?",
+  "kategorie": "A",
+  "format": "Sketch",
+  "ziel": "Wissen",
+  "logline": "Im Voice-Chat buchstabiert Schulz seinen Namen im NATO-Alphabet und sein Kumpel lacht. Eine Runde später sagt der Kumpel selbst Delta zwei an und die Gruppe gewinnt.",
+  "wissenskern": "Das NATO-Alphabet macht Buchstaben eindeutig, auch wenn es laut ist: Bravo und Delta kann man kaum verwechseln. Die Bundeswehr empfiehlt, es vorher zu üben.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Buchstabiertafel geprüft: Sierra, Charlie, Hotel, Uniform, Lima, Zulu ergibt SCHULZ. Im Spielbild darf kein echtes Spiel und kein lesbarer Text erkennbar sein.",
+  "neue_stimmen": [],
+  "caption": "Sierra, Charlie, Hotel, Uniform, Lima, Zulu. Erst lacht der Squad, dann gewinnt er.",
+  "aenderung": "Statt eines zweiten Freund-lacht-Videos zeigt die Folge den Nutzen im Spiel, liefert echtes Wissen und endet mit einem Mitmach-Aufruf."
+ }
+}

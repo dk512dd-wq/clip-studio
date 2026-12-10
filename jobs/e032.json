@@ -1,0 +1,207 @@
+{
+ "id": "e032",
+ "title": "Die haben nicht gezahlt",
+ "cast": {
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
+   "soldier": true
+  },
+  "familienvater": {
+   "voice": "familienvater",
+   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_sofa": {
+   "prompt": "Wide shot of a soldiers' common room with an old sofa, a table football and a vending machine, the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps pacing angrily in front of the sofa, the soldier in his mid thirties with a short dark beard in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps sitting on the sofa holding out one open hand, evening lamp light",
+   "refs": [
+    "@skeptiker",
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep": {
+   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, standing in a common room, fists clenched at his sides, angry red face, eyebrows down, mouth closed, table football behind him, evening lamp light",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fam": {
+   "prompt": "Medium close-up of the soldier in his mid thirties with a short dark beard in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, sitting on an old sofa, calm kind tired eyes, one hand raised in a soothing gesture, mouth closed, common room, evening lamp light",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fam_blick": {
+   "prompt": "Close-up of the soldier in his mid thirties with a short dark beard in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, long patient fatherly look straight into the camera, one eyebrow slightly raised, mouth closed",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fam_brief": {
+   "prompt": "Medium close-up of the soldier in his mid thirties with a short dark beard in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, sitting on an old sofa, holding a crumpled letter in one hand and pointing at a line with one finger, attentive interested face, mouth closed, no readable text, evening lamp light",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_brief": {
+   "prompt": "Close-up of a crumpled smoothed out letter on a sofa cushion, one paragraph marked with a yellow highlighter, a finger pointing at it, no readable text, evening lamp light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_baff": {
+   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, fists open now, surprised blinking face, eyebrows up, mouth closed, common room",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep",
+   "line": "[furious, loud] Die haben einfach nicht gezahlt.",
+   "acting": "furious, shakes both fists"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fam",
+   "line": "[warm, calm] Oha. Was steht in der Begründung?",
+   "acting": "calm, soothing hand gesture"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep",
+   "line": "[indignant, high-pitched] Begründung? Ich war wütend. Reicht doch.",
+   "acting": "indignant, throws his hands up"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_fam_blick",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_sofa",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The bearded soldier on the sofa keeps his open hand out and waits, the shaved-head soldier stops pacing, sighs, pulls a crumpled letter from his trouser pocket and hands it over"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fam_brief",
+   "line": "[lively, reading] Ah. Hier steht ein Punkt im Vertrag.",
+   "acting": "follows a line with his finger, nods"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_brief",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Schritt 1: Begründung lesen"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep",
+   "line": "[grumbling] Und wenn die sich irren?",
+   "acting": "grumbling, crosses his arms"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fam",
+   "line": "[cheerful, fast] Kann sein. Dann gibt es zwei Wege.",
+   "acting": "cheerful, holds up two fingers"
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_brief",
+   "sec": 1.5,
+   "zoom": "none",
+   "sub": "Prüfen lassen. Beschwerde einlegen."
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_baff",
+   "line": "[surprised] Das geht? Einfach so?",
+   "acting": "surprised, blinks twice"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fam",
+   "line": "[warm, dry] Klar. Wütend sein geht danach auch.",
+   "acting": "dry fatherly smile, hands the letter back"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_baff",
+   "line": "[deadpan, to camera] Für den Ernstfall speichern.",
+   "acting": "deadpan into the camera, holds the letter up"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_baff",
+   "line": "[cheerful, inviting] Finde deins heraus. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_sofa",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "032",
+  "original_titel": "Die haben nicht gezahlt",
+  "kategorie": "B",
+  "format": "Wissensvideo",
+  "ziel": "Wissen",
+  "logline": "Der Skeptiker ist wütend, weil sein Schaden abgelehnt wurde. Der Familienvater liest mit ihm die Begründung und nennt zwei Wege: prüfen lassen und Beschwerde einlegen.",
+  "wissenskern": "Nach einer Ablehnung: erst die Begründung lesen, dann prüfen lassen und bei Bedarf Beschwerde einlegen. Wütend sein geht danach immer noch.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Zwingend vor dem Dreh prüfen und abnehmen lassen: die Wege nach einer Ablehnung (schriftliche Begründung verlangen, unabhängige Prüfung oder Beratung, Beschwerde beim Versicherer, Ombudsmann) und das passende Wort (Beschwerde oder Widerspruch). Nicht Teil des Faktenchecks vom 09.12.2026.",
+  "neue_stimmen": [
+   "skeptiker",
+   "familienvater"
+  ],
+  "caption": "Abgelehnt und wütend? Verständlich. Diese zwei Wege gibt es danach.",
+  "aenderung": "Der Familienvater übernimmt die ruhige Rolle im Aufenthaltsraum, und es bleibt ausdrücklich offen, ob die Ablehnung richtig war ('Kann sein')."
+ }
+}

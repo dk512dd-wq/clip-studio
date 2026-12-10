@@ -1,0 +1,227 @@
+{
+ "id": "e038",
+ "title": "Der perfekte Spind",
+ "hook": "Sein Spind ist zu perfekt",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference image, around forty, strict face",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "ordentlicher": {
+   "voice": "held",
+   "look": "German recruit around twenty, tall, neat side parting, perfectly ironed uniform, calm serious face",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in front of a row of grey metal lockers, holding up a crumpled shirt between two fingers, strict disgusted look, mouth closed, barracks room, cold daylight",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing at attention next to an open messy locker, sweating, panicked eyes, mouth closed, barracks room, cold daylight",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spind_chaos": {
+   "prompt": "Wide shot of a row of five open grey metal lockers in a barracks room, all of them messy with crooked shirts, a fallen boot and a hanging sock, cold daylight",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_reihe": {
+   "prompt": "Wide shot of a barracks room with a row of six open grey metal lockers, the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps walking along the row with his hands behind his back, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the tall calm recruit with a neat side parting in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing at attention next to their lockers, cold daylight",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "@ordentlicher",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spind_perfekt": {
+   "prompt": "Close-up of one open grey metal locker in perfect order, shirts folded to identical rectangles with sharp edges, boots shining and aligned, everything symmetrical, a soft glow of light on it, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_staunt": {
+   "prompt": "Close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, leaning slightly forward, eyebrows raised a little, stunned but still strict face, mouth closed, grey lockers behind him",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ord": {
+   "prompt": "Medium close-up of the tall calm recruit with a neat side parting in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing at attention next to a perfectly ordered locker, calm serene face, chin up, mouth closed, barracks room, cold daylight",
+   "refs": [
+    "@ordentlicher",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lineal": {
+   "prompt": "Medium shot of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps bending toward a perfectly ordered locker and holding a metal ruler against a stack of folded shirts, concentrated face, seen from the side, cold daylight",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_notiz": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, holding a small notebook and a pen close to his chest, strict face with a hint of embarrassment, mouth closed, grey lockers behind him",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stern, commanding] Schulz. Was ist das?",
+   "acting": "holds the crumpled shirt higher, strict"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[high-pitched, panicking] Ein Hemd, Herr Hauptfeldwebel.",
+   "acting": "panicking, stands even straighter"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Das ist ein Knäuel mit Ärmeln.",
+   "acting": "dry, lets the shirt dangle"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_spind_chaos",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Spind 1 bis 5: überall was"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_reihe",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The sergeant walks slowly along the row of lockers, stops abruptly in front of the last one and slowly leans toward it"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_spind_perfekt",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "Spind 6"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_hfw_staunt",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "ordentlicher",
+   "still": "k_ord",
+   "line": "[deep, calm] Auf Kante, Herr Hauptfeldwebel.",
+   "acting": "serene, minimal nod"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_lineal",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "He measures the stack of shirts with the ruler, measures a second time, then slowly straightens up and nods once"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_staunt",
+   "line": "[dramatic whisper] Zeigen Sie mir, wie Sie das machen.",
+   "acting": "whispers, glances left and right first"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "ordentlicher",
+   "still": "k_ord",
+   "line": "[calm, heroic] Erst rollen. Dann atmen. Dann falten.",
+   "acting": "calm, shows three slow hand movements"
+  },
+  {
+   "id": "12",
+   "kind": "still",
+   "still": "k_hfw_notiz",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "Der Hauptfeldwebel schreibt mit"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_notiz",
+   "line": "[deep, calm, dry] Ich prüfe nur.",
+   "acting": "hides the notebook behind his back, stone face"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_notiz",
+   "line": "[deep, calm, dry] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_spind_perfekt",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "038",
+  "original_titel": "Der perfekte Spind",
+  "kategorie": "C",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Der Hauptfeldwebel findet bei der Spindkontrolle überall etwas. Vor dem letzten Spind bleibt er stumm stehen, misst mit dem Lineal nach und fragt leise, wie das geht.",
+  "wissenskern": "Rollentausch: Wer etwas wirklich gut kann, von dem lernt sogar der Ausbilder. Ordnung im Spind ist Übungssache.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Vor der Bilderzeugung prüfen, dass die Spindordnung im Bild grob stimmig aussieht (Faltmaß, Anordnung). Der Falttipp 'rollen, atmen, falten' ist ein Witz und keine Vorschrift.",
+  "neue_stimmen": [],
+  "caption": "Fünf Spinde, fünf Mängel. Dann kommt Spind 6.",
+  "aenderung": "Der ordentliche Kamerad bekommt die tiefe Heldenstimme, und der Hauptfeldwebel schreibt heimlich mit und behauptet, er prüfe nur."
+ }
+}

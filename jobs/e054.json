@@ -1,0 +1,206 @@
+{
+ "id": "e054",
+ "title": "Steuererklärung lohnt sich eh nie",
+ "cast": {
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+   "soldier": true
+  },
+  "erfahrener": {
+   "voice": "erfahrener",
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "look": "the same stern German sergeant as the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_skep": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, slouched on a worn sofa, waving one hand dismissively, bored sarcastic look, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf_zettel": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, face toward the camera, a pen behind his ear, a fan of small paper receipts in one hand, no readable text, friendly busy smile, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_belege": {
+   "prompt": "Close-up of a low table covered with small fuel receipts, a road map with a long route marked by a thick red line and a notepad with rows of tally marks, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "Wide shot of a barracks common room, two soldiers in Flecktarn uniforms on a worn sofa at a low table full of paper receipts, the stern sergeant from the reference standing in the open doorway with his arms behind his back, daylight from the window, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, the stern sergeant is a Hauptfeldwebel with one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, no readable text",
+   "refs": [
+    "@skeptiker",
+    "@erfahrener",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, face toward the camera, standing in a doorway, arms behind his back, one eyebrow raised, dry look, mouth closed, in a barracks corridor doorway, neutral light, only one person in the picture, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_ertappt": {
+   "prompt": "Close-up of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, caught out, eyes darting to the side, lips pressed into a thin line, sinking a little into the sofa, in a barracks common room with a worn sofa and a low table, daylight from the window, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_stift": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, sitting upright now, holding a pen and one single receipt, reluctant serious look, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep",
+   "line": "[sarcastic] Steuererklärung? Lohnt sich doch eh nie.",
+   "acting": "waves it off, leans back"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_zettel",
+   "line": "[cheerful, fast] Moment. Ich zähle gerade meine Heimfahrten.",
+   "acting": "holds up the receipts, counting with his lips"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_belege",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Jedes Wochenende nach Hause"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep",
+   "line": "[deadpan] Ich pendle auch. Na und?",
+   "acting": "shrugs, unimpressed"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_zettel",
+   "line": "[warm, fast] Was es bringt, hängt an deiner Situation.",
+   "acting": "friendly, taps the receipts with the pen"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "The sergeant steps slowly from the doorway into the room, stops at the low table and looks down at the receipts, the soldier on the sofa sits up straight"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Sie fahren jede Woche dreihundert Kilometer?",
+   "acting": "dry, raises one eyebrow"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stern, slow] Und haben das noch nie geprüft?",
+   "acting": "leans forward slightly, steady stare"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_skep_ertappt",
+   "sec": 1.1
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_belege",
+   "sec": 1.7,
+   "zoom": "in",
+   "sub": "Prüfen: Fahrten, Wohnung, Arbeitsmittel"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_stift",
+   "line": "[conceding] Ja gut. Dieses Jahr prüfe ich es.",
+   "acting": "reluctant nod, picks up one receipt"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Schon mal geprüft? Speichern Sie das.",
+   "acting": "looks into the camera, short nod"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, dry, punchy] Papierkram schon sortiert? Mach den Check. Link in der Bio.",
+   "acting": "raises one eyebrow at the camera, tiny nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_tuer",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "054",
+  "original_titel": "Steuererklärung lohnt sich eh nie",
+  "kategorie": "D",
+  "format": "Wissensvideo",
+  "ziel": "Wissen",
+  "logline": "Der Skeptiker winkt beim Thema Steuererklärung ab, während der Stabsunteroffizier neben ihm seine Heimfahrten zählt. Der Hauptfeldwebel kommt vorbei und stellt die eine trockene Frage.",
+  "wissenskern": "Wer pendelt, kann prüfen, ob sich die Steuererklärung lohnt: Fahrten, Wohnung am Standort, Arbeitsmittel. Das Ergebnis hängt an deiner Situation.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Vor dem Dreh an amtlichen Quellen prüfen: welche Aufwendungen Soldaten grundsätzlich ansetzen können (Heimfahrten, doppelte Haushaltsführung, Arbeitsmittel) und wie sich Trennungsgeld und steuerfreie Erstattungen auswirken. Das Video nennt bewusst nur das Prüfen, ganz ohne Betrag und ohne Zusage.",
+  "neue_stimmen": [
+   "erfahrener",
+   "skeptiker"
+  ],
+  "caption": "Jede Woche pendeln und die Steuererklärung nie geprüft? Speicher dir das für deine erste.",
+  "aenderung": "Der Skeptiker pendelt selbst, so trifft ihn die Frage des Hauptfeldwebels direkt, und die Prüfpunkte laufen als Einblendung."
+ }
+}

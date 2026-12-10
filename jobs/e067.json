@@ -1,0 +1,219 @@
+{
+ "id": "e067",
+ "title": "Bahnfahren in Uniform",
+ "hook": "In Uniform einfach gratis fahren?",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true,
+   "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+  },
+  "erfahrener": {
+   "voice": "erfahrener",
+   "soldier": true,
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier"
+  },
+  "zugbegleiterin": {
+   "voice": "frau_b",
+   "soldier": false,
+   "look": "German train conductor woman around thirty five, dark blue uniform jacket without any logo, hair in a bun, friendly firm face"
+  }
+ },
+ "stills": {
+  "k_rekrut_sitz": {
+   "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty sitting in a window seat, hands behind his head, beaming carefree grin with closed lips, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, inside a modern German long distance train carriage without any logos, daylight through the windows, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf_sitz": {
+   "prompt": "the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Stabsunteroffizier shown in black on both shoulder straps: closed braid border (a plain braid line running around the edge of each strap, nothing inside it) sitting in a train seat with a plain paper coffee cup, friendly knowing smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, inside a modern German long distance train carriage without any logos, daylight through the windows, no readable text",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gang": {
+   "prompt": "Wide shot down the aisle of the carriage, the female train conductor around thirty five with her hair in a bun, in a plain dark blue uniform jacket without any logo walking toward the camera with a ticket scanner in her hand, passengers in civilian clothes left and right, inside a modern German long distance train carriage without any logos, daylight through the windows, no readable text",
+   "refs": [
+    "@zugbegleiterin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_panik": {
+   "prompt": "Close-up of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty in a train seat, eyes huge, a sweat drop on his forehead, gripping the armrest, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, inside a modern German long distance train carriage without any logos, daylight through the windows, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_drei": {
+   "prompt": "Close-up of two hands in Flecktarn camouflage sleeves holding a blank grey ID card and a phone with a plain glowing empty screen side by side over a train table, inside a modern German long distance train carriage without any logos, daylight through the windows, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zug": {
+   "prompt": "the female train conductor around thirty five with her hair in a bun, in a plain dark blue uniform jacket without any logo holding a ticket scanner, friendly firm smile, train aisle behind her, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, inside a modern German long distance train carriage without any logos, daylight through the windows, no readable text",
+   "refs": [
+    "@zugbegleiterin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_karte": {
+   "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty in a train seat holding up a plain blank bank card with two fingers, sheepish apologetic smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, inside a modern German long distance train carriage without any logos, daylight through the windows, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_abteil": {
+   "prompt": "Wide shot of two soldiers sitting opposite each other at a train table: the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty on the left, and on the right the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Stabsunteroffizier shown in black on both shoulder straps: closed braid border (a plain braid line running around the edge of each strap, nothing inside it) with a paper coffee cup, landscape rushing by outside the window, warm evening light, inside a modern German long distance train carriage without any logos, no readable text",
+   "refs": [
+    "@rekrut",
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_sitz",
+   "line": "[cheerful, fast] Uniform an. Bahn gratis. Läuft.",
+   "acting": "hands behind his head, stretches out"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_sitz",
+   "line": "[bright, knowing] Ticket gebucht, Schulz?",
+   "acting": "sips coffee, looks over the cup"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_sitz",
+   "line": "[smug] Brauch ich nicht. Ich bin das Ticket.",
+   "acting": "points at his own uniform with both thumbs"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_gang",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The train conductor walks slowly down the aisle toward the camera, scanning a ticket on the left, then looking up straight ahead, the carriage sways slightly"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_panik",
+   "line": "[high-pitched, panicking] Herr Stabsunteroffizier. Was brauch ich?",
+   "acting": "grips the armrest, whispers sideways"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_drei",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "Uniform + Truppenausweis + Ticket"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_sitz",
+   "line": "[bright, fast] Alle drei. Ticket vorher gebucht.",
+   "acting": "counts three on his fingers, calm"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_rekrut_panik",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "zugbegleiterin",
+   "still": "k_zug",
+   "line": "[bright, firm] Die Fahrkarten, bitte.",
+   "acting": "friendly, lifts the scanner slightly"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_karte",
+   "line": "[sheepish] Einmal normal zahlen, bitte.",
+   "acting": "holds up the bank card, tiny smile"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "zugbegleiterin",
+   "still": "k_zug",
+   "line": "[dry, cheerful] Schicke Uniform. Kostet heute trotzdem.",
+   "acting": "dry smile, small nod"
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_abteil",
+   "sec": 0.9
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_sitz",
+   "line": "[warm, amused] Nächstes Mal vorher buchen, Schulz.",
+   "acting": "raises the coffee cup like a toast"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_sitz",
+   "line": "[cheerful, to camera] Bereit für die Heimfahrt? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_abteil",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "067",
+  "original_titel": "Bahnfahren in Uniform",
+  "kategorie": "E",
+  "format": "Sketch",
+  "ziel": "Wissen",
+  "logline": "Schulz sitzt strahlend in Uniform im Zug und hält sich selbst für das Ticket. Dann kommt die Zugbegleiterin und er lernt, dass zum Gratisfahren drei Dinge gehören.",
+  "wissenskern": "Kostenlos Bahn fährst du nur mit drei Dingen zusammen: Uniform, Truppenausweis und einem vorher gebuchten Bundeswehr-Ticket.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Stand bahn.de vom 09.12.2026. Die Regeln haben sich mehrfach geändert, vor Veröffentlichung noch einmal abgleichen. Zug und Uniform der Zugbegleiterin ohne Logo und ohne Schrift.",
+  "neue_stimmen": [
+   "erfahrener"
+  ],
+  "caption": "Die Uniform allein ist noch kein Ticket. Drei Dinge brauchst du.",
+  "aenderung": "Die Kontrolle im Zug ist jetzt die Spannung, die drei Bedingungen stehen als Einblendung in der Mitte."
+ }
+}

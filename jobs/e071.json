@@ -1,0 +1,208 @@
+{
+ "id": "e071",
+ "title": "Ich will zum Bund. Und was da?",
+ "hook": "Zum Bund. Aber als was?",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": false,
+   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+  }
+ },
+ "stills": {
+  "k_schulz_ball": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie on a small concrete football pitch in the afternoon, a football under his arm, chest out, proud excited face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_tor": {
+   "prompt": "Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt leaning against a metal goalpost on a concrete football pitch, relaxed curious face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_blick": {
+   "prompt": "Close-up of the blond young man with messy hair in a black t-shirt with one eyebrow raised very high and a slow amused stare, face to the camera, mouth closed",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sani": {
+   "prompt": "Medium shot of a female German army medic in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps, a white armband with a red cross, kneeling next to an open medical backpack on a training field, focused calm face, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_it": {
+   "prompt": "Medium shot of a German soldier in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps sitting in a dim server room in front of three monitors with abstract green graphs, server racks with small lights behind him, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_logistik": {
+   "prompt": "Wide shot of a German army warehouse with high shelves full of olive crates, a soldier in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps driving a forklift with a pallet, no readable text, no logos",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mech": {
+   "prompt": "Medium shot of a German soldier in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps with oily hands leaning into the open engine bay of an olive green army truck in a workshop hall, wrench in hand, satisfied grin, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_staunt": {
+   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie with the football slipping out from under his arm, eyes wide with amazement, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_ball",
+   "line": "[excited] Bro. Ich geh zum Bund.",
+   "acting": "chest out, lifts his chin"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_tor",
+   "line": "[relaxed, curious] Stark. Und als was?",
+   "acting": "tilts his head, open hand"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_ball",
+   "line": "[high-pitched] Na. Soldat halt.",
+   "acting": "shrugs as if it was obvious"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_kumpel_blick",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_tor",
+   "line": "[fast, amused] Sanitäter? IT? Logistik? Mechaniker?",
+   "acting": "counts quickly on four fingers"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_sani",
+   "sec": 0.9,
+   "zoom": "crash",
+   "sub": "Sanitätsdienst"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_it",
+   "sec": 0.9,
+   "zoom": "crash",
+   "sub": "IT"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_logistik",
+   "sec": 4,
+   "use": 2.5,
+   "prompt": "The forklift drives forward and lifts the pallet up to a high shelf, the soldier looks back over his shoulder and reverses smoothly"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_mech",
+   "sec": 1.0,
+   "zoom": "crash",
+   "sub": "Technik und Instandsetzung"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_schulz_staunt",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_staunt",
+   "line": "[gasps] Das gibt es alles? Beim Bund?",
+   "acting": "the ball drops, he does not notice"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_tor",
+   "line": "[smug] Mein Cousin kocht da. Für vierhundert Leute.",
+   "acting": "smug nod, arms crossed"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_ball",
+   "line": "[determined, cheerful] Soldat halt reicht nicht mehr. Und ihr? Welche Verwendung?",
+   "acting": "picks up the ball, determined nod, points at the camera"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_ball",
+   "line": "[cheerful, inviting] Bereit für die Musterung? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_logistik",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "071",
+  "original_titel": "\"Ich will zum Bund.\" \"Und was da?\"",
+  "kategorie": "F",
+  "format": "Perspektivdialog",
+  "ziel": "Wissen",
+  "logline": "Schulz verkündet auf dem Bolzplatz stolz, dass er zum Bund geht. Auf die Frage als was antwortet er Soldat halt, und sein Kumpel zählt in schnellen Bildern auf, was es dort alles gibt.",
+  "wissenskern": "Soldat ist kein einzelner Beruf. Bei der Bundeswehr gibt es viele Verwendungen, vom Sanitätsdienst über IT und Logistik bis zur Technik.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Bezeichnungen der Verwendungen und Laufbahnen vor dem Dreh korrekt benennen (Sanitätsdienst, IT, Logistik, Instandsetzung, Verpflegung). Uniform, Rotkreuz-Armbinde und Abzeichen in den vier Montagebildern prüfen.",
+  "neue_stimmen": [],
+  "caption": "Soldat halt reicht als Plan nur kurz. In welche Verwendung willst du?",
+  "aenderung": "Das Karriere-Menü ist durch vier schnelle stumme Bilder ersetzt, davon eines bewegt, der Koch kommt als trockene Zeile."
+ }
+}

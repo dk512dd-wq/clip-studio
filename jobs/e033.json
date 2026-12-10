@@ -1,0 +1,213 @@
+{
+ "id": "e033",
+ "title": "Mama sagt, das ist Abzocke",
+ "cast": {
+  "mutter": {
+   "voice": "frau_a",
+   "look": "German mother around fifty, dark curly hair, red cardigan",
+   "soldier": false
+  },
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  },
+  "berater": {
+   "voice": "berater",
+   "look": "German man around thirty in a navy polo shirt, short hair, open friendly face, sitting at a laptop",
+   "soldier": false
+  }
+ },
+ "stills": {
+  "k_mutter": {
+   "prompt": "Medium close-up of the mother around fifty with dark curly hair and a red cardigan, standing in a family kitchen with a wooden spoon in her raised hand, fierce protective look into the camera, mouth closed, warm kitchen light",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz": {
+   "prompt": "Medium close-up of the same young man as the reference in civilian clothes, grey hoodie, sitting at a kitchen table with a smartphone in his hand, pleading puppy eyes, shoulders up, mouth closed, warm kitchen light",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy": {
+   "prompt": "Close-up of a woman's hand in a red cardigan sleeve holding a smartphone over a kitchen table, the screen shows a blurred social media video, no readable text, warm kitchen light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_stutzt": {
+   "prompt": "Close-up of the mother around fifty with dark curly hair and a red cardigan, wooden spoon lowered, surprised face, one eyebrow raised, lips pressed together, mouth closed, kitchen",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gespraech": {
+   "prompt": "Wide shot of a bright meeting room with a round table, the mother around fifty with dark curly hair and a red cardigan sitting in the middle leaning far forward with reading glasses and a notebook, the same young man as the reference in civilian clothes, grey hoodie sitting next to her sinking into his chair, the man around thirty in a navy polo shirt with short hair and an open friendly face sitting opposite with a laptop, daylight from a window",
+   "refs": [
+    "@mutter",
+    "@schulz_zivil",
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_brille": {
+   "prompt": "Medium close-up of the mother around fifty with dark curly hair and a red cardigan, wearing reading glasses low on her nose, pen pointed forward like a sword, a notebook in the other hand, sharp examining look into the camera, mouth closed, bright meeting room, daylight",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ber": {
+   "prompt": "Medium close-up of the man around thirty in a navy polo shirt with short hair and an open friendly face, sitting at a round table with a laptop, impressed respectful smile, hands open on the table, mouth closed, bright meeting room, daylight",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[loud, fierce] Du unterschreibst gar nichts, Schatz.",
+   "acting": "fierce, points the wooden spoon at the camera"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[whiny, high-pitched] Mama. Das ist nur ein Gespräch.",
+   "acting": "pleading, holds up his phone"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[sharp, fast] Aus dem Internet. Das kenn ich.",
+   "acting": "sharp, waves the spoon in a circle"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_handy",
+   "sec": 1.7,
+   "zoom": "in",
+   "sub": "Einzelne Einheiten warnen selbst davor"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[conceding] Okay. Guter Punkt.",
+   "acting": "nods, lowers the phone"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[excited, bright] Dann komm doch einfach mit.",
+   "acting": "sudden idea, points at her with both hands"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_mutter_stutzt",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[determined] Gut. Ich bring meine Brille mit.",
+   "acting": "determined, puts the spoon down like a gavel"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_gespraech",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "Zwei Tage später"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_brille",
+   "line": "[stern, fast] Wer verdient hier woran? Schriftlich bitte.",
+   "acting": "stern, jabs the pen forward, looks over her glasses"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_gespraech",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The mother taps her pen on the table and keeps asking, the advisor types quickly and nods, the son slowly sinks deeper into his chair"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_ber",
+   "line": "[impressed, friendly] Beste Fragen seit Monaten.",
+   "acting": "impressed, small respectful nod"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[proud, to camera] Nimm jemanden mit, dem du vertraust.",
+   "acting": "proud grin into the camera, thumb pointing to the side"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[cheerful, inviting] Was passt zu dir? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_gespraech",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "033",
+  "original_titel": "Mama sagt, das ist Abzocke",
+  "kategorie": "B",
+  "format": "Perspektivdialog",
+  "ziel": "Vertrauen",
+  "logline": "Die Mutter warnt ihren Sohn vor Angeboten aus dem Netz, und sie hat gute Gründe. Er lädt sie ein mitzukommen, und sie stellt im Gespräch die härtesten Fragen im Raum.",
+  "wissenskern": "Skepsis ist berechtigt. Nimm zu einem Gespräch jemanden mit, dem du vertraust, und lass alles schriftlich geben.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Die Warnung ist nur für eine Einheit belegt (PzGrenBtl 212, Seite Basisausbildung). Deshalb 'Einzelne Einheiten', nie 'die Bundeswehr warnt'. Vor Veröffentlichung Quelle noch einmal aufrufen.",
+  "neue_stimmen": [
+   "berater"
+  ],
+  "caption": "Mama sagt: Unterschreib nichts. Also kommt Mama mit. Und stellt die besten Fragen.",
+  "aenderung": "Die offizielle Warnung einzelner Einheiten stützt die Mutter als Beweisbild, und ihre Frage nach der Vergütung macht sie zur stärksten Figur im Raum."
+ }
+}

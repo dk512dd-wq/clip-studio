@@ -1,0 +1,208 @@
+{
+ "id": "e026",
+ "title": "Pflicht oder freiwillig?",
+ "hook": "Musst du das alles abschließen?",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference image, around forty, strict face",
+   "soldier": true,
+   "ref": "hfw.png"
+  }
+ },
+ "stills": {
+  "k_flur": {
+   "prompt": "Wide shot of a long German army barracks hallway with a small table, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps carrying a huge wobbling stack of folders up to his chin, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps leaning on the wall with empty hands in his pockets, the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps standing between them with his hands behind his back, cold neon light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, hugging a high stack of folders that reaches his chin, panicked proud face peeking over the top, mouth closed, barracks hallway, cold neon light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, leaning on a hallway wall, showing both empty palms with a sleepy relaxed grin, mouth closed, barracks hallway, cold neon light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, hands behind his back, strict calm look into the camera, mouth closed, barracks hallway, cold neon light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zwei_stapel": {
+   "prompt": "Close-up of a small table in a hallway with two piles, on the left one single thin folder, on the right a very high pile of folders, no readable text, cold neon light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_ordner": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, holding up one single thin folder between two fingers, strict dry look into the camera, mouth closed, barracks hallway",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent_wach": {
+   "prompt": "Close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, suddenly wide awake, eyes huge, grin gone, mouth closed, barracks hallway",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[high-pitched, panicking] Herr Hauptfeldwebel. Ich hab alles abgeschlossen.",
+   "acting": "panicking, peeks over the stack, stack wobbles"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_flur",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Schulz. 9 Verträge. 0 Überblick."
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[sleepy, relaxed] Ich hab gar nichts. Brauch ich nicht.",
+   "acting": "relaxed, shows his empty palms"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Beide falsch sortiert. Herkommen.",
+   "acting": "dry, tiny nod toward the table"
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The sergeant takes folders from the recruit's stack one by one, puts one single thin folder on the left side of the table and drops all the others on a growing pile on the right"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_zwei_stapel",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Links: gesetzlich vorgeschrieben"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_zwei_stapel",
+   "sec": 1.6,
+   "zoom": "none",
+   "sub": "Rechts: Ihre eigene Entscheidung"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_ordner",
+   "line": "[stern, commanding] Pflicht ist nur die Pflegeversicherung.",
+   "acting": "holds the thin folder up, stern"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_ent_wach",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[alarmed, squeaky] Moment. Eine ist Pflicht?",
+   "acting": "alarmed, pushes himself off the wall"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Eine. Der Rest ist Ihre Entscheidung.",
+   "acting": "dry, raises one finger"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[cheerful, to camera] Zwei Stapel. Speichern.",
+   "acting": "relieved grin over the stack, looks into the camera"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[cheerful, inviting] Finde deins heraus. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_zwei_stapel",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "026",
+  "original_titel": "Pflicht oder freiwillig?",
+  "kategorie": "B",
+  "format": "Sketch",
+  "ziel": "Wissen",
+  "logline": "Schulz kommt mit einem Turm aus Verträgen, der Entspannte mit leeren Händen. Der Hauptfeldwebel sortiert trocken in zwei Stapel: gesetzlich vorgeschrieben und eigene Entscheidung.",
+  "wissenskern": "Gesetzlich vorgeschrieben ist für Soldaten nur die Pflegepflichtversicherung. Alles andere ist die eigene Entscheidung.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Grundlage § 23 Abs. 4 SGB XI und FAQ PzGrenBtl 212. Formulierung vor dem Dreh abnehmen lassen. Wer freiwillig gesetzlich krankenversichert bleibt, ist über die soziale Pflegeversicherung abgedeckt. Der Hauptfeldwebel nennt nur die Unterscheidung und gibt keine Empfehlung.",
+  "neue_stimmen": [
+   "entspannter"
+  ],
+  "caption": "Alles abschließen oder gar nichts? Der Hauptfeldwebel braucht dafür genau zwei Stapel.",
+  "aenderung": "Beide Extreme (alles und nichts) werden gleich behandelt, und die zwei Stapel stehen als Beweisbild mit zwei Einblendungen in der Mitte."
+ }
+}

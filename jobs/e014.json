@@ -1,0 +1,226 @@
+{
+ "id": "e014",
+ "title": "Erster Fehler. Flieg ich jetzt raus?",
+ "hook": "Ein Fehler und du fliegst?",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  }
+ },
+ "stills": {
+  "k_rekrut_tuer": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing in the open door of a barracks office, one hand still on the door handle, awkward helpless smile, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_buero": {
+   "prompt": "Medium shot of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, sitting behind a tidy office desk with files and a coffee mug, slowly looking up over the edge of a folder, one eyebrow raised, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_panik": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, in a barracks office door, face pale, eyes wide, one hand half covering the side of his face as if whispering a secret, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kopfkino_tor": {
+   "prompt": "Sad fantasy shot: the young man in a grey hoodie standing alone in the rain outside a closed barracks gate with a single suitcase, the barrier down behind him, a lonely bus stop sign without readable text, exaggerated gloomy grey light",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_buero_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, sitting at an office desk, folder lowered, pointing calmly toward the door with a pen, strict patient look, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer_total": {
+   "prompt": "Wide shot of a barracks office seen from behind the desk: the stern sergeant in Flecktarn uniform sitting at the desk, the young recruit in Flecktarn uniform standing in the doorway at the other end of the room, grey filing cabinets, neon light",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tuer_nah": {
+   "prompt": "Close-up of a fist in a Flecktarn sleeve knocking on a grey wooden office door in a barracks corridor, a blank door sign without readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_stramm": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing perfectly straight at attention in a barracks office, chest out, chin up, determined focused eyes, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_erleichtert": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, in a barracks office, shoulders dropping with relief, wide grateful grin held back behind closed lips, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_tuer",
+   "line": "[high-pitched, nervous] Hallo. Schulz hier. Ich sollte kommen.",
+   "acting": "awkward little wave from the door"
+  },
+  {
+   "id": "02",
+   "kind": "react",
+   "still": "k_hfw_buero",
+   "sec": 1.1
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_panik",
+   "line": "[dramatic whisper] Erster Fehler. Ich flieg raus.",
+   "acting": "whispers sideways into the camera, eyes huge"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_kopfkino_tor",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "Kopfkino: Koffer, Tor, Heimfahrt"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_buero_nah",
+   "line": "[deep, calm, dry] Schulz. Raus. Und noch mal rein.",
+   "acting": "calm, points at the door with the pen"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_tuer_total",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The recruit hurries out and pulls the door shut, a knock is heard, the door opens again and he steps in and stands straighter than before"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_tuer",
+   "line": "[nervous, fast] Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen.",
+   "acting": "rushed, mumbling, eyes on the floor"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_buero_nah",
+   "line": "[stern, commanding] Lauter. Gerade stehen. Noch mal.",
+   "acting": "stern, circles the pen once"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_tuer_nah",
+   "sec": 1.2,
+   "zoom": "crash",
+   "sub": "Versuch drei"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stramm",
+   "line": "[loud, confident] Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen.",
+   "acting": "loud and clear, eyes straight ahead, perfectly still"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_buero_nah",
+   "line": "[deep, calm, dry] Geht doch. Dafür heißt es Ausbildung.",
+   "acting": "dry, small nod, picks his folder up again"
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_rekrut_erleichtert",
+   "sec": 1.0
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_erleichtert",
+   "line": "[relieved, bright, to camera] Ich darf bleiben.",
+   "acting": "relieved, glances into the camera, tiny fist pump"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_erleichtert",
+   "line": "[cheerful, inviting] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_tuer_total",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "014",
+  "original_titel": "Fehler gemacht, Karriere vorbei?",
+  "kategorie": "A",
+  "format": "Sketch",
+  "ziel": "Vertrauen",
+  "logline": "Schulz meldet sich beim Hauptfeldwebel völlig falsch und sieht sich schon mit Koffer vor dem Tor. Der lässt ihn die Meldung einfach wiederholen, bis sie sitzt.",
+  "wissenskern": "Fehler gehören zur Grundausbildung. Du wiederholst es, bis es sitzt, dafür heißt es Ausbildung.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Wortlaut der Meldung (Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen) und die Dienstgradbezeichnung Schütze vor dem Dreh mit einem Ausbilder abgleichen, je nach Truppengattung heißt der unterste Dienstgrad anders.",
+  "neue_stimmen": [],
+  "caption": "Erster Fehler, und im Kopf steht er schon mit Koffer vor dem Tor. In echt heißt es: noch mal rein.",
+  "aenderung": "Der Ort ist jetzt das Büro des Hauptfeldwebels, das Kopfkino läuft als ein kurzes Standbild und die Meldung wird dreimal sichtbar besser."
+ }
+}

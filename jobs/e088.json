@@ -1,0 +1,235 @@
+{
+ "id": "e088",
+ "title": "Vom ersten Tag bis zum Trauzeugen",
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true,
+   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": false,
+   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+  }
+ },
+ "stills": {
+  "k_rekrut_tag1": {
+   "prompt": "The young man in a grey hoodie with a big travel bag over his shoulder, standing in a bare barracks room in front of a metal bunk bed, shy nervous smile, pointing at the bed with one finger, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_tag1": {
+   "prompt": "The blond young man in a black t-shirt sitting on the lower bunk of a metal bunk bed, one earphone pulled out, looking up with a flat unimpressed face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stockbett": {
+   "prompt": "Wide shot of a bare barracks room, two young men in civilian clothes unpacking bags at one metal bunk bed with their backs to each other, awkward silence, cold daylight",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_marsch": {
+   "prompt": "Wide shot of a muddy hill in pouring rain, a blond recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps pulling a slim exhausted recruit up the slope by the arm, both with heavy backpacks, no readable text",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_geloebnis": {
+   "prompt": "Wide shot of a parade ground on a bright day, rows of young soldiers in Flecktarn field uniform with berets standing at attention, two of them side by side in the front row exchanging a tiny proud glance, families blurred in the background, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, all recruits without rank insignia on the shoulder straps, no readable text",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_umzug": {
+   "prompt": "Wide shot of a narrow apartment stairwell, two young men in t-shirts carrying a heavy oak sofa up the stairs, one above and one below, both sweating and laughing, moving boxes on the landing",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_umzug": {
+   "prompt": "The blond young man in a sweaty black t-shirt in a stairwell, hugging a big moving box, hair stuck to his forehead, exhausted grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_anzug": {
+   "prompt": "Medium shot in front of a mirror, a slim young man in a dark suit nervously holding his tie, his blond friend in a suit standing behind him straightening his collar with both hands, warm light",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_festsaal": {
+   "prompt": "Wide shot of a festive wedding hall with a long decorated table, string lights and flowers, guests blurred, one empty chair next to the groom in the center",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_hochzeit": {
+   "prompt": "The slim young man in a dark suit with a white flower on his lapel, sitting at a decorated wedding table, looking around nervously, string lights behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_hochzeit": {
+   "prompt": "The blond young man in a dark suit with a loosened tie, standing behind an empty chair at a wedding table, one hand on the backrest, champagne glass in the other, cheeky warm grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_rekrut_tag1",
+   "line": "[nervous, high-pitched] Äh. Ist hier noch frei?",
+   "acting": "points at the bunk, shy smile, shifts his bag"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_tag1",
+   "line": "[deadpan] Oben. Ich schnarche.",
+   "acting": "barely looks up, points upward with one finger"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_stockbett",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Tag 1. Zwei Fremde."
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_marsch",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "Rain pours down, the blond recruit grabs the other one's arm and pulls him up the muddy slope, both keep marching"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_geloebnis",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Monat 3. Gelöbnis."
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_umzug",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Jahr 2. Dritter Stock."
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_umzug",
+   "line": "[groaning, cheerful] Bro. Wer kauft ein Sofa aus Eiche?",
+   "acting": "gasps for air, laughs, shakes his head"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_anzug",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Jahr 6. Die Krawatte sitzt."
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_rekrut_hochzeit",
+   "line": "[high-pitched, panicking] Wo bleibt mein Trauzeuge?",
+   "acting": "looks left and right, tugs at his collar"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_festsaal",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_hochzeit",
+   "line": "[smug, warm] Äh. Ist hier noch frei?",
+   "acting": "taps the empty chair, raises his glass"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_rekrut_hochzeit",
+   "line": "[laughs, touched] Für dich immer. Du schnarchst trotzdem.",
+   "acting": "laughs, eyes a little wet, waves him over"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_hochzeit",
+   "line": "[cheerful, bright] Markiert euren Kameraden.",
+   "acting": "points at the camera with the glass, wide grin"
+  }
+ ],
+ "endcard": {
+  "still": "k_festsaal",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "088",
+  "original_titel": "Vom ersten Tag bis zum Trauzeugen",
+  "kategorie": "G",
+  "format": "Zeitraffer",
+  "ziel": "Emotion",
+  "logline": "Zwei Fremde teilen sich am ersten Tag ein Stockbett und reden kaum. In schnellen Zeitsprüngen werden sie Freunde, und auf der Hochzeit fällt derselbe Satz noch einmal.",
+  "wissenskern": "Perspektivwechsel: Der Fremde vom ersten Tag kann der Mensch werden, der später neben dir am Tisch steht.",
+  "cta": "Check, Link in der Bio (nur Endcard)",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Anzugsart beim Gelöbnis prüfen (hier Feldanzug mit Barett) und das Bild bei Bedarf anpassen.",
+  "neue_stimmen": [],
+  "caption": "Tag 1: Ist hier noch frei? Markier deinen Kameraden.",
+  "aenderung": "Auf elf Bilder verdichtet, der wiederholte Satz rahmt die Geschichte, und der Schnarch-Gag kehrt am Hochzeitstisch zurück."
+ }
+}

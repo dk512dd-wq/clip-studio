@@ -1,0 +1,210 @@
+{
+ "id": "e042",
+ "title": "Truppenküche, erste Begegnung",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_rekrut_teller": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding a fork over a plate of goulash and potatoes, suspicious squint at the food, nose wrinkled, mouth closed, in a bright German army mess hall with long tables and a serving counter in the background",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_entsp": {
+   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, holding a full spoon in one hand, calm amused look, shoulders relaxed, mouth closed, in a bright German army mess hall with long tables and a serving counter in the background",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gabel": {
+   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps in profile, a loaded fork halfway to his face, eyes locked on the fork with deep mistrust, in a bright German army mess hall with long tables and a serving counter in the background",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_augen": {
+   "prompt": "Extreme close-up of the young recruit's face, cheeks full, eyes huge and sparkling with surprised delight, eyebrows up, in a bright German army mess hall with long tables and a serving counter in the background",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kueche": {
+   "prompt": "Wide shot of a German army mess hall at lunch, soldiers in Flecktarn uniforms with trays queuing at the serving counter, long tables, bright ceiling lights, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_plan": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, proudly holding up a sheet of paper like an expert presenting a chart, no readable text on the paper, smug bright smile, mouth closed, in a bright German army mess hall with long tables and a serving counter in the background",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_plan": {
+   "prompt": "Close-up of a weekly paper plan pinned to a board with seven empty boxes and one box circled three times in red marker with a small drawing of a schnitzel, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_entsp_nick": {
+   "prompt": "Close-up of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, slow impressed nod, lower lip pushed out, eyebrows raised, in a bright German army mess hall with long tables and a serving counter in the background",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_teller",
+   "line": "[high-pitched, suspicious] Das soll man essen können?",
+   "acting": "pokes the food with the fork, wrinkles his nose"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp",
+   "line": "[deadpan] Probier halt. Dann weißt du es.",
+   "acting": "shrugs, lazy grin, lifts his spoon slightly"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_gabel",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "The recruit slowly moves the fork to his mouth, hesitates twice, then takes the bite and starts chewing, his eyes slowly widen"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_rekrut_augen",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_teller",
+   "line": "[gasps, excited] Bro. Das schmeckt ja richtig gut.",
+   "acting": "eyes wide, points the fork at the plate, amazed"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_kueche",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "Eine Woche später"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_plan",
+   "line": "[cheerful, fast] Montag Gulasch. Mittwoch Nudeln. Freitag Schnitzel.",
+   "acting": "taps the sheet three times, proud expert face"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_plan",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Seine Woche: ums Schnitzel gebaut"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp",
+   "line": "[amused] Du kennst den Speiseplan auswendig?",
+   "acting": "amused, tilts his head, half laugh"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_plan",
+   "line": "[smug] Freitag hab ich einen Termin. Schnitzel.",
+   "acting": "smug, hugs the sheet to his chest"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_entsp_nick",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp",
+   "line": "[deadpan] Merke. Erst probieren, dann urteilen.",
+   "acting": "dry, points his spoon at the camera"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_plan",
+   "line": "[excited] Euer bestes Essen in der Truppenküche?",
+   "acting": "excited, leans toward the camera, big smile"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_plan",
+   "line": "[cheerful, inviting] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_kueche",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "042",
+  "original_titel": "Truppenküche, erste Begegnung",
+  "kategorie": "C",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Schütze Schulz stochert misstrauisch im Teller und probiert dann doch. Eine Woche später kennt er den Speiseplan auswendig und plant seinen Freitag rund ums Schnitzel.",
+  "wissenskern": "Perspektivwechsel: Erst selbst probieren, dann urteilen. Vieles beim Bund ist besser als sein Ruf.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [
+   "entspannter"
+  ],
+  "caption": "Erst misstrauisch, dann Stammgast. Was ist euer bestes Essen in der Truppenküche?",
+  "aenderung": "Der Entspannte liefert die Merkregel als trockenen Satz, die Kommentarfrage spricht Schulz selbst in die Kamera."
+ }
+}

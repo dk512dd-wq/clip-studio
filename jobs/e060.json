@@ -1,0 +1,205 @@
+{
+ "id": "e060",
+ "title": "Finanzielle Freiheit mit 19",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "erfahrener": {
+   "voice": "erfahrener",
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_rekrut_handy": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in an olive green army sports shirt, face toward the camera, sitting on a weight bench, holding his smartphone up next to his face with the screen turned away, no readable text, electrified sparkling eyes, mouth closed, in a barracks gym with dumbbell racks and a weight bench, cool daylight from high windows, no rank insignia visible, only one person in the picture",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf_hantel": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his late twenties with short brown hair and light stubble in an olive green army sports shirt, face toward the camera, a dumbbell resting on his shoulder, calm friendly interested smile, mouth closed, in a barracks gym with dumbbell racks and a weight bench, cool daylight from high windows, no rank insignia visible, only one person in the picture",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kraftraum": {
+   "prompt": "Wide shot of a barracks gym, a young recruit sitting on a weight bench with a smartphone and an older soldier standing next to him with a dumbbell, both in olive green army sports shirts, dumbbell racks behind them, cool daylight from high windows, no rank insignia visible, no readable text",
+   "refs": [
+    "@rekrut",
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf_finger": {
+   "prompt": "Close-up of a German soldier in his late twenties with short brown hair and light stubble in an olive green army sports shirt, calmly holding up three fingers of one hand, patient kind look, in a barracks gym with dumbbell racks and a weight bench, cool daylight from high windows, no rank insignia visible",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sparschwein": {
+   "prompt": "Close-up of a small pink piggy bank standing on a shelf in a grey army locker between folded olive shirts, a single coin lying next to it, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_denkt": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in an olive green army sports shirt, face toward the camera, phone lowered to his knee, thoughtful honest frown, eyes searching, mouth closed, in a barracks gym with dumbbell racks and a weight bench, cool daylight from high windows, no rank insignia visible, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_bank": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in an olive green army sports shirt, face toward the camera, sitting relaxed on a weight bench, the smartphone lying face down next to him, hands on his knees, calm clear small smile, mouth closed, in a barracks gym with dumbbell racks and a weight bench, cool daylight from high windows, no rank insignia visible, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_handy",
+   "line": "[excited, loud] Mit 19 die erste Immobilie.",
+   "acting": "electrified, shakes the phone next to his face"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_handy",
+   "line": "[cheerful, fast] Das Video sagt, dann bin ich frei.",
+   "acting": "nods fast, points at the phone"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_hantel",
+   "line": "[warm, calm] Spannend. Darf ich vier Fragen stellen?",
+   "acting": "calm, sets the dumbbell down slowly"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_kraftraum",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "Vier ruhige Fragen"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_hantel",
+   "line": "[warm] Hast du Rücklagen, wenn mal was kaputtgeht?",
+   "acting": "open hand, honest question"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_sparschwein",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_erf_finger",
+   "sec": 1.7,
+   "zoom": "in",
+   "sub": "Eigenkapital? Standort? Plan danach?"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_hantel",
+   "line": "[warm, curious] Und wo wohnst du nach der Dienstzeit?",
+   "acting": "tilts his head, patient"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_rekrut_denkt",
+   "sec": 1.1
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_denkt",
+   "line": "[slow, thoughtful] Weiß ich noch gar nicht.",
+   "acting": "thinks, shakes his head slightly, honest"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_rekrut_bank",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "The recruit looks at his phone for a long moment, then slowly lays it face down on the bench next to him and breathes out, his shoulders relax"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bank",
+   "line": "[cheerful, calm] Vielleicht fange ich beim Notgroschen an.",
+   "acting": "small clear smile, nods to himself"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_hantel",
+   "line": "[warm, dry] Deine Entscheidung. Wie seht ihr das?",
+   "acting": "picks the dumbbell up again, glances into the camera"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_hantel",
+   "line": "[cheerful, inviting] Wo stehst du gerade? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_kraftraum",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "060",
+  "original_titel": "Finanzielle Freiheit mit 19",
+  "kategorie": "D",
+  "format": "Perspektivdialog",
+  "ziel": "Vertrauen",
+  "logline": "Schulz will sofort eine Immobilie kaufen, weil ein Video ihm Freiheit versprochen hat. Der Stabsunteroffizier stellt vier ruhige Fragen, und Schulz findet seine Antwort selbst.",
+  "wissenskern": "Perspektivwechsel: Vier Fragen sortieren jede große Geldentscheidung. Rücklagen, Eigenkapital, Standort, Plan nach der Dienstzeit.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Reines Haltungsvideo, das nur Fragen stellt. Rendite, Steuervorteil, Finanzierung und eigene Angebote bleiben draußen. Vor Veröffentlichung noch einmal auf diese Linie prüfen.",
+  "neue_stimmen": [
+   "erfahrener"
+  ],
+  "caption": "Mit 19 die erste Immobilie? Vier ruhige Fragen. Wie siehst du das?",
+  "aenderung": "Der Kraftraum ersetzt die Stube, das Video stellt nur Fragen und Schulz entscheidet am Ende selbst."
+ }
+}

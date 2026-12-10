@@ -1,0 +1,198 @@
+{
+ "id": "e001",
+ "title": "Seit wann ist Vorbereiten peinlich?",
+ "hook": "Vorbereiten vor der Grundausbildung?",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
+   "soldier": false
+  }
+ },
+ "stills": {
+  "k_kumpel": {
+   "prompt": "the blond young man around twenty with messy blond hair in a plain black t-shirt sitting on a sofa holding a game controller, amused grin, one eyebrow up, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small living room in the evening, warm lamp light, no readable text",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz": {
+   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting on a sofa holding up a fan of index cards like a winning poker hand, only the blank backs of the cards are visible, bright eager smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small living room in the evening, warm lamp light, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_karten": {
+   "prompt": "Close-up of two hands in grey hoodie sleeves holding index cards above a coffee table, the cards show only simple black shapes: diagonal stripes and chevrons, a bowl of snacks and a game controller next to them, small living room in the evening, warm lamp light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_denkt": {
+   "prompt": "Close-up of the blond young man around twenty with messy blond hair in a plain black t-shirt, game controller lowered, slow thoughtful frown, eyes looking up to the ceiling, comically serious, mouth closed, small living room in the evening, warm lamp light, no readable text",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sofa": {
+   "prompt": "Wide shot of two young men on a sofa: the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie with a stack of index cards on his lap, next to him the blond young man around twenty with messy blond hair in a plain black t-shirt with a game controller, TV glow on their faces, small living room in the evening, warm lamp light, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_karte": {
+   "prompt": "the blond young man around twenty with messy blond hair in a plain black t-shirt holding one single index card up next to his face, only the blank back of the card is visible, pointing at it with total confidence, smug expert look, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small living room in the evening, warm lamp light, no readable text",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_karte_nah": {
+   "prompt": "Extreme close-up of a single index card held between two fingers, the card shows a grey shoulder strap shape with exactly one black diagonal stripe, blurred living room behind, warm lamp light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel",
+   "line": "[amused, teasing] Bro. Du lernst Dienstgrade? Freiwillig?",
+   "acting": "amused, nods toward the cards, small laugh"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[cheerful, fast] Ja. Ich hab halt Bock.",
+   "acting": "bright, waves the index cards proudly"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel",
+   "line": "[smug] Das bringen die dir da alles bei.",
+   "acting": "smug, leans back, shrugs with the controller"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_karten",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Dienstgrade. NATO-Alphabet. Sport."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[cheerful, fast] Stimmt. Und die Bundeswehr empfiehlt es selbst.",
+   "acting": "nods honestly, taps the cards with one finger"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[sincere, bright] Seit wann ist Vorfreude peinlich?",
+   "acting": "sincere, small shrug, looks straight ahead"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_kumpel_denkt",
+   "sec": 1.1
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_sofa",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The blond young man puts the controller down, leans over and pulls one index card out of the stack, the young man in the hoodie watches him with an amused smile"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_karte",
+   "line": "[smug, loud] Easy. Das ist ein General.",
+   "acting": "taps the card with one finger, very sure of himself"
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_karte_nah",
+   "sec": 1.3,
+   "zoom": "crash",
+   "sub": "Auflösung: Gefreiter"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[deadpan] Gefreiter. Knapp daneben, Bro.",
+   "acting": "deadpan, tiny head shake, holds back a grin"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel",
+   "line": "[sheepish, laughs] Okay. Gib mal den Stapel.",
+   "acting": "sheepish laugh, holds out his open hand"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[excited, to camera] Dienstgrade schon drauf? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, fans the cards, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_sofa",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "001",
+  "original_titel": "Seit wann ist Vorbereitung peinlich?",
+  "kategorie": "A",
+  "format": "Perspektivdialog",
+  "ziel": "Vorbereitung",
+  "logline": "Der Kumpel lacht, weil Schulz auf dem Sofa Dienstgrade lernt. Schulz fragt zurück, seit wann Vorfreude peinlich ist, und am Ende will der Kumpel selbst den Stapel haben.",
+  "wissenskern": "Vorbereiten ist freiwillig und völlig legitim. Die Bundeswehr empfiehlt selbst Dienstgrade, NATO-Alphabet und Sport, und die Grundausbildung bringt dir trotzdem alles bei.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "",
+  "neue_stimmen": [],
+  "caption": "Er lernt Dienstgrade auf dem Sofa. Sein Kumpel hält einen Gefreiten für einen General.",
+  "aenderung": "Die Szene am Kasernentor ist raus, dafür rät der Kumpel den Dienstgrad falsch und das Ende wird ein Lacher mit Aufruf zum Check."
+ }
+}

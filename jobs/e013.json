@@ -1,0 +1,233 @@
+{
+ "id": "e013",
+ "title": "Gym-Bro gegen Läufer",
+ "hook": "Kraft oder Ausdauer?",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "gymtyp": {
+   "voice": "held",
+   "look": "German young recruit around twenty one, very muscular, broad shoulders, blond buzz cut, tough face with soft eyes, Flecktarn uniform without rank insignia",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_gym_platz": {
+   "prompt": "Medium close-up of the very muscular recruit with blond buzz cut in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sleeves tight around huge arms, standing on a barracks sports field, flexing one biceps with a smug grin, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@gymtyp",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_platz": {
+   "prompt": "Medium close-up of the slim young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on a barracks sports field, hands on his hips, chin up, cheeky confident smile, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_marsch_total": {
+   "prompt": "Wide shot of a forest path on a grey morning, a column of German recruits in Flecktarn uniform marching with big heavy olive green rucksacks, mud and wet leaves on the ground",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_marsch": {
+   "prompt": "Medium close-up of the slim young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on a forest path, bent forward under an enormous olive green rucksack, bright red face, eyes bulging, cheeks puffed, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gym_marsch": {
+   "prompt": "Medium close-up of the very muscular recruit with blond buzz cut in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on a forest path, carrying an enormous olive green rucksack as if it were empty, thumbs under the straps, happy relaxed smile, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@gymtyp",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lauf_total": {
+   "prompt": "Wide shot of a red running track at a barracks in the morning, a group of recruits in dark blue army sportswear running laps, one slim runner far in front, one very muscular runner far behind",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gym_lauf": {
+   "prompt": "Medium close-up of the very muscular recruit with blond buzz cut in a tight dark blue army sports shirt on a red running track, purple red face, sweat pouring, eyes pleading, cheeks puffed, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@gymtyp",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_lauf": {
+   "prompt": "Medium close-up of the slim young recruit in a dark blue army sports shirt jogging lightly on a red running track, fresh face, bright easy smile, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_wald": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing at the edge of a forest path with his arms crossed, dry unimpressed look, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_team": {
+   "prompt": "Wide shot of a forest path on a grey morning, the very muscular recruit in Flecktarn uniform carrying two huge rucksacks, one on his back and one on his chest, the slim recruit in Flecktarn uniform walking ahead and waving him forward to set the pace, both grinning",
+   "refs": [
+    "@gymtyp",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "gymtyp",
+   "still": "k_gym_platz",
+   "line": "[deep, smug] Schulz. Mit den Armen zur Bundeswehr?",
+   "acting": "smug, flexes and nods at him"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_platz",
+   "line": "[cheerful, smug] Ich lauf zehn Kilometer. Und du?",
+   "acting": "cheeky, bounces on his toes"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_marsch_total",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "Marsch mit Gepäck"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_marsch",
+   "line": "[high-pitched, panting] Der Rucksack wiegt mehr als ich.",
+   "acting": "gasping, sinks a little lower under the rucksack"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "gymtyp",
+   "still": "k_gym_marsch",
+   "line": "[deep, cheerful] Leichtes Gepäck heute. Schön.",
+   "acting": "cheerful, bounces the rucksack once on his shoulders"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_lauf_total",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "Dauerlauf"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "gymtyp",
+   "still": "k_gym_lauf",
+   "line": "[deep, wheezing] Wie lang ist diese Runde?",
+   "acting": "wheezing, head rolling from side to side"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_lauf",
+   "line": "[cheerful, fast] Das war das Aufwärmen.",
+   "acting": "light and fresh, waves over his shoulder"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_gym_lauf",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_wald",
+   "line": "[deep, calm, dry] Kraft und Ausdauer. Sie brauchen beides.",
+   "acting": "dry, looks from one side to the other"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_team",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The muscular recruit marches steadily with both rucksacks, the slim recruit walks ahead clapping a rhythm and waving him on, both keep the same pace"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "gymtyp",
+   "still": "k_gym_marsch",
+   "line": "[deep, warm] Ich trag. Du gibst das Tempo vor.",
+   "acting": "warm grin, nods forward"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_lauf",
+   "line": "[cheerful, to camera] Kraft oder Ausdauer? Was bist du?",
+   "acting": "looks into the camera, points at the viewer"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_lauf",
+   "line": "[cheerful, inviting] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_team",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "013",
+  "original_titel": "Gym-Bro gegen Läufer",
+  "kategorie": "A",
+  "format": "Wechselschnitt",
+  "ziel": "Vorbereitung",
+  "logline": "Der Muskelmann lacht über Schulz und Schulz über ihn. Beim Marsch mit Gepäck keucht der Läufer, beim Dauerlauf der Muskelmann, und am Ende trägt einer den Rucksack und der andere gibt das Tempo vor.",
+  "wissenskern": "Die Grundausbildung verlangt Kraft und Ausdauer. Wer vorher beides ein wenig trainiert, hat es leichter, und im Team gleicht ihr euch aus.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Die Bundeswehr empfiehlt Laufen und Rumpfkräftigung, als Richtwert nennt sie 10 km in 60 Minuten. Marschstrecken und Gewichte werden bewusst weggelassen.",
+  "neue_stimmen": [],
+  "caption": "Einer drückt Gewichte, einer läuft zehn Kilometer. Die Grundausbildung will beides.",
+  "aenderung": "Der Hauptfeldwebel spricht den Wissenskern in einem trockenen Satz und das Schlussbild zeigt Zusammenarbeit statt Sieger und Verlierer."
+ }
+}

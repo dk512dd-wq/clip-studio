@@ -1,0 +1,228 @@
+{
+ "id": "e016",
+ "title": "Tag eins: Action erwartet",
+ "hook": "Tag eins: Hubschrauber oder Formulare?",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  },
+  "erfahrener": {
+   "voice": "erfahrener",
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_schulz_raum": {
+   "prompt": "Medium close-up of the young man in a grey hoodie sitting at a school style desk in a plain barracks classroom, bouncing with excitement, looking around with huge expectant eyes, neon light, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kopfkino_heli": {
+   "prompt": "Action fantasy shot: the young man in a grey hoodie hanging heroically from a rope under a military helicopter above a forest at sunset, wind in his hair, explosions of orange light in the clouds, exaggerated movie poster pose",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf_stapel": {
+   "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, standing in a classroom holding a tall stack of paper forms up to his chin, friendly cheerful smile above the stack, no readable text, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stapel_tisch": {
+   "prompt": "Close-up of a very tall stack of paper forms landing on a school style desk, a little dust puffing up, two hands in grey hoodie sleeves flat on the desk on both sides, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_stapel": {
+   "prompt": "Close-up of the young man in a grey hoodie peeking over the top edge of a tall stack of paper, only eyes and hair visible above it, eyes wide and blank",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_raum_total": {
+   "prompt": "Wide shot of a plain barracks classroom with neon light, rows of young people in civilian clothes at school style desks each with a stack of forms, a soldier in Flecktarn uniform standing at the front, a clock on the wall, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_starr": {
+   "prompt": "Close-up of the young man in a grey hoodie at the desk next to the stack of forms, completely frozen, staring straight ahead, a single sweat drop on his temple, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_taschen": {
+   "prompt": "Medium shot of the young man in a grey hoodie sitting at the desk and patting the pockets of his hoodie and trousers with both hands, searching, slightly panicked face",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_lampe": {
+   "prompt": "Medium close-up of the young man in a grey hoodie at the classroom desk holding up a black tactical flashlight between two fingers, apologetic hopeful face, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf_stift": {
+   "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, in a classroom, holding out one plain blue ballpoint pen toward the camera, warm dry smile, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_raum",
+   "line": "[excited, fast] Tag eins. Wo ist der Hubschrauber?",
+   "acting": "bouncing on the chair, looks around the room"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_kopfkino_heli",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "Erwartung"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stapel",
+   "line": "[warm, cheerful] Guten Morgen. Hier ist Ihr Hubschrauber.",
+   "acting": "cheerful, lifts the stack of forms a little"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_stapel_tisch",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The tall stack of forms drops onto the desk with a thud, the top sheets flutter, dust puffs up, the two hands flinch back"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_schulz_stapel",
+   "sec": 1.1
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_raum",
+   "line": "[high-pitched] Das sind Formulare. Sehr viele Formulare.",
+   "acting": "voice cracks, points at the stack with both hands"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_raum_total",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Tag 1: Formulare, Einkleidung, Warten"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stapel",
+   "line": "[knowing smile, fast] Action kommt. Vorher kommt Papier.",
+   "acting": "knowing smile, pats the stack"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stapel",
+   "line": "[warm, amused] Haben Sie einen Kugelschreiber dabei?",
+   "acting": "amused, tilts his head"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_schulz_starr",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_schulz_taschen",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The young man pats all his pockets faster and faster, then slowly pulls a black tactical flashlight out of his hoodie pocket and looks at it"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_lampe",
+   "line": "[deadpan] Ich hätte eine Taschenlampe.",
+   "acting": "deadpan, wiggles the flashlight hopefully"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stift",
+   "line": "[warm, dry, to camera] Stift einpacken.",
+   "acting": "dry smile into the camera, holds the pen out"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stift",
+   "line": "[cheerful, inviting] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_raum_total",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "016",
+  "original_titel": "Tag eins: Action erwartet",
+  "kategorie": "A",
+  "format": "Sketch",
+  "ziel": "Vorbereitung",
+  "logline": "Schulz erwartet am ersten Tag Hubschrauber und Gelände. Er bekommt einen Stuhl, einen Stapel Formulare und die Frage nach einem Kugelschreiber.",
+  "wissenskern": "Die ersten Tage bestehen vor allem aus Formularen, Einkleidung und Warten. Ein eigener Stift in der Tasche ist die beste Ausrüstung für Tag eins.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Gedeckt: Einheiten haben eigene Formulare und Checklisten, das offizielle Tipps-PDF nennt Stift und Notizblock. Der genaue Ablauf der ersten Tage ist je Einheit verschieden, deshalb allgemein gehalten.",
+  "neue_stimmen": [
+   "erfahrener"
+  ],
+  "caption": "Erwartung: Hubschrauber. Realität: ein Stapel Formulare und die Frage nach einem Stift.",
+  "aenderung": "Der Kugelschreiber schließt als Running Gag an Folge 008 an, die Taschenlampe ist die Pointe und Formulare bleiben ohne lesbaren Text."
+ }
+}

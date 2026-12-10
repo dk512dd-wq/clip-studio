@@ -1,0 +1,208 @@
+{
+ "id": "e034",
+ "title": "Kann man alles versichern?",
+ "hook": "Kann man alles versichern?",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_keller": {
+   "prompt": "Wide shot of a barracks laundry room with a row of washing machines, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on a washing machine with a very long paper list rolling down to the floor, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting on the next washing machine with a tiny yellow sticky note, cold neon light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a washing machine, holding the top of a very long paper list in both hands, anxious serious face, mouth closed, laundry room, cold neon light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, sitting on a washing machine, leaning back against the wall, sleepy relaxed grin, one hand open, mouth closed, laundry room, cold neon light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_liste": {
+   "prompt": "Close-up of a very long paper list rolling off a washing machine and across a tiled floor to the door, lines of scribbles on it, no readable text, cold neon light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_denkt": {
+   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, staring at a toothbrush in his hand, slowly doubting everything, eyebrows pulled together, mouth closed, laundry room",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zwei_listen": {
+   "prompt": "Close-up of a huge rolled paper list and one tiny yellow sticky note lying side by side on top of a washing machine, no readable text, cold neon light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent_zettel": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, holding a tiny yellow sticky note between two fingers and looking at it with honest surprise, mouth closed, no readable text, laundry room",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[fast, anxious] Handy. Fahrrad. Zahnbürste. Alles absichern.",
+   "acting": "anxious, runs his finger down the list"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[sleepy, deadpan] Zahnbürste.",
+   "acting": "deadpan, slowly raises one eyebrow"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[high-pitched, serious] Und das Wetter. Regen ist Risiko.",
+   "acting": "dead serious, taps a line on the list"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_liste",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Schulz' Liste: 4 Meter"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[relaxed] Bro. Manches trag ich einfach selbst.",
+   "acting": "relaxed, open hand, small shrug"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[shocked whisper] Selbst? Einfach so?",
+   "acting": "shocked, clutches the list to his chest"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[calm, slow] Zahnbürste weg. Neue Zahnbürste. Fertig.",
+   "acting": "calm, counts three steps lazily"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_rekrut_denkt",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_zwei_listen",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Frage: Was würde mich echt umhauen?"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_keller",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The recruit crosses out line after line and tears off most of his long paper list, the relaxed soldier thinks for a moment and writes one single word on his tiny sticky note"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[relieved, cheerful] Drei Punkte bleiben. Zahnbürste ist raus.",
+   "acting": "relieved, holds up a short piece of paper"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent_zettel",
+   "line": "[surprised] Und ich hab einen ergänzt. Einen.",
+   "acting": "surprised at himself, shows the sticky note"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[lively, to camera] Team alles absichern oder Team wird schon?",
+   "acting": "looks into the camera, weighs both hands like a scale"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[cheerful, inviting] Finde deins heraus. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_keller",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "034",
+  "original_titel": "Kann man alles versichern?",
+  "kategorie": "B",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Schulz will im Waschkeller Handy, Fahrrad, Zahnbürste und das Wetter absichern, der Entspannte trägt manches einfach selbst. Am Ende kürzt der eine seine Liste und der andere ergänzt genau einen Punkt.",
+  "wissenskern": "Die Sortierfrage: Was würde mich wirklich umhauen? Kleines trägt man selbst, und beide Extreme bewegen sich zur Mitte.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Bewusst ohne Aussage, was auf der Liste bleibt. Keine Empfehlung für eine Absicherung.",
+  "neue_stimmen": [
+   "entspannter"
+  ],
+  "caption": "Er versichert seine Zahnbürste. Er versichert gar nichts. Welches Team bist du?",
+  "aenderung": "Schulz ist der Vorsichtige, der Ort ist der Waschkeller, und eine einzige Sortierfrage in der Mitte bewegt beide."
+ }
+}

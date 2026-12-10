@@ -1,0 +1,222 @@
+{
+ "id": "e010",
+ "title": "Der letzte Sonntag zu Hause",
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  },
+  "mutter": {
+   "voice": "frau_d",
+   "look": "German mother around fifty, dark curly hair, red cardigan",
+   "soldier": false
+  }
+ },
+ "stills": {
+  "k_mutter_socken": {
+   "prompt": "Medium close-up of the mother with dark curly hair in a red cardigan in a teenage bedroom in warm evening light, holding a tall stack of rolled socks against her chest, busy caring look, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_koffer": {
+   "prompt": "Medium close-up of the young man in a grey hoodie kneeling next to an open suitcase on his bed, a folded shirt in his hands, gentle amused smile, warm evening light, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_koffer_nah": {
+   "prompt": "Close-up of an open suitcase on a bed, neatly folded shirts, far too many rolled socks stuffed into every corner, a folded letter and an identity card on top, no readable text, warm evening light from a window",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_blick": {
+   "prompt": "Close-up of the young man in a grey hoodie looking up from the suitcase toward his mother, soft understanding look, smile fading into something tender, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zimmer_total": {
+   "prompt": "Wide shot of a small teenage bedroom on a Sunday evening, posters without readable text on the wall, an open suitcase on the bed, the mother in a red cardigan standing next to it, the young man in a grey hoodie walking toward the door with a laundry basket",
+   "refs": [
+    "@schulz_zivil",
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_zettel": {
+   "prompt": "Medium close-up of the mother in a red cardigan alone in the bedroom, sitting on the edge of the bed, folding a small handwritten note in her hands, eyes shiny, brave little smile, no readable text, mouth closed",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zettel_hemden": {
+   "prompt": "Close-up of a woman's hand in a red cardigan sleeve sliding a small folded paper note between two folded shirts in a suitcase, no readable text, warm evening light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_tuer": {
+   "prompt": "Medium close-up of the young man in a grey hoodie leaning back into the bedroom through the door frame, laundry basket on his hip, curious open look, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_laechelt": {
+   "prompt": "Medium close-up of the mother in a red cardigan standing next to the suitcase, both hands resting on the closed lid, warm proud smile with wet eyes, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_koffer_zu": {
+   "prompt": "Wide shot of a quiet teenage bedroom at dusk, a closed suitcase standing ready next to the door, one pair of rolled socks lying on top of it, the bed neatly made, last orange light through the window",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_socken",
+   "line": "[soft, warm, fussing] Zwölf Paar Socken. Mindestens.",
+   "acting": "fussing, presses the sock stack to her chest"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_koffer",
+   "line": "[cheerful, amused] Mama. Ich zieh nur in die Kaserne.",
+   "acting": "amused, gentle head shake"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_socken",
+   "line": "[warm, stubborn] Fünfzehn. Und die dicken.",
+   "acting": "stubborn, adds one more pair on top of the stack"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_koffer_nah",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Sonntagabend. Morgen Dienstantritt."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_koffer",
+   "line": "[soft, bright] Ausweis, Impfpass, Schreiben. Alles drin.",
+   "acting": "reassuring, pats the suitcase"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_socken",
+   "line": "[soft, warm, voice slightly shaky] Gut. Dann fehlen nur die Socken.",
+   "acting": "nods too fast, looks down at the socks"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_schulz_blick",
+   "sec": 1.1
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_zimmer_total",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The young man walks out of the room with the laundry basket, the mother stays alone next to the open suitcase and looks after him"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_mutter_zettel",
+   "sec": 1.7,
+   "zoom": "in"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_zettel_hemden",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The hand slowly slides the small folded note between the shirts, smooths the top shirt flat and rests on it for a moment"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_tuer",
+   "line": "[cheerful] Mama? Hast du was gesagt?",
+   "acting": "leans into the room, curious"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_laechelt",
+   "line": "[soft, warm] Nur Socken, mein Schatz. Nur Socken.",
+   "acting": "warm smile, small wave of the hand, blinks a tear away"
+  },
+  {
+   "id": "13",
+   "kind": "still",
+   "still": "k_koffer_zu",
+   "sec": 1.6,
+   "zoom": "out"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_laechelt",
+   "line": "[cheerful, inviting] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_koffer_zu",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "010",
+  "original_titel": "Der letzte Sonntag zu Hause",
+  "kategorie": "A",
+  "format": "Emotionale Story",
+  "ziel": "Emotion",
+  "logline": "Am Abend vor dem Dienstantritt packen Mutter und Sohn den Koffer und reden nur über Socken. Als er kurz das Zimmer verlässt, schiebt sie einen Zettel zwischen die Hemden.",
+  "wissenskern": "Perspektivwechsel: Für die Familie ist der Dienstantritt genauso groß wie für dich. Wer über Socken redet, meint oft etwas anderes.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Ausweis, Impfpass und Aufforderung zum Dienstantritt sind durch die offizielle Packliste gedeckt. Der Zettel bleibt ohne lesbaren Text.",
+  "neue_stimmen": [],
+  "caption": "Sie reden den ganzen Abend über Socken. Gemeint ist etwas anderes.",
+  "aenderung": "Der Zettel ist das stille Schlussmotiv ohne lesbaren Inhalt, der Dialog bleibt bei den Socken und das Video endet ohne Aufruf."
+ }
+}

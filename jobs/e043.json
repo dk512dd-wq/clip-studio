@@ -1,0 +1,240 @@
+{
+ "id": "e043",
+ "title": "Mission: Die Nacht überleben",
+ "hook": "Einer schnarcht. Drei leiden.",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+   "soldier": true
+  },
+  "max": {
+   "voice": "held",
+   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_rekrut_bett": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in an olive green army t-shirt, sitting upright in a bunk bed, face toward the camera, pressing a pillow against both ears, wide desperate eyes, mouth closed, in a dark German army barracks room at night, cool blue moonlight through the window, flat even lighting, faces clearly visible",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schnarcher": {
+   "prompt": "Close-up of a young soldier with longer dark hair asleep on his back in a bunk bed, mouth wide open, one arm hanging out of the bed, totally peaceful, in a dark German army barracks room at night, cool blue moonlight through the window, flat even lighting, faces clearly visible",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skeptiker_bett": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head in an olive green army t-shirt, lying on his side in a bunk bed propped on one elbow, face toward the camera, one eyebrow raised, annoyed tired look, blanket up to his chest, mouth closed, in a dark German army barracks room at night, cool blue moonlight through the window, flat even lighting, faces clearly visible",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_bett": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in an olive green army t-shirt, sitting on the edge of a bunk bed, face toward the camera, one fist in his palm like a commander planning a mission, deadly serious, mouth closed, in a dark German army barracks room at night, cool blue moonlight through the window, flat even lighting, faces clearly visible",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube_nacht": {
+   "prompt": "Wide shot of a barracks room at night, three soldiers in olive green t-shirts and shorts tiptoeing in a line toward a bunk bed where a fourth soldier sleeps, long shadows, cool blue moonlight, flat even lighting",
+   "refs": [
+    "@rekrut",
+    "@skeptiker",
+    "@max",
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_drei_starr": {
+   "prompt": "Medium shot of three soldiers in olive green t-shirts frozen mid step in a dark barracks room, all three staring wide-eyed in the same direction, hands half raised, cool blue moonlight",
+   "refs": [
+    "@rekrut",
+    "@skeptiker",
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_morgen": {
+   "prompt": "Wide shot of a barracks room in the early morning, three exhausted soldiers sitting slumped on their bunk beds with dark circles under their eyes, a fourth soldier with longer dark hair standing in the middle stretching both arms happily, cold daylight",
+   "refs": [
+    "@rekrut",
+    "@skeptiker",
+    "@max",
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_entsp_morgen": {
+   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair in an olive green army t-shirt, face toward the camera, both arms stretched above his head, fresh happy rested face, big relaxed grin, mouth closed, in a German army barracks room in the early morning, cold daylight, unmade bunk beds",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_morgen": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in an olive green army t-shirt, face toward the camera, dark circles under his eyes, hair sticking up, empty deadpan stare, pillow still under one arm, mouth closed, in a German army barracks room in the early morning, cold daylight, unmade bunk beds",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bett",
+   "line": "[dramatic whisper, high-pitched] Er schnarcht schon wieder. Kriegsrat.",
+   "acting": "whispers urgently, presses the pillow harder on his ears"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_schnarcher",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Mission: Die Nacht überleben"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skeptiker_bett",
+   "line": "[dramatic whisper, sarcastic] Plan A. Ohrstöpsel. Liegen zu Hause.",
+   "acting": "whispers, rolls his eyes, raises one finger"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_bett",
+   "line": "[deep whisper, deadly serious] Plan B. Wir drehen die Matratze.",
+   "acting": "whispers like a mission briefing, fist in palm"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bett",
+   "line": "[high-pitched whisper, panicking] Mit ihm drauf?",
+   "acting": "whispers, eyes even wider, shakes his head fast"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_stube_nacht",
+   "sec": 3.5,
+   "use": 3.0,
+   "prompt": "The three soldiers tiptoe slowly toward the bunk bed in exaggerated sneaking steps, the sleeping soldier suddenly rolls over, all three freeze instantly"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_drei_starr",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_schnarcher",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "Plan C: aufgeben. 02:14 Uhr"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_morgen",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "06:00 Uhr"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_morgen",
+   "line": "[cheerful, yawning] Hab super geschlafen. Ihr seht fertig aus.",
+   "acting": "stretches, yawns happily, looks around puzzled"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_rekrut_morgen",
+   "sec": 1.1
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_morgen",
+   "line": "[deadpan, tiny voice] Wir reden heute. Freundlich. Über nachts.",
+   "acting": "dead tired, blinks slowly, raises one finger weakly"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_morgen",
+   "line": "[deadpan] Wer schnarcht bei euch? Markiert ihn.",
+   "acting": "stares into the camera, slow tired nod"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_morgen",
+   "line": "[cheerful, inviting] Bereit für den Alltag beim Bund? Check in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_morgen",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "043",
+  "original_titel": "Mission: Die Nacht überleben",
+  "kategorie": "C",
+  "format": "Mission",
+  "ziel": "Unterhaltung",
+  "logline": "Um zwei Uhr nachts hält die Stube flüsternd Kriegsrat, von Ohrstöpseln bis Matratze drehen. Morgens streckt sich der Schnarcher und hat bestens geschlafen.",
+  "wissenskern": "Perspektivwechsel: Der Schnarcher bekommt selbst nichts mit. Stubenleben klappt, wenn man es freundlich anspricht.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Nachtbilder vorab mit einem Testbild prüfen, damit der flache Look bleibt.",
+  "neue_stimmen": [
+   "skeptiker",
+   "entspannter"
+  ],
+  "caption": "Einer schnarcht, die Stube plant die Rettung. Wer ist es bei euch?",
+  "aenderung": "Missionsziel und Uhrzeiten laufen als Einblendung, die Stube ist auf vier feste Figuren verdichtet und Schulz kündigt das freundliche Gespräch an."
+ }
+}

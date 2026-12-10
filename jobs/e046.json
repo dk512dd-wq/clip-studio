@@ -1,0 +1,237 @@
+{
+ "id": "e046",
+ "title": "Montag gegen Freitag",
+ "hook": "Montag gegen Freitag",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  },
+  "max": {
+   "voice": "held",
+   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  },
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_rekrut_mo": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps with a rain poncho hood over his head, face toward the camera, raindrops on his face, eyes half closed, completely empty stare, travel bag strap on his shoulder, mouth closed, at a German army barracks gate with barrier and guard house on a dark rainy Monday morning, wet asphalt, grey light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tor_mo": {
+   "prompt": "Wide shot of three soldiers in Flecktarn uniforms with heavy travel bags trudging slowly through a barracks gate in the rain, heads down, shoulders hanging, seen from the side, wet asphalt, grey morning light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_entsp_mo": {
+   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, wet hair stuck to his forehead, eyes almost shut, swaying half asleep, mouth closed, at a German army barracks gate with barrier and guard house on a dark rainy Monday morning, wet asphalt, grey light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wache": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps as the gate guard, face toward the camera, leaning in the open window of the guard house, chin on his fist, flat unimpressed look, mouth closed, at a German army barracks gate, neutral daylight",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tor_fr": {
+   "prompt": "Wide shot of a barracks gate on a sunny Friday at noon, three soldiers in Flecktarn uniforms with travel bags in a sprinter start pose right behind the rising barrier, blue sky, warm light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_fr": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, huge grin, eyes sparkling, travel bag thrown over his shoulder, thumb up, mouth closed, at a German army barracks gate with barrier and guard house on a sunny Friday at noon, blue sky, warm light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wache_uhr": {
+   "prompt": "Close-up of a soldier with a shaved head in the window of a guard house looking down at his wristwatch with one eyebrow raised, sunny day",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_entsp_fr": {
+   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, wide awake for once, laughing eyes, both fists raised in victory, travel bag on his back, mouth closed, at a German army barracks gate with barrier and guard house on a sunny Friday at noon, blue sky, warm light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tor_leer": {
+   "prompt": "Wide shot of an empty barracks gate in the sun, the barrier still swinging, a small dust cloud on the road, one forgotten cap lying on the asphalt, guard house on the right",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_mo",
+   "line": "[deadpan, tiny voice] Montag. Sechs Uhr. Regen.",
+   "acting": "barely moves, blinks slowly in the rain"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_tor_mo",
+   "sec": 3.5,
+   "use": 3.0,
+   "prompt": "The three soldiers trudge through the gate in slow motion in the rain, dragging their feet, one bag scrapes over the wet asphalt"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_mo",
+   "line": "[sleepy, slow] Ich spüre meine Beine kaum.",
+   "acting": "sways, eyes closing, mumbles"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_wache",
+   "line": "[deadpan, sarcastic] Morgen. Schön, dass ihr da seid.",
+   "acting": "chin on fist, flat look, tiny wave with two fingers"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_tor_mo",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Tempo: Schritt. Stimmung: Keller."
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_tor_fr",
+   "sec": 1.2,
+   "zoom": "crash",
+   "sub": "Freitag. 12 Uhr."
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_fr",
+   "line": "[excited, fast] Freitag. Zwölf Uhr. Sonne.",
+   "acting": "bounces on his toes, thumb up, huge grin"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_tor_fr",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "The barrier lifts and the three soldiers sprint out through the gate at full speed with flying bags, dust swirls up, they vanish out of frame within seconds"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_wache_uhr",
+   "sec": 1.1
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_wache",
+   "line": "[deadpan] Neuer Rekord. Vier Sekunden.",
+   "acting": "taps his wristwatch, impressed against his will"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_fr",
+   "line": "[cheerful, fast] Meine Beine gehen wieder.",
+   "acting": "fists up, laughing, jogs on the spot"
+  },
+  {
+   "id": "12",
+   "kind": "still",
+   "still": "k_tor_leer",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Gleiche Stube. Gleiches Tor."
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_wache",
+   "line": "[deadpan] Montag oder Freitag? Schickt das eurer Stube.",
+   "acting": "looks into the camera, raises one eyebrow"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_wache",
+   "line": "[cheerful, inviting] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_tor_leer",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "046",
+  "original_titel": "Montag gegen Freitag",
+  "kategorie": "C",
+  "format": "Wechselschnitt",
+  "ziel": "Unterhaltung",
+  "logline": "Montag um sechs schlurft die Stube wortlos im Regen durchs Kasernentor. Freitag um zwölf rennt dieselbe Stube in Rekordzeit hinaus und der Wachposten schaut nur auf die Uhr.",
+  "wissenskern": "Perspektivwechsel: Gleiche Stube, gleiches Tor. Die Woche fühlt sich je nach Richtung völlig anders an, und das geht allen so.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [
+   "skeptiker",
+   "entspannter"
+  ],
+  "caption": "Montag sechs Uhr gegen Freitag zwölf Uhr. Schick das deiner Stube.",
+  "aenderung": "Der Wachposten kommentiert trocken beide Tage, der Kontrast läuft über zwei Bewegungsbilder und kurze Einblendungen."
+ }
+}

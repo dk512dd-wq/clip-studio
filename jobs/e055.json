@@ -1,0 +1,206 @@
+{
+ "id": "e055",
+ "title": "Der Abo-Friedhof",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_rekrut_handy": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, staring at the smartphone in his hand with open horror, screen turned away, no readable text, other hand in his hair, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_sofa": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, lying stretched out on a worn sofa, arms behind his head, one eyebrow raised, dry amused look, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_finger": {
+   "prompt": "Close-up of a young soldier's two hands in Flecktarn sleeves counting on his fingers, already at eight fingers raised, a smartphone lying face down on his knee, no readable text, no rank insignia visible",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_zaehlt": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, counting eagerly on raised fingers, cheerful and completely unaware, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_stockt": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, nine fingers raised, frozen, puzzled frown, eyes drifting up to the ceiling, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_blick": {
+   "prompt": "Close-up of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, head turned slowly toward the camera with a long flat knowing stare, in a barracks common room with a worn sofa and a low table, daylight from the window, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_frei": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding the smartphone in one hand and making a victory fist with the other, relieved proud grin, mouth closed, in a barracks common room with a worn sofa and a low table, daylight from the window, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_handy",
+   "line": "[high-pitched, panicking] Wo ist mein ganzes Geld hin?",
+   "acting": "horrified, shakes the phone"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_handy",
+   "line": "[fast, defensive] Ich kaufe fast nie was. Ehrlich.",
+   "acting": "hand on his chest, big innocent eyes"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_sofa",
+   "line": "[sarcastic] Dann zähl mal deine Abos. Laut.",
+   "acting": "does not move, raises one eyebrow"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_finger",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "1 Streaming. 2 Musik. 3 Cloud."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_zaehlt",
+   "line": "[cheerful, fast] Vier Fitness-App. Fünf Spiele. Sechs Hörbücher.",
+   "acting": "counts quickly on his fingers, cheerful"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_finger",
+   "sec": 1.2,
+   "zoom": "crash",
+   "sub": "7 Streaming zwei. 8 Streaming drei."
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stockt",
+   "line": "[confused, slow] Neun. Wofür war das eigentlich?",
+   "acting": "freezes, looks at his ninth finger"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_skep_blick",
+   "sec": 1.1
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_sofa",
+   "line": "[deadpan] Das fragt sich dein Konto seit zwei Jahren.",
+   "acting": "dry, closes his eyes again"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_rekrut_handy",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "The recruit taps on his phone again and again with growing determination, his horrified face slowly turns into a relieved grin"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_rekrut_frei",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Einmal im Jahr: Abos durchgehen"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_frei",
+   "line": "[excited] Drei gekündigt. Ich fühle mich reich.",
+   "acting": "victory fist, beaming"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_sofa",
+   "line": "[deadpan] Wie viele Abos hast du? Zähl nach.",
+   "acting": "opens one eye toward the camera"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_sofa",
+   "line": "[cheerful, inviting] Hol dir den Überblick. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_rekrut_frei",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "055",
+  "original_titel": "Der Abo-Friedhof",
+  "kategorie": "D",
+  "format": "Sketch",
+  "ziel": "Wissen",
+  "logline": "Schulz schwört, dass er fast nie etwas kauft, und der Skeptiker lässt ihn seine Abos laut aufzählen. Bei Nummer neun weiß er selbst nicht mehr, wofür er zahlt.",
+  "wissenskern": "Kleine Abos summieren sich. Einmal im Jahr alle durchgehen.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Abos bleiben generisch, Markennamen kommen im Ton und im Bild nicht vor.",
+  "neue_stimmen": [
+   "skeptiker"
+  ],
+  "caption": "Fast nie was gekauft und trotzdem ist das Konto leer. Wie viele Abos hast du?",
+  "aenderung": "Die Zählung läuft abwechselnd gesprochen und als Einblendung, am Ende kündigt Schulz drei Abos und das Video gibt eine einfache Routine mit."
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "id": "e080",
+ "title": "Für wen gehst du eigentlich?",
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "familienvater": {
+   "voice": "familienvater",
+   "soldier": true,
+   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn uniform, rank Oberfeldwebel"
+  }
+ },
+ "stills": {
+  "k_schulz": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting on the edge of a concrete skate ramp at dusk, fists clenched on his knees, jaw tight, angry hurt face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv": {
+   "prompt": "Medium close-up from head to chest of the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps sitting on a concrete skate ramp at dusk with a duffel bag next to him, elbows on his knees, kind attentive look, face to the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freunde": {
+   "prompt": "Wide shot of two teenage boys in hoodies standing far away at the fence of a skate park, laughing and looking over, seen small in the distance, street lamps coming on, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_pause": {
+   "prompt": "Medium shot of the young man from the reference in civilian clothes, grey hoodie sitting on a concrete skate ramp at dusk, looking down at his open hands, wind moving his hood strings, quiet and unsure, face toward the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv_wartet": {
+   "prompt": "Close-up of the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps waiting patiently in silence, soft eyes, tiny encouraging smile, face to the camera, mouth closed, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_leise": {
+   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at dusk, fists opened, looking up with a calm clear face, a very small smile, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rampe": {
+   "prompt": "Wide shot of an empty skate park at dusk, a young man in a grey hoodie and a soldier in Flecktarn sitting side by side on the edge of a concrete ramp, seen from behind, orange sky, street lamps, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps",
+   "refs": [
+    "@schulz_zivil",
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[angry, high-pitched] Dann beweis ich es denen eben.",
+   "acting": "fists clenched, stares ahead"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv",
+   "line": "[warm, calm] Wem genau?",
+   "acting": "turns his head, calm"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_freunde",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "Die Jungs: lachen seit Wochen"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[fast, bitter] Die sagen, ich halt keine Woche durch.",
+   "acting": "nods toward the fence, jaw tight"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv",
+   "line": "[warm] Und wenn die morgen still sind?",
+   "acting": "tilts his head, open hand"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv",
+   "line": "[soft, warm] Willst du dann noch hin?",
+   "acting": "holds his look, very calm"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_schulz_pause",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "He looks down at his hands for a long moment, the wind moves his hood strings, he slowly opens his fists and lifts his head"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_fv_wartet",
+   "sec": 1.1
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_leise",
+   "line": "[soft, sincere] Ja. Ich glaub schon.",
+   "acting": "quiet, a small nod"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv",
+   "line": "[warm, dry] Dann geh für den. Der sitzt hier.",
+   "acting": "taps him lightly on the shoulder"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_rampe",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Geh für dich. Der Rest ist Publikum."
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_leise",
+   "line": "[small laugh] Der sitzt hier und hat Hunger.",
+   "acting": "laughs quietly, rubs his stomach"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv",
+   "line": "[laughs, warm] Guter Grund. Ich lad dich ein.",
+   "acting": "laughs, grabs his duffel bag"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv",
+   "line": "[cheerful, inviting] Passt das zu dir? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_rampe",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "080",
+  "original_titel": "Für wen gehst du eigentlich?",
+  "kategorie": "F",
+  "format": "Emotionale Story",
+  "ziel": "Emotion",
+  "logline": "Schulz will zum Bund, um seinen spottenden Freunden etwas zu beweisen. Der Oberfeldwebel fragt, ob er auch hin will, wenn die morgen still sind, und nach einer langen Pause sagt Schulz leise Ja.",
+  "wissenskern": "Perspektivwechsel: Geh für dich und nicht für die, die lachen. Wenn der Grund bleibt, sobald die anderen still sind, ist es deiner.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [
+   "familienvater"
+  ],
+  "caption": "Für wen gehst du eigentlich? Eine Frage, eine lange Pause, ein leises Ja.",
+  "aenderung": "Schulz antwortet selbst mit Ja, der Oberfeldwebel als Familienvater bringt Wärme und der Hunger löst die Szene trocken auf."
+ }
+}

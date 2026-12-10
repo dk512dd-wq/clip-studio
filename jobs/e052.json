@@ -1,0 +1,222 @@
+{
+ "id": "e052",
+ "title": "Kleinwagen oder Traumwagen",
+ "hook": "Gleicher Sold. Zwei Parkplätze.",
+ "hook_sec": 3.5,
+ "cast": {
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+   "soldier": true
+  },
+  "max": {
+   "voice": "held",
+   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_skep_auto": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, leaning with one elbow on the roof of an old small faded red hatchback without logos, dry mocking look, mouth closed, on a parking lot in front of a German army barracks gate, clear morning light, only one person in the picture, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_auto": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, leaning against a gleaming black sports sedan without logos, car key spinning on one finger, calm proud look, mouth closed, on a parking lot in front of a German army barracks gate, clear morning light, only one person in the picture, no readable text",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_parkplatz": {
+   "prompt": "Wide shot of two parking spaces side by side in front of a barracks gate, on the left an old small faded red hatchback, on the right a gleaming black sports sedan, both without logos and without readable license plates, one soldier in Flecktarn uniform standing next to each car, clear morning light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps, the soldier with short dark hair and a strong jaw is an Obergefreiter with two black diagonal stripes on both shoulder straps",
+   "refs": [
+    "@skeptiker",
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_denkt": {
+   "prompt": "Close-up of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, looking sideways at something shiny off screen, lips pressed together, eyebrow slowly sinking, on a parking lot in front of a German army barracks gate, clear morning light, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schluessel": {
+   "prompt": "Close-up of two open hands side by side, one holding a worn old car key on a simple ring, the other holding a sleek modern key fob, no logos, no readable text, parking lot in the background",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_beide_auto": {
+   "prompt": "Medium shot through the windshield of a sports sedan without logos, a soldier with short dark hair driving calmly and a soldier with a shaved head in the passenger seat stroking the dashboard with an impressed face, evening light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short dark hair and a strong jaw is an Obergefreiter with two black diagonal stripes on both shoulder straps, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps, no readable text",
+   "refs": [
+    "@max",
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_beifahrer": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, sitting in the passenger seat of a car with a paper bag of takeaway food on his lap, reluctantly impressed, mouth closed, inside a clean modern car interior without logos, evening light, only one person in the picture, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_fahrer": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, sitting in the driver seat with one hand on the wheel, calm satisfied half smile, mouth closed, inside a clean modern car interior without logos, evening light, only one person in the picture, no readable text",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_auto",
+   "line": "[sarcastic] Bro. Dein Auto frisst deinen Sold.",
+   "acting": "nods toward the other car, dry grin"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_auto",
+   "line": "[deep, calm, smug] Deins hat noch ein Kassettendeck.",
+   "acting": "spins the key, calm half smile"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_parkplatz",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Links: bezahlt. Rechts: finanziert."
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_auto",
+   "line": "[smug] Bezahlt. Der Rest vom Sold bleibt mir.",
+   "acting": "pats the roof of his car proudly"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_auto",
+   "line": "[deep, calm] Ich fahre jeden Tag meinen Traum.",
+   "acting": "calm, strokes the roof of his car"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_skep_denkt",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_schluessel",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Beide wissen, wofür sie zahlen."
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_parkplatz",
+   "sec": 1.2,
+   "zoom": "crash",
+   "sub": "Monatsende"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_auto",
+   "line": "[cheerful] Ich lade zum Essen ein. Du fährst.",
+   "acting": "generous gesture, points at the shiny car"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_auto",
+   "line": "[deep, warm] Deal. Schuhe abklopfen.",
+   "acting": "calm, opens the door with one finger"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_parkplatz",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "Both soldiers get into the gleaming black sedan, it rolls smoothly out of the parking space and drives off, the old red hatchback stays behind alone"
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_beide_auto",
+   "sec": 1.0
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_beifahrer",
+   "line": "[conceding] Okay. Die Sitze sind gut.",
+   "acting": "strokes the seat, nods against his will"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_fahrer",
+   "line": "[deep, calm] Team Kleinwagen oder Team Traumwagen?",
+   "acting": "glances into the camera, small smile"
+  },
+  {
+   "id": "15",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_fahrer",
+   "line": "[deep, confident, upbeat] Kennst du deine Fixkosten? Mach den Check. Link in der Bio.",
+   "acting": "one hand on the wheel, looks into the camera, short nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_parkplatz",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "052",
+  "original_titel": "Golf oder Leasing-Traum",
+  "kategorie": "D",
+  "format": "Perspektivdialog",
+  "ziel": "Unterhaltung",
+  "logline": "Zwei Kameraden parken nebeneinander, einer im bezahlten alten Kleinwagen, einer im finanzierten Traumwagen, und jeder hält den anderen für verrückt. Am Monatsende lädt der eine zum Essen ein und der andere fährt stolz hin.",
+  "wissenskern": "Perspektivwechsel: Gleicher Sold, andere Prioritäten. Wichtig ist, dass du weißt, wofür du zahlst.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Bewusst ganz ohne Zahlen. Autos ohne Logo und ohne lesbares Kennzeichen prüfen.",
+  "neue_stimmen": [
+   "skeptiker"
+  ],
+  "caption": "Gleicher Sold, zwei Parkplätze. Team Kleinwagen oder Team Traumwagen?",
+  "aenderung": "Der Markenname im Titel ist durch Kleinwagen ersetzt, die versöhnliche Pointe zeigt beide Prioritäten als gültig."
+ }
+}

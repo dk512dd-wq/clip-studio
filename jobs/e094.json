@@ -1,0 +1,210 @@
+{
+ "id": "e094",
+ "title": "Zwei Dienstgrade, zwei Meinungen",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true,
+   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true,
+   "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+  },
+  "erfahrener": {
+   "voice": "erfahrener",
+   "soldier": true,
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps"
+  },
+  "oberfeld": {
+   "voice": "mann_a",
+   "soldier": true,
+   "look": "German soldier in his late forties, grey temples, moustache, intense look, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps"
+  }
+ },
+ "stills": {
+  "k_hfw_flur": {
+   "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in a barracks corridor, waving one hand dismissively, dry calm look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ofw_automat": {
+   "prompt": "A German soldier in his late forties with grey temples and a moustache in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps, standing next to a coffee vending machine, paper cup in one hand, index finger of the other raised urgently, intense look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@oberfeld",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_notiz": {
+   "prompt": "Close-up of a small notebook on a knee in Flecktarn trousers, two columns of scribbled wavy lines, one column crossed out, a pencil resting on the page, no readable text, no rank insignia visible",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_stube": {
+   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on the edge of a bunk bed with a small notebook on his knees and a pencil in his hand, head tilted, confused face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf_stube": {
+   "prompt": "The soldier with short brown hair and light stubble in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps, sitting on a stool in a barracks room with a mug of tea in both hands, friendly knowing smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_denkt": {
+   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, looking up at the ceiling with the pencil pressed to his chin, eyebrows knitted, thinking hard, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube_wide": {
+   "prompt": "Wide shot of a barracks room in the evening, a young recruit on a bunk bed bent over a notebook, an older soldier on a stool opposite him with a mug of tea, warm lamp light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, no readable text",
+   "refs": [
+    "@rekrut",
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_flur",
+   "line": "[deep, calm, dry] Meine Meinung, Schulz: brauchen Sie nicht.",
+   "acting": "waves it off with one hand, dry"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "oberfeld",
+   "still": "k_ofw_automat",
+   "line": "[fast, urgent] Kümmer dich sofort. Um alles. Heute noch.",
+   "acting": "stabs the air with his finger, coffee nearly spills"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_notiz",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Rat 1: nichts. Rat 2: alles."
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stube",
+   "line": "[high-pitched, confused] Nichts oder alles. Was denn jetzt?",
+   "acting": "looks from one notebook column to the other, helpless"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stube",
+   "line": "[warm, fast] Hat einer gefragt, wie lange du bleibst?",
+   "acting": "leans forward, raises his eyebrows"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stube",
+   "line": "[warm, curious] Oder was du schon hast?",
+   "acting": "tilts his head, small smile"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_rekrut_denkt",
+   "sec": 1.1
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stube",
+   "line": "[quiet, surprised] Nee. Keiner.",
+   "acting": "slowly shakes his head, lowers the pencil"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_notiz",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Pflicht: nur Pflegepflichtversicherung"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf_stube",
+   "line": "[warm, dry] Der Rest hängt an dir. Gilt auch für meinen Rat.",
+   "acting": "calm nod, then grins and taps his own chest"
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_stube_wide",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The recruit crosses out both columns in his notebook and draws a big circle underneath, the older soldier sips his tea and nods"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stube",
+   "line": "[cheerful, bright] Erst Fragen, dann Rat. Wie seht ihr das?",
+   "acting": "holds up the notebook, looks into the camera"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stube",
+   "line": "[cheerful, inviting] Starte gut informiert. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_stube_wide",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "094",
+  "original_titel": "Zwei Dienstgrade, zwei Meinungen",
+  "kategorie": "H",
+  "format": "Perspektivdialog",
+  "ziel": "Wissen",
+  "logline": "Schulz bekommt von einem erfahrenen Soldaten den Rat, nichts zu brauchen, und vom nächsten den Rat, sich sofort um alles zu kümmern. Der Dritte fragt zurück, ob einer von beiden nach seiner Situation gefragt hat.",
+  "wissenskern": "Guter Rat beginnt mit Fragen zu deiner Situation. Gesetzlich Pflicht ist nur die Pflegepflichtversicherung, alles andere ist deine Entscheidung.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Die Figuren äußern private Meinungen. Die Pflichtaussage läuft als neutrale Einblendung (Faktencheck Punkt 3). Caption-Hinweis privates Angebot ergänzen.",
+  "neue_stimmen": [
+   "erfahrener"
+  ],
+  "caption": "Zwei Dienstgrade, zwei Meinungen. Guter Rat fragt zuerst nach dir. Wie siehst du das?",
+  "aenderung": "Beide Extreme kommen als private Meinung vor, die Rückfrage sitzt in der Mitte, und der Erfahrene schließt seinen eigenen Rat ausdrücklich mit ein."
+ }
+}

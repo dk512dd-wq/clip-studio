@@ -1,0 +1,195 @@
+{
+ "id": "e076",
+ "title": "Ich werd Fallschirmjäger",
+ "hook": "Fallschirmjäger wegen einem Video?",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "max": {
+   "voice": "held",
+   "soldier": true,
+   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn uniform, rank Obergefreiter"
+  }
+ },
+ "stills": {
+  "k_schulz_park": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie on a running track in a city park in the morning, arms spread wide like wings, glowing excited face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max": {
+   "prompt": "Medium close-up from head to chest of the confident soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps sitting on a park bench next to a running track, a sports bag beside him, calm confident look into the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sprung": {
+   "prompt": "Wide shot from behind of German paratroopers in Flecktarn with helmets and parachute packs jumping from the open rear ramp of a grey military transport plane, round olive parachutes opening against a golden sky, heroic, no readable text, small German flag patch on the upper arm, no rank insignia visible under the parachute harness",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_marsch": {
+   "prompt": "Wide shot of a column of German soldiers in Flecktarn with helmets and very large heavy rucksacks marching along a muddy forest track in the rain at dawn, tired faces, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm and two black diagonal stripes (Obergefreiter) on both shoulder straps",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_schluckt": {
+   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in a park, arms slowly sinking, swallowing hard, big eyes, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_schuhe": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie on a running track holding up a pair of worn running shoes by the laces, determined cheerful grin, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_kamera": {
+   "prompt": "Close-up from head to chest of the confident soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps on a park bench, the hint of a proud smile, looking calmly straight into the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_park",
+   "line": "[excited] Ich werd Fallschirmjäger. Tür auf, fliegen.",
+   "acting": "arms out like wings, bounces on his toes"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max",
+   "line": "[deep, calm] Stark. Wegen dem Sprung?",
+   "acting": "calm, small nod"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_sprung",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "One paratrooper after another jumps from the ramp, the parachutes pop open in a row and drift down slowly in golden light"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max",
+   "line": "[deep, calm] Und der Teil davor?",
+   "acting": "leans forward, elbows on his knees"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_marsch",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "Davor: Märsche. Gepäck. Gelände."
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_schulz_schluckt",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max",
+   "line": "[deep, warm] Der Sprung: Sekunden. Der Weg dahin: Monate.",
+   "acting": "shows a tiny gap with two fingers, then spreads his hands wide"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_schluckt",
+   "line": "[deadpan] Im Video war das mit Musik.",
+   "acting": "arms hanging, blank stare"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max",
+   "line": "[deep, dry] Musik gibt es. Sie heißt Hauptfeldwebel.",
+   "acting": "completely serious, one eyebrow up"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_schulz_schluckt",
+   "sec": 0.9
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_schuhe",
+   "line": "[determined, cheerful] Okay. Morgen fang ich mit Laufen an.",
+   "acting": "lifts the running shoes, grins"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_kamera",
+   "line": "[deep, calm] Guter Plan. Welche Verwendung ist euer Ziel?",
+   "acting": "slight proud smile, nods at the camera"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_kamera",
+   "line": "[calm, confident] Passt das zu dir? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_sprung",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "076",
+  "original_titel": "\"Ich werd Fallschirmjäger\"",
+  "kategorie": "F",
+  "format": "Perspektivdialog",
+  "ziel": "Vorbereitung",
+  "logline": "Schulz schwärmt vom Sprung aus dem Flugzeug, weil er ein Video gesehen hat. Max fragt ruhig nach dem Teil davor, und Schulz beschließt, morgen mit dem Laufen anzufangen.",
+  "wissenskern": "Der Sprung ist der kurze Teil. Davor liegen Märsche, Gepäck und Gelände. Wer den Traum ernst nimmt, fängt mit der Fitness an.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Anforderungen und Ablauf der Ausbildung nur allgemein gehalten (Märsche, Gepäck, Gelände, Monate). Vor dem Dreh gegen eine offizielle Quelle prüfen. Flugzeug, Schirme, Helme und Abzeichen in den beiden Vorstellungsbildern prüfen. Belegt ist nur die allgemeine Empfehlung, vor dem Dienst zu laufen.",
+  "neue_stimmen": [],
+  "caption": "Der Sprung dauert Sekunden. Der Weg dahin beginnt mit Laufschuhen.",
+  "aenderung": "Gegenfigur ist Max mit der tiefen Stimme statt des erfahrenen Kameraden, und Schulz bleibt motiviert und handelt."
+ }
+}

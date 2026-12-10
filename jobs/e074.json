@@ -1,0 +1,206 @@
+{
+ "id": "e074",
+ "title": "Klassentreffen, fünf Jahre später",
+ "hook": "Bundeswehr ist doch Zeitverschwendung?",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": false,
+   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+  }
+ },
+ "stills": {
+  "k_kumpel_hof": {
+   "prompt": "Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt with a school backpack on one shoulder in a school yard on a sunny day, laughing with a wide grin and waving one hand dismissively, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_hof": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie with a school backpack in a school yard on a sunny day, calm cheerful face, thumbs hooked into the backpack straps, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_schmunzelt": {
+   "prompt": "Close-up of the young man from the reference in civilian clothes, grey hoodie in a school yard with a small knowing smile, one eyebrow slightly raised, face to the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hof_totale": {
+   "prompt": "Wide shot of an empty German school yard after the last day of school, two young men with backpacks giving each other a fist bump in the middle, bicycle racks and a basketball hoop, long afternoon shadows, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_grill_totale": {
+   "prompt": "Wide shot of a lakeside barbecue spot at sunset, two men in their mid twenties standing at a small grill, one blond with a moustache in a work jacket, one with short brown hair in a plain t-shirt with an olive duffel bag next to him, camping chairs, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_grill": {
+   "prompt": "Medium close-up from head to chest of the same blond man five years older, mid twenties, now with a proud thin moustache, wearing a grey work jacket, holding grill tongs, proud grin, lake at sunset behind him, face to the camera, mouth closed, no readable text, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_grill": {
+   "prompt": "Medium close-up from head to chest of the same young man from the reference five years older, mid twenties, broader shoulders, light stubble, plain olive t-shirt, holding a bottle without label, calm proud smile, lake at sunset behind him, face to the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_denkt": {
+   "prompt": "Close-up from head to chest of the blond man in his mid twenties with a thin moustache, grill tongs lowered, looking at the fire, thoughtful and honest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_hof",
+   "line": "[laughs] Bundeswehr? Bro. Das ist Zeitverschwendung.",
+   "acting": "laughs, waves it away"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_hof",
+   "line": "[calm, cheerful] Und deine Ausbildung zum Mechatroniker?",
+   "acting": "tilts his head, friendly"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_hof",
+   "line": "[smug] Ist ein Plan. Mit Zukunft.",
+   "acting": "taps his own chest twice"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_schulz_schmunzelt",
+   "sec": 0.9
+  },
+  {
+   "id": "05",
+   "kind": "motion",
+   "still": "k_hof_totale",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The two young men bump fists, grin, then turn and walk away in opposite directions across the school yard, one looks back once"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_grill_totale",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Fünf Jahre später"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_grill",
+   "line": "[proud] Geselle. Eigene Werkbank. Eigener Kaffeebecher.",
+   "acting": "counts on three fingers with the tongs"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_grill",
+   "line": "[proud] Kameraden fürs Leben. Halb Deutschland gesehen.",
+   "acting": "calm, lifts the bottle slightly"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_kumpel_denkt",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_denkt",
+   "line": "[conceding] Okay. War für keinen von uns Zeitverschwendung.",
+   "acting": "nods slowly at the fire"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_grill",
+   "line": "[dry] Außer dein Schnurrbart. Der schon.",
+   "acting": "points at the moustache with the bottle"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_grill",
+   "line": "[laughs] Schickt das dem Freund, der es euch ausreden wollte.",
+   "acting": "laughs, strokes his moustache proudly"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_grill",
+   "line": "[cheerful, inviting] Passt das zu dir? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_grill_totale",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "074",
+  "original_titel": "Klassentreffen, fünf Jahre später",
+  "kategorie": "F",
+  "format": "Zeitraffer",
+  "ziel": "Unterhaltung",
+  "logline": "Auf dem Schulhof lacht der Kumpel über den Bundeswehrplan und startet seine Ausbildung. Fünf Jahre später stehen beide zufrieden am Grill und einigen sich auf ein Unentschieden.",
+  "wissenskern": "Perspektivwechsel: Zwei verschiedene Wege können beide richtig sein. Zeitverschwendung war keiner davon.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Die älteren Fassungen beider Figuren brauchen eigene Bilder mit denselben Referenzen. Schulz trägt am Grill zivil, damit kein Dienstgrad nach fünf Jahren festgelegt wird.",
+  "neue_stimmen": [],
+  "caption": "Er wollte es ihm ausreden. Fünf Jahre später stehen beide am Grill.",
+  "aenderung": "Klarer Zeitsprung per Einblendung, der Skeptiker bekommt die Einsicht und Schulz den trockenen Schnurrbart-Konter."
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "id": "e025",
+ "title": "Acht Jahre, nie was gebraucht",
+ "cast": {
+  "erfahrener": {
+   "voice": "erfahrener",
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+   "soldier": true
+  },
+  "familienvater": {
+   "voice": "familienvater",
+   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  }
+ },
+ "stills": {
+  "k_ecke": {
+   "prompt": "Wide shot of a covered break corner behind a German army barracks building with a wooden bench and a bin, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting in the middle of the bench, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps standing on the left with a coffee mug, the soldier in his mid thirties with a short dark beard in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps standing on the right with a coffee mug, grey morning light",
+   "refs": [
+    "@rekrut",
+    "@erfahrener",
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erf": {
+   "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, holding a coffee mug, relaxed smug smile, free hand open in a casual shrug, mouth closed, brick wall behind him, grey morning light",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fam": {
+   "prompt": "Medium close-up of the soldier in his mid thirties with a short dark beard in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, holding a steaming coffee mug with both hands, kind tired eyes, gentle amused smile, mouth closed, brick wall behind him, grey morning light",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a wooden bench, looking up with big impressed eyes, hands on his knees, mouth closed, brick wall behind him, grey morning light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_kopf": {
+   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, head turned halfway, eyes darting to the side, totally confused frown, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_becher": {
+   "prompt": "Close-up of two different coffee mugs standing side by side on a wooden bench, one plain olive green, one with a child's colourful drawing of a sun on it, no readable text, grey morning light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_aha": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a wooden bench, one finger raised, eyes wide with sudden understanding, mouth closed, brick wall behind him",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf",
+   "line": "[smug, cheerful] Acht Jahre Bund. Nie was gebraucht.",
+   "acting": "smug, casual shrug with the mug"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[impressed, high-pitched] Also brauch ich auch nichts?",
+   "acting": "impressed, looks up, nods hopefully"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fam",
+   "line": "[warm, chuckling] Stimmt alles. Und ich war froh über meine.",
+   "acting": "warm chuckle, lifts the mug slightly"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_rekrut_kopf",
+   "sec": 1.0
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[confused, squeaky] Moment. Wer hat jetzt recht?",
+   "acting": "confused, points left and right"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_ecke",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The recruit on the bench turns his head left and right like at a tennis match, the two standing soldiers sip their coffee at exactly the same moment"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf",
+   "line": "[lively] Ich. Für mich.",
+   "acting": "taps his own chest with the mug"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fam",
+   "line": "[dry, warm] Und ich. Für mich.",
+   "acting": "taps his own chest, small smile"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_becher",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Zwei Leben. Zwei Antworten."
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_aha",
+   "line": "[realizing, gasps] Ihr redet beide nur von euch.",
+   "acting": "finger up, eyes wide, sudden insight"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fam",
+   "line": "[warm] Genau. Deine Lage kennst nur du, Schulz.",
+   "acting": "nods kindly, points the mug at him"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_aha",
+   "line": "[lively, to camera] Wessen Erfahrung zählt für dich?",
+   "acting": "turns to the camera, finger still raised"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_aha",
+   "line": "[cheerful, inviting] Was passt zu dir? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_ecke",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "025",
+  "original_titel": "Acht Jahre, nie was gebraucht",
+  "kategorie": "B",
+  "format": "Perspektivdialog",
+  "ziel": "Vertrauen",
+  "logline": "Ein Stabsunteroffizier hat in acht Jahren nie eine Zusatzabsicherung gebraucht, ein Oberfeldwebel war froh über seine. Schulz sitzt dazwischen und merkt: Beide sprechen von sich selbst.",
+  "wissenskern": "Erfahrung gegen Erfahrung: Beide stimmen, jeweils für ein Leben. Die eigene Lage entscheidet.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Erfundene Erfahrungsberichte, keine Aussage über Leistungen. Die Ecke zeigt Kaffee statt Zigaretten.",
+  "neue_stimmen": [
+   "erfahrener",
+   "familienvater"
+  ],
+  "caption": "Der eine brauchte nie was. Der andere war froh über seine. Wessen Erfahrung zählt für dich?",
+  "aenderung": "Der zweite Kamerad ist jetzt der Familienvater, damit zwei Lebenslagen sichtbar werden, und die Pointe steckt im doppelten 'Für mich'."
+ }
+}

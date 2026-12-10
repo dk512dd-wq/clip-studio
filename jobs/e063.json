@@ -1,0 +1,218 @@
+{
+ "id": "e063",
+ "title": "Die eine Versicherung, die Pflicht ist",
+ "hook": "Alles Pflicht? Oder gar nichts?",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true,
+   "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform without rank insignia"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true,
+   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel"
+  }
+ },
+ "stills": {
+  "k_rekrut_stapel": {
+   "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty hugging a huge wobbly stack of plain paper folders up to his chin, stressed wide eyes peeking over the stack, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_leer": {
+   "prompt": "the blond young recruit around twenty with messy blond hair in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty showing both empty hands with a smug relaxed grin, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur": {
+   "prompt": "Wide shot of three soldiers in a corridor: the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty on the left with a huge stack of folders, on the right the blond young recruit around twenty with messy blond hair in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty with empty hands, and exactly between them the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border with his arms behind his back, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border with his arms behind his back, strict calm look straight into the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_blatt": {
+   "prompt": "Close-up of a hand in a Flecktarn camouflage sleeve pulling one single sheet of paper out of a big stack of folders, the sheet shows only blurred grey lines, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stapel": {
+   "prompt": "Close-up of a tall wobbly stack of colorful plain paper folders on a linoleum floor, one single sheet of paper lying separately next to it, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_denkt": {
+   "prompt": "the blond young recruit around twenty with messy blond hair in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty, smug grin gone, one eyebrow raised, holding up one single finger, thoughtful, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_kamera": {
+   "prompt": "the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border looking dry and calm straight into the camera, one hand pointing down the corridor, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, long German barracks corridor with linoleum floor and doors on both sides, cool neon ceiling light, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stapel",
+   "line": "[high-pitched, panicking] Bro. Das ist alles Pflicht.",
+   "acting": "peeks over the folder stack, panicked"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_leer",
+   "line": "[smug, cheerful] Quatsch. Gar nichts ist Pflicht.",
+   "acting": "shows his empty hands, relaxed shrug"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stapel",
+   "line": "[high-pitched, squeaky] Ich hab hier sieben Mappen.",
+   "acting": "the stack wobbles, he clamps it with his chin"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The sergeant steps calmly between the two recruits from behind, both freeze and stand straight, the folder stack wobbles dangerously"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stern, commanding] Schulz. Meier. Beide knapp daneben.",
+   "acting": "stern, looks from left to right"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_blatt",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "Gesetzlich Pflicht: Pflegeversicherung"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_stapel",
+   "sec": 1.4,
+   "zoom": "out",
+   "sub": "Alles andere: freiwillig"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_kumpel_denkt",
+   "sec": 1.0
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_denkt",
+   "line": "[deadpan] Eine. Ich war echt nah dran.",
+   "acting": "holds up one finger, dry nod"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stapel",
+   "line": "[high-pitched] Und die anderen sechs Mappen, Herr Hauptfeldwebel?",
+   "acting": "looks down at the stack, then up again"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_hfw",
+   "sec": 0.9
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Ihre Entscheidung, Schulz. Erst lesen, dann unterschreiben.",
+   "acting": "calm, slight nod toward the folders"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_kamera",
+   "line": "[stern, commanding] Und jetzt wegtreten. Beide.",
+   "acting": "dry look, points down the corridor"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_stapel",
+   "line": "[cheerful, fast, to camera] Pflicht oder freiwillig? Mach den Check. Link in der Bio.",
+   "acting": "peeks over the folder stack straight into the camera, eager nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_flur",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "063",
+  "original_titel": "Die eine Versicherung, die Pflicht ist",
+  "kategorie": "E",
+  "format": "Wissensvideo",
+  "ziel": "Wissen",
+  "logline": "Zwei Rekruten streiten im Flur: Einer schleppt sieben Mappen und hält alles für Pflicht, der andere hält gar nichts für Pflicht. Der Hauptfeldwebel stellt sich dazwischen und beide liegen knapp daneben.",
+  "wissenskern": "Gesetzlich vorgeschrieben ist für Soldaten nur die Pflegepflichtversicherung. Alles andere ist freiwillig und die eigene Entscheidung.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Grundlage § 23 Abs. 4 SGB XI. Wer freiwillig gesetzlich krankenversichert bleibt, ist über die soziale Pflegeversicherung abgedeckt. Im Video bewusst ohne Frist, Beitrag und Bußgeld. Der Hauptfeldwebel nennt die Fakten nur über die Einblendung.",
+  "neue_stimmen": [],
+  "caption": "Eine ist Pflicht. Der Rest ist deine Entscheidung. Erst lesen, dann unterschreiben.",
+  "aenderung": "Als Faktenfassung gebaut: Die Aussage steht neutral in der Einblendung, der Hauptfeldwebel bleibt Figur und sagt nur lesen und wegtreten. Den Aufruf spricht der Rekrut."
+ }
+}

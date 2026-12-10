@@ -1,0 +1,227 @@
+{
+ "id": "e017",
+ "title": "Die drei Arten von Rekruten",
+ "hook": "Welcher Rekrut bist du?",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "rekrutin": {
+   "voice": "frau_c",
+   "look": "German young woman around twenty, brown hair in a tight bun, calm focused face, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform without rank insignia",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hfw_platz": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, on a barracks parade ground in the morning, hands behind his back, inspecting look straight into the camera, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_drei_total": {
+   "prompt": "Wide shot of a barracks parade ground in the morning: three young recruits in Flecktarn uniform with small German flag patches and no rank insignia standing in a row, one slim with a thick binder, one blond and relaxed, one young woman with a tight bun standing perfectly calm, the stern sergeant in front of them seen from behind",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "@rekrutin",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_ordner": {
+   "prompt": "Medium close-up of the slim young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on a parade ground, proudly holding up a thick ring binder and a fan of shiny laminated sheets, eager glowing face, no readable text, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_latschen": {
+   "prompt": "Medium close-up of the blond recruit with messy hair in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on a parade ground, cap slightly crooked, holding one rubber pool slide sandal up in his hand like an excuse, sleepy relaxed grin, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrutin": {
+   "prompt": "Medium close-up of the young woman recruit with brown hair in a tight bun in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on a parade ground, a small neat backpack strap over one shoulder, calm dry look, tiny shrug, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrutin",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_blick": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform on a parade ground, eyes closed in a very slow blink, one deep breath through the nose, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fuesse": {
+   "prompt": "Low close-up of three pairs of feet in a row on a parade ground: polished black combat boots, bare feet in blue rubber pool slides, polished black combat boots, Flecktarn trouser legs above",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_drei_stolz": {
+   "prompt": "Close three-shot of the three young recruits in Flecktarn uniform on a parade ground, glancing at each other sideways, slowly straightening up with small proud smiles, mouths closed",
+   "refs": [
+    "@rekrut",
+    "@kumpel",
+    "@rekrutin",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_platz",
+   "line": "[stern, commanding] Drei Neue. Drei Sorten Rekrut.",
+   "acting": "stern, eyes move slowly from left to right"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_drei_total",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Antreten. Tag drei."
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_ordner",
+   "line": "[excited, fast] Nummer eins. Alles laminiert, Herr Hauptfeldwebel.",
+   "acting": "eager, fans out the laminated sheets"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_latschen",
+   "line": "[sleepy, relaxed] Nummer zwei. Stiefel kommen gleich.",
+   "acting": "relaxed, waves the sandal a little"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrutin",
+   "still": "k_rekrutin",
+   "line": "[calm, dry] Nummer drei. Ich hab, was draufstand.",
+   "acting": "calm, tiny shrug, taps her backpack strap"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_hfw_blick",
+   "sec": 1.1
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_fuesse",
+   "sec": 1.4,
+   "zoom": "crash",
+   "sub": "Typ 2: Badelatschen zum Antreten"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_platz",
+   "line": "[deep, calm, dry] Einer weiß alles. Einer bleibt ruhig.",
+   "acting": "dry, nods to the left, then to the middle"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_platz",
+   "line": "[deep, calm, dry] Eine macht einfach. Interessant.",
+   "acting": "dry, nods to the right, eyebrow up"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_drei_total",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The three recruits glance at each other, the blond one quickly hides the sandal behind his back, all three straighten up at the same time"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_platz",
+   "line": "[stern, commanding] Zusammen ergeben Sie einen brauchbaren Soldaten.",
+   "acting": "stern, one short firm nod"
+  },
+  {
+   "id": "12",
+   "kind": "react",
+   "still": "k_drei_stolz",
+   "sec": 1.0
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_latschen",
+   "line": "[cheerful, to camera] Eins, zwei oder drei? Schreib es.",
+   "acting": "grins into the camera, holds up three fingers"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_latschen",
+   "line": "[cheerful, inviting] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_drei_total",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "017",
+  "original_titel": "Die drei Arten von Rekruten",
+  "kategorie": "A",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Der Hauptfeldwebel mustert drei Neue: einen mit laminiertem Ordner, einen mit Badelatsche und eine mit genau dem Nötigen. Jeder hat eine eigene Stärke, und zusammen ergeben sie laut Hauptfeldwebel einen brauchbaren Soldaten.",
+  "wissenskern": "Perspektivwechsel: Es gibt mehrere Arten, als Rekrut zu starten. Wissen, Ruhe und Machen ergänzen sich in der Gruppe.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [],
+  "caption": "Der Laminierer, der Entspannte und die mit genau dem Nötigen. Welcher Typ bist du?",
+  "aenderung": "Der dritte Typ ist eine Rekrutin, jede Figur bekommt eine Stärke statt einer Schwäche und der Hauptfeldwebel liefert die Schlusspointe."
+ }
+}

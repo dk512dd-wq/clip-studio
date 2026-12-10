@@ -1,0 +1,198 @@
+{
+ "id": "e083",
+ "title": "Der Anruf am Mittwoch",
+ "hook": "Sie hat Schluss gemacht. Am Telefon.",
+ "hook_sec": 3.5,
+ "cast": {
+  "max": {
+   "voice": "held",
+   "soldier": true,
+   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two black diagonal stripes on both shoulder straps"
+  },
+  "erfahrener": {
+   "voice": "erfahrener",
+   "soldier": true,
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps"
+  }
+ },
+ "stills": {
+  "k_max_handy": {
+   "prompt": "The young soldier with short dark hair in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two black diagonal stripes on both shoulder straps, standing in a barracks corridor by a window at dusk, phone at his ear, stunned empty stare, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur_telefon": {
+   "prompt": "Wide shot of a long empty barracks corridor at dusk, a lone soldier in Flecktarn uniform standing by the window with a phone at his ear, seen from behind, long shadows on the linoleum floor, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short dark hair and a strong jaw is an Obergefreiter with two black diagonal stripes on both shoulder straps, no readable text",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube_tuer": {
+   "prompt": "Wide shot of a barracks room in the evening, a soldier in Flecktarn uniform walking in through the door with his head down, another soldier sitting at a small table polishing a boot and looking up, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short dark hair and a strong jaw is an Obergefreiter with two black diagonal stripes on both shoulder straps, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, no readable text",
+   "refs": [
+    "@max",
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erfahrener": {
+   "prompt": "The soldier with short brown hair and light stubble in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps, sitting at a small table holding a boot and a brush, cheeky grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_erfahrener_ernst": {
+   "prompt": "The soldier with short brown hair and light stubble in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps, boot lowered into his lap, grin gone, warm concerned look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_bett": {
+   "prompt": "The young soldier with short dark hair in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two black diagonal stripes on both shoulder straps, sitting on the edge of a bunk bed, elbows on his knees, hands folded, tired eyes looking up, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kaffee": {
+   "prompt": "Close-up of a hand in a Flecktarn sleeve setting a steaming enamel mug of coffee on a wooden stool next to a bunk bed with a grey blanket, warm lamp light, no rank insignia visible",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_beide": {
+   "prompt": "Wide shot from behind of two soldiers in Flecktarn uniform sitting silently side by side on the edge of a bunk bed, one holding a steaming mug, evening lamp light, quiet room, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short dark hair and a strong jaw is an Obergefreiter with two black diagonal stripes on both shoulder straps, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, no readable text",
+   "refs": [
+    "@max",
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_handy",
+   "line": "[quiet, stunned] Okay. Dann mach's gut.",
+   "acting": "phone at his ear, stares into nothing, barely moves"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_flur_telefon",
+   "sec": 1.5,
+   "zoom": "out",
+   "sub": "Mittwoch. 19:40 Uhr."
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_stube_tuer",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The soldier walks in slowly without a word and drops onto the edge of his bed, the other soldier looks up from his boot"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erfahrener",
+   "line": "[cheerful, teasing, fast] Na, Romeo? Schöne Grüße bekommen?",
+   "acting": "grins, points with the boot brush"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_max_bett",
+   "sec": 1.1
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_erfahrener_ernst",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erfahrener_ernst",
+   "line": "[soft, warm] Oh. Okay. Vergiss den Spruch.",
+   "acting": "grin drops, lowers the boot, leans forward"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_bett",
+   "line": "[deep, quiet, flat] Sie hat Schluss gemacht. Gerade eben.",
+   "acting": "looks up briefly, then back at his hands"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_kaffee",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "A hand sets a steaming mug down on the stool next to the bed, steam rises, the hand lets go gently"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erfahrener_ernst",
+   "line": "[soft, warm] Trink erst mal. Reden kannst du später.",
+   "acting": "calm nod, gentle eyes"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_beide",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Manchmal reicht: da sein."
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_bett",
+   "line": "[deep, quiet, tiny smile] Der Kaffee ist furchtbar. Danke.",
+   "acting": "holds the mug, corner of his mouth lifts"
+  }
+ ],
+ "endcard": {
+  "still": "k_beide",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "083",
+  "original_titel": "Der Anruf am Mittwoch",
+  "kategorie": "G",
+  "format": "Emotionale Story",
+  "ziel": "Emotion",
+  "logline": "Ein Soldat kommt nach einem Telefonat wortlos auf die Stube. Sein Kamerad setzt zu einem Spruch an, lässt ihn fallen, stellt Kaffee hin und bleibt einfach da.",
+  "wissenskern": "Perspektivwechsel: Kameradschaft heißt manchmal Kaffee hinstellen und still daneben sitzen.",
+  "cta": "Check, Link in der Bio (nur Endcard)",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [
+   "erfahrener"
+  ],
+  "caption": "Manchmal reicht ein Kaffee und jemand, der bleibt.",
+  "aenderung": "Fast ohne Dialog erzählt, die Geste mit dem Kaffee ist die Pointe, und der Schlusssatz bringt ein kleines Lächeln zurück."
+ }
+}

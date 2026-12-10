@@ -1,0 +1,240 @@
+{
+ "id": "e097",
+ "title": "Dich kenn ich doch",
+ "hook": "Tag 1. Du kennst schon drei.",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": false,
+   "look": "German young man around twenty, blond messy hair, black t-shirt, open jacket, relaxed amused face, future recruit in civilian clothes"
+  },
+  "lena": {
+   "voice": "frau_c",
+   "soldier": false,
+   "look": "German young woman around nineteen, blond ponytail, olive bomber jacket, cheeky grin, future recruit in civilian clothes"
+  },
+  "ben": {
+   "voice": "held",
+   "soldier": false,
+   "look": "tall broad German young man around twenty, short black curly hair, dark blue sweater, calm warm smile, future recruit in civilian clothes"
+  }
+ },
+ "stills": {
+  "k_schulz_zimmer": {
+   "prompt": "The young man in a grey hoodie sitting on his bed in a small teenage bedroom at night, knees pulled up, phone in his hand, lonely worried face lit by the screen, the screen faces away from the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy_gruppe": {
+   "prompt": "Close-up of a smartphone in a hand in a dim bedroom, the screen shows an abstract app layout with a map pin, a calendar shape and three round avatar circles, no readable text, no logos",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zimmer_nacht": {
+   "prompt": "Wide shot of a small teenage bedroom at night, a young man in a grey hoodie lying on his bed typing on his phone with a growing grin, the phone light on his face, a half packed bag on the floor, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tor": {
+   "prompt": "Wide shot of a German army barracks gate with barrier and guard house in the early morning, a crowd of young people in civilian clothes with big bags, one slim young man in a grey hoodie standing alone in the foreground",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_tor": {
+   "prompt": "The young man in a grey hoodie with a big travel bag over his shoulder in front of a German army barracks gate with barrier and guard house in the early morning, looking around nervously, lips pressed together, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_tor": {
+   "prompt": "The blond young man in a black t-shirt and an open jacket with a sports bag in front of a German army barracks gate with barrier and guard house in the early morning, one arm raised in a big wave, excited grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_lena_tor": {
+   "prompt": "A German young woman around nineteen with a blond ponytail and an olive bomber jacket, hiking backpack on her shoulders, in front of a German army barracks gate with barrier and guard house in the early morning, pointing at the camera with a cheeky grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@lena",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ben_tor": {
+   "prompt": "A tall broad German young man around twenty with short black curly hair and a dark blue sweater, sports bag over one shoulder, in front of a German army barracks gate with barrier and guard house in the early morning, calm warm smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@ben",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_strahlt": {
+   "prompt": "The young man in a grey hoodie with a travel bag in front of a German army barracks gate with barrier and guard house in the early morning, beaming with relief, eyes wide and happy, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vier": {
+   "prompt": "Wide shot of four young people in civilian clothes with bags standing together in front of a German army barracks gate in the morning sun, laughing and bumping fists, a slim young man in a grey hoodie in the middle",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "@lena",
+    "@ben",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_zimmer",
+   "line": "[nervous, high-pitched] Wer kommt wohl noch nach Hagenow?",
+   "acting": "stares at his phone, bites his lip"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_handy_gruppe",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Gleicher Standort. Gleiches Datum."
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_zimmer_nacht",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "He types fast with both thumbs, grins at the screen and falls back onto the pillow still typing"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_tor",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Sechs Wochen später. Tag 1."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_tor",
+   "line": "[quiet, nervous] Okay. Hundert Fremde. Ganz ruhig.",
+   "acting": "looks left and right, grips the bag strap"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_tor",
+   "line": "[excited, loud] Schulz. Hey, Schulz.",
+   "acting": "waves with his whole arm, bounces on his feet"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_schulz_tor",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "lena",
+   "still": "k_lena_tor",
+   "line": "[cheerful, teasing] Dich kenn ich doch. Der mit den Wecker-Memes.",
+   "acting": "points at the camera, laughs"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "ben",
+   "still": "k_ben_tor",
+   "line": "[deep, calm, warm] Sechs Wochen Chat. Endlich mit Gesicht.",
+   "acting": "calm nod, offers a fist bump"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_strahlt",
+   "line": "[excited, high-pitched] Ihr seid ja wirklich echt.",
+   "acting": "beams, shoulders drop with relief"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_vier",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Tag 1. Schon drei Kameraden."
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_tor",
+   "line": "[cheerful, dry] Und du bist kleiner als im Chat.",
+   "acting": "measures a height with his flat hand, grins"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_strahlt",
+   "line": "[cheerful, bright] Findet eure Leute vorher.",
+   "acting": "looks into the camera, thumbs toward the group"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_strahlt",
+   "line": "[cheerful, inviting] Starte deine Mission. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_vier",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "097",
+  "original_titel": "\"Dich kenn ich doch\"",
+  "kategorie": "I",
+  "format": "Emotionale Story",
+  "ziel": "Vertrauen",
+  "logline": "Wochen vor dem Start fragt sich Schulz allein im Zimmer, wer noch an seinen Standort kommt. Am ersten Tag ruft am Tor jemand seinen Namen, und drei Leute aus dem Chat stehen vor ihm.",
+  "wissenskern": "In der Community findest du Kameraden mit gleichem Standort und gleichem Startdatum schon vor dem ersten Tag.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Community-Funktion laut Bibel bestätigt. Vor Veröffentlichung von Daniel klären lassen, wie die Verifizierung abläuft, und den Schritt in der Caption offen nennen.",
+  "neue_stimmen": [],
+  "caption": "Tag 1 am Kasernentor, und du kennst schon drei. Finde deine Kameraden vor dem ersten Tag.",
+  "aenderung": "Der Moment am Tor ist der emotionale Kern, jede der drei neuen Figuren hat genau einen Satz, und eine Kameradin gehört zur Gruppe."
+ }
+}

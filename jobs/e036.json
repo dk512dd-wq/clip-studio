@@ -1,0 +1,223 @@
+{
+ "id": "e036",
+ "title": "Wunderheilung um 16:30",
+ "hook": "Der Kamerad mit der Wunderheilung",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference image, around forty, strict face",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in a barracks hallway, holding a broom upright like a flagpole, strict look into the camera, mouth closed, cold neon light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur": {
+   "prompt": "Wide shot of a long German army barracks hallway with buckets and mops, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps standing in the middle bent over and clutching his right knee, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps next to him holding a mop, the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps at the end of the hallway with a broom, cold neon light",
+   "refs": [
+    "@entspannter",
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent_knie": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, leaning against a hallway wall, the back of one hand pressed to his forehead, theatrical suffering face, eyes half closed, mouth closed, barracks hallway, cold neon light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, holding a mop with both hands, worried honest face, eyebrows up, mouth closed, barracks hallway, cold neon light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_blick": {
+   "prompt": "Close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, slow unimpressed stare, one eyebrow raised a few millimetres, mouth closed, barracks hallway",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_uhr": {
+   "prompt": "Close-up of a round white wall clock without numbers in a barracks hallway, black clock hands just before half past four, no readable text, cold neon light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_parkplatz": {
+   "prompt": "Wide shot of a barracks car park in the late afternoon sun, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps in full sprint between parked cars with a sports bag flying behind him, dust cloud behind his boots, low golden light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_fenster": {
+   "prompt": "Medium shot of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps standing at a hallway window seen from the side, hands behind his back, looking out for a long time with a stone face, golden light from outside",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stern, commanding] Revierreinigen. Alle Mann.",
+   "acting": "stern, taps the broom on the floor once"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The long-haired soldier suddenly grabs his knee, limps heavily and drags one leg behind him, his mop falls to the floor, the recruit watches with big eyes"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent_knie",
+   "line": "[theatrical, pained] Mein Knie. Ganz plötzlich. Tragisch.",
+   "acting": "theatrical, hand on his forehead, slides down the wall a little"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[worried, high-pitched] Eben bist du noch Treppen gesprungen.",
+   "acting": "worried, points toward the stairs with the mop"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent_knie",
+   "line": "[weak whisper] Das war das andere Knie.",
+   "acting": "weak, waves it off with two fingers"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_hfw_blick",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_uhr",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "16:29 Uhr"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Dienstschluss.",
+   "acting": "dry, barely moves"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_parkplatz",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "He sprints across the car park at top speed like an Olympic runner, jumps over a kerb, the sports bag flies behind him and dust swirls up"
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_hfw_fenster",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Wunderheilung um 16:30"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[amazed, squeaky] Herr Hauptfeldwebel. Er ist geheilt.",
+   "acting": "amazed, points out of the window"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Medizinisches Wunder. Morgen putzt er doppelt.",
+   "acting": "dry, slow nod, hands the broom forward"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[giggling, to camera] Markier ihn.",
+   "acting": "giggles, looks into the camera, hugs the mop"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[cheerful, inviting] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_parkplatz",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "036",
+  "original_titel": "Wunderheilung um 16:30",
+  "kategorie": "C",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Beim Wort Revierreinigen humpelt der Entspannte plötzlich schwer. Beim Wort Dienstschluss sprintet er als Erster über den Parkplatz, und der Hauptfeldwebel schaut ihm lange nach.",
+  "wissenskern": "Perspektivwechsel mit Augenzwinkern: Jede Stube kennt den Kameraden, dessen Knie genau bis Dienstschluss schmerzt. Der Hauptfeldwebel kennt ihn auch.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Klar als Übertreibung erzählt, es geht ums Drücken vor dem Putzen und um keine echte Erkrankung.",
+  "neue_stimmen": [
+   "entspannter"
+  ],
+  "caption": "16:29 Uhr: Knie kaputt. 16:30 Uhr: Sprintrekord. Markier ihn.",
+  "aenderung": "Schulz kommt als ehrlicher Zeuge dazu ('das andere Knie'), und der Hauptfeldwebel bekommt mit 'Morgen putzt er doppelt' das letzte trockene Wort."
+ }
+}

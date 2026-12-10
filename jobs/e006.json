@@ -1,0 +1,222 @@
+{
+ "id": "e006",
+ "title": "Der Langsamste der Stube",
+ "hook": "Was, wenn ich der Langsamste bin?",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "max": {
+   "voice": "held",
+   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+   "soldier": true,
+   "ref": "hfw.png"
+  }
+ },
+ "stills": {
+  "k_rekrut_lauf": {
+   "prompt": "Medium close-up of the young recruit in a dark blue army sports shirt running on a red running track, bright red face, sweat, hair sticking to his forehead, desperate eyes, cheeks puffed, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bahn_total": {
+   "prompt": "Wide shot of a red running track at a German barracks on a grey morning, one small lonely runner in dark blue sportswear far behind, a group of finished recruits in dark blue sportswear standing at the finish line in the distance",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_bahn_zwei": {
+   "prompt": "Wide shot from behind of two runners in dark blue army sportswear side by side on a red running track, one slim and struggling, one tall and athletic running easily next to him at the same slow pace, grey morning light",
+   "refs": [
+    "@rekrut",
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_lauf": {
+   "prompt": "Medium close-up of the athletic young soldier with short dark hair and strong jaw in a dark blue army sports shirt, jogging effortlessly on a red running track, calm steady look, breathing through his nose, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_blick": {
+   "prompt": "Close-up of the young recruit in a dark blue sports shirt running, red face, glancing sideways with a surprised grateful look, a tiny smile starting, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ziel": {
+   "prompt": "Wide shot of the finish line of a red running track, two runners in dark blue sportswear crossing it together, a group of recruits in dark blue sportswear at the side clapping, a sergeant in Flecktarn uniform with a stopwatch",
+   "refs": [
+    "@rekrut",
+    "@max",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_stoppuhr": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing at a running track holding a stopwatch up in one hand and a clipboard in the other, strict unreadable face, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_klemmbrett": {
+   "prompt": "Close-up of a clipboard held by a hand in a Flecktarn sleeve, a pen writing two short lines on a list with small check boxes, no readable text, red running track blurred behind",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_lauf",
+   "line": "[high-pitched, panting] Ich bin der Letzte. Schon wieder.",
+   "acting": "gasping, eyes flick over his shoulder"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_bahn_total",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Noch eine Runde. Alle anderen fertig."
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_lauf",
+   "line": "[panicking, panting] Gleich lachen alle. Ich weiß es.",
+   "acting": "panicked, squeezes his eyes shut for a second"
+  },
+  {
+   "id": "04",
+   "kind": "motion",
+   "still": "k_bahn_zwei",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "Seen from behind, the athletic runner jogs up from the side, falls into step right next to the struggling recruit and simply keeps running beside him at his slow pace"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_lauf",
+   "line": "[confused, panting] Du bist doch längst fertig.",
+   "acting": "confused sideways glance while running"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_lauf",
+   "line": "[deep, calm] Ja. Lauf einfach weiter.",
+   "acting": "calm, eyes forward, tiny nod"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_rekrut_blick",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_ziel",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "Both runners cross the finish line together, the recruits at the side clap and cheer, the sergeant presses the stopwatch without changing his face"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_stoppuhr",
+   "line": "[stern, commanding] Schulz. Zeit: ausbaufähig.",
+   "acting": "stern, glances at the stopwatch, then up"
+  },
+  {
+   "id": "10",
+   "kind": "still",
+   "still": "k_klemmbrett",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Zeit: schwach. Haltung: stark."
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_stoppuhr",
+   "line": "[deep, calm, dry] Haltung: stark. Das zählt hier.",
+   "acting": "dry, lowers the stopwatch, one short nod"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_lauf",
+   "line": "[soft, warm, out of breath] Danke, dass du mitgelaufen bist.",
+   "acting": "exhausted warm smile, hand on his chest"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_lauf",
+   "line": "[deep, calm, dry] Morgen wieder. Ich lauf mit.",
+   "acting": "calm half smile, looks into the camera at the end"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_lauf",
+   "line": "[calm, confident] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_bahn_zwei",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "006",
+  "original_titel": "Der Unsportlichste der Stube",
+  "kategorie": "A",
+  "format": "Emotionale Story",
+  "ziel": "Emotion",
+  "logline": "Schulz kämpft sich als Letzter über die Laufbahn und rechnet mit Spott. Der Schnellste läuft wortlos die letzte Runde neben ihm, und der Hauptfeldwebel notiert: Zeit schwach, Haltung stark.",
+  "wissenskern": "Der Langsamste zu sein ist in Ordnung. Durchziehen zählt, und Kameraden laufen mit.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Es werden bewusst keine Zeiten oder Sportnormen genannt.",
+  "neue_stimmen": [],
+  "caption": "Letzte Runde. Alle anderen sind fertig. Einer läuft trotzdem noch mal los.",
+  "aenderung": "Aus dem Gespräch wurde eine Szene mit zwei Laufbildern von hinten, Max übernimmt den schnellsten Kameraden und spricht nur zwei kurze Sätze."
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "id": "e011",
+ "title": "Mission: 30 Tage bis Dienstantritt",
+ "hook": "Noch 30 Tage. Bist du bereit?",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+   "soldier": true,
+   "ref": "hfw.png"
+  }
+ },
+ "stills": {
+  "k_schulz_sofa": {
+   "prompt": "Medium close-up of the young man in a grey hoodie lying on a sofa with a cushion behind his head and a smartphone on his chest, totally relaxed sleepy smile, afternoon living room, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_sessel": {
+   "prompt": "Wide shot of a cosy living room in the afternoon: the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, sitting bolt upright in a flowery grandma armchair with a tiny coffee cup, absurdly out of place, the young man in a grey hoodie on the sofa staring at him",
+   "refs": [
+    "@hfw",
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_sessel_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, sitting in a flowery armchair in a living room, holding a tiny coffee cup with two fingers, calm strict look, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schuhe": {
+   "prompt": "Close-up of a pair of running shoes standing ready on a doormat in a hallway, laces open, morning light through the front door glass",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mappe": {
+   "prompt": "Close-up of a blue document folder on a coffee table with a letter, an identity card and a small yellow vaccination booklet sticking out, no readable text, living room light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_sitzt": {
+   "prompt": "Medium close-up of the young man in a grey hoodie now sitting upright on the sofa, hair messy from lying down, counting on his fingers with a nervous eager face, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_karten": {
+   "prompt": "Close-up of index cards fanned out on a coffee table, showing simple black military rank shapes like stripes and chevrons and single large letters as icons, no readable text, a pencil next to them",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_wach": {
+   "prompt": "Close-up of the young man in a grey hoodie standing in the living room, eyes wide open and bright, chin up, suddenly fully awake, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wohnzimmer": {
+   "prompt": "Wide shot of the cosy living room in the afternoon, the flowery armchair now empty with only a tiny coffee cup left on the armrest, the young man in a grey hoodie standing in the middle of the room next to the sofa",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_schuhe": {
+   "prompt": "Medium close-up of the young man in a grey hoodie at the front door holding a pair of running shoes up by the laces, energetic bright grin, daylight from outside, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_sofa",
+   "line": "[sleepy, cheerful] Dreißig Tage. Ich hab noch Zeit.",
+   "acting": "sleepy, waves it off without lifting his head"
+  },
+  {
+   "id": "02",
+   "kind": "react",
+   "still": "k_hfw_sessel",
+   "sec": 1.1
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_sofa",
+   "line": "[high-pitched, panicking] Warum sitzen Sie in meinem Wohnzimmer?",
+   "acting": "jolts, lifts his head, eyes huge"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_sessel_nah",
+   "line": "[deep, calm, dry] Kopfkino, Schulz. Fünf Aufgaben.",
+   "acting": "calm, lifts the tiny cup slightly"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_schuhe",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Mission 1: Dreimal pro Woche laufen"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_mappe",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Mission 2: Unterlagen in eine Mappe"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_sitzt",
+   "line": "[nervous, fast] Okay. Laufen. Mappe. Und dann?",
+   "acting": "counts two fingers, looks up expectantly"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_sessel_nah",
+   "line": "[stern, commanding] Drittens. Packliste Ihrer Einheit lesen. Ganz.",
+   "acting": "stern, points with the tiny cup"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_karten",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Mission 4: Dienstgrade, NATO-Alphabet"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_sessel_nah",
+   "line": "[deep, calm, dry] Fünftens. Privates regeln. Oma anrufen.",
+   "acting": "dry, the hint of a smile, sips from the tiny cup"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_schulz_wach",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_wohnzimmer",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The young man looks at the suddenly empty armchair, shakes his head, then runs out of the room toward the hallway"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_schuhe",
+   "line": "[excited, bright, to camera] Was fehlt dir noch?",
+   "acting": "energetic, swings the running shoes, looks into the camera"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_schuhe",
+   "line": "[cheerful, inviting] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_wohnzimmer",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "011",
+  "original_titel": "Mission: 30 Tage bis Dienstantritt",
+  "kategorie": "A",
+  "format": "Mission",
+  "ziel": "Selbstcheck",
+  "logline": "Schulz liegt auf dem Sofa und hat noch dreißig Tage Zeit. Da sitzt plötzlich der Hauptfeldwebel als Kopfkino im Oma-Sessel und gibt ihm fünf Aufgaben.",
+  "wissenskern": "Dreißig Tage reichen für fünf machbare Aufgaben: laufen, Unterlagen sammeln, Packliste der Einheit lesen, Dienstgrade und NATO-Alphabet üben, Privates regeln.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Die fünf Aufgaben sind als eigene Tipps formuliert. Vor dem Dreh mit den echten Kategorien des Selbstchecks abgleichen. Laufen, Dienstgrade, NATO-Alphabet und Packliste sind durch offizielle Empfehlungen gedeckt.",
+  "neue_stimmen": [],
+  "caption": "Noch 30 Tage. Fünf Aufgaben. Und ein Hauptfeldwebel im Oma-Sessel.",
+  "aenderung": "Die Erzählerstimme aus dem Off ist ersetzt: Der Hauptfeldwebel sitzt sichtbar als Kopfkino im Wohnzimmer und drei Missionen laufen als Einblendung."
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "id": "e070",
+ "title": "Zehn Tabs, zehn Meinungen",
+ "hook": "Drei Quellen. Drei Meinungen.",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": false,
+   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+  },
+  "onkel": {
+   "voice": "mann_a",
+   "soldier": false,
+   "look": "stocky German man around sixty, grey moustache, checked shirt, loud and sure of himself"
+  },
+  "videotyp": {
+   "voice": "mann_b",
+   "soldier": false,
+   "look": "overexcited German man around thirty, gelled hair, headset, tight black shirt, ring light"
+  }
+ },
+ "stills": {
+  "k_schulz_laptop": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting at a desk in a teenage bedroom at night, lit by a laptop screen from below, eager worried face, face to the camera, mouth closed, no readable text, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_onkel": {
+   "prompt": "Medium close-up from head to chest of a stocky German man around sixty with a grey moustache and a checked shirt, sitting in a brown armchair with a beer bottle without label, one finger raised like a lecturer, very sure of himself, face to the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@onkel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel": {
+   "prompt": "Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt lying on a couch with a game controller, totally relaxed amused face, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_video": {
+   "prompt": "Medium close-up from head to chest of an overexcited German man around thirty with a headset, gelled hair and a tight black shirt in front of a ring light, pointing both index fingers at the camera, intense wide eyes, mouth closed, no readable text, only one person in the picture",
+   "refs": [
+    "@videotyp",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_verwirrt": {
+   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at his desk, both hands in his hair, eyes spiraling with confusion, lit by a laptop, face to the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_chaos": {
+   "prompt": "Wide shot of a teenage bedroom at night, a young man in a grey hoodie at a desk with a laptop, a phone and a tablet all glowing, empty glasses and crumpled paper around him, blue screen light, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zettel": {
+   "prompt": "Close-up of a hand writing with a pen on a single sheet of paper on a desk, five short unreadable scribble lines with five small boxes, no readable text, warm desk lamp light, a closed laptop next to it",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_zettel": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at his desk under a warm desk lamp, holding up a single sheet of paper with the blank back side toward the camera, calm relieved smile, face to the camera, mouth closed, no readable text, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_laptop",
+   "line": "[high-pitched] Was passiert am ersten Tag?",
+   "acting": "leans toward the laptop, worried"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "onkel",
+   "still": "k_onkel",
+   "line": "[loud, confident] Zu meiner Zeit? Sofort dreißig Kilometer Marsch.",
+   "acting": "raises his finger, nods to himself"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel",
+   "line": "[relaxed] Chill. Erste Woche ist nur Papierkram.",
+   "acting": "shrugs without looking up from the game"
+  },
+  {
+   "id": "04",
+   "kind": "react",
+   "still": "k_schulz_verwirrt",
+   "sec": 0.9
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "videotyp",
+   "still": "k_video",
+   "line": "[excited, fast] Fünf Fehler am ersten Tag. Nummer drei schockiert.",
+   "acting": "points both fingers at the camera, bounces"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_chaos",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The young man looks from laptop to phone to tablet faster and faster, then slowly lets his forehead sink onto the desk, the screens keep flickering"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_verwirrt",
+   "line": "[deadpan] Drei Quellen. Drei verschiedene Bundeswehren.",
+   "acting": "hands in his hair, stares into nothing"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_zettel",
+   "sec": 1.8,
+   "zoom": "in",
+   "sub": "Besser: deine fünf echten Fragen"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_schulz_zettel",
+   "sec": 1.0
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_zettel",
+   "line": "[soft, relieved] Fünf Fragen. Meine. Endlich sortiert.",
+   "acting": "breathes out, looks at the sheet"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel",
+   "line": "[amused] Und wer beantwortet die jetzt?",
+   "acting": "finally looks up from the game, curious"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_zettel",
+   "line": "[cheerful] Erst mal der",
+   "acting": "taps the sheet, confident nod"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_zettel",
+   "line": "[cheerful, inviting] Was fehlt dir noch? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_schulz_zettel",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "070",
+  "original_titel": "Zehn Tabs, zehn Meinungen",
+  "kategorie": "E",
+  "format": "Sketch",
+  "ziel": "Selbstcheck",
+  "logline": "Schulz fragt nach dem ersten Tag und bekommt vom Onkel, vom Kumpel und aus einem Video drei gegensätzliche Antworten. Erschöpft schreibt er seine fünf eigenen Fragen auf einen Zettel und fühlt sich zum ersten Mal sortiert.",
+  "wissenskern": "Drei Quellen liefern drei Bundeswehren. Sortiert bist du erst, wenn du deine eigenen offenen Fragen kennst.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Die drei Aussagen sind bewusst als widersprüchliche Meinungen inszeniert, keine davon gilt als Fakt. Vor dem Aufruf prüfen, was der Selbstcheck wirklich auswertet. Der Mann im Video ist als sichtbare Figur gelöst, weil es keine Stimme aus dem Off gibt.",
+  "neue_stimmen": [],
+  "caption": "Onkel, Kumpel, Video: drei Antworten. Schreib zuerst deine eigenen Fragen auf.",
+  "aenderung": "Die Video-Stimme ist jetzt eine sichtbare Figur und der Zettel führt direkt zum Selbstcheck."
+ }
+}

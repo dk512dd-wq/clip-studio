@@ -1,0 +1,235 @@
+{
+ "id": "e059",
+ "title": "Der Kamerad, der jedem Geld leiht",
+ "cast": {
+  "familienvater": {
+   "voice": "familienvater",
+   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn uniform, rank Oberfeldwebel",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  },
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_rekrut_bitte": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, hands folded in front of his chest, huge pleading eyes, hopeful little smile, mouth closed, in a long barracks corridor with grey doors and neon light, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv_buch": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, face toward the camera, a small worn notebook open in one hand and a pencil in the other, kind generous smile, mouth closed, in a long barracks corridor with grey doors and neon light, only one person in the picture, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_buch": {
+   "prompt": "Close-up of a small worn notebook held open in a hand, the pages densely filled with rows of tally marks and little stick figures, a pencil adding one more mark, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_entsp_bitte": {
+   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, one hand raised as if swearing an oath, lazy charming grin, mouth closed, in a long barracks corridor with grey doors and neon light, only one person in the picture, no readable text",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_bitte": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, scratching the back of his shaved head, sheepish half grin, eyes looking away, mouth closed, in a long barracks corridor with grey doors and neon light, only one person in the picture, no readable text",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur": {
+   "prompt": "Wide shot of a long barracks corridor, a bearded soldier in Flecktarn uniform standing in the middle holding an open empty wallet, three other soldiers standing around him, neon light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, the young recruit has no rank insignia on the shoulder straps, the soldier with longer dark hair is an Obergefreiter with two black diagonal stripes on both shoulder straps, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps, no readable text",
+   "refs": [
+    "@familienvater",
+    "@rekrut",
+    "@entspannter",
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv_leer": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, face toward the camera, holding an open empty wallet upside down, hopeful friendly smile, eyebrows up, mouth closed, in a long barracks corridor with grey doors and neon light, only one person in the picture, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_weg": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, half turned away in a hurry, looking back over his shoulder, one finger pointing down the corridor, guilty grin, mouth closed, in a long barracks corridor with grey doors and neon light, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_fv_allein": {
+   "prompt": "Wide shot of the bearded soldier standing completely alone in an empty barracks corridor, wallet in one hand, notebook in the other, flat deadpan look into the camera, one door still swinging in the background, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, no readable text",
+   "refs": [
+    "@familienvater",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bitte",
+   "line": "[high-pitched, pleading] Leihst du mir was? Bis zum Ersten.",
+   "acting": "pleading, folded hands, big eyes"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_buch",
+   "line": "[warm, cheerful] Klar. Ich schreib es auf.",
+   "acting": "kind nod, makes a note"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_buch",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Eintrag 1: Schulz"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_entsp_bitte",
+   "line": "[cheerful, lazy] Mir auch? Ehrenwort. Bis zum Ersten.",
+   "acting": "raises his hand like an oath, charming grin"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_bitte",
+   "line": "[sheepish, fast] Ich frage nur dieses eine Mal.",
+   "acting": "scratches his head, avoids eye contact"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_buch",
+   "sec": 1.3,
+   "zoom": "crash",
+   "sub": "Eintrag 14: wieder Schulz"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_flur",
+   "sec": 1.2,
+   "zoom": "in",
+   "sub": "Monatsende"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_leer",
+   "line": "[warm, hopeful] Männer. Hat einer Kleingeld für Kaffee?",
+   "acting": "shakes the empty wallet, hopeful look around"
+  },
+  {
+   "id": "09",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 3.5,
+   "use": 2.8,
+   "prompt": "The three soldiers around him suddenly check their watches, turn around and walk away quickly in three different directions, doors open and close, he stays alone in the middle"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_weg",
+   "line": "[high-pitched, fast] Ich hab ganz dringend Dienst.",
+   "acting": "points down the corridor, hurries off backwards"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_fv_allein",
+   "sec": 1.1
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_buch",
+   "line": "[deadpan] Ab morgen nehme ich Zinsen. In Liegestützen.",
+   "acting": "dry, snaps the notebook shut"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_buch",
+   "line": "[warm] Wer schuldet dir noch was? Markier ihn.",
+   "acting": "looks into the camera, taps the notebook"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "familienvater",
+   "still": "k_fv_buch",
+   "line": "[cheerful, inviting] Hol dir den Überblick. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_fv_allein",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "059",
+  "original_titel": "Der Kamerad, der jedem Geld leiht",
+  "kategorie": "D",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Ein gutmütiger Oberfeldwebel leiht reihum Geld und führt darüber Buch wie ein Händler im Spiel. Am Monatsende braucht er selbst Kleingeld für Kaffee, und plötzlich haben alle ganz dringend Dienst.",
+  "wissenskern": "Perspektivwechsel: Leihen ist Vertrauen. Aufschreiben und pünktlich zurückzahlen ist Kameradschaft.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [
+   "skeptiker",
+   "entspannter",
+   "familienvater"
+  ],
+  "caption": "Er leiht jedem was. Am Monatsende haben alle dringend Dienst. Markier den, der dir noch was schuldet.",
+  "aenderung": "Das Buch ist der Running Gag in zwei Einblendungen, und der Verleiher antwortet mit Zinsen in Liegestützen."
+ }
+}

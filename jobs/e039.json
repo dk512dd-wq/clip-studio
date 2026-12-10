@@ -1,0 +1,217 @@
+{
+ "id": "e039",
+ "title": "Nur noch eine Kleinigkeit",
+ "hook": "Freitag, 12 Uhr. Gleich Dienstschluss.",
+ "hook_sec": 3.5,
+ "cast": {
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference image, around forty, strict face",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in a barracks hallway with a clipboard under his arm, calm strict face, thumb and index finger showing a tiny gap, mouth closed, bright midday light from a window",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing in a barracks hallway with a packed travel bag over his shoulder, happy excited grin, mouth closed, bright midday light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur": {
+   "prompt": "Wide shot of a German army barracks hallway, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps standing upright with packed travel bags next to them, each holding a cleaning cloth, bright midday light from the windows",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, leaning on a broom in a barracks hallway, tired half closed eyes, deadpan face, mouth closed, flat afternoon light",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur_muede": {
+   "prompt": "Wide shot of the same barracks hallway in the afternoon, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps slumped against the wall with drooping shoulders, travel bags on the floor, buckets and brooms around them, long flat light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur_ende": {
+   "prompt": "Wide shot of the same barracks hallway at dusk, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting on the floor against the wall with empty stares, the floor shining spotless, orange evening light",
+   "refs": [
+    "@rekrut",
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_leer": {
+   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, hollow thousand yard stare, hair messy, a cleaning cloth hanging over his shoulder, mouth closed, orange evening light",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_zufrieden": {
+   "prompt": "Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in a spotless barracks hallway, satisfied content face with a tiny closed-lip smile, clipboard under his arm, mouth closed, orange evening light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Nur noch eine Kleinigkeit.",
+   "acting": "shows a tiny gap between two fingers"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[cheerful, high-pitched] Klar. Dann ab ins Wochenende.",
+   "acting": "happy, pats his travel bag"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_flur",
+   "sec": 1.0,
+   "zoom": "in",
+   "sub": "13:00 Uhr"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[sleepy, deadpan] Wie groß ist eine Kleinigkeit?",
+   "acting": "deadpan, leans heavier on the broom"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_flur_muede",
+   "sec": 1.0,
+   "zoom": "in",
+   "sub": "15:00 Uhr"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_flur_muede",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "Both soldiers slowly slide down the wall until they sit on the floor, one of them keeps wiping the same spot with a cloth in slow motion"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_leer",
+   "line": "[weak, squeaky] Mein Zug fuhr vor zwei Stunden.",
+   "acting": "weak, stares into the distance"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[deadpan] Mir ist ein Bart gewachsen.",
+   "acting": "deadpan, touches his chin"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_flur_ende",
+   "sec": 1.0,
+   "zoom": "in",
+   "sub": "17:00 Uhr"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_rekrut_leer",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_zufrieden",
+   "line": "[cheerful, satisfied] Schönes Wochenende. War doch schnell.",
+   "acting": "content, glances at his watch, nods"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_leer",
+   "line": "[exhausted, to camera] Schick das deiner Stube.",
+   "acting": "exhausted, turns his hollow stare into the camera"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_leer",
+   "line": "[cheerful, inviting] Bereit für den Alltag beim Bund? Check in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_flur_ende",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "039",
+  "original_titel": "Nur noch eine Kleinigkeit",
+  "kategorie": "C",
+  "format": "Zeitraffer",
+  "ziel": "Unterhaltung",
+  "logline": "Freitagmittag verspricht der Hauptfeldwebel nur noch eine Kleinigkeit. Die Uhr springt auf 13, 15 und 17 Uhr, die Gesichter werden länger, und am Ende war es für ihn doch schnell.",
+  "wissenskern": "Perspektivwechsel mit Humor: 'Eine Kleinigkeit' ist beim Bund eine dehnbare Maßeinheit. Plane den Freitagszug mit Puffer.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [
+   "entspannter"
+  ],
+  "caption": "Freitag, 12 Uhr: nur noch eine Kleinigkeit. Schick das deiner Stube.",
+  "aenderung": "Drei Uhrzeiten als Einblendungen auf drei immer müderen Flurbildern, dazu der verpasste Zug und der gewachsene Bart als Steigerung."
+ }
+}

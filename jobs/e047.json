@@ -1,0 +1,217 @@
+{
+ "id": "e047",
+ "title": "Dem ist nie kalt",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+   "soldier": true
+  },
+  "max": {
+   "voice": "held",
+   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn uniform, rank Obergefreiter",
+   "soldier": true
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "look": "the same stern German sergeant as the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_rekrut_kalt": {
+   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps with a thick olive scarf, a wool cap and gloves, face toward the camera, shivering, red nose, frost on his eyebrows, arms wrapped around himself, mouth closed, on a snowy German army training ground in winter, bare trees, pale cold light, visible breath",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_shirt_total": {
+   "prompt": "Wide shot of a group of soldiers in thick Flecktarn winter jackets, scarves and gloves huddled together in the snow, and one soldier standing relaxed next to them in an olive green army t-shirt and Flecktarn trousers, hands on his hips, bare trees, pale cold light",
+   "refs": [
+    "@max",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_shirt": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in an olive green army t-shirt and Flecktarn trousers, face toward the camera, hands on his hips, completely relaxed, calm heroic look into the distance, snowflakes on his bare arms, mouth closed, on a snowy German army training ground in winter, bare trees, pale cold light, visible breath",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tee": {
+   "prompt": "Close-up of two gloved hands holding a steel thermos cup turned upside down, the tea inside is a solid block of ice that stays in the cup, snow in the background",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_kommt": {
+   "prompt": "Wide shot of the stern sergeant from the reference in a Flecktarn winter jacket walking through the snow toward a soldier in an olive green t-shirt, the other soldiers watching from the side, bare trees, pale cold light",
+   "refs": [
+    "@hfw",
+    "@max",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_mustert": {
+   "prompt": "Extreme close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, eyes narrowed to slits, looking someone up and down very slowly, snowflakes on his cap, on a snowy German army training ground in winter, bare trees, pale cold light, visible breath",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps with a winter jacket collar turned up, face toward the camera, arms behind his back, strict calm look, breath visible, mouth closed, on a snowy German army training ground in winter, bare trees, pale cold light, visible breath",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_max_jacke": {
+   "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps now wearing a thick Flecktarn field jacket zipped up to the chin, face toward the camera, slightly offended calm face, one single snowflake on his nose, mouth closed, on a snowy German army training ground in winter, bare trees, pale cold light, visible breath",
+   "refs": [
+    "@max",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_kalt",
+   "line": "[high-pitched, shivering] Minus acht Grad. Ich spüre nichts mehr.",
+   "acting": "shivers hard, hugs himself, teeth chattering"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_shirt_total",
+   "sec": 1.5,
+   "zoom": "crash",
+   "sub": "Und er trägt T-Shirt."
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_shirt",
+   "line": "[deep, calm] Eigentlich ganz mild heute.",
+   "acting": "calm, looks at the sky, breathes in deeply"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_kalt",
+   "line": "[high-pitched, panicking] Mild? Mein Tee ist gefroren.",
+   "acting": "outraged, holds up a gloved hand"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_tee",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_shirt",
+   "line": "[deep, calm] Kälte ist nur eine Meinung.",
+   "acting": "heroic calm, slow nod, hands on hips"
+  },
+  {
+   "id": "07",
+   "kind": "motion",
+   "still": "k_hfw_kommt",
+   "sec": 3.5,
+   "use": 3.0,
+   "prompt": "The sergeant walks slowly through the snow, stops directly in front of the soldier in the t-shirt and looks him up and down in silence, snow falls gently"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_hfw_mustert",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Er mustert ihn. Sehr lange."
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[deep, calm, dry] Feldjacke an. Ich friere vom Hinsehen.",
+   "acting": "dry, tiny shiver of his shoulders, steady stare"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[stern] Hart ist, wer morgen gesund antritt.",
+   "acting": "firm, one short nod"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_max_jacke",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "max",
+   "still": "k_max_jacke",
+   "line": "[deep, calm] Jawohl. Jetzt ist mir zu warm.",
+   "acting": "calm, slightly offended, pulls at the collar"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_kalt",
+   "line": "[cheerful, shivering] Wer ist das bei euch? Markiert ihn.",
+   "acting": "shivering grin, points sideways with a gloved thumb"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_kalt",
+   "line": "[cheerful, inviting] Bereit für den Alltag beim Bund? Check in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_shirt_total",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "047",
+  "original_titel": "Dem ist nie kalt",
+  "kategorie": "C",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Bei minus acht Grad zittern alle in vier Schichten, nur einer steht im T-Shirt daneben und findet es mild. Der Hauptfeldwebel mustert ihn lange und befiehlt die Feldjacke.",
+  "wissenskern": "Hart ist, wer gesund bleibt. Der Anzug wird befohlen, und das ist Fürsorge.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Bezeichnung der Bekleidung im Dialog (Feldjacke) vor dem Dreh mit aktiven Soldaten abgleichen.",
+  "neue_stimmen": [],
+  "caption": "Minus acht Grad und einer steht im T-Shirt. Jede Einheit hat so einen.",
+  "aenderung": "Der Hauptfeldwebel bekommt neben der Pointe einen Merksatz zur Gesundheit, statt Nässeschutz befiehlt er passend zur Kälte die Feldjacke."
+ }
+}

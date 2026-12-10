@@ -1,0 +1,204 @@
+{
+ "id": "e003",
+ "title": "Er kann jede Vorschrift auswendig",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+   "soldier": true,
+   "ref": "hfw.png"
+  },
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+   "soldier": false,
+   "ref": "rekrut.png"
+  }
+ },
+ "stills": {
+  "k_rekrut_ordner": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, hugging a huge overstuffed ring binder with colourful sticky tabs to his chest, glowing proud eyes, barracks corridor with linoleum floor, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_flur": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing in a barracks corridor with a coffee mug in one hand, one eyebrow slowly raised, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ordner": {
+   "prompt": "Close-up of a thick open ring binder held by two hands, hundreds of pages marked with highlighter in four colours and dozens of sticky tabs, no readable text, barracks corridor in the background",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_denkt": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform without rank insignia, eyes rolled up to the ceiling, thinking extremely hard, one finger on his chin, binder under his arm, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur_total": {
+   "prompt": "Wide shot of a long barracks corridor with linoleum floor and neon light, the young recruit with a huge binder standing stiff in front of the stern sergeant with a coffee mug, seen from the side, both in Flecktarn uniform with a small German flag patch on the upper arm",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_draussen": {
+   "prompt": "Wide shot of a sunny city park on a Saturday, the young man in a grey hoodie sitting bolt upright on a bench like at attention, an ice cream cone held stiffly in front of him, a thick binder lying next to him on the bench, pigeons around his feet",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_bank": {
+   "prompt": "Medium close-up of the young man in a grey hoodie on a park bench in the sun, holding an ice cream cone with a slightly melting scoop, dead serious face as if reporting for duty, head to chest, facing the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_ordner",
+   "line": "[excited, fast] Herr Hauptfeldwebel, ich kenne alle Vorschriften.",
+   "acting": "beaming, pats the binder twice"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_flur",
+   "line": "[deep, calm, dry] Alle. Soso, Schulz.",
+   "acting": "dry, takes a slow look at the binder"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_ordner",
+   "line": "[cheerful, fast] Mit Absatz. Mit Unterpunkt. Mit Fußnote.",
+   "acting": "counts on three fingers, more proud with each one"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_ordner",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "847 Seiten. Markiert in vier Farben."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_flur",
+   "line": "[stern, commanding] Wann waren Sie zuletzt draußen, Schulz?",
+   "acting": "stern, leans slightly forward"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_rekrut_denkt",
+   "sec": 1.1
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_ordner",
+   "line": "[high-pitched, unsure] Draußen. Ist das eine Vorschrift?",
+   "acting": "confused, starts flipping the binder open"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_flur",
+   "line": "[deep, calm, dry] Lernen ist gut. Leben gehört dazu.",
+   "acting": "calm, small nod, sips his coffee"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_flur",
+   "line": "[stern, commanding] Auftrag: Ein Wochenende Leben. Wegtreten.",
+   "acting": "points down the corridor with the mug"
+  },
+  {
+   "id": "10",
+   "kind": "motion",
+   "still": "k_flur_total",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The recruit turns sharply and marches away down the corridor clutching his binder, the sergeant watches him go and slowly shakes his head with a tiny smile"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_draussen",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Samstag. Auftrag: Leben."
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_bank",
+   "line": "[deadpan, to camera] Melde: Eis schmeckt.",
+   "acting": "deadpan report into the camera, tiny proud nod"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_bank",
+   "line": "[cheerful, inviting] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_draussen",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "003",
+  "original_titel": "Der Rekrut, der die Vorschrift auswendig kann",
+  "kategorie": "A",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Schulz meldet dem Hauptfeldwebel stolz, dass er jede Vorschrift mit Fußnote kennt. Der fragt nur, wann er zuletzt draußen war, und befiehlt ihm ein Wochenende Leben.",
+  "wissenskern": "Vorbereitung ist gut, und sie hat ein gesundes Maß. Die Grundausbildung ist zum Lernen da, dein Leben davor darf weiterlaufen.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Es werden bewusst keine echten Vorschriftennamen oder Nummern genannt.",
+  "neue_stimmen": [],
+  "caption": "847 Seiten gelernt, in vier Farben markiert. Der Hauptfeldwebel hat nur eine Frage.",
+  "aenderung": "Vorschriften bleiben allgemein, die Schlusspointe ist der befohlene Samstag mit Eis im Park."
+ }
+}

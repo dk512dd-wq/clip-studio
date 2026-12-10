@@ -1,0 +1,220 @@
+{
+ "id": "e095",
+ "title": "Zwei Gespräche, ein Rekrut",
+ "hook": "Gleiche Frage. Zwei Berater.",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "berater": {
+   "voice": "berater",
+   "soldier": false,
+   "look": "German man around thirty in a navy polo shirt without any logo, short hair, open friendly face, sitting at a laptop"
+  },
+  "vermittler": {
+   "voice": "mann_b",
+   "soldier": false,
+   "look": "fictional German man in his mid forties, slicked back dark hair, grey suit, burgundy tie, polished smile, no logos"
+  }
+ },
+ "stills": {
+  "k_schulz_a": {
+   "prompt": "The young man in a grey hoodie sitting in a low leather chair in a glossy office, hands on his knees, polite honest smile, a huge dark desk edge in the foreground, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_verm_a": {
+   "prompt": "A German man in his mid forties with slicked back dark hair, grey suit and burgundy tie, sitting behind a huge dark desk in a glossy office, pen in his hand, wide polished smile, no logos, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@vermittler",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vertrag": {
+   "prompt": "Close-up of a glossy dark desk, a hand in a grey suit sleeve sliding a stack of blank forms toward the camera with a pen on top, no readable text, no logos",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_buero_b": {
+   "prompt": "Wide shot of a small plain office with a plant and a window, a man in a navy polo shirt and a young man in a grey hoodie sitting at a small round table with a laptop and two glasses of water, daylight, no logos, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_b": {
+   "prompt": "The young man in a grey hoodie sitting at a small round table in a plain bright office, glass of water in front of him, polite honest smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stift": {
+   "prompt": "Close-up of a small round table in a bright office, a hand in a navy polo sleeve laying a pen down next to a closed plain folder, a glass of water beside it, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_berater": {
+   "prompt": "The man around thirty in a navy polo shirt without any logo at a small round table in a plain bright office, both hands open and empty on the table, attentive warm look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@berater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_kamera": {
+   "prompt": "The young man in a grey hoodie standing in front of an office building in daylight, backpack strap over one shoulder, thoughtful half smile, looking straight into the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_a",
+   "line": "[cheerful, honest] Ich bleib wahrscheinlich nur ein Jahr.",
+   "acting": "polite, small shrug, honest smile"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "vermittler",
+   "still": "k_verm_a",
+   "line": "[smooth, fast] Wunderbar. Dann unterschreiben wir hier.",
+   "acting": "polished smile, clicks his pen"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_vertrag",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "A hand slides a form across the glossy desk, then a second one on top, then places a pen on the stack"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "vermittler",
+   "still": "k_verm_a",
+   "line": "[smooth, cheerful] Und hier. Und da unten auch.",
+   "acting": "points with the pen three times, keeps smiling"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_schulz_a",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_buero_b",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Gleicher Satz. Anderes Büro."
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_b",
+   "line": "[cheerful, honest] Ich bleib wahrscheinlich nur ein Jahr.",
+   "acting": "same polite shrug, same honest smile"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_stift",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "A hand lays the pen down on the table and calmly closes the folder"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater",
+   "line": "[warm, calm] Ein Jahr. Gut, dass du das sagst.",
+   "acting": "nods, hands open on the table"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "berater",
+   "still": "k_berater",
+   "line": "[warm, fast] Dann reden wir über genau dieses Jahr.",
+   "acting": "leans in, friendly, taps the table once"
+  },
+  {
+   "id": "11",
+   "kind": "still",
+   "still": "k_stift",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Gute Beratung fragt erst nach dir."
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_kamera",
+   "line": "[thoughtful, bright] Gleicher Satz. Zwei Antworten.",
+   "acting": "holds up two fingers, thoughtful smile"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_kamera",
+   "line": "[cheerful] Woran erkennt ihr gute Beratung?",
+   "acting": "points at the camera, curious look"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_kamera",
+   "line": "[cheerful, inviting] Starte gut informiert. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_buero_b",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "095",
+  "original_titel": "Zwei Gespräche, ein Rekrut",
+  "kategorie": "H",
+  "format": "Wechselschnitt",
+  "ziel": "Wissen",
+  "logline": "Schulz sagt in zwei Büros denselben Satz: Er bleibt wahrscheinlich nur ein Jahr. Der eine schiebt den nächsten Vertrag rüber, der andere legt den Stift weg und fragt nach.",
+  "wissenskern": "Gute Beratung erkennst du daran, dass sie auf deine Antwort reagiert und zuerst nach deiner Situation fragt.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Beide Figuren sind frei erfunden, ohne Logo und ohne Farbwelt eines Anbieters. Kennzeichnung als erfundene Szene in der Caption lassen.",
+  "neue_stimmen": [
+   "berater"
+  ],
+  "caption": "Erfundene Szene. Gleicher Satz, zwei Reaktionen. Woran erkennst du gute Beratung?",
+  "aenderung": "Ein überprüfbarer Moment statt Gut gegen Böse: derselbe Satz, zwei Reaktionen, und die Merkmale formulieren die Zuschauer selbst."
+ }
+}

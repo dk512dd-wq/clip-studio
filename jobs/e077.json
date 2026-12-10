@@ -1,0 +1,213 @@
+{
+ "id": "e077",
+ "title": "Schwierigkeitsgrad wählen",
+ "hook": "Wähle deine Verpflichtungszeit",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "karriereberater": {
+   "voice": "mann_b",
+   "soldier": true,
+   "look": "German officer around forty with glasses at a desk, Flecktarn uniform, rank Hauptmann"
+  }
+ },
+ "stills": {
+  "k_schulz_stuhl": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting on a visitor chair in a plain office, leaning forward like a gamer, both thumbs moving as if holding an invisible controller, excited face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kb": {
+   "prompt": "Medium close-up from head to chest of the German officer around forty with glasses in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptmann: three silver stars on both shoulder straps sitting behind an office desk with a closed folder, hands folded, calm amused look over his glasses, face to the camera, mouth closed, no readable text, only one person in the picture",
+   "refs": [
+    "@karriereberater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schreibtisch": {
+   "prompt": "Close-up of an office desk from above with three closed folders in different thickness lying next to each other, thin, medium and very thick, a pen and a plain coffee mug, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_denkt": {
+   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in an office chair, invisible controller lowered, looking up at the ceiling and thinking hard, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_formular": {
+   "prompt": "Close-up of a pen lying on a blank form with empty boxes and unreadable grey lines on an office desk, a hand in a grey hoodie sleeve hesitating above it, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kb_nickt": {
+   "prompt": "Close-up from head to chest of the German officer around forty with glasses in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptmann: three silver stars on both shoulder straps, glasses in his hand, warm approving smile, slight nod, face to the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@karriereberater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_buero": {
+   "prompt": "Wide shot of a plain career center office with a desk, two chairs and a plant, an officer in Flecktarn with glasses standing behind the desk, a young man in a grey hoodie standing in front of it, daylight through blinds, no readable text, no logos, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the officer with glasses is a Hauptmann with three silver stars on both shoulder straps",
+   "refs": [
+    "@karriereberater",
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_tuer": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie standing in an office doorway, one hand on the door handle, looking back over his shoulder with a cheerful relieved grin, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_stuhl",
+   "line": "[excited] Ich nehm die längste Zeit.",
+   "acting": "leans forward, thumbs hammering an invisible controller"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "karriereberater",
+   "still": "k_kb",
+   "line": "[calm, amused] Das ist kein Schwierigkeitsgrad, Herr Schulz.",
+   "acting": "looks over his glasses, folds his hands"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_stuhl",
+   "line": "[smug] Doch. Die längste gibt die meisten Punkte.",
+   "acting": "nods like an expert"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_schreibtisch",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Modus wählen: kurz, mittel, lang"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "karriereberater",
+   "still": "k_kb",
+   "line": "[calm] Drei Fragen. Haben Sie eine Freundin?",
+   "acting": "holds up three fingers, then one"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_stuhl",
+   "line": "[high-pitched] Seit Dienstag.",
+   "acting": "proud and a little embarrassed"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "karriereberater",
+   "still": "k_kb",
+   "line": "[calm, dry] Wohnort? Und Ihr Plan für danach?",
+   "acting": "counts finger two and three"
+  },
+  {
+   "id": "08",
+   "kind": "react",
+   "still": "k_schulz_denkt",
+   "sec": 1.1
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_formular",
+   "sec": 1.7,
+   "zoom": "in",
+   "sub": "Die Dauer muss zu deinem Leben passen"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_denkt",
+   "line": "[sheepish] Kann ich kurz speichern? Und drüber schlafen?",
+   "acting": "lowers the invisible controller, small voice"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "karriereberater",
+   "still": "k_kb_nickt",
+   "line": "[warm, dry] Speicherpunkt gesetzt. Kommen Sie wieder.",
+   "acting": "approving nod, taps the folder once"
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_buero",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The young man stands up, shakes hands with the officer across the desk, presses an invisible button in the air with one finger and walks to the door"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_tuer",
+   "line": "[cheerful] Und ihr? Wie lange habt ihr euch verpflichtet?",
+   "acting": "looks back over his shoulder, grins"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_tuer",
+   "line": "[cheerful, inviting] Bereit für die Musterung? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_buero",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "077",
+  "original_titel": "Schwierigkeitsgrad wählen",
+  "kategorie": "F",
+  "format": "Sketch",
+  "ziel": "Vorbereitung",
+  "logline": "Schulz behandelt die Verpflichtungszeit wie einen Schwierigkeitsgrad und will die längste, wegen der Punkte. Der Karriereberater stellt drei Fragen zu Freundin, Wohnort und Plan danach, und Schulz setzt lieber einen Speicherpunkt.",
+  "wissenskern": "Die Verpflichtungszeit ist eine Lebensentscheidung und kein Schwierigkeitsgrad. Sie muss zu deinem Leben passen, und drüber schlafen ist erlaubt.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Mögliche Verpflichtungszeiten je Laufbahn, Probezeit und Widerruf sind hier bewusst ohne Zahlen. Vor dem Dreh prüfen, ob kurz, mittel, lang als Vereinfachung trägt. Abzeichen Hauptmann (drei silberne Sterne) im Bild prüfen. Der Offizier stellt nur Fragen und gibt keine Empfehlung.",
+  "neue_stimmen": [],
+  "caption": "Die längste Zeit gibt keine Extrapunkte. Speichern und drüber schlafen ist erlaubt.",
+  "aenderung": "Der Berater fragt nur und empfiehlt nichts, das Auswahlmenü läuft als Einblendung und der Speicherpunkt ist die Pointe."
+ }
+}

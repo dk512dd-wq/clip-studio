@@ -1,0 +1,208 @@
+{
+ "id": "e086",
+ "title": "Alles gut, Papa",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true,
+   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  },
+  "vater": {
+   "voice": "mann_a",
+   "soldier": false,
+   "look": "German man in his fifties, grey hair, polo shirt, skeptical look"
+  }
+ },
+ "stills": {
+  "k_rekrut_flur": {
+   "prompt": "The young recruit in a mud stained Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, leaning against a barracks corridor wall in the evening, phone at his ear, forced overly bright smile, dirt on his cheek, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_marsch": {
+   "prompt": "Wide shot of a column of young recruits in Flecktarn uniform with heavy backpacks marching across a muddy field in pouring rain, grey sky, one small recruit at the end struggling, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, all recruits without rank insignia on the shoulder straps, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_sofa": {
+   "prompt": "The grey haired man in a polo shirt sitting on a sofa in a living room in the evening, phone at his ear, one eyebrow raised, listening closely, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stiefel": {
+   "prompt": "Close-up of two heavily mud caked black combat boots standing on a clean barracks corridor floor, a small puddle around them",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_foto": {
+   "prompt": "Close-up of an old framed photograph on a living room shelf showing a young soldier from decades ago in a faded field uniform, slightly yellowed, warm lamp light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_laechelt": {
+   "prompt": "The grey haired man in a polo shirt on a sofa, phone at his ear, knowing gentle smile, eyes soft, an old framed photo blurred on the shelf behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_muede": {
+   "prompt": "The young recruit in a mud stained Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on the corridor floor against the wall, phone at his ear, smile gone, glassy tired eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_flur_wide": {
+   "prompt": "Wide shot of a long barracks corridor in the evening, a small recruit in Flecktarn uniform sitting on the floor against the wall with a phone at his ear, muddy boots next to him, warm light from one door, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_flur",
+   "line": "[cheerful, too bright] Alles gut hier, Papa.",
+   "acting": "forced big smile, nods too fast"
+  },
+  {
+   "id": "02",
+   "kind": "still",
+   "still": "k_marsch",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Tag 3. Der härteste bisher."
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_flur",
+   "line": "[cheerful, fast] Das Essen ist mega. Gab Schnitzel.",
+   "acting": "keeps smiling, eyes wander away"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_sofa",
+   "line": "[calm, warm] Schnitzel. Soso.",
+   "acting": "raises an eyebrow, slow nod"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_flur",
+   "line": "[fast, high-pitched] Und Pudding. Zwei Sorten Pudding.",
+   "acting": "holds up two fingers, voice a bit too high"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_stiefel",
+   "sec": 1.2,
+   "zoom": "in"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_sofa",
+   "line": "[calm, dry] Junge. Ich hab damals auch angerufen.",
+   "acting": "leans back, glances to the side at the shelf"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_vater_foto",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Papa. Damals. Auch Tag 3."
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_laechelt",
+   "line": "[warm, soft] Am dritten Tag. Und vom Essen erzählt.",
+   "acting": "gentle knowing smile, small chuckle"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_rekrut_muede",
+   "sec": 1.1
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_muede",
+   "line": "[quiet, voice cracking] Es war echt hart heute, Papa.",
+   "acting": "smile collapses, swallows, looks down"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater_laechelt",
+   "line": "[warm, firm] Ich weiß. Und morgen stehst du wieder.",
+   "acting": "firm warm nod"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_muede",
+   "line": "[soft, small laugh] Der Pudding war aber wirklich gut.",
+   "acting": "wipes his nose, small honest laugh"
+  },
+  {
+   "id": "14",
+   "kind": "still",
+   "still": "k_flur_wide",
+   "sec": 1.3,
+   "zoom": "out"
+  }
+ ],
+ "endcard": {
+  "still": "k_flur_wide",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "086",
+  "original_titel": "\"Alles gut, Papa\"",
+  "kategorie": "G",
+  "format": "Wechselschnitt",
+  "ziel": "Emotion",
+  "logline": "Nach dem härtesten Tag ruft der Rekrut zu Hause an und schwärmt betont munter vom Essen. Der Vater antwortet mit seiner eigenen Geschichte vom dritten Tag.",
+  "wissenskern": "Perspektivwechsel: Wer zu Hause anruft und vom Essen erzählt, darf auch sagen, dass es hart war. Viele Väter kennen genau diesen Anruf.",
+  "cta": "Check, Link in der Bio (nur Endcard)",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [],
+  "caption": "Alles gut hier, Papa. Er wusste es trotzdem.",
+  "aenderung": "Der Vater durchschaut den Anruf über seine eigene Erinnerung, das Foto im Regal zeigt sie, und der Pudding gibt dem Ende ein Lächeln."
+ }
+}

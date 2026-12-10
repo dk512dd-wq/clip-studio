@@ -1,0 +1,212 @@
+{
+ "id": "e099",
+ "title": "Der Abend davor",
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true,
+   "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+  }
+ },
+ "stills": {
+  "k_schulz_koffer": {
+   "prompt": "The young man in a grey hoodie sitting on a packed suitcase in a small teenage bedroom at night, warm bedside lamp, elbows on his knees, biting his lip, nervous eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_kopf": {
+   "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, appearing like an imagined figure in the dark corner of a teenage bedroom at night, surrounded by a soft blue glow, arms crossed, strict look into the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_stolz": {
+   "prompt": "The young man in a grey hoodie in a small teenage bedroom at night, warm bedside lamp, holding up a transparent document folder next to his face with both hands, proud eager smile, no readable text, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mappe": {
+   "prompt": "Close-up of a desk in a small teenage bedroom at night, warm bedside lamp, a transparent folder with a blank official letter, a plastic ID card shape, a small yellow vaccination booklet and a bank card laid out neatly, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zimmer": {
+   "prompt": "Wide shot of a small teenage bedroom at night, a young man in a grey hoodie sitting on a packed suitcase, a stern sergeant in Flecktarn uniform standing next to the wardrobe in a soft blue glow like an imagined figure, warm bedside lamp, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the stern sergeant is a Hauptfeldwebel with one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_schreck": {
+   "prompt": "The young man in a grey hoodie jumping up from a suitcase in a small teenage bedroom at night, warm bedside lamp, eyes wide open in shock, both hands in his hair",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_wecker": {
+   "prompt": "Close-up of a bedside table in a small teenage bedroom at night, warm bedside lamp, three different alarm clocks and a smartphone lined up in a perfect row, a hand placing the third clock, no readable digits, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_bett": {
+   "prompt": "The young man in a grey hoodie lying in bed in a small teenage bedroom at night, warm bedside lamp, blanket pulled up to his chest, arms crossed on top, deeply satisfied smug grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_koffer",
+   "line": "[nervous, high-pitched] Morgen, sechs Uhr. Hab ich alles?",
+   "acting": "bites his lip, drums on the suitcase"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_kopf",
+   "line": "[stern, commanding] Aufforderung zum Dienstantritt, Schulz?",
+   "acting": "arms crossed, strict stare"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_stolz",
+   "line": "[fast, proud] Dabei. Ganz oben in der Mappe.",
+   "acting": "holds up the folder, nods eagerly"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_zimmer",
+   "sec": 1.3,
+   "zoom": "in",
+   "sub": "Der Abend davor. Alles gepackt?"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_kopf",
+   "line": "[stern, fast] Personalausweis. Impfpass. Bankkarte.",
+   "acting": "counts with three sharp nods"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_mappe",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Schreiben, Ausweis, Impfpass, Karte"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_stolz",
+   "line": "[cheerful, fast] Dabei, dabei, dabei.",
+   "acting": "taps the folder three times, grins"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_mappe",
+   "sec": 1.4,
+   "zoom": "out",
+   "sub": "Der Rest: Packliste deiner Einheit"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_kopf",
+   "line": "[deep, calm, dry] Und der Wecker, Schulz?",
+   "acting": "one eyebrow up, long pause"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_schulz_schreck",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "motion",
+   "still": "k_wecker",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "A hand sets down a third alarm clock next to two others and a phone, winds it up and pushes it into a perfect line"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_bett",
+   "line": "[smug, cheerful] Drei Wecker. Plus Handy. Plus Mama.",
+   "acting": "counts on three fingers above the blanket, smug grin"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_kopf",
+   "line": "[deep, dry] Geht doch.",
+   "acting": "slow approving nod, looks into the camera"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_kopf",
+   "line": "[deep, calm, dry] Starte deine Mission. Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_zimmer",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "099",
+  "original_titel": "Der Abend davor",
+  "kategorie": "I",
+  "format": "Sketch",
+  "ziel": "Vorbereitung",
+  "logline": "Am Vorabend sitzt Schulz auf dem gepackten Koffer, und der Hauptfeldwebel fragt als Stimme in seinem Kopf jede Unterlage ab. Bei der letzten Frage springt er auf und stellt drei Wecker.",
+  "wissenskern": "Zum Dienstantritt gehören die Aufforderung zum Dienstantritt, Personalausweis, Impfpass und Bankkarte. Der Rest steht in der Packliste deiner Einheit.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Unterlagen laut Faktencheck Punkt 7, maßgeblich bleibt das Schreiben der Einheit. Vor Veröffentlichung mit den Checklisten der App abgleichen.",
+  "neue_stimmen": [],
+  "caption": "Morgen, 6 Uhr, geht es los. Geh deine Liste vorher durch. Selbstcheck im Profil.",
+  "aenderung": "Der Hauptfeldwebel ist als innere Stimme mit eigenem Nahbild zu sehen, die Checkliste läuft über Dialog und Einblendung, und der Wecker ist die Pointe."
+ }
+}

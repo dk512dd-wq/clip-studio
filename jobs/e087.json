@@ -1,0 +1,222 @@
+{
+ "id": "e087",
+ "title": "Was Mama ihren Freundinnen erzählt",
+ "cast": {
+  "mutter": {
+   "voice": "frau_a",
+   "soldier": false,
+   "look": "German mother around fifty, dark curly hair, red cardigan"
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true,
+   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true,
+   "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+  },
+  "renate": {
+   "voice": "frau_b",
+   "soldier": false,
+   "look": "cheerful German woman in her fifties, short blond hair, green blouse"
+  },
+  "gisela": {
+   "voice": "frau_d",
+   "soldier": false,
+   "look": "calm German woman in her fifties, grey bob haircut, glasses, blue scarf"
+  }
+ },
+ "stills": {
+  "k_mutter_sorge": {
+   "prompt": "The mother with dark curly hair and a red cardigan on a living room sofa, clutching a coffee cup with both hands, eyebrows up, dramatic worried face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_gisela": {
+   "prompt": "A calm German woman in her fifties with a grey bob haircut, glasses and a blue scarf, sitting in an armchair with a plate of cake, dry unimpressed look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@gisela",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kaffee_w1": {
+   "prompt": "Wide shot of a German living room coffee table with cake and a coffee pot, three women in their fifties sitting around it, the one in the red cardigan gesturing wildly, afternoon light",
+   "refs": [
+    "@mutter",
+    "@renate",
+    "@gisela",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_renate": {
+   "prompt": "A cheerful German woman in her fifties with short blond hair and a green blouse, leaning forward on a sofa with a cake fork in her hand, squinting curiously at something in front of her, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@renate",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_foto": {
+   "prompt": "Close-up of a printed photo held in a woman's hand, the photo shows a slim young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing stiffly next to a stern sergeant in Flecktarn uniform with one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, barracks building behind them, no readable text",
+   "refs": [
+    "@rekrut",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_stolz": {
+   "prompt": "The mother with dark curly hair and a red cardigan on a living room sofa, chin raised, holding a printed photo up proudly with one hand and pointing at it with the other, smug expert look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_freundinnen_baff": {
+   "prompt": "Medium shot of two women in their fifties on a sofa, one with short blond hair and a green blouse, one with a grey bob and glasses, both staring with open astonishment, cake forks frozen in the air",
+   "refs": [
+    "@renate",
+    "@gisela",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_sohn_tuer": {
+   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing in a living room doorway with a travel bag over his shoulder, embarrassed crooked smile, cheeks red, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_sorge",
+   "line": "[high-pitched, panicking] Mein Junge beim Bund. Schläft der überhaupt?",
+   "acting": "clutches the cup, eyes wide, shakes her head dramatically"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "gisela",
+   "still": "k_gisela",
+   "line": "[calm, dry] Der ist neunzehn, Petra. Der schläft.",
+   "acting": "takes a bite of cake, completely calm"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_kaffee_w1",
+   "sec": 1.3,
+   "zoom": "out",
+   "sub": "Sechs Wochen später"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "renate",
+   "still": "k_renate",
+   "line": "[cheerful, curious] Und der daneben? Sein Offizier?",
+   "acting": "points with the cake fork, squints"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_foto",
+   "sec": 1.6,
+   "zoom": "in",
+   "sub": "Winkel plus Schlaufe: Hauptfeldwebel"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_stolz",
+   "line": "[smug, loud] Das ist ein Hauptfeldwebel, Renate.",
+   "acting": "taps the photo, chin up, superior smile"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_freundinnen_baff",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_stolz",
+   "line": "[proud, fast] Unteroffizier mit Portepee. Weiß man doch.",
+   "acting": "waves her hand as if it were obvious"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "renate",
+   "still": "k_renate",
+   "line": "[deadpan] Vor sechs Wochen hast du geweint.",
+   "acting": "lowers the fork, flat stare"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_sohn_tuer",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_sohn_tuer",
+   "line": "[embarrassed, high-pitched] Mama. Bitte.",
+   "acting": "embarrassed, glances at the ceiling"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_stolz",
+   "line": "[loud, proud] Schütze Schulz. Hinsetzen. Kuchen essen.",
+   "acting": "commanding finger, beaming with pride"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_sohn_tuer",
+   "line": "[cheerful, bright] Schickt das eurer Mama. Folgt für mehr.",
+   "acting": "grins at the camera, small shrug"
+  }
+ ],
+ "endcard": {
+  "still": "k_kaffee_w1",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "087",
+  "original_titel": "Was Mama ihren Freundinnen erzählt",
+  "kategorie": "G",
+  "format": "Zeitraffer",
+  "ziel": "Unterhaltung",
+  "logline": "Beim Kaffee klagt die Mutter ihren Freundinnen ihre Sorgen um den Sohn beim Bund. Sechs Wochen später erklärt sie derselben Runde stolz die Dienstgrade.",
+  "wissenskern": "Ein Winkel über einer geschlossenen Schlaufe ist ein Hauptfeldwebel, ein Unteroffizier mit Portepee. Eltern wachsen mit hinein.",
+  "cta": "Check, Link in der Bio (nur Endcard)",
+  "fakten_status": "geprüft",
+  "fakten_hinweis": "Abzeichen im Fotobild gegen die Vorlage prüfen: Hauptfeldwebel, Rekrut ohne Abzeichen.",
+  "neue_stimmen": [],
+  "caption": "Sechs Wochen, und Mama kennt jeden Dienstgrad. Schick das deiner Mama.",
+  "aenderung": "Der Dienstgrad im Gag ist als Foto und Einblendung sichtbar, Renate bekommt die trockene Gegenzeile, und der Sohn kommt selbst zur Tür herein."
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "id": "e029",
+ "title": "Gleicher Name, anderer Vertrag",
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+   "soldier": true,
+   "ref": "rekrut.png"
+  },
+  "skeptiker": {
+   "voice": "skeptiker",
+   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_betten": {
+   "prompt": "Wide shot of a dark German army barracks room at night with a bunk bed, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps lying on the upper bunk leaning over the edge with a sheet of paper, the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps sitting on the lower bunk with a small flashlight and a sheet of paper, cone of flashlight light, blue night light from the window",
+   "refs": [
+    "@rekrut",
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_oben": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, lying on his stomach on an upper bunk bed, chin on his hands, a sheet of paper in front of him, cheerful naive smile, mouth closed, dark room, soft flashlight glow from below",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_unten": {
+   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, sitting on a lower bunk bed, holding a small flashlight and a sheet of paper, suspicious narrowed eyes, mouth closed, dark room, flashlight glow on his face",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_papiere": {
+   "prompt": "Close-up of two similar looking paper documents held side by side in the light cone of a flashlight, a finger pointing at one line, no readable text, dark background",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_kopfueber": {
+   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, hanging upside down over the edge of the upper bunk, stunned wide eyes, hair hanging down, mouth closed, dark room, flashlight glow",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_klein": {
+   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting up on the upper bunk hugging his pillow, small stunned face, mouth closed, dark room, soft flashlight glow",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skep_lampe": {
+   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, holding the flashlight under his chin like telling a ghost story, dry knowing look into the camera, mouth closed, dark room",
+   "refs": [
+    "@skeptiker",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_oben",
+   "line": "[cheerful, high-pitched] Wir haben dieselbe Absicherung, oder?",
+   "acting": "cheerful, waves his sheet of paper"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_unten",
+   "line": "[sarcastic] Klar. Heißt ja gleich.",
+   "acting": "sarcastic, shines the flashlight on his own sheet"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_betten",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "The recruit slides forward and hangs upside down from the upper bunk, holding his sheet next to the other soldier's sheet in the flashlight beam"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_unten",
+   "line": "[suspicious] Moment. Deine läuft bis wann?",
+   "acting": "suspicious, leans closer to the paper"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_papiere",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "1. Laufzeit: verschieden"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_oben",
+   "line": "[squeaky, fast] Und wann wird bei dir gezahlt?",
+   "acting": "curious, points down at the paper"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_papiere",
+   "sec": 1.5,
+   "zoom": "none",
+   "sub": "2. Wann gezahlt wird: verschieden"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_unten",
+   "line": "[alarmed, fast] Und Einsatz? Steht das bei dir drin?",
+   "acting": "alarmed, flips his sheet over"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_papiere",
+   "sec": 1.5,
+   "zoom": "none",
+   "sub": "3. Einsatz: bitte nachlesen"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_rekrut_kopfueber",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_klein",
+   "line": "[stunned, small voice] Ich dachte, das heißt überall gleich.",
+   "acting": "stunned, hugs the pillow tighter"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "skeptiker",
+   "still": "k_skep_lampe",
+   "line": "[dramatic whisper] Gleicher Name. Anderer Vertrag.",
+   "acting": "ghost story face, flashlight under his chin"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_klein",
+   "line": "[lively, to camera] Drei Punkte. Speichern.",
+   "acting": "holds up three fingers over the pillow"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_klein",
+   "line": "[cheerful, inviting] Was passt zu dir? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_betten",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "029",
+  "original_titel": "Gleicher Name, anderer Vertrag",
+  "kategorie": "B",
+  "format": "Wissensvideo",
+  "ziel": "Wissen",
+  "logline": "Nachts im Stockbett vergleichen Schulz und der Skeptiker ihre Unterlagen, weil beide glauben, gleich abgesichert zu sein. Im Lichtkegel der Taschenlampe finden sie drei Unterschiede.",
+  "wissenskern": "Gleicher Name heißt nicht gleicher Vertrag. Drei Punkte vergleichen: Laufzeit, wann gezahlt wird, Einsatz.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "offen",
+  "fakten_hinweis": "Zwingend vor dem Dreh: die drei Prüfpunkte und die Begriffe Dienstunfähigkeit und Berufsunfähigkeit von Daniel abnehmen lassen. Das Skript nennt bewusst keine Produktart und keine Aussage, was gezahlt wird.",
+  "neue_stimmen": [
+   "skeptiker"
+  ],
+  "caption": "Gleicher Name, gleiche Absicherung? Zwei Kameraden und eine Taschenlampe schauen nach.",
+  "aenderung": "Als Nachtszene im Stockbett mit Taschenlampe erzählt, die drei Prüfpunkte sind speicherbare Einblendungen ohne Fachbegriffe."
+ }
+}

@@ -65,5 +65,30 @@
   "stability": 0.5,
   "fallback": "mann_c",
   "voice_id": "5Axpbpycg8qWQ7LexavI"
+ },
+ "erfahrener": {
+  "description": "German speaking man in his late twenties, experienced friendly soldier, bright energetic fast voice, high pitched and exaggerated like an anime dub mentor character, warm, lively, knowing humor",
+  "stability": 0.5,
+  "fallback": "mann_c"
+ },
+ "skeptiker": {
+  "description": "German speaking man in his mid twenties, sarcastic skeptical voice, nasal, high pitched and exaggerated like an anime dub rival character, sharp, lively, dramatic scoffing",
+  "stability": 0.5,
+  "fallback": "mann_c"
+ },
+ "entspannter": {
+  "description": "German speaking young man around twenty one, laid back lazy stoner-like drawl but bright and high pitched, exaggerated anime dub style, cheerful, comedic yawning",
+  "stability": 0.5,
+  "fallback": "mann_c"
+ },
+ "familienvater": {
+  "description": "German speaking man in his mid thirties, warm hearted dad voice, bright, slightly high pitched and exaggerated like an anime dub, emotional, lively, gentle laugh",
+  "stability": 0.5,
+  "fallback": "mann_a"
+ },
+ "berater": {
+  "description": "German speaking man around thirty, friendly upbeat advisor voice, clear, bright and high pitched, exaggerated anime dub style, enthusiastic but calm, very lively",
+  "stability": 0.5,
+  "fallback": "mann_c"
  }
 }

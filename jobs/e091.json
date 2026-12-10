@@ -1,0 +1,204 @@
+{
+ "id": "e091",
+ "title": "Ein Kommentar, 25 Nachrichten",
+ "hook": "Du kommentierst: \"01.04. Hagenow\"",
+ "hook_sec": 3.5,
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "kumpel": {
+   "voice": "mann_c",
+   "soldier": false,
+   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+  }
+ },
+ "stills": {
+  "k_schulz_tippt": {
+   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting cross-legged on his bed, typing on his phone with both thumbs, cheerful carefree face, the phone screen is turned away from the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy_bett": {
+   "prompt": "Close-up of a smartphone lying on a blue bed cover, the screen glowing with one blurred empty chat bubble shape, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy_stapel": {
+   "prompt": "Close-up of a smartphone held in a hand, the screen filled with a tall stack of blurred empty notification banners, no logos, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_kamera": {
+   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting on his bed, phone lowered in one hand, looking straight into the camera with a flat baffled face, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_kumpel_couch": {
+   "prompt": "the blond young man around twenty with messy blond hair in a plain black t-shirt slouching on a small couch, game controller in his hands, amused grin, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_handy_vibriert": {
+   "prompt": "Close-up of a smartphone on a wooden desk, slightly tilted and blurred from vibrating, screen lit up with a plain glow, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_zaehlt": {
+   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie on his bed, holding his phone at arm's length with one hand and counting on the fingers of the other, eyes growing wide, the phone screen is turned away from the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zimmer": {
+   "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie frozen on his bed staring at a brightly glowing phone, and the blond young man around twenty with messy blond hair in a plain black t-shirt on a small couch leaning over to look, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+   "refs": [
+    "@schulz_zivil",
+    "@kumpel",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_tippt",
+   "line": "[cheerful, fast] Erster April, Hagenow. Abgeschickt.",
+   "acting": "types with both thumbs, taps the screen with a flourish"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_couch",
+   "line": "[amused, teasing] Du kommentierst unter Bundeswehr-Videos?",
+   "acting": "glances over, smirks, keeps playing"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_handy_vibriert",
+   "sec": 4,
+   "use": 2.6,
+   "prompt": "The phone buzzes and slides a little across the desk, the screen lights up again and again"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_handy_bett",
+   "sec": 1.5,
+   "zoom": "in",
+   "sub": "Hey Kamerad. Wir starten zusammen."
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_zaehlt",
+   "line": "[excited] Oh. Drei Nachrichten. Nette Leute.",
+   "acting": "holds up three fingers, pleased"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_handy_stapel",
+   "sec": 1.4,
+   "zoom": "in",
+   "sub": "Kurze Frage: Bist du abgesichert?"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_zaehlt",
+   "line": "[high-pitched, faster] Neun. Zwölf. Siebzehn.",
+   "acting": "counts faster, eyebrows climbing"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_handy_stapel",
+   "sec": 1.2,
+   "zoom": "crash",
+   "sub": "Hast du kurz fünf Minuten?"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "kumpel",
+   "still": "k_kumpel_couch",
+   "line": "[deadpan] Bro. Du bist jetzt berühmt.",
+   "acting": "puts the controller down, dry look"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_zaehlt",
+   "line": "[high-pitched, panicking] Dreiundzwanzig. Vierundzwanzig. Fünfundzwanzig.",
+   "acting": "runs out of fingers, stares at the phone"
+  },
+  {
+   "id": "11",
+   "kind": "react",
+   "still": "k_zimmer",
+   "sec": 1.0
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_kamera",
+   "line": "[deadpan] Ich hab doch nur ein Datum geschrieben.",
+   "acting": "slowly turns to the camera, flat stare"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz_kamera",
+   "line": "[dramatic whisper] Und einer klingt richtig nett. Teil zwei.",
+   "acting": "leans toward the camera, glances at the phone, raises two fingers"
+  }
+ ],
+ "endcard": {
+  "still": "k_zimmer",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "091",
+  "original_titel": "Ein Kommentar, 25 Nachrichten",
+  "kategorie": "H",
+  "format": "Sketch",
+  "ziel": "Wissen",
+  "logline": "Schulz schreibt arglos Startdatum und Standort unter ein Video. Das Handy vibriert wieder und wieder, er zählt laut mit, und bei 25 schaut er in die Kamera.",
+  "wissenskern": "Wer Startdatum und Standort öffentlich kommentiert, bekommt schnell viele Nachrichten von Fremden. Du entscheidest, wem du antwortest.",
+  "cta": "Teil 2 (gesprochen und Endcard)",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Erfundene, zugespitzte Szene ohne Marktzahl. Standort und Datum sind frei gewählt. Kennzeichnung als erfundene Szene in der Caption lassen.",
+  "neue_stimmen": [],
+  "caption": "Erfundene Szene, bekanntes Gefühl. Ist dir das auch passiert? Teil 2 folgt.",
+  "aenderung": "Die Nachrichten laufen als Einblendung auf Handy-Bildern, das Zählen eskaliert in drei Stufen, und der letzte Satz führt direkt in Teil 2."
+ }
+}

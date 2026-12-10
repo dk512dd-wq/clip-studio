@@ -1,0 +1,209 @@
+{
+ "id": "e027",
+ "title": "Der Ordner aus der Hölle",
+ "hook": "Er hat 14 Verträge unterschrieben",
+ "hook_sec": 3.5,
+ "cast": {
+  "erfahrener": {
+   "voice": "erfahrener",
+   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+   "soldier": true
+  },
+  "entspannter": {
+   "voice": "entspannter",
+   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_erf": {
+   "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting at a small table in a barracks room, eyebrows up in honest amazement, pointing at something big in front of him, mouth closed, daylight from a window",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tisch": {
+   "prompt": "Wide shot of a German army barracks room with bunk beds and a small table, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps holding an absurdly thick bulging folder above the table, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting at the table with a coffee mug, daylight from a window",
+   "refs": [
+    "@entspannter",
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, sitting behind an absurdly thick bulging folder on a table, one hand patting it proudly, sleepy relaxed grin, mouth closed, barracks room, daylight",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_blaettern": {
+   "prompt": "Close-up of two hands flipping through a thick folder full of paper sheets and colourful index tabs, no readable text, barracks table, daylight",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_warten": {
+   "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, chin resting on his fist, empty coffee mug in front of him, patient bored stare, mouth closed, barracks room, daylight",
+   "refs": [
+    "@erfahrener",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent_handy": {
+   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, triumphantly holding up one single sheet of paper in one hand and his smartphone in the other, huge happy grin, mouth closed, no readable text, barracks room",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_ent_denkt": {
+   "prompt": "Close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, looking down at the thick folder with a slow worried frown, one finger on his chin, mouth closed",
+   "refs": [
+    "@entspannter",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf",
+   "line": "[gasps] Bro. Was ist das für ein Ordner?",
+   "acting": "amazed, points at the folder"
+  },
+  {
+   "id": "02",
+   "kind": "motion",
+   "still": "k_tisch",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "He drops the huge folder on the table, the table shakes, the coffee mug jumps and a cloud of dust rises"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[proud, sleepy] Vierzehn Verträge. Bin komplett safe.",
+   "acting": "proud, pats the folder twice"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf",
+   "line": "[curious, fast] Stark. Was macht welcher?",
+   "acting": "curious, leans forward"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[confident] Easy. Moment.",
+   "acting": "confident, cracks his knuckles"
+  },
+  {
+   "id": "06",
+   "kind": "still",
+   "still": "k_blaettern",
+   "sec": 1.0,
+   "zoom": "in",
+   "sub": "Minute 1"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_warten",
+   "sec": 1.1,
+   "zoom": "none",
+   "sub": "Minute 9"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent_handy",
+   "line": "[excited, high-pitched] Da. Handyversicherung. Die kenn ich.",
+   "acting": "triumphant, waves the sheet and the phone"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_warten",
+   "line": "[dry] Eine von vierzehn. Solide Quote.",
+   "acting": "dry, slow nod, chin on his fist"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_ent_denkt",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[defensive, relaxed] Die anderen klingen aber wichtig.",
+   "acting": "defensive shrug, hand on the folder"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "erfahrener",
+   "still": "k_erf",
+   "line": "[warm, fast] Vielleicht sind sie es. Lies sie halt.",
+   "acting": "warm, open hand toward the folder"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[deadpan, to camera] Verstehen kommt vor Unterschreiben.",
+   "acting": "deadpan into the camera, slowly opens the folder"
+  },
+  {
+   "id": "14",
+   "kind": "talk",
+   "who": "entspannter",
+   "still": "k_ent",
+   "line": "[cheerful, inviting] Was passt zu dir? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_tisch",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "027",
+  "original_titel": "Der Ordner aus der Hölle",
+  "kategorie": "B",
+  "format": "Sketch",
+  "ziel": "Unterhaltung",
+  "logline": "Der Entspannte wuchtet einen Ordner mit vierzehn Verträgen auf den Tisch und fühlt sich komplett safe. Auf die Frage, was welcher macht, findet er nach neun Minuten seine Handyversicherung.",
+  "wissenskern": "Verstehen kommt vor Unterschreiben. Wer seine Verträge kennt, weiß, was er hat.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "Die Verträge werden bewusst weder gut noch schlecht bewertet ('Vielleicht sind sie es').",
+  "neue_stimmen": [
+   "erfahrener",
+   "entspannter"
+  ],
+  "caption": "14 Verträge im Ordner. Einen davon kennt er persönlich.",
+  "aenderung": "Das Blättern läuft als Zeitsprung (Minute 1, Minute 9), und der Erfahrene bewertet die Verträge bewusst offen."
+ }
+}

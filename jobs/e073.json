@@ -1,0 +1,201 @@
+{
+ "id": "e073",
+ "title": "Wir dachten, du studierst",
+ "cast": {
+  "schulz_zivil": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": false,
+   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  },
+  "mutter": {
+   "voice": "frau_d",
+   "soldier": false,
+   "look": "German mother around fifty, dark curly hair, red cardigan"
+  },
+  "vater": {
+   "voice": "mann_a",
+   "soldier": false,
+   "look": "German man in his fifties, grey hair, polo shirt, skeptical look"
+  }
+ },
+ "stills": {
+  "k_vater": {
+   "prompt": "Medium close-up from head to chest of the German man in his fifties with grey hair and a polo shirt sitting at a dinner table in the evening, a slice of bread in his hand, skeptical calm look, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz": {
+   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting at a dinner table, shoulders tense, holding a butter knife, nervous but determined face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_tisch": {
+   "prompt": "Wide shot of a German dining room in the evening, father, mother and their son in a grey hoodie sitting at a wooden table with bread, cheese and tea, hanging lamp above the table, all three frozen mid-movement, warm light, no readable text",
+   "refs": [
+    "@vater",
+    "@mutter",
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter": {
+   "prompt": "Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan at a dinner table, both hands around a tea cup, worried soft eyes, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schulz_atmet": {
+   "prompt": "Close-up of the young man from the reference in civilian clothes, grey hoodie at a dinner table looking down at his plate, taking a deep breath, shoulders dropping, face toward the camera, mouth closed",
+   "refs": [
+    "@schulz_zivil",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_vater_pause": {
+   "prompt": "Close-up of the German man in his fifties with grey hair and a polo shirt at a dinner table, bread put down, looking at his own hands, thoughtful and quiet, face toward the camera, mouth closed",
+   "refs": [
+    "@vater",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_mutter_laechelt": {
+   "prompt": "Close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan at a dinner table, eyes a little wet, small relieved smile, one hand on her chest, face to the camera, mouth closed, only one person in the picture",
+   "refs": [
+    "@mutter",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[skeptical, calm] Wir dachten, du studierst.",
+   "acting": "holds the bread still, looks over"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[nervous, high-pitched] Ich geh zur Bundeswehr. Reich mal die Butter.",
+   "acting": "talks too fast, points at the butter"
+  },
+  {
+   "id": "03",
+   "kind": "motion",
+   "still": "k_tisch",
+   "sec": 4,
+   "use": 2.8,
+   "prompt": "Nobody moves, the mother slowly puts down her tea cup, the father stops chewing, only the steam from the tea rises, the son carefully reaches for the butter himself"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter",
+   "line": "[soft, worried] Ich hab Angst um dich.",
+   "acting": "holds her cup tighter, looks straight at him"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[skeptical] Und dein Abi? War das dann umsonst?",
+   "acting": "raises his eyebrows, open hand"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_schulz_atmet",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[soft, sincere] Ich hör euch. Ich will was, das zählt.",
+   "acting": "puts the knife down, calm now, looks at both"
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_vater_pause",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "vater",
+   "still": "k_vater",
+   "line": "[deep breath, warm] Dann zeig uns, was du da genau machst.",
+   "acting": "looks up, slow nod"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_mutter_laechelt",
+   "sec": 1.0
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "mutter",
+   "still": "k_mutter_laechelt",
+   "line": "[soft, warm] Und ich mach dir Brote. Für die Fahrt.",
+   "acting": "small smile, wipes one eye"
+  },
+  {
+   "id": "12",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[laughs, relieved] Mama. Die haben da Essen.",
+   "acting": "laughs, shoulders finally relaxed"
+  },
+  {
+   "id": "13",
+   "kind": "talk",
+   "who": "schulz_zivil",
+   "still": "k_schulz",
+   "line": "[cheerful, inviting] Bereit für die Musterung? Mach den Check. Link in der Bio.",
+   "acting": "looks straight into the camera, inviting nod"
+  }
+ ],
+ "endcard": {
+  "still": "k_tisch",
+  "lines": [
+   "MACH DEN",
+   "CHECK"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ },
+ "meta": {
+  "idee": "073",
+  "original_titel": "\"Wir dachten, du studierst\"",
+  "kategorie": "F",
+  "format": "Emotionale Story",
+  "ziel": "Emotion",
+  "logline": "Am Abendbrottisch sagt Schulz, dass er zur Bundeswehr geht, und bittet im selben Atemzug um die Butter. Die Eltern sprechen ihre Sorgen aus, er hört zu, und der Vater macht nach einer langen Pause den ersten Schritt.",
+  "wissenskern": "Perspektivwechsel: Sorgen der Eltern sind Zuneigung. Wer zuhört und seinen Grund erklärt, bekommt eher Interesse als Widerstand.",
+  "cta": "Check, Link in der Bio",
+  "fakten_status": "keine Fakten",
+  "fakten_hinweis": "",
+  "neue_stimmen": [],
+  "caption": "Er sagt es beim Abendbrot. Dann wird es still. Dann fragt sein Vater nach.",
+  "aenderung": "Der Vater macht den ersten Schritt, die Mutter bekommt mit den Broten den warmen Schlussgag und die Stimme frau_d hält den Ton leise."
+ }
+}
