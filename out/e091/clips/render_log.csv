@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.63,69,480x832,4,466,ok,"quelle=2026-12-10-11h54m18s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+02,talk,infinitetalk,2.66,69,480x832,4,35,ok,quelle=2026-12-10-11h54m59s_seed42_the blond young man around twenty with messy blond hair in a plain black t-shirt slouching on a smal.mp4
+05,talk,infinitetalk,3.02,77,480x832,4,41,ok,"quelle=2026-12-10-11h55m40s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+07,talk,infinitetalk,2.24,57,480x832,4,28,ok,"quelle=2026-12-10-11h56m09s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+09,talk,infinitetalk,2.26,61,480x832,4,30,ok,quelle=2026-12-10-11h56m40s_seed42_the blond young man around twenty with messy blond hair in a plain black t-shirt slouching on a smal.mp4
+10,talk,infinitetalk,3.69,97,480x832,4,56,ok,"quelle=2026-12-10-11h57m36s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+12,talk,infinitetalk,1.98,53,480x832,4,26,ok,"quelle=2026-12-10-11h58m03s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+13,talk,infinitetalk,3.52,93,480x832,4,54,ok,"quelle=2026-12-10-11h58m58s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+03,motion,i2v,4.00,65,480x832,4,45,ok,"quelle=2026-12-10-11h59m52s_seed42_The phone buzzes and slides a little across the desk, the screen lights up again and again. GTA San.mp4"
