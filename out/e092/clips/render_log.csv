@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.39,61,480x832,4,85,ok,"quelle=2026-12-10-12h05m05s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+02,talk,infinitetalk,2.54,65,480x832,4,36,ok,"quelle=2026-12-10-12h05m42s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+05,talk,infinitetalk,3.10,81,480x832,4,47,ok,quelle=2026-12-10-12h06m30s_seed42_the young woman around twenty with long brown hair in a denim jacket sitting backwards on a desk cha.mp4
+06,talk,infinitetalk,1.75,45,480x832,4,24,ok,"quelle=2026-12-10-12h06m55s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+08,talk,infinitetalk,2.04,53,480x832,4,28,ok,"quelle=2026-12-10-12h07m25s_seed42_the young woman around twenty with long brown hair in a denim jacket sitting on a desk chair, chin r.mp4"
+09,talk,infinitetalk,2.83,73,480x832,4,42,ok,"quelle=2026-12-10-12h08m07s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+13,talk,infinitetalk,2.15,57,480x832,4,31,ok,"quelle=2026-12-10-12h08m39s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+14,talk,infinitetalk,2.51,65,480x832,4,36,ok,"quelle=2026-12-10-12h09m16s_seed42_the young woman around twenty with long brown hair in a denim jacket sitting on a desk chair, chin r.mp4"
+15,talk,infinitetalk,3.58,93,480x832,4,59,ok,"quelle=2026-12-10-12h10m16s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+10,motion,i2v,4.00,65,480x832,4,53,ok,"quelle=2026-12-10-12h11m21s_seed42_The phone lies on the bed cover, the screen dims and goes dark, a finger taps it once, nothing happe.mp4"
