@@ -1,30 +1,173 @@
 {
- "id": "v15", "title": "Notfall-Appell", "hook": "Wichtige Durchsage", "hook_sec": 3.0,
+ "id": "v15",
+ "title": "Notfall-Appell",
+ "hook": "Wichtige Durchsage",
+ "hook_sec": 3.0,
  "cast": {
-  "chef": {"voice": "mann_b", "soldier": true, "look": "German company commander, captain around forty, short grey hair, very serious, standing at a lectern"},
-  "hfw": {"voice": "hfw", "ref": "hfw.png", "soldier": true},
-  "rekrut": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true}
+  "chef": {
+   "voice": "mann_b",
+   "soldier": true,
+   "look": "German company commander, captain around forty, short grey hair, very serious, standing at a lectern"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
  },
  "stills": {
-  "k_appell": {"prompt": "Long barracks corridor, a row of recruits in Flecktarn uniform stand at attention, the serious company commander stands at a wooden lectern with a microphone at the end, the stern sergeant next to him, dramatic", "refs": ["@chef", "@hfw", "ref:style_totale.png"]},
-  "k_chef": {"prompt": "Medium close-up of the serious company commander with short grey hair in Flecktarn uniform at a wooden lectern with a microphone, grave face", "refs": ["@chef", "ref:style_totale.png"]},
-  "k_rekrut": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform standing in a line in a corridor, raising his hand nervously", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_shirt": {"prompt": "The serious company commander holds up a black t-shirt with a small camouflage pattern logo at a lectern, proud, recruits watching, no readable text", "refs": ["@chef", "ref:style_totale.png"]},
-  "k_jubel": {"prompt": "A line of recruits in Flecktarn uniform in a barracks corridor cheering and throwing their arms in the air", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_hfw": {"prompt": "Medium close-up of the stern sergeant in Flecktarn uniform next to a lectern, arms crossed, dry face", "refs": ["@hfw", "ref:style_totale.png"]},
-  "k_chef_cta": {"prompt": "Medium close-up of the serious company commander in Flecktarn uniform at a lectern pointing directly into the camera", "refs": ["@chef", "ref:style_totale.png"]}
+  "k_appell": {
+   "prompt": "Long barracks corridor, a row of recruits in Flecktarn uniform stand at attention, the serious company commander stands at a wooden lectern with a microphone at the end, the stern sergeant next to him, dramatic",
+   "refs": [
+    "@chef",
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_chef": {
+   "prompt": "Medium close-up of the serious company commander with short grey hair in Flecktarn uniform at a wooden lectern with a microphone, grave face",
+   "refs": [
+    "@chef",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform standing in a line in a corridor, raising his hand nervously",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_shirt": {
+   "prompt": "The serious company commander holds up a black t-shirt with a small camouflage pattern logo at a lectern, proud, recruits watching, no readable text",
+   "refs": [
+    "@chef",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_jubel": {
+   "prompt": "A line of recruits in Flecktarn uniform in a barracks corridor cheering and throwing their arms in the air",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform next to a lectern, arms crossed, dry face",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_chef_cta": {
+   "prompt": "Medium close-up of the serious company commander in Flecktarn uniform at a lectern pointing directly into the camera",
+   "refs": [
+    "@chef",
+    "ref:style_totale.png"
+   ]
+  }
  },
  "shots": [
-  {"id": "01", "kind": "still", "still": "k_appell", "sec": 2.4, "zoom": "in"},
-  {"id": "02", "kind": "talk", "who": "chef", "still": "k_chef", "line": "[grave, dramatic] Ich habe diesen Appell aus einem ernsten Grund einberufen.", "acting": "grave, both hands on the lectern"},
-  {"id": "03", "kind": "talk", "who": "rekrut", "still": "k_rekrut", "line": "[nervous] Geht es um die Spindkontrolle?", "acting": "nervous, raises his hand"},
-  {"id": "04", "kind": "talk", "who": "chef", "still": "k_chef", "line": "[grave] Nein. Es ist viel ernster.", "acting": "grave, slowly shakes his head"},
-  {"id": "05", "kind": "talk", "who": "chef", "still": "k_shirt", "line": "[proud] Wir verlosen zehn Stubenbuddy-Shirts.", "acting": "proudly holds up the shirt"},
-  {"id": "06", "kind": "motion", "still": "k_jubel", "sec": 4, "use": 2.5, "prompt": "The recruits cheer loudly and throw their arms in the air"},
-  {"id": "07", "kind": "talk", "who": "rekrut", "still": "k_rekrut", "line": "[excited] Was müssen wir tun?", "acting": "excited, leaning forward"},
-  {"id": "08", "kind": "talk", "who": "chef", "still": "k_chef_cta", "line": "[commanding] Liken. Folgen. Drei Kameraden markieren.", "acting": "commanding, counts on his fingers"},
-  {"id": "09", "kind": "talk", "who": "hfw", "still": "k_hfw", "line": "[dry] Wer nicht markiert, macht Revierreinigen.", "acting": "dry, arms crossed"},
-  {"id": "10", "kind": "talk", "who": "chef", "still": "k_chef_cta", "line": "[firm] Wegtreten.", "acting": "firm nod"}
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_appell",
+   "sec": 2.4,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef",
+   "line": "[grave, dramatic] Ich habe diesen Appell aus einem ernsten Grund einberufen.",
+   "acting": "grave, both hands on the lectern"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[nervous] Geht es um die Spindkontrolle?",
+   "acting": "nervous, raises his hand"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef",
+   "line": "[grave] Nein. Es ist viel ernster.",
+   "acting": "grave, slowly shakes his head"
+  },
+  {
+   "id": "05a",
+   "kind": "still",
+   "still": "k_shirt",
+   "sec": "1.2",
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef",
+   "line": "[proud] Wir verlosen zehn Stubenbuddy-Shirts.",
+   "acting": "proudly holds up the shirt"
+  },
+  {
+   "id": "06",
+   "kind": "motion",
+   "still": "k_jubel",
+   "sec": 4,
+   "use": 2.5,
+   "prompt": "The recruits cheer loudly and throw their arms in the air"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[excited] Was müssen wir tun?",
+   "acting": "excited, leaning forward"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef_cta",
+   "line": "[commanding] Liken. Folgen. Drei Kameraden markieren.",
+   "acting": "commanding, counts on his fingers"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Wer nicht markiert, macht Revierreinigen.",
+   "acting": "dry, arms crossed"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "chef",
+   "still": "k_chef_cta",
+   "line": "[firm] Wegtreten.",
+   "acting": "firm nod"
+  }
  ],
- "endcard": {"still": "k_shirt", "lines": ["3 KAMERADEN", "MARKIEREN"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_shirt",
+  "lines": [
+   "3 KAMERADEN",
+   "MARKIEREN"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }
