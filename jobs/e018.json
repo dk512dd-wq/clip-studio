@@ -170,10 +170,10 @@
   {
    "id": "13",
    "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_bank",
-   "line": "[cheerful, inviting] Wie bereit bist du? Mach den Check. Link in der Bio.",
-   "acting": "looks straight into the camera, inviting nod"
+   "who": "erfahrener",
+   "still": "k_erf_bank",
+   "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
+   "acting": "turns to the camera, inviting nod"
   }
  ],
  "endcard": {

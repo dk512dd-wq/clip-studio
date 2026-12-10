@@ -199,10 +199,10 @@
   {
    "id": "14",
    "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_lauf",
-   "line": "[cheerful, inviting] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
-   "acting": "looks straight into the camera, inviting nod"
+   "who": "gymtyp",
+   "still": "k_gym_marsch",
+   "line": "[calm, confident, to camera] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
+   "acting": "turns to the camera, inviting nod"
   }
  ],
  "endcard": {

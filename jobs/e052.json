@@ -186,10 +186,10 @@
   {
    "id": "15",
    "kind": "talk",
-   "who": "max",
-   "still": "k_max_fahrer",
-   "line": "[deep, confident, upbeat] Kennst du deine Fixkosten? Mach den Check. Link in der Bio.",
-   "acting": "one hand on the wheel, looks into the camera, short nod"
+   "who": "skeptiker",
+   "still": "k_skep_beifahrer",
+   "line": "[cheerful, to camera] Kennst du deine Fixkosten? Mach den Check. Link in der Bio.",
+   "acting": "turns to the camera, inviting nod"
   }
  ],
  "endcard": {
