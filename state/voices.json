@@ -85,7 +85,8 @@
  "familienvater": {
   "description": "German speaking man in his mid thirties, warm hearted dad voice, bright, slightly high pitched and exaggerated like an anime dub, emotional, lively, gentle laugh",
   "stability": 0.5,
-  "fallback": "mann_a"
+  "fallback": "mann_a",
+  "voice_id": "cznNUjA6K9XfycorG8Tq"
  },
  "berater": {
   "description": "German speaking man around thirty, friendly upbeat advisor voice, clear, bright and high pitched, exaggerated anime dub style, enthusiastic but calm, very lively",
