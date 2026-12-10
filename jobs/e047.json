@@ -212,6 +212,11 @@
     "fakten_hinweis": "Bezeichnung der Bekleidung im Dialog (Feldjacke) vor dem Dreh mit aktiven Soldaten abgleichen.",
     "neue_stimmen": [],
     "caption": "Minus acht Grad und einer steht im T-Shirt. Jede Einheit hat so einen.",
-    "aenderung": "Der Hauptfeldwebel bekommt neben der Pointe einen Merksatz zur Gesundheit, statt Nässeschutz befiehlt er passend zur Kälte die Feldjacke."
-  }
+    "aenderung": "Der Hauptfeldwebel bekommt neben der Pointe einen Merksatz zur Gesundheit, statt Nässeschutz befiehlt er passend zur Kälte die Feldjacke.",
+    "pov": "POV: Der eine Kamerad, dem nie kalt ist",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Der eine Kamerad, dem nie kalt ist",
+  "hook_sec": 5.0
 }

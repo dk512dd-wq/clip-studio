@@ -1,8 +1,8 @@
 {
   "id": "e023",
   "title": "Der Bund zahlt doch alles",
-  "hook": "Zahlt der Bund wirklich alles?",
-  "hook_sec": 3.5,
+  "hook": "POV: \"Der Bund zahlt doch alles\"",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -209,6 +209,9 @@
       "skeptiker"
     ],
     "caption": "Zahlt der Bund alles oder nichts? Die Antwort passt auf ein Tablett.",
-    "aenderung": "Die drei Kernpunkte liegen als Einblendungen auf den drei Fächern eines Tabletts, und beide Streithähne behalten ein Stück recht."
+    "aenderung": "Die drei Kernpunkte liegen als Einblendungen auf den drei Fächern eines Tabletts, und beide Streithähne behalten ein Stück recht.",
+    "pov": "POV: \"Der Bund zahlt doch alles\"",
+    "hook_alt": "Zahlt der Bund wirklich alles?",
+    "status_idee": "freigegeben"
   }
 }

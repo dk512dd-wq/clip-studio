@@ -202,6 +202,11 @@
       "familienvater"
     ],
     "caption": "Abgelehnt und wütend? Verständlich. Diese zwei Wege gibt es danach.",
-    "aenderung": "Der Familienvater übernimmt die ruhige Rolle im Aufenthaltsraum, und es bleibt ausdrücklich offen, ob die Ablehnung richtig war ('Kann sein')."
-  }
+    "aenderung": "Der Familienvater übernimmt die ruhige Rolle im Aufenthaltsraum, und es bleibt ausdrücklich offen, ob die Ablehnung richtig war ('Kann sein').",
+    "pov": "POV: Deine Versicherung zahlt nicht",
+    "hook_alt": null,
+    "status_idee": "umschreiben"
+  },
+  "hook": "POV: Deine Versicherung zahlt nicht",
+  "hook_sec": 5.0
 }

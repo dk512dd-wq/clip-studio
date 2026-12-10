@@ -1,8 +1,8 @@
 {
   "id": "e008",
   "title": "Fünf Taschenlampen, null Kugelschreiber",
-  "hook": "Großeinkauf für die Grundausbildung?",
-  "hook_sec": 3.5,
+  "hook": "POV: Du packst für die Grundausbildung",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -209,6 +209,9 @@
       "erfahrener"
     ],
     "caption": "Fünf Taschenlampen, drei Tarnstifte, ein Kompass. Und dann fragt einer nach einem Kugelschreiber.",
-    "aenderung": "Der Geldbetrag ist raus, die Pointe hängt jetzt an der echten Packliste und der Kugelschreiber startet als Running Gag der Serie."
+    "aenderung": "Der Geldbetrag ist raus, die Pointe hängt jetzt an der echten Packliste und der Kugelschreiber startet als Running Gag der Serie.",
+    "pov": "POV: Du packst für die Grundausbildung",
+    "hook_alt": "Großeinkauf für die Grundausbildung?",
+    "status_idee": "freigegeben"
   }
 }

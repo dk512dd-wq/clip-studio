@@ -1,8 +1,8 @@
 {
   "id": "e036",
   "title": "Wunderheilung um 16:30",
-  "hook": "Der Kamerad mit der Wunderheilung",
-  "hook_sec": 3.5,
+  "hook": "POV: Stuben- und Revierreinigen",
+  "hook_sec": 5.0,
   "cast": {
     "hfw": {
       "voice": "hfw",
@@ -218,6 +218,9 @@
       "entspannter"
     ],
     "caption": "16:29 Uhr: Knie kaputt. 16:30 Uhr: Sprintrekord. Markier ihn.",
-    "aenderung": "Schulz kommt als ehrlicher Zeuge dazu ('das andere Knie'), und der Hauptfeldwebel bekommt mit 'Morgen putzt er doppelt' das letzte trockene Wort."
+    "aenderung": "Schulz kommt als ehrlicher Zeuge dazu ('das andere Knie'), und der Hauptfeldwebel bekommt mit 'Morgen putzt er doppelt' das letzte trockene Wort.",
+    "pov": "POV: Stuben- und Revierreinigen",
+    "hook_alt": "Der Kamerad mit der Wunderheilung",
+    "status_idee": "freigegeben"
   }
 }

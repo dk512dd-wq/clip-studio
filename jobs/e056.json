@@ -219,6 +219,11 @@
       "entspannter"
     ],
     "caption": "Ist ja nur eine kleine Rate. Und noch eine. Und noch eine.",
-    "aenderung": "Der wiederholte Satz kommt ganz ohne Betrag aus, der Skeptiker dreht ihn am Ende als Pointe um."
-  }
+    "aenderung": "Der wiederholte Satz kommt ganz ohne Betrag aus, der Skeptiker dreht ihn am Ende als Pointe um.",
+    "pov": "POV: Irrtum: \"Ist ja nur eine kleine Rate\"",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Irrtum: \"Ist ja nur eine kleine Rate\"",
+  "hook_sec": 5.0
 }

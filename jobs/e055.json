@@ -201,6 +201,11 @@
       "skeptiker"
     ],
     "caption": "Fast nie was gekauft und trotzdem ist das Konto leer. Wie viele Abos hast du?",
-    "aenderung": "Die Zählung läuft abwechselnd gesprochen und als Einblendung, am Ende kündigt Schulz drei Abos und das Video gibt eine einfache Routine mit."
-  }
+    "aenderung": "Die Zählung läuft abwechselnd gesprochen und als Einblendung, am Ende kündigt Schulz drei Abos und das Video gibt eine einfache Routine mit.",
+    "pov": "POV: Du zählst deine Abos auf",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Du zählst deine Abos auf",
+  "hook_sec": 5.0
 }

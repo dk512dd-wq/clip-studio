@@ -1,8 +1,8 @@
 {
   "id": "e065",
   "title": "Der Rekrut mit Kinderfoto im Spind",
-  "hook": "Gleiche Stube. Anderes Leben.",
-  "hook_sec": 3.5,
+  "hook": "POV: Als Vater in die Grundausbildung",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -200,6 +200,9 @@
       "familienvater"
     ],
     "caption": "Gleiche Stube. Einer hängt ein Poster auf, einer ein Foto.",
-    "aenderung": "Spind als Bildkontrast, Abendanruf als stummer Bewegtmoment und ein warmer Schluss über den Drachen."
+    "aenderung": "Spind als Bildkontrast, Abendanruf als stummer Bewegtmoment und ein warmer Schluss über den Drachen.",
+    "pov": "POV: Als Vater in die Grundausbildung",
+    "hook_alt": "Gleiche Stube. Anderes Leben.",
+    "status_idee": "umschreiben"
   }
 }

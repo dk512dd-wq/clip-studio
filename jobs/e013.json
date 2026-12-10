@@ -1,8 +1,8 @@
 {
   "id": "e013",
   "title": "Gym-Bro gegen Läufer",
-  "hook": "Kraft oder Ausdauer?",
-  "hook_sec": 3.5,
+  "hook": "POV: Gym-Bro gegen Läufer beim ersten Marsch",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -228,6 +228,9 @@
     "fakten_hinweis": "Die Bundeswehr empfiehlt Laufen und Rumpfkräftigung, als Richtwert nennt sie 10 km in 60 Minuten. Marschstrecken und Gewichte werden bewusst weggelassen.",
     "neue_stimmen": [],
     "caption": "Einer drückt Gewichte, einer läuft zehn Kilometer. Die Grundausbildung will beides.",
-    "aenderung": "Der Hauptfeldwebel spricht den Wissenskern in einem trockenen Satz und das Schlussbild zeigt Zusammenarbeit statt Sieger und Verlierer."
+    "aenderung": "Der Hauptfeldwebel spricht den Wissenskern in einem trockenen Satz und das Schlussbild zeigt Zusammenarbeit statt Sieger und Verlierer.",
+    "pov": "POV: Gym-Bro gegen Läufer beim ersten Marsch",
+    "hook_alt": "Kraft oder Ausdauer?",
+    "status_idee": "freigegeben"
   }
 }

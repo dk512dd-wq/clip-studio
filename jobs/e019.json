@@ -202,6 +202,11 @@
       "erfahrener"
     ],
     "caption": "Tag vier, 22:40 Uhr. Ist es der Tag oder der Beruf?",
-    "aenderung": "Das Ende bleibt offen, er entscheidet selbst am nächsten Morgen, und der Hinweis auf die Vertrauensperson läuft als ruhige Einblendung."
-  }
+    "aenderung": "Das Ende bleibt offen, er entscheidet selbst am nächsten Morgen, und der Hinweis auf die Vertrauensperson läuft als ruhige Einblendung.",
+    "pov": "POV: Tag 4 der AGA und du willst hinschmeißen",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Tag 4 der AGA und du willst hinschmeißen",
+  "hook_sec": 5.0
 }

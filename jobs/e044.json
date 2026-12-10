@@ -232,6 +232,11 @@
       "entspannter"
     ],
     "caption": "Einer meldet sich, alle tragen. Meldest du dich oder schaust du auf deine Stiefel?",
-    "aenderung": "Der Auftrag wird konkret gezeigt und endet als Unentschieden zwischen Schulz und dem Entspannten."
-  }
+    "aenderung": "Der Auftrag wird konkret gezeigt und endet als Unentschieden zwischen Schulz und dem Entspannten.",
+    "pov": "POV: \"Gibt es Freiwillige?\"",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: \"Gibt es Freiwillige?\"",
+  "hook_sec": 5.0
 }

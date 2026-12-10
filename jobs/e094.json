@@ -205,6 +205,11 @@
       "erfahrener"
     ],
     "caption": "Zwei Dienstgrade, zwei Meinungen. Guter Rat fragt zuerst nach dir. Wie siehst du das?",
-    "aenderung": "Beide Extreme kommen als private Meinung vor, die Rückfrage sitzt in der Mitte, und der Erfahrene schließt seinen eigenen Rat ausdrücklich mit ein."
-  }
+    "aenderung": "Beide Extreme kommen als private Meinung vor, die Rückfrage sitzt in der Mitte, und der Erfahrene schließt seinen eigenen Rat ausdrücklich mit ein.",
+    "pov": "POV: Zwei Dienstgrade, zwei Ratschläge",
+    "hook_alt": null,
+    "status_idee": "umschreiben"
+  },
+  "hook": "POV: Zwei Dienstgrade, zwei Ratschläge",
+  "hook_sec": 5.0
 }

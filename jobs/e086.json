@@ -203,6 +203,11 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Alles gut hier, Papa. Er wusste es trotzdem.",
-    "aenderung": "Der Vater durchschaut den Anruf über seine eigene Erinnerung, das Foto im Regal zeigt sie, und der Pudding gibt dem Ende ein Lächeln."
-  }
+    "aenderung": "Der Vater durchschaut den Anruf über seine eigene Erinnerung, das Foto im Regal zeigt sie, und der Pudding gibt dem Ende ein Lächeln.",
+    "pov": "POV: Du rufst nach dem härtesten Tag zu Hause an",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Du rufst nach dem härtesten Tag zu Hause an",
+  "hook_sec": 5.0
 }

@@ -1,8 +1,8 @@
 {
   "id": "e083",
   "title": "Der Anruf am Mittwoch",
-  "hook": "Sie hat Schluss gemacht. Am Telefon.",
-  "hook_sec": 3.5,
+  "hook": "POV: Dein Kamerad kommt still vom Telefon zurück",
+  "hook_sec": 5.0,
   "cast": {
     "max": {
       "voice": "held",
@@ -193,6 +193,9 @@
       "erfahrener"
     ],
     "caption": "Manchmal reicht ein Kaffee und jemand, der bleibt.",
-    "aenderung": "Fast ohne Dialog erzählt, die Geste mit dem Kaffee ist die Pointe, und der Schlusssatz bringt ein kleines Lächeln zurück."
+    "aenderung": "Fast ohne Dialog erzählt, die Geste mit dem Kaffee ist die Pointe, und der Schlusssatz bringt ein kleines Lächeln zurück.",
+    "pov": "POV: Dein Kamerad kommt still vom Telefon zurück",
+    "hook_alt": "Sie hat Schluss gemacht. Am Telefon.",
+    "status_idee": "umschreiben"
   }
 }

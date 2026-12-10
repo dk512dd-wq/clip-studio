@@ -230,6 +230,11 @@
       "familienvater"
     ],
     "caption": "Er leiht jedem was. Am Monatsende haben alle dringend Dienst. Markier den, der dir noch was schuldet.",
-    "aenderung": "Das Buch ist der Running Gag in zwei Einblendungen, und der Verleiher antwortet mit Zinsen in Liegestützen."
-  }
+    "aenderung": "Das Buch ist der Running Gag in zwei Einblendungen, und der Verleiher antwortet mit Zinsen in Liegestützen.",
+    "pov": "POV: Der Kamerad, der jedem Geld leiht",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Der Kamerad, der jedem Geld leiht",
+  "hook_sec": 5.0
 }

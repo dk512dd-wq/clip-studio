@@ -1,8 +1,8 @@
 {
   "id": "e006",
   "title": "Der Langsamste der Stube",
-  "hook": "Was, wenn ich der Langsamste bin?",
-  "hook_sec": 3.5,
+  "hook": "POV: Du bist der Langsamste beim Kasernenlauf",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -217,6 +217,9 @@
     "fakten_hinweis": "Es werden bewusst keine Zeiten oder Sportnormen genannt.",
     "neue_stimmen": [],
     "caption": "Letzte Runde. Alle anderen sind fertig. Einer läuft trotzdem noch mal los.",
-    "aenderung": "Aus dem Gespräch wurde eine Szene mit zwei Laufbildern von hinten, Max übernimmt den schnellsten Kameraden und spricht nur zwei kurze Sätze."
+    "aenderung": "Aus dem Gespräch wurde eine Szene mit zwei Laufbildern von hinten, Max übernimmt den schnellsten Kameraden und spricht nur zwei kurze Sätze.",
+    "pov": "POV: Du bist der Langsamste beim Kasernenlauf",
+    "hook_alt": "Was, wenn ich der Langsamste bin?",
+    "status_idee": "freigegeben"
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "e048",
   "title": "Jawohl, Mama",
-  "hook": "Erstes Wochenende zu Hause",
-  "hook_sec": 3.5,
+  "hook": "POV: Erstes Wochenende zu Hause nach der AGA",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -210,6 +210,9 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Erstes Wochenende zu Hause nach der Grundausbildung. Mama hat es sofort verstanden.",
-    "aenderung": "Die Mutter trägt die Pointe und den Schlusssatz, das Bett auf Kante ist das stumme Beweisbild."
+    "aenderung": "Die Mutter trägt die Pointe und den Schlusssatz, das Bett auf Kante ist das stumme Beweisbild.",
+    "pov": "POV: Erstes Wochenende zu Hause nach der AGA",
+    "hook_alt": "Erstes Wochenende zu Hause",
+    "status_idee": "freigegeben"
   }
 }

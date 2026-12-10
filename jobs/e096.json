@@ -192,6 +192,11 @@
     "fakten_hinweis": "Die drei Werte Fitness, Wissen, Organisation mit den echten Kategorien und der Auswertung des Selbstchecks abgleichen. Caption-Hinweis privates Angebot ergänzen.",
     "neue_stimmen": [],
     "caption": "Charakter erstellen: Rekrut, Level 1. Wie sind deine Werte? Selbstcheck im Profil.",
-    "aenderung": "Der Hauptfeldwebel verliest die Werte, jede Kategorie bekommt ein eigenes Bild mit Einblendung, und der Einspruch führt direkt zum Selbstcheck."
-  }
+    "aenderung": "Der Hauptfeldwebel verliest die Werte, jede Kategorie bekommt ein eigenes Bild mit Einblendung, und der Einspruch führt direkt zum Selbstcheck.",
+    "pov": "POV: Dein Charakterbildschirm vor Dienstantritt",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Dein Charakterbildschirm vor Dienstantritt",
+  "hook_sec": 5.0
 }

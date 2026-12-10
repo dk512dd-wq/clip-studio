@@ -1,8 +1,8 @@
 {
   "id": "e011",
   "title": "Mission: 30 Tage bis Dienstantritt",
-  "hook": "Noch 30 Tage. Bist du bereit?",
-  "hook_sec": 3.5,
+  "hook": "POV: Noch 30 Tage bis Dienstantritt",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -220,6 +220,9 @@
     "fakten_hinweis": "Die fünf Aufgaben sind als eigene Tipps formuliert. Vor dem Dreh mit den echten Kategorien des Selbstchecks abgleichen. Laufen, Dienstgrade, NATO-Alphabet und Packliste sind durch offizielle Empfehlungen gedeckt.",
     "neue_stimmen": [],
     "caption": "Noch 30 Tage. Fünf Aufgaben. Und ein Hauptfeldwebel im Oma-Sessel.",
-    "aenderung": "Die Erzählerstimme aus dem Off ist ersetzt: Der Hauptfeldwebel sitzt sichtbar als Kopfkino im Wohnzimmer und drei Missionen laufen als Einblendung."
+    "aenderung": "Die Erzählerstimme aus dem Off ist ersetzt: Der Hauptfeldwebel sitzt sichtbar als Kopfkino im Wohnzimmer und drei Missionen laufen als Einblendung.",
+    "pov": "POV: Noch 30 Tage bis Dienstantritt",
+    "hook_alt": "Noch 30 Tage. Bist du bereit?",
+    "status_idee": "umschreiben"
   }
 }

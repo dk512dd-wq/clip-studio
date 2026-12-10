@@ -212,6 +212,11 @@
       "entspannter"
     ],
     "caption": "Woche zwei. Regen. Tüte drei ist leicht zerdrückt.",
-    "aenderung": "Statt einer Belehrung tragen die Chips als Running Gag durch das Video und das Ende zeigt Kameradschaft unter der Plane."
-  }
+    "aenderung": "Statt einer Belehrung tragen die Chips als Running Gag durch das Video und das Ende zeigt Kameradschaft unter der Plane.",
+    "pov": "POV: Du denkst, die AGA ist eine Klassenfahrt",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Du denkst, die AGA ist eine Klassenfahrt",
+  "hook_sec": 5.0
 }

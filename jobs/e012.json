@@ -1,8 +1,8 @@
 {
   "id": "e012",
   "title": "Drei im Zug",
-  "hook": "Sind die anderen alle besser?",
-  "hook_sec": 3.5,
+  "hook": "POV: Die Zugfahrt zur Kaserne am ersten Tag",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -212,6 +212,9 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Drei im Zug zur Kaserne. Jeder denkt, die anderen sind besser. Bis einer fragt.",
-    "aenderung": "Die Gedankenstimmen laufen als Einblendung über stummen Nahaufnahmen, gesprochen wird erst ab dem ersten lauten Satz."
+    "aenderung": "Die Gedankenstimmen laufen als Einblendung über stummen Nahaufnahmen, gesprochen wird erst ab dem ersten lauten Satz.",
+    "pov": "POV: Die Zugfahrt zur Kaserne am ersten Tag",
+    "hook_alt": "Sind die anderen alle besser?",
+    "status_idee": "freigegeben"
   }
 }

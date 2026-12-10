@@ -207,6 +207,11 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Er fragt bei jedem Befehl nach dem Warum. Dann fragt der Hauptfeldwebel zurück. Warum bist du hier?",
-    "aenderung": "Schulz findet nach der Stille eine ehrliche Antwort, und die Gegenfrage geht am Ende an die Zuschauer."
-  }
+    "aenderung": "Schulz findet nach der Stille eine ehrliche Antwort, und die Gegenfrage geht am Ende an die Zuschauer.",
+    "pov": "POV: Der Rekrut, der bei jedem Befehl \"Warum?\" fragt",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Der Rekrut, der bei jedem Befehl \"Warum?\" fragt",
+  "hook_sec": 5.0
 }

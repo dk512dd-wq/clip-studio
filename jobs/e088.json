@@ -230,6 +230,11 @@
     "fakten_hinweis": "Anzugsart beim Gelöbnis prüfen (hier Feldanzug mit Barett) und das Bild bei Bedarf anpassen.",
     "neue_stimmen": [],
     "caption": "Tag 1: Ist hier noch frei? Markier deinen Kameraden.",
-    "aenderung": "Auf elf Bilder verdichtet, der wiederholte Satz rahmt die Geschichte, und der Schnarch-Gag kehrt am Hochzeitstisch zurück."
-  }
+    "aenderung": "Auf elf Bilder verdichtet, der wiederholte Satz rahmt die Geschichte, und der Schnarch-Gag kehrt am Hochzeitstisch zurück.",
+    "pov": "POV: Vom Stockbett bis zum Trauzeugen",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Vom Stockbett bis zum Trauzeugen",
+  "hook_sec": 5.0
 }

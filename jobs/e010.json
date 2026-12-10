@@ -217,6 +217,11 @@
     "fakten_hinweis": "Ausweis, Impfpass und Aufforderung zum Dienstantritt sind durch die offizielle Packliste gedeckt. Der Zettel bleibt ohne lesbaren Text.",
     "neue_stimmen": [],
     "caption": "Sie reden den ganzen Abend über Socken. Gemeint ist etwas anderes.",
-    "aenderung": "Der Zettel ist das stille Schlussmotiv ohne lesbaren Inhalt, der Dialog bleibt bei den Socken und das Video endet ohne Aufruf."
-  }
+    "aenderung": "Der Zettel ist das stille Schlussmotiv ohne lesbaren Inhalt, der Dialog bleibt bei den Socken und das Video endet ohne Aufruf.",
+    "pov": "POV: Mama packt mit dir den Koffer für die AGA",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Mama packt mit dir den Koffer für die AGA",
+  "hook_sec": 5.0
 }

@@ -1,8 +1,8 @@
 {
   "id": "e028",
   "title": "Meiner ist billiger",
-  "hook": "Billiger ist besser. Oder?",
-  "hook_sec": 3.5,
+  "hook": "POV: Zwei Kameraden vergleichen ihre Beiträge",
+  "hook_sec": 5.0,
   "cast": {
     "skeptiker": {
       "voice": "skeptiker",
@@ -213,6 +213,9 @@
       "entspannter"
     ],
     "caption": "Seiner kostet die Hälfte. Seiner klingt nach Premium. Und was steht drin?",
-    "aenderung": "Vom Tisch in den Technikbereich verlegt, und beide Verträge dürfen am Ende passen: weniger Leistung reicht dem einen, der andere fragt sich, ob er mehr braucht."
+    "aenderung": "Vom Tisch in den Technikbereich verlegt, und beide Verträge dürfen am Ende passen: weniger Leistung reicht dem einen, der andere fragt sich, ob er mehr braucht.",
+    "pov": "POV: Zwei Kameraden vergleichen ihre Beiträge",
+    "hook_alt": "Billiger ist besser. Oder?",
+    "status_idee": "umschreiben"
   }
 }

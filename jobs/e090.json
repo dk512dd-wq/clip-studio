@@ -1,8 +1,8 @@
 {
   "id": "e090",
   "title": "Das letzte Mal in Uniform",
-  "hook": "Dein letzter Tag in Uniform",
-  "hook_sec": 3.5,
+  "hook": "POV: Dein letzter Tag in Uniform",
+  "hook_sec": 5.0,
   "cast": {
     "erfahrener": {
       "voice": "erfahrener",
@@ -212,6 +212,9 @@
       "erfahrener"
     ],
     "caption": "Der letzte Tag in Uniform. Ehemalige, was habt ihr behalten?",
-    "aenderung": "Auf zehn Bilder verdichtet, die Rückblende bekommt einen lauten Lacher, und das Namensband ist das stille Schlussbild."
+    "aenderung": "Auf zehn Bilder verdichtet, die Rückblende bekommt einen lauten Lacher, und das Namensband ist das stille Schlussbild.",
+    "pov": "POV: Dein letzter Tag in Uniform",
+    "hook_alt": "Dein letzter Tag in Uniform",
+    "status_idee": "freigegeben"
   }
 }

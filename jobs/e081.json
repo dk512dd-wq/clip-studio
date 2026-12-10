@@ -1,8 +1,8 @@
 {
   "id": "e081",
   "title": "Mama freut sich. Und hat Angst.",
-  "hook": "Du zeigst Mama deine Zusage",
-  "hook_sec": 3.5,
+  "hook": "POV: Du erzählst Mama von deinem Dienstantritt",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -184,6 +184,9 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Sie freut sich. Und sie hat Angst. Beides stimmt.",
-    "aenderung": "Der stille Moment der Mutter ist jetzt ein eigenes Bild, und das Sonntagsversprechen bekommt eine liebevolle Pointe von ihr."
+    "aenderung": "Der stille Moment der Mutter ist jetzt ein eigenes Bild, und das Sonntagsversprechen bekommt eine liebevolle Pointe von ihr.",
+    "pov": "POV: Du erzählst Mama von deinem Dienstantritt",
+    "hook_alt": "Du zeigst Mama deine Zusage",
+    "status_idee": "freigegeben"
   }
 }

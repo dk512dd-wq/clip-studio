@@ -217,6 +217,11 @@
     "fakten_hinweis": "Abzeichen im Fotobild gegen die Vorlage prüfen: Hauptfeldwebel, Rekrut ohne Abzeichen.",
     "neue_stimmen": [],
     "caption": "Sechs Wochen, und Mama kennt jeden Dienstgrad. Schick das deiner Mama.",
-    "aenderung": "Der Dienstgrad im Gag ist als Foto und Einblendung sichtbar, Renate bekommt die trockene Gegenzeile, und der Sohn kommt selbst zur Tür herein."
-  }
+    "aenderung": "Der Dienstgrad im Gag ist als Foto und Einblendung sichtbar, Renate bekommt die trockene Gegenzeile, und der Sohn kommt selbst zur Tür herein.",
+    "pov": "POV: Mama erklärt ihren Freundinnen die Dienstgrade",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Mama erklärt ihren Freundinnen die Dienstgrade",
+  "hook_sec": 5.0
 }

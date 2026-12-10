@@ -201,6 +201,11 @@
       "skeptiker"
     ],
     "caption": "Scam oder Rettung? Zwei Väter, zwei Geschichten. Wie siehst du das?",
-    "aenderung": "Die Wende sitzt jetzt in zwei Wörtern (Glückssache gegen Lesesache), und der Skeptiker holt am Ende selbst seinen Ordner."
-  }
+    "aenderung": "Die Wende sitzt jetzt in zwei Wörtern (Glückssache gegen Lesesache), und der Skeptiker holt am Ende selbst seinen Ordner.",
+    "pov": "POV: Dein Kamerad sagt, alle Versicherungen sind Scam",
+    "hook_alt": null,
+    "status_idee": "umschreiben"
+  },
+  "hook": "POV: Dein Kamerad sagt, alle Versicherungen sind Scam",
+  "hook_sec": 5.0
 }

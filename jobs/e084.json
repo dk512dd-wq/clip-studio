@@ -1,8 +1,8 @@
 {
   "id": "e084",
   "title": "Der Gruppenchat läuft weiter",
-  "hook": "Deine Freunde. Samstagabend. Ohne dich.",
-  "hook_sec": 3.5,
+  "hook": "POV: Deine Jungs grillen, du bist in der Kaserne",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -204,6 +204,9 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Schick das deinen Jungs von zu Hause. Die warten auf deine Geschichten.",
-    "aenderung": "Die Sprachnachricht spricht der Freund sichtbar am Grill ein, und das Ende ist warm: Er öffnet die Tür mit einer einzigen Frage."
+    "aenderung": "Die Sprachnachricht spricht der Freund sichtbar am Grill ein, und das Ende ist warm: Er öffnet die Tür mit einer einzigen Frage.",
+    "pov": "POV: Deine Jungs grillen, du bist in der Kaserne",
+    "hook_alt": "Deine Freunde. Samstagabend. Ohne dich.",
+    "status_idee": "freigegeben"
   }
 }

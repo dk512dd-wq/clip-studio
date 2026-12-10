@@ -220,6 +220,11 @@
     "fakten_hinweis": "Bildprüfung vor dem Dreh: Der junge Hauptfeldwebel trägt Flecktarn mit Schulterklappen ohne Abzeichen, die Rückblende ist nur leicht entsättigt. Die Figur hfw_jung bleibt stumm, die eingetragene Stimme wird nie genutzt.",
     "neue_stimmen": [],
     "caption": "Er stolpert über den Balken. Der Hauptfeldwebel kennt den Boden. Seit zwanzig Jahren.",
-    "aenderung": "Die Rückblende wiederholt das Stolpern als fast gleiches Bewegungsbild, der Hauptfeldwebel streitet trocken alles ab und reicht dann wortlos die Hand."
-  }
+    "aenderung": "Die Rückblende wiederholt das Stolpern als fast gleiches Bewegungsbild, der Hauptfeldwebel streitet trocken alles ab und reicht dann wortlos die Hand.",
+    "pov": "POV: Auch dein Hauptfeld war mal Rekrut",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Auch dein Hauptfeld war mal Rekrut",
+  "hook_sec": 5.0
 }

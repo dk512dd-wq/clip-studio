@@ -1,8 +1,8 @@
 {
   "id": "e072",
   "title": "Schützengraben oder Serverraum",
-  "hook": "Eine Uniform. Zwei Welten.",
-  "hook_sec": 3.5,
+  "hook": "POV: Zwei Kumpels: einer im Matsch, einer im Serverraum",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -200,6 +200,9 @@
     "fakten_hinweis": "Beide Arbeitswelten sind überzeichnet. Daniel bitte die IT-Seite gegenlesen (Tickets, Serverraum, Dienstgrad so früh in einer IT-Verwendung). Beide Figuren tragen bewusst keinen Dienstgrad.",
     "neue_stimmen": [],
     "caption": "Einer hat Matsch im Ohr, einer vierhundert Tickets. Team Grün oder Team IT?",
-    "aenderung": "Strenger Wechselschnitt über Wochentage mit dem gleichzeitigen Satz am Bahnhof als Pointe."
+    "aenderung": "Strenger Wechselschnitt über Wochentage mit dem gleichzeitigen Satz am Bahnhof als Pointe.",
+    "pov": "POV: Zwei Kumpels: einer im Matsch, einer im Serverraum",
+    "hook_alt": "Eine Uniform. Zwei Welten.",
+    "status_idee": "freigegeben"
   }
 }

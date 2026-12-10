@@ -1,8 +1,8 @@
 {
   "id": "e064",
   "title": "Eigene Wohnung, eigene Fragen",
-  "hook": "Eigene Wohnung und Soldat?",
-  "hook_sec": 3.5,
+  "hook": "POV: Eigene Wohnung und ab in die Kaserne",
+  "hook_sec": 5.0,
   "cast": {
     "kumpel": {
       "voice": "mann_c",
@@ -199,6 +199,9 @@
       "erfahrener"
     ],
     "caption": "Eigene Wohnung und frisch beim Bund? Frag im Geschäftszimmer nach. Horst würde es auch tun.",
-    "aenderung": "Zimmerpflanze Horst als Running Gag ergänzt und der Schluss ist der konkrete Gang zum Geschäftszimmer."
+    "aenderung": "Zimmerpflanze Horst als Running Gag ergänzt und der Schluss ist der konkrete Gang zum Geschäftszimmer.",
+    "pov": "POV: Eigene Wohnung und ab in die Kaserne",
+    "hook_alt": "Eigene Wohnung und Soldat?",
+    "status_idee": "umschreiben"
   }
 }

@@ -212,6 +212,11 @@
       "erfahrener"
     ],
     "caption": "Dein Onkel regelt das? Stark. Gib ihm diese drei Fragen mit.",
-    "aenderung": "Ort auf die Treppe vor dem Block verlegt, die drei Fragen laufen als speicherbare Einblendungen und der Onkel bleibt sympathisch und kompetent."
-  }
+    "aenderung": "Ort auf die Treppe vor dem Block verlegt, die drei Fragen laufen als speicherbare Einblendungen und der Onkel bleibt sympathisch und kompetent.",
+    "pov": "POV: Dein Onkel regelt deine Versicherungen",
+    "hook_alt": null,
+    "status_idee": "umschreiben"
+  },
+  "hook": "POV: Dein Onkel regelt deine Versicherungen",
+  "hook_sec": 5.0
 }

@@ -212,6 +212,11 @@
     "fakten_hinweis": "Erfundene Szene, zeigt ein Verhalten, ohne Accountnamen und ohne erkennbare Anbieter. Kennzeichnung in der Caption lassen. Nutzt Bilder aus 091 (k_schulz_tippt, k_handy_bett, k_schulz_kamera).",
     "neue_stimmen": [],
     "caption": "Erfundene Szene, Teil 2. Ein kleiner Test für jeden, der bald zum Bund geht.",
-    "aenderung": "Die Freundin liefert den Test als starke Zeile, die Chat-Nachrichten laufen als Einblendung, und die Stille danach ist die Pointe."
-  }
+    "aenderung": "Die Freundin liefert den Test als starke Zeile, die Chat-Nachrichten laufen als Einblendung, und die Stille danach ist die Pointe.",
+    "pov": "POV: Ein \"Kamerad\" schreibt dir vor Dienstantritt",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Ein \"Kamerad\" schreibt dir vor Dienstantritt",
+  "hook_sec": 5.0
 }

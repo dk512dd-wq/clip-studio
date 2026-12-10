@@ -1,8 +1,8 @@
 {
   "id": "e038",
   "title": "Der perfekte Spind",
-  "hook": "Sein Spind ist zu perfekt",
-  "hook_sec": 3.5,
+  "hook": "POV: Spindkontrolle",
+  "hook_sec": 5.0,
   "cast": {
     "hfw": {
       "voice": "hfw",
@@ -222,6 +222,9 @@
     "fakten_hinweis": "Vor der Bilderzeugung prüfen, dass die Spindordnung im Bild grob stimmig aussieht (Faltmaß, Anordnung). Der Falttipp 'rollen, atmen, falten' ist ein Witz und keine Vorschrift.",
     "neue_stimmen": [],
     "caption": "Fünf Spinde, fünf Mängel. Dann kommt Spind 6.",
-    "aenderung": "Der ordentliche Kamerad bekommt die tiefe Heldenstimme, und der Hauptfeldwebel schreibt heimlich mit und behauptet, er prüfe nur."
+    "aenderung": "Der ordentliche Kamerad bekommt die tiefe Heldenstimme, und der Hauptfeldwebel schreibt heimlich mit und behauptet, er prüfe nur.",
+    "pov": "POV: Spindkontrolle",
+    "hook_alt": "Sein Spind ist zu perfekt",
+    "status_idee": "freigegeben"
   }
 }

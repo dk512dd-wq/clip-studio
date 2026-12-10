@@ -1,8 +1,8 @@
 {
   "id": "e075",
   "title": "Drei Uhr nachts vor dem Assessment",
-  "hook": "Die Nacht vor dem Karrierecenter",
-  "hook_sec": 3.5,
+  "hook": "POV: Die Nacht vor der Musterung",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -230,6 +230,9 @@
     "fakten_hinweis": "Aktuellen Begriff und Ablauf prüfen (Assessment im Karrierecenter, Musterung im neuen Wehrdienst), die Begriffe ändern sich gerade. Der Aufruf kommt von einer sichtbaren Mitarbeiterin am Empfang, weil es keine Stimme aus dem Off gibt. Der Lieblingspanzer ist erkennbar ein Witz und keine echte Prüfungsfrage.",
     "neue_stimmen": [],
     "caption": "Vierzig offene Fragen um drei Uhr nachts. Oder einfach acht Stunden Schlaf.",
-    "aenderung": "Der Aufruf kommt von einer sichtbaren Figur, der Lieblingspanzer trägt als Running Gag bis zum Aufwachen."
+    "aenderung": "Der Aufruf kommt von einer sichtbaren Figur, der Lieblingspanzer trägt als Running Gag bis zum Aufwachen.",
+    "pov": "POV: Die Nacht vor der Musterung",
+    "hook_alt": "Die Nacht vor dem Karrierecenter",
+    "status_idee": "freigegeben"
   }
 }

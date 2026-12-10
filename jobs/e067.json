@@ -1,8 +1,8 @@
 {
   "id": "e067",
   "title": "Bahnfahren in Uniform",
-  "hook": "In Uniform einfach gratis fahren?",
-  "hook_sec": 3.5,
+  "hook": "POV: Du denkst, die Uniform ist dein Zugticket",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -214,6 +214,9 @@
       "erfahrener"
     ],
     "caption": "Die Uniform allein ist noch kein Ticket. Drei Dinge brauchst du.",
-    "aenderung": "Die Kontrolle im Zug ist jetzt die Spannung, die drei Bedingungen stehen als Einblendung in der Mitte."
+    "aenderung": "Die Kontrolle im Zug ist jetzt die Spannung, die drei Bedingungen stehen als Einblendung in der Mitte.",
+    "pov": "POV: Du denkst, die Uniform ist dein Zugticket",
+    "hook_alt": "In Uniform einfach gratis fahren?",
+    "status_idee": "freigegeben"
   }
 }

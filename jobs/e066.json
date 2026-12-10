@@ -1,8 +1,8 @@
 {
   "id": "e066",
   "title": "Und was ist mit dem Kindergeld?",
-  "hook": "Kindergeld trotz Sold?",
-  "hook_sec": 3.5,
+  "hook": "POV: Kindergeld, wenn du beim Bund bist",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -201,6 +201,9 @@
     "fakten_hinweis": "Kindergeldanspruch während des Dienstes (Alter, Status, Ausbildungssituation) und die Mitteilungspflicht gegenüber der Familienkasse sind ungeprüft. Das Video behauptet deshalb keine Richtung und verweist auf die Familienkasse.",
     "neue_stimmen": [],
     "caption": "Mama sagt weg. Er sagt bleibt. Die Familienkasse weiß es genau.",
-    "aenderung": "Beide bekommen eine komische Quelle und lösen die Frage gemeinsam, das Video legt sich bewusst auf keine Antwort fest."
+    "aenderung": "Beide bekommen eine komische Quelle und lösen die Frage gemeinsam, das Video legt sich bewusst auf keine Antwort fest.",
+    "pov": "POV: Kindergeld, wenn du beim Bund bist",
+    "hook_alt": "Kindergeld trotz Sold?",
+    "status_idee": "freigegeben"
   }
 }

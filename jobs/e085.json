@@ -193,6 +193,11 @@
       "familienvater"
     ],
     "caption": "Vermissen ist Vermissen. Ruf heute jemanden an.",
-    "aenderung": "Die Kinderzeichnung im Spind zeigt die Wende ohne Belehrung, und der Vater wertet das Gefühl des Jüngeren ausdrücklich auf."
-  }
+    "aenderung": "Die Kinderzeichnung im Spind zeigt die Wende ohne Belehrung, und der Vater wertet das Gefühl des Jüngeren ausdrücklich auf.",
+    "pov": "POV: Zwei Wochen AGA ohne deine Freundin",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Zwei Wochen AGA ohne deine Freundin",
+  "hook_sec": 5.0
 }

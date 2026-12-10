@@ -1,8 +1,8 @@
 {
   "id": "e052",
   "title": "Kleinwagen oder Traumwagen",
-  "hook": "Gleicher Sold. Zwei Parkplätze.",
-  "hook_sec": 3.5,
+  "hook": "POV: Parkplatz vor der Kaserne: Golf gegen Leasing",
+  "hook_sec": 5.0,
   "cast": {
     "skeptiker": {
       "voice": "skeptiker",
@@ -217,6 +217,9 @@
       "skeptiker"
     ],
     "caption": "Gleicher Sold, zwei Parkplätze. Team Kleinwagen oder Team Traumwagen?",
-    "aenderung": "Der Markenname im Titel ist durch Kleinwagen ersetzt, die versöhnliche Pointe zeigt beide Prioritäten als gültig."
+    "aenderung": "Der Markenname im Titel ist durch Kleinwagen ersetzt, die versöhnliche Pointe zeigt beide Prioritäten als gültig.",
+    "pov": "POV: Parkplatz vor der Kaserne: Golf gegen Leasing",
+    "hook_alt": "Gleicher Sold. Zwei Parkplätze.",
+    "status_idee": "freigegeben"
   }
 }

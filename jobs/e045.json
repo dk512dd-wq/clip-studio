@@ -1,8 +1,8 @@
 {
   "id": "e045",
   "title": "Jetzt klingt er wie sein Ausbilder",
-  "hook": "Mit 19 hat er das gehasst",
-  "hook_sec": 3.5,
+  "hook": "POV: Du klingst plötzlich wie dein Ausbilder",
+  "hook_sec": 5.0,
   "cast": {
     "hfw": {
       "voice": "hfw",
@@ -227,6 +227,9 @@
     "fakten_hinweis": "Junge Version des Hauptfeldwebels teilt sich das Figurenbild mit Idee 020, zusammen produzieren.",
     "neue_stimmen": [],
     "caption": "Mit 19 fand er den Spruch peinlich. Zwanzig Jahre später gehört er ihm.",
-    "aenderung": "Schulz äfft den Hauptfeldwebel am Ende genauso nach, so schließt sich der Kreis und die Pointe sitzt im letzten Satz."
+    "aenderung": "Schulz äfft den Hauptfeldwebel am Ende genauso nach, so schließt sich der Kreis und die Pointe sitzt im letzten Satz.",
+    "pov": "POV: Du klingst plötzlich wie dein Ausbilder",
+    "hook_alt": "Mit 19 hat er das gehasst",
+    "status_idee": "umschreiben"
   }
 }

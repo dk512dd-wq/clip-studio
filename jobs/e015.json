@@ -1,8 +1,8 @@
 {
   "id": "e015",
   "title": "NATO-Alphabet im Voice-Chat",
-  "hook": "NATO-Alphabet beim Zocken?",
-  "hook_sec": 3.5,
+  "hook": "POV: Du lernst das NATO-Alphabet beim Zocken",
+  "hook_sec": 5.0,
   "cast": {
     "kumpel": {
       "voice": "mann_c",
@@ -191,6 +191,9 @@
     "fakten_hinweis": "Buchstabiertafel geprüft: Sierra, Charlie, Hotel, Uniform, Lima, Zulu ergibt SCHULZ. Im Spielbild darf kein echtes Spiel und kein lesbarer Text erkennbar sein.",
     "neue_stimmen": [],
     "caption": "Sierra, Charlie, Hotel, Uniform, Lima, Zulu. Erst lacht der Squad, dann gewinnt er.",
-    "aenderung": "Statt eines zweiten Freund-lacht-Videos zeigt die Folge den Nutzen im Spiel, liefert echtes Wissen und endet mit einem Mitmach-Aufruf."
+    "aenderung": "Statt eines zweiten Freund-lacht-Videos zeigt die Folge den Nutzen im Spiel, liefert echtes Wissen und endet mit einem Mitmach-Aufruf.",
+    "pov": "POV: Du lernst das NATO-Alphabet beim Zocken",
+    "hook_alt": "NATO-Alphabet beim Zocken?",
+    "status_idee": "umschreiben"
   }
 }

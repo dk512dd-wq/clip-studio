@@ -1,8 +1,8 @@
 {
   "id": "e030",
   "title": "Ich bleib nur kurz",
-  "hook": "Sieben Monate Bund. Vierzig Jahre Vertrag?",
-  "hook_sec": 3.5,
+  "hook": "POV: Sieben Monate FWDL und ein Vertrag über 40 Jahre",
+  "hook_sec": 5.0,
   "cast": {
     "entspannter": {
       "voice": "entspannter",
@@ -203,6 +203,9 @@
       "berater"
     ],
     "caption": "Sieben Monate Bund, dann Hängematte. Und ein Vertrag über vierzig Jahre.",
-    "aenderung": "Der Berater hat jetzt die feste Berater-Stimme, fragt zuerst nach dem Plan und nimmt das Nein sofort an. Die Postkarte ersetzt den Aufruf."
+    "aenderung": "Der Berater hat jetzt die feste Berater-Stimme, fragt zuerst nach dem Plan und nimmt das Nein sofort an. Die Postkarte ersetzt den Aufruf.",
+    "pov": "POV: Sieben Monate FWDL und ein Vertrag über 40 Jahre",
+    "hook_alt": "Sieben Monate Bund. Vierzig Jahre Vertrag?",
+    "status_idee": "umschreiben"
   }
 }

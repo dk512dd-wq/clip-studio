@@ -198,6 +198,11 @@
       "erfahrener"
     ],
     "caption": "Vier Jahre perfekt geplant. Und am Tag danach? Was machst du nach deiner Dienstzeit?",
-    "aenderung": "Die Stille ist ein eigenes Bewegungsbild, und der Erfahrene nennt als Gegenbeispiel kurz seinen eigenen Plan."
-  }
+    "aenderung": "Die Stille ist ein eigenes Bewegungsbild, und der Erfahrene nennt als Gegenbeispiel kurz seinen eigenen Plan.",
+    "pov": "POV: Dienstzeitende. Und am Tag danach?",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Dienstzeitende. Und am Tag danach?",
+  "hook_sec": 5.0
 }

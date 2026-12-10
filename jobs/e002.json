@@ -1,8 +1,8 @@
 {
   "id": "e002",
   "title": "Zwei Rekruten, 90 Tage",
-  "hook": "Laufen oder zocken bis Dienstantritt?",
-  "hook_sec": 3.5,
+  "hook": "POV: Du trainierst für die AGA, dein Kumpel zockt",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -217,6 +217,9 @@
     "fakten_hinweis": "Die Chat-Szene zeigt die Community-Funktion der App (gleicher Standort, gleiches Startdatum). Vor dem Dreh prüfen, ob die Funktion live ist.",
     "neue_stimmen": [],
     "caption": "90 Tage bis Dienstantritt. Einer läuft, einer zockt. Am Tor sind beide gleich nervös.",
-    "aenderung": "Split-Screen wurde zum Wechselschnitt, der Zocker bekommt mit dem Gruppenchat eine echte Stärke und das Ende ist ein Deal zwischen beiden."
+    "aenderung": "Split-Screen wurde zum Wechselschnitt, der Zocker bekommt mit dem Gruppenchat eine echte Stärke und das Ende ist ein Deal zwischen beiden.",
+    "pov": "POV: Du trainierst für die AGA, dein Kumpel zockt",
+    "hook_alt": "Laufen oder zocken bis Dienstantritt?",
+    "status_idee": "umschreiben"
   }
 }

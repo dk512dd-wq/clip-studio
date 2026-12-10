@@ -202,6 +202,11 @@
       "familienvater"
     ],
     "caption": "Pension oder Rente? Für Soldaten auf Zeit gilt ein anderes System. Schick das dem Kameraden, der es auch glaubt.",
-    "aenderung": "Den Unterschied erklärt der Oberfeldwebel im Sie mit korrekter Anrede, die zwei Kernbegriffe stehen als Einblendung auf stummen Bildern, den Aufruf spricht der Rekrut."
-  }
+    "aenderung": "Den Unterschied erklärt der Oberfeldwebel im Sie mit korrekter Anrede, die zwei Kernbegriffe stehen als Einblendung auf stummen Bildern, den Aufruf spricht der Rekrut.",
+    "pov": "POV: Du planst als Zeitsoldat schon mit deiner Pension",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Du planst als Zeitsoldat schon mit deiner Pension",
+  "hook_sec": 5.0
 }

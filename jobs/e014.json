@@ -1,8 +1,8 @@
 {
   "id": "e014",
   "title": "Erster Fehler. Flieg ich jetzt raus?",
-  "hook": "Ein Fehler und du fliegst?",
-  "hook_sec": 3.5,
+  "hook": "POV: Deine erste Meldung beim Hauptfeld geht schief",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -221,6 +221,9 @@
     "fakten_hinweis": "Wortlaut der Meldung (Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen) und die Dienstgradbezeichnung Schütze vor dem Dreh mit einem Ausbilder abgleichen, je nach Truppengattung heißt der unterste Dienstgrad anders.",
     "neue_stimmen": [],
     "caption": "Erster Fehler, und im Kopf steht er schon mit Koffer vor dem Tor. In echt heißt es: noch mal rein.",
-    "aenderung": "Der Ort ist jetzt das Büro des Hauptfeldwebels, das Kopfkino läuft als ein kurzes Standbild und die Meldung wird dreimal sichtbar besser."
+    "aenderung": "Der Ort ist jetzt das Büro des Hauptfeldwebels, das Kopfkino läuft als ein kurzes Standbild und die Meldung wird dreimal sichtbar besser.",
+    "pov": "POV: Deine erste Meldung beim Hauptfeld geht schief",
+    "hook_alt": "Ein Fehler und du fliegst?",
+    "status_idee": "freigegeben"
   }
 }

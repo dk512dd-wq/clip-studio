@@ -1,8 +1,8 @@
 {
   "id": "e097",
   "title": "Dich kenn ich doch",
-  "hook": "Tag 1. Du kennst schon drei.",
-  "hook_sec": 3.5,
+  "hook": "POV: Du kennst deine Stube schon aus dem Chat",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -235,6 +235,9 @@
     "fakten_hinweis": "Community-Funktion laut Bibel bestätigt. Vor Veröffentlichung von Daniel klären lassen, wie die Verifizierung abläuft, und den Schritt in der Caption offen nennen.",
     "neue_stimmen": [],
     "caption": "Tag 1 am Kasernentor, und du kennst schon drei. Finde deine Kameraden vor dem ersten Tag.",
-    "aenderung": "Der Moment am Tor ist der emotionale Kern, jede der drei neuen Figuren hat genau einen Satz, und eine Kameradin gehört zur Gruppe."
+    "aenderung": "Der Moment am Tor ist der emotionale Kern, jede der drei neuen Figuren hat genau einen Satz, und eine Kameradin gehört zur Gruppe.",
+    "pov": "POV: Du kennst deine Stube schon aus dem Chat",
+    "hook_alt": "Tag 1. Du kennst schon drei.",
+    "status_idee": "freigegeben"
   }
 }

@@ -205,6 +205,11 @@
       "entspannter"
     ],
     "caption": "Erst misstrauisch, dann Stammgast. Was ist euer bestes Essen in der Truppenküche?",
-    "aenderung": "Der Entspannte liefert die Merkregel als trockenen Satz, die Kommentarfrage spricht Schulz selbst in die Kamera."
-  }
+    "aenderung": "Der Entspannte liefert die Merkregel als trockenen Satz, die Kommentarfrage spricht Schulz selbst in die Kamera.",
+    "pov": "POV: Dein erstes Essen in der Truppenküche",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Dein erstes Essen in der Truppenküche",
+  "hook_sec": 5.0
 }

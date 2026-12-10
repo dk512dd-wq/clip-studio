@@ -214,6 +214,11 @@
       "skeptiker"
     ],
     "caption": "Jede Stube hat einen, der alles dabeihat. Markier euren Händler.",
-    "aenderung": "Der Händler gibt einen klaren Packtipp mit, der Spielbezug läuft allein über den Spruch."
-  }
+    "aenderung": "Der Händler gibt einen klaren Packtipp mit, der Spielbezug läuft allein über den Spruch.",
+    "pov": "POV: Der Kamerad, der alles dabei hat",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Der Kamerad, der alles dabei hat",
+  "hook_sec": 5.0
 }

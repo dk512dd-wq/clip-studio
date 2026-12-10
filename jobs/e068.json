@@ -1,8 +1,8 @@
 {
   "id": "e068",
   "title": "Der erste Monat ohne Sold",
-  "hook": "Tag zwölf. Konto macht Echo.",
-  "hook_sec": 3.5,
+  "hook": "POV: Erster Monat, der Sold ist noch nicht da",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -215,6 +215,9 @@
       "entspannter"
     ],
     "caption": "Tag zwölf und das Konto macht Echo. Ein kleiner Puffer macht den Start entspannt.",
-    "aenderung": "Kontostand ohne Euro-Zahl, Tageszähler als Einblendung und die Taschenlampen aus 061 als Rückbezug."
+    "aenderung": "Kontostand ohne Euro-Zahl, Tageszähler als Einblendung und die Taschenlampen aus 061 als Rückbezug.",
+    "pov": "POV: Erster Monat, der Sold ist noch nicht da",
+    "hook_alt": "Tag zwölf. Konto macht Echo.",
+    "status_idee": "freigegeben"
   }
 }

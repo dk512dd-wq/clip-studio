@@ -1,8 +1,8 @@
 {
   "id": "e004",
   "title": "Nur wegen dem Geld zum Bund",
-  "hook": "Nur wegen dem Geld zum Bund?",
-  "hook_sec": 3.5,
+  "hook": "POV: Du gehst nur wegen dem Geld zum Bund",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -203,6 +203,9 @@
       "erfahrener"
     ],
     "caption": "Er geht nur wegen dem Geld zum Bund. Guter Grund, sagt der Stabsunteroffizier, und rechnet weiter.",
-    "aenderung": "Alle Soldzahlen sind gestrichen, Geld bleibt als Motiv ausdrücklich in Ordnung und die Wende ist Ehrlichkeit statt Belehrung."
+    "aenderung": "Alle Soldzahlen sind gestrichen, Geld bleibt als Motiv ausdrücklich in Ordnung und die Wende ist Ehrlichkeit statt Belehrung.",
+    "pov": "POV: Du gehst nur wegen dem Geld zum Bund",
+    "hook_alt": "Nur wegen dem Geld zum Bund?",
+    "status_idee": "freigegeben"
   }
 }

@@ -208,6 +208,11 @@
       "berater"
     ],
     "caption": "Mama sagt: Unterschreib nichts. Also kommt Mama mit. Und stellt die besten Fragen.",
-    "aenderung": "Die offizielle Warnung einzelner Einheiten stützt die Mutter als Beweisbild, und ihre Frage nach der Vergütung macht sie zur stärksten Figur im Raum."
-  }
+    "aenderung": "Die offizielle Warnung einzelner Einheiten stützt die Mutter als Beweisbild, und ihre Frage nach der Vergütung macht sie zur stärksten Figur im Raum.",
+    "pov": "POV: Mama kommt mit zum Beratungsgespräch",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Mama kommt mit zum Beratungsgespräch",
+  "hook_sec": 5.0
 }

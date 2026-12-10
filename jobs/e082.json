@@ -1,8 +1,8 @@
 {
   "id": "e082",
   "title": "Nachts auf Stube 114",
-  "hook": "Erste Woche. 23 Uhr. Licht aus.",
-  "hook_sec": 3.5,
+  "hook": "POV: Erste Nacht auf der Stube, alle liegen wach",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -217,6 +217,9 @@
       "entspannter"
     ],
     "caption": "Erste Woche, 23 Uhr. Was hat dir damals geholfen?",
-    "aenderung": "Der Tag mit den Sprüchen läuft nur als kurzes Gegenbild, die Nacht trägt das Video, und der Große bekommt die trockene Schlusszeile."
+    "aenderung": "Der Tag mit den Sprüchen läuft nur als kurzes Gegenbild, die Nacht trägt das Video, und der Große bekommt die trockene Schlusszeile.",
+    "pov": "POV: Erste Nacht auf der Stube, alle liegen wach",
+    "hook_alt": "Erste Woche. 23 Uhr. Licht aus.",
+    "status_idee": "freigegeben"
   }
 }

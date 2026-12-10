@@ -1,8 +1,8 @@
 {
   "id": "e001",
   "title": "Seit wann ist Vorbereiten peinlich?",
-  "hook": "Vorbereiten vor der Grundausbildung?",
-  "hook_sec": 3.5,
+  "hook": "POV: Dein Kumpel lacht, weil du für die Grundausbildung lernst",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -193,6 +193,9 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Er lernt Dienstgrade auf dem Sofa. Sein Kumpel hält einen Gefreiten für einen General.",
-    "aenderung": "Die Szene am Kasernentor ist raus, dafür rät der Kumpel den Dienstgrad falsch und das Ende wird ein Lacher mit Aufruf zum Check."
+    "aenderung": "Die Szene am Kasernentor ist raus, dafür rät der Kumpel den Dienstgrad falsch und das Ende wird ein Lacher mit Aufruf zum Check.",
+    "pov": "POV: Dein Kumpel lacht, weil du für die Grundausbildung lernst",
+    "hook_alt": "Vorbereiten vor der Grundausbildung?",
+    "status_idee": "freigegeben"
   }
 }

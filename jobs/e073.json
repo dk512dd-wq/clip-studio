@@ -196,6 +196,11 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Er sagt es beim Abendbrot. Dann wird es still. Dann fragt sein Vater nach.",
-    "aenderung": "Der Vater macht den ersten Schritt, die Mutter bekommt mit den Broten den warmen Schlussgag und die Stimme frau_d hält den Ton leise."
-  }
+    "aenderung": "Der Vater macht den ersten Schritt, die Mutter bekommt mit den Broten den warmen Schlussgag und die Stimme frau_d hält den Ton leise.",
+    "pov": "POV: Du sagst deinen Eltern, dass du zum Bund gehst",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Du sagst deinen Eltern, dass du zum Bund gehst",
+  "hook_sec": 5.0
 }

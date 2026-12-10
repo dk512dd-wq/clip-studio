@@ -1,8 +1,8 @@
 {
   "id": "e017",
   "title": "Die drei Arten von Rekruten",
-  "hook": "Welcher Rekrut bist du?",
-  "hook_sec": 3.5,
+  "hook": "POV: Die drei Arten von Rekruten am ersten Tag",
+  "hook_sec": 5.0,
   "cast": {
     "hfw": {
       "voice": "hfw",
@@ -222,6 +222,9 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Der Laminierer, der Entspannte und die mit genau dem Nötigen. Welcher Typ bist du?",
-    "aenderung": "Der dritte Typ ist eine Rekrutin, jede Figur bekommt eine Stärke statt einer Schwäche und der Hauptfeldwebel liefert die Schlusspointe."
+    "aenderung": "Der dritte Typ ist eine Rekrutin, jede Figur bekommt eine Stärke statt einer Schwäche und der Hauptfeldwebel liefert die Schlusspointe.",
+    "pov": "POV: Die drei Arten von Rekruten am ersten Tag",
+    "hook_alt": "Welcher Rekrut bist du?",
+    "status_idee": "freigegeben"
   }
 }

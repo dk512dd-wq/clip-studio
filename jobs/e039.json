@@ -1,8 +1,8 @@
 {
   "id": "e039",
   "title": "Nur noch eine Kleinigkeit",
-  "hook": "Freitag, 12 Uhr. Gleich Dienstschluss.",
-  "hook_sec": 3.5,
+  "hook": "POV: Freitag, 12 Uhr: \"Nur noch eine Kleinigkeit\"",
+  "hook_sec": 5.0,
   "cast": {
     "hfw": {
       "voice": "hfw",
@@ -212,6 +212,9 @@
       "entspannter"
     ],
     "caption": "Freitag, 12 Uhr: nur noch eine Kleinigkeit. Schick das deiner Stube.",
-    "aenderung": "Drei Uhrzeiten als Einblendungen auf drei immer müderen Flurbildern, dazu der verpasste Zug und der gewachsene Bart als Steigerung."
+    "aenderung": "Drei Uhrzeiten als Einblendungen auf drei immer müderen Flurbildern, dazu der verpasste Zug und der gewachsene Bart als Steigerung.",
+    "pov": "POV: Freitag, 12 Uhr: \"Nur noch eine Kleinigkeit\"",
+    "hook_alt": "Freitag, 12 Uhr. Gleich Dienstschluss.",
+    "status_idee": "freigegeben"
   }
 }

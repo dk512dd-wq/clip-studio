@@ -1,8 +1,8 @@
 {
   "id": "e100",
   "title": "Jeder Soldat hat seine eigene Mission",
-  "hook": "Gleiche Uniform. Sechs Missionen.",
-  "hook_sec": 3.5,
+  "hook": "POV: Antreten. Der Hauptfeld fragt: Warum sind Sie hier?",
+  "hook_sec": 5.0,
   "cast": {
     "hfw": {
       "voice": "hfw",
@@ -253,6 +253,9 @@
       "entspannter"
     ],
     "caption": "Gleiche Uniform, sechs Missionen. Was ist deine?",
-    "aenderung": "Auf zehn Bilder verdichtet, jede Figur hat genau einen Satz, und der Hauptfeldwebel rahmt die Runde mit Frage und Schlusswort."
+    "aenderung": "Auf zehn Bilder verdichtet, jede Figur hat genau einen Satz, und der Hauptfeldwebel rahmt die Runde mit Frage und Schlusswort.",
+    "pov": "POV: Antreten. Der Hauptfeld fragt: Warum sind Sie hier?",
+    "hook_alt": "Gleiche Uniform. Sechs Missionen.",
+    "status_idee": "freigegeben"
   }
 }

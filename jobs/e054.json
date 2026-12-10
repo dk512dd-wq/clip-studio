@@ -201,6 +201,11 @@
       "skeptiker"
     ],
     "caption": "Jede Woche pendeln und die Steuererklärung nie geprüft? Speicher dir das für deine erste.",
-    "aenderung": "Der Skeptiker pendelt selbst, so trifft ihn die Frage des Hauptfeldwebels direkt, und die Prüfpunkte laufen als Einblendung."
-  }
+    "aenderung": "Der Skeptiker pendelt selbst, so trifft ihn die Frage des Hauptfeldwebels direkt, und die Prüfpunkte laufen als Einblendung.",
+    "pov": "POV: Irrtum: \"Steuererklärung lohnt sich eh nie\"",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Irrtum: \"Steuererklärung lohnt sich eh nie\"",
+  "hook_sec": 5.0
 }

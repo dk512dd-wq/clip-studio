@@ -1,8 +1,8 @@
 {
   "id": "e076",
   "title": "Ich werd Fallschirmjäger",
-  "hook": "Fallschirmjäger wegen einem Video?",
-  "hook_sec": 3.5,
+  "hook": "POV: \"Ich werd Fallschirmjäger\"",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -190,6 +190,9 @@
     "fakten_hinweis": "Anforderungen und Ablauf der Ausbildung nur allgemein gehalten (Märsche, Gepäck, Gelände, Monate). Vor dem Dreh gegen eine offizielle Quelle prüfen. Flugzeug, Schirme, Helme und Abzeichen in den beiden Vorstellungsbildern prüfen. Belegt ist nur die allgemeine Empfehlung, vor dem Dienst zu laufen.",
     "neue_stimmen": [],
     "caption": "Der Sprung dauert Sekunden. Der Weg dahin beginnt mit Laufschuhen.",
-    "aenderung": "Gegenfigur ist Max mit der tiefen Stimme statt des erfahrenen Kameraden, und Schulz bleibt motiviert und handelt."
+    "aenderung": "Gegenfigur ist Max mit der tiefen Stimme statt des erfahrenen Kameraden, und Schulz bleibt motiviert und handelt.",
+    "pov": "POV: \"Ich werd Fallschirmjäger\"",
+    "hook_alt": "Fallschirmjäger wegen einem Video?",
+    "status_idee": "freigegeben"
   }
 }

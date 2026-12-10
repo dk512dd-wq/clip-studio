@@ -1,8 +1,8 @@
 {
   "id": "e077",
   "title": "Schwierigkeitsgrad wählen",
-  "hook": "Wähle deine Verpflichtungszeit",
-  "hook_sec": 3.5,
+  "hook": "POV: Wie lange verpflichten?",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -208,6 +208,9 @@
     "fakten_hinweis": "Mögliche Verpflichtungszeiten je Laufbahn, Probezeit und Widerruf sind hier bewusst ohne Zahlen. Vor dem Dreh prüfen, ob kurz, mittel, lang als Vereinfachung trägt. Abzeichen Hauptmann (drei silberne Sterne) im Bild prüfen. Der Offizier stellt nur Fragen und gibt keine Empfehlung.",
     "neue_stimmen": [],
     "caption": "Die längste Zeit gibt keine Extrapunkte. Speichern und drüber schlafen ist erlaubt.",
-    "aenderung": "Der Berater fragt nur und empfiehlt nichts, das Auswahlmenü läuft als Einblendung und der Speicherpunkt ist die Pointe."
+    "aenderung": "Der Berater fragt nur und empfiehlt nichts, das Auswahlmenü läuft als Einblendung und der Speicherpunkt ist die Pointe.",
+    "pov": "POV: Wie lange verpflichten?",
+    "hook_alt": "Wähle deine Verpflichtungszeit",
+    "status_idee": "umschreiben"
   }
 }

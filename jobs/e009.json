@@ -1,8 +1,8 @@
 {
   "id": "e009",
   "title": "Der Ausbilder in meinem Kopf",
-  "hook": "Angst vor dem Anschreien?",
-  "hook_sec": 3.5,
+  "hook": "POV: Die Nacht vor deinem ersten Tag beim Bund",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -211,6 +211,9 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Im Kopf ist der Ausbilder drei Meter groß und spuckt Feuer. In echt will er einen geraden Kragen.",
-    "aenderung": "Laut bleibt laut, das Kopfkino läuft als ein überzeichnetes Standbild und das Lob am Ende ist bewusst klein gehalten."
+    "aenderung": "Laut bleibt laut, das Kopfkino läuft als ein überzeichnetes Standbild und das Lob am Ende ist bewusst klein gehalten.",
+    "pov": "POV: Die Nacht vor deinem ersten Tag beim Bund",
+    "hook_alt": "Angst vor dem Anschreien?",
+    "status_idee": "freigegeben"
   }
 }

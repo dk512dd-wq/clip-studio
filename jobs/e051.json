@@ -213,6 +213,11 @@
       "entspannter"
     ],
     "caption": "Der erste Sold ist da. Tag fünf wird spannend. Schick das dem Kameraden, den du meinst.",
-    "aenderung": "Die Einkäufe laufen als drei schnelle Bilder mit Tageszähler, der Entspannte gibt nach der Pointe eine einfache Reihenfolge mit."
-  }
+    "aenderung": "Die Einkäufe laufen als drei schnelle Bilder mit Tageszähler, der Entspannte gibt nach der Pointe eine einfache Reihenfolge mit.",
+    "pov": "POV: Dein erster Sold ist da",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Dein erster Sold ist da",
+  "hook_sec": 5.0
 }

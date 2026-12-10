@@ -196,6 +196,11 @@
     "fakten_hinweis": "",
     "neue_stimmen": [],
     "caption": "Pünktlich, ordentlich, um halb zehn müde. Was hat der Bund an dir verändert?",
-    "aenderung": "Die ernste Frage steht genau in der Mitte, und der weggeräumte Teller ist als eigenes Bild zu sehen."
-  }
+    "aenderung": "Die ernste Frage steht genau in der Mitte, und der weggeräumte Teller ist als eigenes Bild zu sehen.",
+    "pov": "POV: \"Du bist anders geworden\" nach der AGA",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: \"Du bist anders geworden\" nach der AGA",
+  "hook_sec": 5.0
 }

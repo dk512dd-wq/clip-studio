@@ -1,8 +1,8 @@
 {
   "id": "e063",
   "title": "Die eine Versicherung, die Pflicht ist",
-  "hook": "Alles Pflicht? Oder gar nichts?",
-  "hook_sec": 3.5,
+  "hook": "POV: Keiner weiß, welche Versicherung Pflicht ist",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -213,6 +213,9 @@
     "fakten_hinweis": "Grundlage § 23 Abs. 4 SGB XI. Wer freiwillig gesetzlich krankenversichert bleibt, ist über die soziale Pflegeversicherung abgedeckt. Im Video bewusst ohne Frist, Beitrag und Bußgeld. Der Hauptfeldwebel nennt die Fakten nur über die Einblendung.",
     "neue_stimmen": [],
     "caption": "Eine ist Pflicht. Der Rest ist deine Entscheidung. Erst lesen, dann unterschreiben.",
-    "aenderung": "Als Faktenfassung gebaut: Die Aussage steht neutral in der Einblendung, der Hauptfeldwebel bleibt Figur und sagt nur lesen und wegtreten. Den Aufruf spricht der Rekrut."
+    "aenderung": "Als Faktenfassung gebaut: Die Aussage steht neutral in der Einblendung, der Hauptfeldwebel bleibt Figur und sagt nur lesen und wegtreten. Den Aufruf spricht der Rekrut.",
+    "pov": "POV: Keiner weiß, welche Versicherung Pflicht ist",
+    "hook_alt": "Alles Pflicht? Oder gar nichts?",
+    "status_idee": "freigegeben"
   }
 }

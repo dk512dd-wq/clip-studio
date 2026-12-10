@@ -217,6 +217,11 @@
       "entspannter"
     ],
     "caption": "Den ganzen Tag Witze. Abends am Auto dann nur ein Satz.",
-    "aenderung": "Der Running Gag mit den Keksen trägt vom Witz bis zum warmen Schlusssatz, die Umarmung bleibt ein stummes Bild."
-  }
+    "aenderung": "Der Running Gag mit den Keksen trägt vom Witz bis zum warmen Schlusssatz, die Umarmung bleibt ein stummes Bild.",
+    "pov": "POV: Dein bester Buddy wird versetzt",
+    "hook_alt": null,
+    "status_idee": "freigegeben"
+  },
+  "hook": "POV: Dein bester Buddy wird versetzt",
+  "hook_sec": 5.0
 }

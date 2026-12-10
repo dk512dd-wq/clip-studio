@@ -1,8 +1,8 @@
 {
   "id": "e043",
   "title": "Mission: Die Nacht überleben",
-  "hook": "Einer schnarcht. Drei leiden.",
-  "hook_sec": 3.5,
+  "hook": "POV: Einer deiner Stubenbuddies schnarcht",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -235,6 +235,9 @@
       "entspannter"
     ],
     "caption": "Einer schnarcht, die Stube plant die Rettung. Wer ist es bei euch?",
-    "aenderung": "Missionsziel und Uhrzeiten laufen als Einblendung, die Stube ist auf vier feste Figuren verdichtet und Schulz kündigt das freundliche Gespräch an."
+    "aenderung": "Missionsziel und Uhrzeiten laufen als Einblendung, die Stube ist auf vier feste Figuren verdichtet und Schulz kündigt das freundliche Gespräch an.",
+    "pov": "POV: Einer deiner Stubenbuddies schnarcht",
+    "hook_alt": "Einer schnarcht. Drei leiden.",
+    "status_idee": "freigegeben"
   }
 }

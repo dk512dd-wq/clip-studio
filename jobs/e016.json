@@ -1,8 +1,8 @@
 {
   "id": "e016",
   "title": "Tag eins: Action erwartet",
-  "hook": "Tag eins: Hubschrauber oder Formulare?",
-  "hook_sec": 3.5,
+  "hook": "POV: Du erwartest Action am ersten Tag",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -223,6 +223,9 @@
       "erfahrener"
     ],
     "caption": "Erwartung: Hubschrauber. Realität: ein Stapel Formulare und die Frage nach einem Stift.",
-    "aenderung": "Der Kugelschreiber schließt als Running Gag an Folge 008 an, die Taschenlampe ist die Pointe und Formulare bleiben ohne lesbaren Text."
+    "aenderung": "Der Kugelschreiber schließt als Running Gag an Folge 008 an, die Taschenlampe ist die Pointe und Formulare bleiben ohne lesbaren Text.",
+    "pov": "POV: Du erwartest Action am ersten Tag",
+    "hook_alt": "Tag eins: Hubschrauber oder Formulare?",
+    "status_idee": "freigegeben"
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "e071",
   "title": "Ich will zum Bund. Und was da?",
-  "hook": "Zum Bund. Aber als was?",
-  "hook_sec": 3.5,
+  "hook": "POV: \"Ich geh zum Bund.\" \"Als was?\"",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -203,6 +203,9 @@
     "fakten_hinweis": "Bezeichnungen der Verwendungen und Laufbahnen vor dem Dreh korrekt benennen (Sanitätsdienst, IT, Logistik, Instandsetzung, Verpflegung). Uniform, Rotkreuz-Armbinde und Abzeichen in den vier Montagebildern prüfen.",
     "neue_stimmen": [],
     "caption": "Soldat halt reicht als Plan nur kurz. In welche Verwendung willst du?",
-    "aenderung": "Das Karriere-Menü ist durch vier schnelle stumme Bilder ersetzt, davon eines bewegt, der Koch kommt als trockene Zeile."
+    "aenderung": "Das Karriere-Menü ist durch vier schnelle stumme Bilder ersetzt, davon eines bewegt, der Koch kommt als trockene Zeile.",
+    "pov": "POV: \"Ich geh zum Bund.\" \"Als was?\"",
+    "hook_alt": "Zum Bund. Aber als was?",
+    "status_idee": "umschreiben"
   }
 }

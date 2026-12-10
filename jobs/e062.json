@@ -1,8 +1,8 @@
 {
   "id": "e062",
   "title": "Was wird aus meiner Krankenkasse?",
-  "hook": "Krankenkasse regelt sich von allein?",
-  "hook_sec": 3.5,
+  "hook": "POV: Was wird beim Bund aus deiner Krankenkasse?",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -210,6 +210,9 @@
       "erfahrener"
     ],
     "caption": "Truppenarzt ja. Drei Fragen an deine Kasse gehören trotzdem auf den Zettel.",
-    "aenderung": "Schauplatz vom Küchentisch an den Grill verlegt, die drei Fragen laufen als Einblendungen und der Schluss ist eine konkrete Handlung."
+    "aenderung": "Schauplatz vom Küchentisch an den Grill verlegt, die drei Fragen laufen als Einblendungen und der Schluss ist eine konkrete Handlung.",
+    "pov": "POV: Was wird beim Bund aus deiner Krankenkasse?",
+    "hook_alt": "Krankenkasse regelt sich von allein?",
+    "status_idee": "freigegeben"
   }
 }

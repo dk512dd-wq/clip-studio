@@ -1,8 +1,8 @@
 {
   "id": "e040",
   "title": "Vier, die sich zivil nie getroffen hätten",
-  "hook": "Diese vier wären nie Freunde geworden",
-  "hook_sec": 3.5,
+  "hook": "POV: Deine Stube am ersten Tag und nach drei Monaten",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -218,6 +218,9 @@
       "skeptiker"
     ],
     "caption": "Tag 1: vier Fremde, vier Betten. Drei Monate später: ein Bett, ein Handy. Markier deine Stube.",
-    "aenderung": "Jeder stellt sich mit genau einem Satz vor, der Traktor wird zum Running Gag und der Zeitsprung läuft über ein einziges Stubenbild."
+    "aenderung": "Jeder stellt sich mit genau einem Satz vor, der Traktor wird zum Running Gag und der Zeitsprung läuft über ein einziges Stubenbild.",
+    "pov": "POV: Deine Stube am ersten Tag und nach drei Monaten",
+    "hook_alt": "Diese vier wären nie Freunde geworden",
+    "status_idee": "freigegeben"
   }
 }

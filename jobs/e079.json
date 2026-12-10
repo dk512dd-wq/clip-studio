@@ -193,6 +193,11 @@
       "erfahrener"
     ],
     "caption": "Er wollte Pilot werden und bekam eine Absage. Heute schraubt er an den Dingern.",
-    "aenderung": "Die Gegenfigur bekommt eine eigene Geschichte mit Rückblende, und die Kommentarfrage lädt abgelehnte Bewerber ein."
-  }
+    "aenderung": "Die Gegenfigur bekommt eine eigene Geschichte mit Rückblende, und die Kommentarfrage lädt abgelehnte Bewerber ein.",
+    "pov": "POV: Absage vom Karrierecenter",
+    "hook_alt": null,
+    "status_idee": "umschreiben"
+  },
+  "hook": "POV: Absage vom Karrierecenter",
+  "hook_sec": 5.0
 }

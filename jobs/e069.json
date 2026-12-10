@@ -1,8 +1,8 @@
 {
   "id": "e069",
   "title": "Der Kamerad mit dem Ordner",
-  "hook": "Alle lachen über seinen Ordner",
-  "hook_sec": 3.5,
+  "hook": "POV: Du kommst mit Ordner zur AGA und alle lachen",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -220,6 +220,9 @@
     "fakten_hinweis": "Genannt werden nur die geprüften Unterlagen Aufforderung zum Dienstantritt, Personalausweis und Impfpass. Was die Einheit darüber hinaus verlangt, steht in ihrem Schreiben. Dienstgrad des Geschäftszimmer-Soldaten (Oberfeldwebel) von Daniel gegenlesen lassen.",
     "neue_stimmen": [],
     "caption": "Erst lachen alle über den Ordner. Dann will jeder einer sein.",
-    "aenderung": "Schulz zeigt nur seine eigenen Unterlagen statt Kopien für alle, das bleibt glaubwürdig und macht ihn einmal zum Helden."
+    "aenderung": "Schulz zeigt nur seine eigenen Unterlagen statt Kopien für alle, das bleibt glaubwürdig und macht ihn einmal zum Helden.",
+    "pov": "POV: Du kommst mit Ordner zur AGA und alle lachen",
+    "hook_alt": "Alle lachen über seinen Ordner",
+    "status_idee": "freigegeben"
   }
 }

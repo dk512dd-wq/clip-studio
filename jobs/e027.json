@@ -1,8 +1,8 @@
 {
   "id": "e027",
   "title": "Der Ordner aus der Hölle",
-  "hook": "Er hat 14 Verträge unterschrieben",
-  "hook_sec": 3.5,
+  "hook": "POV: Dein Kamerad hat 14 Verträge und kennt keinen",
+  "hook_sec": 5.0,
   "cast": {
     "erfahrener": {
       "voice": "erfahrener",
@@ -204,6 +204,9 @@
       "entspannter"
     ],
     "caption": "14 Verträge im Ordner. Einen davon kennt er persönlich.",
-    "aenderung": "Das Blättern läuft als Zeitsprung (Minute 1, Minute 9), und der Erfahrene bewertet die Verträge bewusst offen."
+    "aenderung": "Das Blättern läuft als Zeitsprung (Minute 1, Minute 9), und der Erfahrene bewertet die Verträge bewusst offen.",
+    "pov": "POV: Dein Kamerad hat 14 Verträge und kennt keinen",
+    "hook_alt": "Er hat 14 Verträge unterschrieben",
+    "status_idee": "freigegeben"
   }
 }

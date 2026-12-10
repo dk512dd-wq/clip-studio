@@ -1,8 +1,8 @@
 {
   "id": "e037",
   "title": "Der Hauptfeldwebel lächelt",
-  "hook": "Der Hauptfeldwebel ist heute nett",
-  "hook_sec": 3.5,
+  "hook": "POV: Der Hauptfeld sagt freundlich Guten Morgen",
+  "hook_sec": 5.0,
   "cast": {
     "hfw": {
       "voice": "hfw",
@@ -226,6 +226,9 @@
       "entspannter"
     ],
     "caption": "Der Hauptfeldwebel lächelt. Die Stube hat drei Theorien. Alle falsch.",
-    "aenderung": "Drei Flüstertheorien als Dreierregel, das Wetter als falsche Fährte und der Skeptiker als dritte Stimme ergänzt."
+    "aenderung": "Drei Flüstertheorien als Dreierregel, das Wetter als falsche Fährte und der Skeptiker als dritte Stimme ergänzt.",
+    "pov": "POV: Der Hauptfeld sagt freundlich Guten Morgen",
+    "hook_alt": "Der Hauptfeldwebel ist heute nett",
+    "status_idee": "freigegeben"
   }
 }

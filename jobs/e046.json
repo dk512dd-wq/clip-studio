@@ -1,8 +1,8 @@
 {
   "id": "e046",
   "title": "Montag gegen Freitag",
-  "hook": "Montag gegen Freitag",
-  "hook_sec": 3.5,
+  "hook": "POV: Montag 6 Uhr gegen Freitag 12 Uhr",
+  "hook_sec": 5.0,
   "cast": {
     "rekrut": {
       "voice": "rekrut",
@@ -232,6 +232,9 @@
       "entspannter"
     ],
     "caption": "Montag sechs Uhr gegen Freitag zwölf Uhr. Schick das deiner Stube.",
-    "aenderung": "Der Wachposten kommentiert trocken beide Tage, der Kontrast läuft über zwei Bewegungsbilder und kurze Einblendungen."
+    "aenderung": "Der Wachposten kommentiert trocken beide Tage, der Kontrast läuft über zwei Bewegungsbilder und kurze Einblendungen.",
+    "pov": "POV: Montag 6 Uhr gegen Freitag 12 Uhr",
+    "hook_alt": "Montag gegen Freitag",
+    "status_idee": "freigegeben"
   }
 }

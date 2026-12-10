@@ -1,8 +1,8 @@
 {
   "id": "e078",
   "title": "Erwartung: Hubschrauber. Realität: Montag.",
-  "hook": "Wegen TikTok zum Bund?",
-  "hook_sec": 3.5,
+  "hook": "POV: Bundeswehr auf TikTok gegen dein echter Montag",
+  "hook_sec": 5.0,
   "cast": {
     "schulz_zivil": {
       "voice": "rekrut",
@@ -200,6 +200,9 @@
       "skeptiker"
     ],
     "caption": "Im Clip: Hubschrauber. Am Montag: Besen. Aktive Kameraden, was fehlt in den Clips?",
-    "aenderung": "Der Skeptiker übernimmt die Gegenrolle am Imbiss, der Wochenplan läuft als schnelle stumme Bilder und der Schluss bleibt positiv."
+    "aenderung": "Der Skeptiker übernimmt die Gegenrolle am Imbiss, der Wochenplan läuft als schnelle stumme Bilder und der Schluss bleibt positiv.",
+    "pov": "POV: Bundeswehr auf TikTok gegen dein echter Montag",
+    "hook_alt": "Wegen TikTok zum Bund?",
+    "status_idee": "freigegeben"
   }
 }
