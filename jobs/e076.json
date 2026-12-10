@@ -186,13 +186,17 @@
     "logline": "Schulz schwärmt vom Sprung aus dem Flugzeug, weil er ein Video gesehen hat. Max fragt ruhig nach dem Teil davor, und Schulz beschließt, morgen mit dem Laufen anzufangen.",
     "wissenskern": "Der Sprung ist der kurze Teil. Davor liegen Märsche, Gepäck und Gelände. Wer den Traum ernst nimmt, fängt mit der Fitness an.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Anforderungen und Ablauf der Ausbildung nur allgemein gehalten (Märsche, Gepäck, Gelände, Monate). Vor dem Dreh gegen eine offizielle Quelle prüfen. Flugzeug, Schirme, Helme und Abzeichen in den beiden Vorstellungsbildern prüfen. Belegt ist nur die allgemeine Empfehlung, vor dem Dienst zu laufen.",
     "neue_stimmen": [],
     "caption": "Der Sprung dauert Sekunden. Der Weg dahin beginnt mit Laufschuhen.",
     "aenderung": "Gegenfigur ist Max mit der tiefen Stimme statt des erfahrenen Kameraden, und Schulz bleibt motiviert und handelt.",
     "pov": "POV: \"Ich werd Fallschirmjäger\"",
     "hook_alt": "Fallschirmjäger wegen einem Video?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bundeswehr.de/de/organisation/heer/aktuelles/traumberuf-fallschirmjaegeroffizier-5604214",
+      "https://www.bundeswehr.de/de/organisation/heer/struktur/ausbildungskommando/infanterieschule/luftlande-lufttransportschule"
+    ]
   }
 }

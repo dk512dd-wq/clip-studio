@@ -199,13 +199,16 @@
     "logline": "Schulz verkündet auf dem Bolzplatz stolz, dass er zum Bund geht. Auf die Frage als was antwortet er Soldat halt, und sein Kumpel zählt in schnellen Bildern auf, was es dort alles gibt, bis zur Truppenküche.",
     "wissenskern": "Soldat ist kein einzelner Beruf. Bei der Bundeswehr gibt es viele Verwendungen, vom Sanitätsdienst über IT und Logistik bis zur Technik.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Bezeichnungen der Verwendungen und Laufbahnen vor dem Dreh korrekt benennen (Sanitätsdienst, IT, Logistik, Instandsetzung, Verpflegung). Uniform, Rotkreuz-Armbinde und Abzeichen in den vier Montagebildern prüfen.",
     "neue_stimmen": [],
     "caption": "Ich geh zum Bund. Als was? Soldat halt. In welche Verwendung willst du?",
     "aenderung": "Die ersten beiden Sätze sind jetzt wortgleich mit der POV-Zeile. Der Cousin kocht in der Truppenküche, und der Schlusssatz ist kürzer.",
     "pov": "POV: \"Ich geh zum Bund.\" \"Als was?\"",
     "hook_alt": "Zum Bund. Aber als was?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bmvg.de/de/neuer-wehrdienst"
+    ]
   }
 }

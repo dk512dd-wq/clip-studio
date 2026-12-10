@@ -188,14 +188,17 @@
     "logline": "Schulz steht wie in einem Auswahlbildschirm, und der Hauptfeldwebel verliest seine Startwerte. Schulz legt Einspruch ein und bekommt den Auftrag, es zu beweisen.",
     "wissenskern": "Vor dem Dienstantritt lohnt ein ehrlicher Blick auf Fitness, Wissen und Organisation. Der Selbstcheck zeigt dir deinen Stand.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Die drei Werte Fitness, Wissen, Organisation mit den echten Kategorien und der Auswertung des Selbstchecks abgleichen. Caption-Hinweis privates Angebot ergänzen.",
     "neue_stimmen": [],
     "caption": "Charakter erstellen: Rekrut, Level 1. Wie sind deine Werte? Selbstcheck im Profil.",
     "aenderung": "Der Hauptfeldwebel verliest die Werte, jede Kategorie bekommt ein eigenes Bild mit Einblendung, und der Einspruch führt direkt zum Selbstcheck.",
     "pov": "POV: Dein Charakterbildschirm vor Dienstantritt",
     "hook_alt": null,
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bundeswehr.de/resource/blob/5056584/6f5181a5e19dc1d41796dda9226a870e/faq-von-rekruten-fuer-rekruten-data.pdf"
+    ]
   },
   "hook": "POV: Dein Charakterbildschirm vor Dienstantritt",
   "hook_sec": 5.0

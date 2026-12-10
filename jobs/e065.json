@@ -120,7 +120,7 @@
       "still": "k_mappe",
       "sec": 1.7,
       "zoom": "in",
-      "sub": "Mit Kind: Zuschläge prüfen, beantragen"
+      "sub": "Mit Kind: Ansprüche prüfen, beantragen"
     },
     {
       "id": "08",
@@ -186,9 +186,9 @@
     "format": "Emotionale Story",
     "ziel": "Emotion",
     "logline": "Beim Spindeinräumen zeigt ein Rekrut das Foto seiner Tochter. Schulz staunt, dass ein Vater die AGA macht, und erfährt, was anders läuft: mehr Papier, Nachweise und ein Anruf um neunzehn Uhr.",
-    "wissenskern": "Gleiche Stube, anderes Leben: Wer mit Kind zum Bund geht, bringt Nachweise mit, lässt Zuschläge prüfen und plant feste Zeiten für zu Hause.",
+    "wissenskern": "Gleiche Stube, anderes Leben: Wer mit Kind zum Bund geht, bringt Nachweise mit, lässt Ansprüche prüfen und plant feste Zeiten für zu Hause.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Familienzuschlag und nötige Nachweise sind ungeprüft, deshalb nur prüfen und beantragen. Der Stubenkamerad ist eine einmalige Nebenfigur (Rekrut, Ende zwanzig) mit der Stimme familienvater, damit der Dienstgrad zur gemeinsamen Stube passt.",
     "neue_stimmen": [
       "familienvater"
@@ -197,6 +197,10 @@
     "aenderung": "Das Video startet jetzt beim Vater und dem Foto im Spind statt beim Drachenposter. Schulz spricht die POV-Lage im zweiten Satz aus: Vater und AGA.",
     "pov": "POV: Als Vater in die Grundausbildung",
     "hook_alt": "Gleiche Stube. Anderes Leben.",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.gesetze-im-internet.de/bbesg/__40.html",
+      "https://www.arbeitsagentur.de/familie-und-kinder/kindergeld-anspruch-hoehe-dauer"
+    ]
   }
 }

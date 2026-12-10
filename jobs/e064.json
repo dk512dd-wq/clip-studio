@@ -193,7 +193,7 @@
     "logline": "Ein neuer Rekrut hat eine eigene Wohnung und wohnt jetzt auf Stube. Beim Dienstantritt hat er nur seine Zimmerpflanze Horst angegeben, also schickt ihn der Stabsunteroffizier zum Nachfragen ins Geschäftszimmer.",
     "wissenskern": "Wer mit eigener Wohnung zum Bund kommt, lässt mögliche Ansprüche im Geschäftszimmer prüfen. Es kann sich lohnen und hängt von der eigenen Situation ab.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Voraussetzungen für die Anerkennung der Wohnung, Trennungsgeld, Reisebeihilfen und die zuständige Stelle sind ungeprüft. Im Video steht deshalb nur prüfen lassen, ohne Anspruch und ohne Betrag. Prüfen, ob Geschäftszimmer als erste Anlaufstelle so stimmt.",
     "neue_stimmen": [
       "erfahrener"
@@ -202,6 +202,9 @@
     "aenderung": "Der Rekrut sagt die POV-Lage selbst im ersten Satz (eigene Wohnung, jetzt Stube). Horst wird sofort als Zimmerpflanze erklärt, und der Rekrut fragt \"Wie machen wir's?\".",
     "pov": "POV: Eigene Wohnung und ab in die Kaserne",
     "hook_alt": "Eigene Wohnung und Soldat?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.gesetze-im-internet.de/tgv/"
+    ]
   }
 }

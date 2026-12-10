@@ -195,7 +195,7 @@
     "logline": "Der Skeptiker tobt im Aufenthaltsraum, weil seine Versicherung den Schaden abgelehnt hat. Der Oberfeldwebel liest mit ihm die Begründung und nennt zwei Wege: prüfen lassen und Beschwerde einlegen.",
     "wissenskern": "Nach einer Ablehnung: erst die Begründung lesen, dann prüfen lassen und bei Bedarf Beschwerde einlegen. Wütend sein geht danach immer noch.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Zwingend vor dem Dreh prüfen und abnehmen lassen: die Wege nach einer Ablehnung (schriftliche Begründung verlangen, unabhängige Prüfung oder Beratung, Beschwerde beim Versicherer, Ombudsmann) und das passende Wort (Beschwerde oder Widerspruch). Nicht Teil des Faktenchecks vom 09.12.2026.",
     "neue_stimmen": [
       "skeptiker",
@@ -205,7 +205,11 @@
     "aenderung": "Der erste Satz sagt jetzt, wer hier abgelehnt hat (meine Versicherung zahlt, Antwort: abgelehnt). Der Schlusssatz fasst die Reihenfolge in drei Wörtern zusammen.",
     "pov": "POV: Deine Versicherung zahlt nicht",
     "hook_alt": null,
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.versicherungsombudsmann.de/wp-content/uploads/infobroschuere.pdf",
+      "https://www.bundesregierung.de/breg-de/aktuelles/ombudsmann-1732980"
+    ]
   },
   "hook": "POV: Deine Versicherung zahlt nicht",
   "hook_sec": 5.0

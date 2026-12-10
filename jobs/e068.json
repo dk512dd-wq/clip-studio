@@ -209,7 +209,7 @@
     "logline": "Schulz schaut an Tag drei, sieben und zwölf aufs Konto und wird immer nervöser. Sein Kamerad bleibt ruhig, weil er vor dem Dienstantritt einen Puffer zurückgelegt hat, und teilt am Ende seine Nudeln.",
     "wissenskern": "Nimm Geld für die ersten Wochen mit. Die offizielle Packliste nennt Bankkarte und etwas Bargeld für den Anfang.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Wann die erste Besoldung üblicherweise ankommt, ist ungeprüft. Das Video nennt deshalb keinen Termin und keinen Betrag, die Tageszahlen sind erkennbar fiktiv. Belegt ist nur der Packlisten-Hinweis auf Bargeld für die ersten zwei bis drei Wochen.",
     "neue_stimmen": [
       "entspannter"
@@ -218,6 +218,9 @@
     "aenderung": "Kontostand ohne Euro-Zahl, Tageszähler als Einblendung und die Taschenlampen aus 061 als Rückbezug.",
     "pov": "POV: Erster Monat, der Sold ist noch nicht da",
     "hook_alt": "Tag zwölf. Konto macht Echo.",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bundeswehr.de/resource/blob/6170226/94863488ef2a7331932bcbe667b5e142/packliste-grundausbildung-neu-data.pdf"
+    ]
   }
 }

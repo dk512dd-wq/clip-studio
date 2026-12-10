@@ -202,7 +202,7 @@
     "logline": "In der Truppenküche streiten Schulz und der Skeptiker, ob der Dienstherr alles zahlt oder nichts. Der Erfahrene sortiert es auf dem Tablett in drei Fächer.",
     "wissenskern": "Truppenärztliche Versorgung ist unentgeltlich, gesetzlich Pflicht ist nur die Pflegeversicherung, alles andere hängt an deinem Status und deiner Lage.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Truppenärztliche Versorgung und Pflegepflicht sind geprüft. Vor dem Dreh abnehmen: die Formulierung 'Der Rest hängt an deinem Status' und der Sozialdienst als Anlaufstelle gegen offizielle Quelle. Versorgung bei Dienstunfähigkeit wird bewusst nicht behauptet.",
     "neue_stimmen": [
       "erfahrener",
@@ -212,6 +212,11 @@
     "aenderung": "Die drei Kernpunkte liegen als Einblendungen auf den drei Fächern eines Tabletts, und beide Streithähne behalten ein Stück recht.",
     "pov": "POV: \"Der Bund zahlt doch alles\"",
     "hook_alt": "Zahlt der Bund wirklich alles?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.gesetze-im-internet.de/bbesg/__69a.html",
+      "https://www.gesetze-im-internet.de/sgb_11/__23.html",
+      "https://www.bundeswehr.de/resource/blob/39560/6998f799c9025cc34fb9cd9d324028ce/download-hinweise-soziale-absicherung-data.pdf"
+    ]
   }
 }

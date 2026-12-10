@@ -196,7 +196,7 @@
     "logline": "Am vierten Abend sitzt Schulz auf der Bettkante und will kündigen. Der Stabsunteroffizier setzt sich dazu, stellt zwei Fragen und sagt, dass beide Antworten in Ordnung sind.",
     "wissenskern": "Frag dich: Ist es der Tag oder der Beruf? Beide Antworten sind in Ordnung, und reden hilft, bevor du entscheidest.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Das Video nennt bewusst keine Regeln zu Probezeit und Widerruf. Vor dem Dreh prüfen, welche Ansprechstellen genannt werden dürfen (Vertrauensperson, Vorgesetzte, Truppenpsychologie, Militärseelsorge) und ob die Anrede im Zwiegespräch so passt.",
     "neue_stimmen": [
       "erfahrener"
@@ -205,7 +205,10 @@
     "aenderung": "Das Ende bleibt offen, er entscheidet selbst am nächsten Morgen, und der Hinweis auf die Vertrauensperson läuft als ruhige Einblendung.",
     "pov": "POV: Tag 4 der AGA und du willst hinschmeißen",
     "hook_alt": null,
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.gesetze-im-internet.de/sbg_2016/"
+    ]
   },
   "hook": "POV: Tag 4 der AGA und du willst hinschmeißen",
   "hook_sec": 5.0

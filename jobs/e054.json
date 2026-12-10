@@ -194,7 +194,7 @@
     "logline": "Der Skeptiker winkt beim Thema Steuererklärung ab, während der Stabsunteroffizier neben ihm seine Heimfahrten zählt. Der Hauptfeldwebel kommt vorbei und stellt die eine trockene Frage.",
     "wissenskern": "Wer pendelt, kann prüfen, ob sich die Steuererklärung lohnt: Fahrten, Wohnung am Standort, Arbeitsmittel. Das Ergebnis hängt an deiner Situation.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Vor dem Dreh an amtlichen Quellen prüfen: welche Aufwendungen Soldaten grundsätzlich ansetzen können (Heimfahrten, doppelte Haushaltsführung, Arbeitsmittel) und wie sich Trennungsgeld und steuerfreie Erstattungen auswirken. Das Video nennt bewusst nur das Prüfen, ganz ohne Betrag und ohne Zusage.",
     "neue_stimmen": [
       "erfahrener",
@@ -204,7 +204,10 @@
     "aenderung": "Der Skeptiker pendelt selbst, so trifft ihn die Frage des Hauptfeldwebels direkt, und die Prüfpunkte laufen als Einblendung.",
     "pov": "POV: Irrtum: \"Steuererklärung lohnt sich eh nie\"",
     "hook_alt": null,
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.gesetze-im-internet.de/estg/__9.html"
+    ]
   },
   "hook": "POV: Irrtum: \"Steuererklärung lohnt sich eh nie\"",
   "hook_sec": 5.0

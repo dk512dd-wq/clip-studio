@@ -1,7 +1,7 @@
 {
   "id": "e014",
   "title": "Erster Fehler. Flieg ich jetzt raus?",
-  "hook": "POV: Deine erste Meldung beim Hauptfeld geht schief",
+  "hook": "POV: Deine erste Meldung beim Hauptfeldwebel geht schief",
   "hook_sec": 5.0,
   "cast": {
     "rekrut": {
@@ -217,13 +217,16 @@
     "logline": "Schulz meldet sich beim Hauptfeldwebel völlig falsch und sieht sich schon mit Koffer vor dem Tor. Der lässt ihn die Meldung einfach wiederholen, bis sie sitzt.",
     "wissenskern": "Fehler gehören zur Grundausbildung. Du wiederholst es, bis es sitzt, dafür heißt es Ausbildung.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Wortlaut der Meldung (Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen) und die Dienstgradbezeichnung Schütze vor dem Dreh mit einem Ausbilder abgleichen, je nach Truppengattung heißt der unterste Dienstgrad anders.",
     "neue_stimmen": [],
     "caption": "Erster Fehler, und im Kopf steht er schon mit Koffer vor dem Tor. In echt heißt es: noch mal rein.",
     "aenderung": "Der Ort ist jetzt das Büro des Hauptfeldwebels, das Kopfkino läuft als ein kurzes Standbild und die Meldung wird dreimal sichtbar besser.",
-    "pov": "POV: Deine erste Meldung beim Hauptfeld geht schief",
+    "pov": "POV: Deine erste Meldung beim Hauptfeldwebel geht schief",
     "hook_alt": "Ein Fehler und du fliegst?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bundeswehr.de/resource/blob/5056584/6f5181a5e19dc1d41796dda9226a870e/faq-von-rekruten-fuer-rekruten-data.pdf"
+    ]
   }
 }

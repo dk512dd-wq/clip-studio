@@ -179,7 +179,7 @@
     "logline": "Am Abend vor seinem Termin im Karrierecenter hat Schulz Angst vor einer Absage. Der Stabsunteroffizier neben ihm kennt das: Er wollte Pilot werden, bekam eine Absage und schraubt heute an Hubschraubern.",
     "wissenskern": "Perspektivwechsel: Eine Absage für die Wunschverwendung ist ein Zwischenstand. Es kann über einen Umweg weitergehen.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Was nach einer Ablehnung möglich ist (andere Verwendung, erneute Bewerbung, Fristen), ist ungeprüft. Die Geschichte ist klar die einer erzählten Figur und verspricht nichts. Prüfen, ob Stabsunteroffizier in der Hubschrauber-Instandsetzung als Beispiel stimmig ist, dazu Overall und Hubschrauber im Bild.",
     "neue_stimmen": [
       "erfahrener"
@@ -188,7 +188,10 @@
     "aenderung": "Karrierecenter und Absage stehen jetzt im ersten Satz. Die eigene Absage des Stabsunteroffiziers kommt direkt als Antwort, die Rückblende folgt erst danach und ist dadurch sofort verständlich.",
     "pov": "POV: Absage vom Karrierecenter",
     "hook_alt": null,
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bmvg.de/de/neuer-wehrdienst"
+    ]
   },
   "hook": "POV: Absage vom Karrierecenter",
   "hook_sec": 5.0

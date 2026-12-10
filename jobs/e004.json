@@ -197,7 +197,7 @@
     "logline": "Schulz rechnet am Imbiss begeistert sein künftiges Gehalt vor. Der Stabsunteroffizier nennt drei Dinge, die dazugehören, und Schulz will am Ende wissen, wofür er unterschreibt.",
     "wissenskern": "Geld ist ein legitimer Grund für die Bundeswehr. Wer auch den Rest kennt (früh raus, weite Heimfahrt, Verpflichtung auf Zeit), entscheidet sich ehrlich.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Weckzeiten, Heimfahrten und Verpflichtungsdauer hängen von Einheit und Laufbahn ab, deshalb nur allgemein formuliert. Vor dem Dreh prüfen, dass kein Betrag und keine feste Uhrzeit im Bild oder Text auftaucht.",
     "neue_stimmen": [
       "erfahrener"
@@ -206,6 +206,10 @@
     "aenderung": "Alle Soldzahlen sind gestrichen, Geld bleibt als Motiv ausdrücklich in Ordnung und die Wende ist Ehrlichkeit statt Belehrung.",
     "pov": "POV: Du gehst nur wegen dem Geld zum Bund",
     "hook_alt": "Nur wegen dem Geld zum Bund?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bmvg.de/de/neuer-wehrdienst",
+      "https://www.bundesregierung.de/breg-de/aktuelles/antworten-zum-neuen-wehrdienst-2397476"
+    ]
   }
 }

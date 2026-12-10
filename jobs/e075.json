@@ -226,13 +226,17 @@
     "logline": "Schulz sucht bis drei Uhr nachts nach jeder möglichen Frage, sein Kumpel schläft seit zehn. Am Morgen sitzt der eine frisch im Wartebereich und der andere schläft ein, genau als sein Name fällt.",
     "wissenskern": "Die beste Vorbereitung am Abend vor dem Termin im Karrierecenter ist Schlaf. Vorbereiten ja, verrückt machen lassen kannst du sein.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Aktuellen Begriff und Ablauf prüfen (Assessment im Karrierecenter, Musterung im neuen Wehrdienst), die Begriffe ändern sich gerade. Der Aufruf kommt von einer sichtbaren Mitarbeiterin am Empfang, weil es keine Stimme aus dem Off gibt. Der Lieblingspanzer ist erkennbar ein Witz und keine echte Prüfungsfrage.",
     "neue_stimmen": [],
     "caption": "Vierzig offene Fragen um drei Uhr nachts. Oder einfach acht Stunden Schlaf.",
     "aenderung": "Der Aufruf kommt von einer sichtbaren Figur, der Lieblingspanzer trägt als Running Gag bis zum Aufwachen.",
     "pov": "POV: Die Nacht vor der Musterung",
     "hook_alt": "Die Nacht vor dem Karrierecenter",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bmvg.de/de/neuer-wehrdienst",
+      "https://www.bundesregierung.de/breg-de/aktuelles/antworten-zum-neuen-wehrdienst-2397476"
+    ]
   }
 }

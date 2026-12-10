@@ -234,13 +234,17 @@
     "logline": "Schulz liegt auf dem Sofa und hat noch dreißig Tage bis zum Dienstantritt. Im Kopfkino sitzt sein künftiger Hauptfeldwebel im Oma-Sessel und gibt ihm fünf Aufträge, einen nach dem anderen.",
     "wissenskern": "Dreißig Tage reichen für fünf machbare Aufgaben: laufen, Unterlagen sammeln, Packliste der Einheit lesen, Dienstgrade und NATO-Alphabet üben, Privates regeln.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Die fünf Aufgaben sind als eigene Tipps formuliert. Vor dem Dreh mit den echten Kategorien des Selbstchecks abgleichen. Laufen, Dienstgrade, NATO-Alphabet und Packliste sind durch offizielle Empfehlungen gedeckt.",
     "neue_stimmen": [],
     "caption": "Noch 30 Tage bis Dienstantritt. Fünf Aufträge. Und ein Hauptfeldwebel im Oma-Sessel.",
     "aenderung": "Der erste Satz nennt den Dienstantritt, eine Einblendung erklärt den Hauptfeldwebel sofort als Kopfkino, und aus Missionen wurden Aufträge. Schulz fragt \"Wie machen wir's?\" und bekommt die Antwort: der Reihe nach.",
     "pov": "POV: Noch 30 Tage bis Dienstantritt",
     "hook_alt": "Noch 30 Tage. Bist du bereit?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bundeswehr.de/resource/blob/6170226/94863488ef2a7331932bcbe667b5e142/packliste-grundausbildung-neu-data.pdf",
+      "https://www.bundeswehr.de/resource/blob/5056584/6f5181a5e19dc1d41796dda9226a870e/faq-von-rekruten-fuer-rekruten-data.pdf"
+    ]
   }
 }

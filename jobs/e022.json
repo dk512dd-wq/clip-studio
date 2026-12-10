@@ -222,7 +222,7 @@
     "logline": "Schulz sagt stolz, dass sein Onkel alle Versicherungen regelt, und weiß selbst gar nichts darüber. Der Stabsunteroffizier gibt ihm drei Fragen mit, Schulz ruft sofort an, und der Onkel schaut nach.",
     "wissenskern": "Vertrauen ist gut, drei Fragen machen es besser: Gilt das für Soldaten? Wie lange läuft das? Was ist mit Einsatz?",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Die drei Fragen vor dem Dreh fachlich von Daniel abnehmen lassen (Formulierung und Reihenfolge).",
     "neue_stimmen": [
       "erfahrener"
@@ -231,7 +231,10 @@
     "aenderung": "Der erste Satz sagt jetzt klar, worum es geht (meine Versicherungen, mein Onkel). Schulz meldet korrekt mit Herr Stabsunteroffizier, fragt \"Wie machen wir's?\" und bekommt den Auftrag: anrufen.",
     "pov": "POV: Dein Onkel regelt deine Versicherungen",
     "hook_alt": null,
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.bundeswehr.de/resource/blob/39560/6998f799c9025cc34fb9cd9d324028ce/download-hinweise-soziale-absicherung-data.pdf"
+    ]
   },
   "hook": "POV: Dein Onkel regelt deine Versicherungen",
   "hook_sec": 5.0

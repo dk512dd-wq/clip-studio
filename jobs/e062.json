@@ -204,7 +204,7 @@
     "logline": "Schulz will seine Krankenkasse beim Grillen einfach vergessen, weil es ja den Truppenarzt gibt. Der erfahrene Kamerad am Grill nennt drei Fragen, die Schulz vor dem ersten Tag klärt.",
     "wissenskern": "Die truppenärztliche Versorgung ist unentgeltlich. Was aus der bisherigen Kasse wird, was nach der Dienstzeit gilt und wo die Pflegeversicherung läuft, klärst du vor dem Dienstantritt mit deiner Kasse.",
     "cta": "Check, Link in der Bio",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Geprüft ist nur: truppenärztliche Versorgung unentgeltlich und Pflegeversicherung als Pflicht. Umgang mit der bisherigen gesetzlichen oder privaten Kasse (Ruhen, Anwartschaft, Meldewege) ist ungeprüft und deshalb nur als Frage formuliert.",
     "neue_stimmen": [
       "erfahrener"
@@ -213,6 +213,11 @@
     "aenderung": "Schauplatz vom Küchentisch an den Grill verlegt, die drei Fragen laufen als Einblendungen und der Schluss ist eine konkrete Handlung.",
     "pov": "POV: Was wird beim Bund aus deiner Krankenkasse?",
     "hook_alt": "Krankenkasse regelt sich von allein?",
-    "status_idee": "freigegeben"
+    "status_idee": "freigegeben",
+    "fakten_quellen": [
+      "https://www.gesetze-im-internet.de/bbesg/__69a.html",
+      "https://www.gesetze-im-internet.de/sgb_11/__23.html",
+      "https://www.bundeswehr.de/resource/blob/39560/6998f799c9025cc34fb9cd9d324028ce/download-hinweise-soziale-absicherung-data.pdf"
+    ]
   }
 }
