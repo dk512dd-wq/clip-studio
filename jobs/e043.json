@@ -137,7 +137,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_bett",
-      "line": "[high-pitched whisper, panicking] Mit ihm drauf?",
+      "line": "[high-pitched whisper, panicking] Mit ihm drauf? Wie machen wir's?",
       "acting": "whispers, eyes even wider, shakes his head fast"
     },
     {
@@ -197,7 +197,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_morgen",
-      "line": "[deadpan] Wer schnarcht bei euch? Markiert ihn.",
+      "line": "[deadpan] Wer schnarcht auf eurer Stube? Markiert ihn.",
       "acting": "stares into the camera, slow tired nod"
     },
     {
