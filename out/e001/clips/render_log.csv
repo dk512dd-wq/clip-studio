@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.84,97,480x832,4,113,ok,quelle=2026-12-10-07h57m16s_seed42_the blond young man around twenty with messy blond hair in a plain black t-shirt sitting on a sofa h.mp4
+02,talk,infinitetalk,1.66,45,480x832,4,24,ok,"quelle=2026-12-10-07h57m41s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+03,talk,infinitetalk,2.19,57,480x832,4,31,ok,quelle=2026-12-10-07h58m12s_seed42_the blond young man around twenty with messy blond hair in a plain black t-shirt sitting on a sofa h.mp4
+05,talk,infinitetalk,2.87,73,480x832,4,41,ok,"quelle=2026-12-10-07h58m54s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+06,talk,infinitetalk,2.35,61,480x832,4,33,ok,"quelle=2026-12-10-07h59m28s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+09,talk,infinitetalk,2.45,65,480x832,4,36,ok,quelle=2026-12-10-08h00m04s_seed42_the blond young man around twenty with messy blond hair in a plain black t-shirt holding one single.mp4
+11,talk,infinitetalk,2.56,69,480x832,4,39,ok,"quelle=2026-12-10-08h00m44s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+12,talk,infinitetalk,3.60,93,480x832,4,59,ok,quelle=2026-12-10-08h01m43s_seed42_the blond young man around twenty with messy blond hair in a plain black t-shirt sitting on a sofa h.mp4
+13,talk,infinitetalk,3.42,89,480x832,4,57,ok,"quelle=2026-12-10-08h02m41s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+08,motion,i2v,4.00,65,480x832,4,51,ok,"quelle=2026-12-10-08h03m43s_seed42_The blond young man puts the controller down, leans over and pulls one index card out of the stack,.mp4"
