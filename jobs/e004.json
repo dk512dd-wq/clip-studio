@@ -1,208 +1,208 @@
 {
- "id": "e004",
- "title": "Nur wegen dem Geld zum Bund",
- "hook": "Nur wegen dem Geld zum Bund?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
+  "id": "e004",
+  "title": "Nur wegen dem Geld zum Bund",
+  "hook": "Nur wegen dem Geld zum Bund?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_schulz_imbiss": {
-   "prompt": "Medium close-up of the young man in a grey hoodie at a standing table in front of a kebab shop in the evening, a doner kebab in one hand and a smartphone held up in the other, excited shining eyes, neon light, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_schulz_imbiss": {
+      "prompt": "Medium close-up of the young man in a grey hoodie at a standing table in front of a kebab shop in the evening, a doner kebab in one hand and a smartphone held up in the other, excited shining eyes, neon light, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_imbiss": {
+      "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, leaning on a standing table in front of a kebab shop in the evening with a tray of fries, friendly knowing smile, neon light, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy_rechner": {
+      "prompt": "Close-up of a hand holding a smartphone with a calculator app full of green plus signs and coins icons, no readable text, a doner kebab in the other hand, neon light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_schluckt": {
+      "prompt": "Close-up of the young man in a grey hoodie frozen with a doner kebab halfway to his mouth, eyes wide, slowly blinking, mouth closed, neon light",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tisch": {
+      "prompt": "Wide shot of a small kebab shop at night with glowing neon signs without readable text, the young man in a grey hoodie and the soldier in Flecktarn uniform standing at a round standing table with kebab and fries, seen from the side",
+      "refs": [
+        "@schulz_zivil",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_denkt": {
+      "prompt": "Medium close-up of the young man in a grey hoodie at the standing table, phone lowered, doner put down, thoughtful determined look, chin up, neon light, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_pommes": {
+      "prompt": "Close-up of a tray of fries on a round standing table at night, one hand in a Flecktarn sleeve pushing the tray across the table toward a hand in a grey hoodie sleeve, neon reflections",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_erf_imbiss": {
-   "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, leaning on a standing table in front of a kebab shop in the evening with a tray of fries, friendly knowing smile, neon light, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handy_rechner": {
-   "prompt": "Close-up of a hand holding a smartphone with a calculator app full of green plus signs and coins icons, no readable text, a doner kebab in the other hand, neon light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_schluckt": {
-   "prompt": "Close-up of the young man in a grey hoodie frozen with a doner kebab halfway to his mouth, eyes wide, slowly blinking, mouth closed, neon light",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tisch": {
-   "prompt": "Wide shot of a small kebab shop at night with glowing neon signs without readable text, the young man in a grey hoodie and the soldier in Flecktarn uniform standing at a round standing table with kebab and fries, seen from the side",
-   "refs": [
-    "@schulz_zivil",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_denkt": {
-   "prompt": "Medium close-up of the young man in a grey hoodie at the standing table, phone lowered, doner put down, thoughtful determined look, chin up, neon light, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_pommes": {
-   "prompt": "Close-up of a tray of fries on a round standing table at night, one hand in a Flecktarn sleeve pushing the tray across the table toward a hand in a grey hoodie sleeve, neon reflections",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_imbiss",
-   "line": "[excited, fast] Ich geh nur wegen dem Geld.",
-   "acting": "excited, shakes the phone like a trophy"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_imbiss",
-   "line": "[warm, amused] Guter Grund. Rechne mal weiter.",
-   "acting": "amused, points at the phone with a fry"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_imbiss",
-   "line": "[cheerful, fast] Festes Gehalt. Jeden Monat. Läuft.",
-   "acting": "counts on his fingers with the kebab hand"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_handy_rechner",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Seine Rechnung: nur Plus"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_imbiss",
-   "line": "[warm, fast] Dazu kommt: Wecken vor der Sonne.",
-   "acting": "raises one finger, friendly"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_imbiss",
-   "line": "[knowing smile] Heimfahrt am Wochenende. Quer durchs Land.",
-   "acting": "raises a second finger, draws a long line in the air"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_imbiss",
-   "line": "[calm, warm] Und du verpflichtest dich. Auf Zeit.",
-   "acting": "raises a third finger, calm look"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_schulz_schluckt",
-   "sec": 1.1
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_tisch",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Geld ist ein Grund. Kenn auch den Rest."
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_denkt",
-   "line": "[high-pitched, thoughtful] Okay. Geld bleibt ein guter Grund.",
-   "acting": "thinks, nods slowly"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_denkt",
-   "line": "[determined, bright] Aber ich will wissen, wofür.",
-   "acting": "determined, taps the table once"
-  },
-  {
-   "id": "12",
-   "kind": "motion",
-   "still": "k_pommes",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The hand in the Flecktarn sleeve pushes the tray of fries across the table, the hand in the hoodie sleeve takes one fry and lifts it like a toast"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_imbiss",
-   "line": "[cheerful, to camera] Und ihr? Warum seid ihr zum Bund?",
-   "acting": "looks into the camera, open hand gesture"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_denkt",
-   "line": "[cheerful, to camera] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_tisch",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_imbiss",
+      "line": "[excited, fast] Ich geh nur wegen dem Geld.",
+      "acting": "excited, shakes the phone like a trophy"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_imbiss",
+      "line": "[warm, amused] Guter Grund. Rechne mal weiter.",
+      "acting": "amused, points at the phone with a fry"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_imbiss",
+      "line": "[cheerful, fast] Festes Gehalt. Jeden Monat. Läuft.",
+      "acting": "counts on his fingers with the kebab hand"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_handy_rechner",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Seine Rechnung: nur Plus"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_imbiss",
+      "line": "[warm, fast] Dazu kommt: Wecken vor der Sonne.",
+      "acting": "raises one finger, friendly"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_imbiss",
+      "line": "[knowing smile] Heimfahrt am Wochenende. Quer durchs Land.",
+      "acting": "raises a second finger, draws a long line in the air"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_imbiss",
+      "line": "[calm, warm] Und du verpflichtest dich. Auf Zeit.",
+      "acting": "raises a third finger, calm look"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_schulz_schluckt",
+      "sec": 1.1
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_tisch",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Geld ist ein Grund. Kenn auch den Rest."
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_denkt",
+      "line": "[high-pitched, thoughtful] Okay. Geld bleibt ein guter Grund.",
+      "acting": "thinks, nods slowly"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_denkt",
+      "line": "[determined, bright] Aber ich will wissen, wofür.",
+      "acting": "determined, taps the table once"
+    },
+    {
+      "id": "12",
+      "kind": "motion",
+      "still": "k_pommes",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The hand in the Flecktarn sleeve pushes the tray of fries across the table, the hand in the hoodie sleeve takes one fry and lifts it like a toast"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_imbiss",
+      "line": "[cheerful, to camera] Und ihr? Warum seid ihr zum Bund?",
+      "acting": "looks into the camera, open hand gesture"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_denkt",
+      "line": "[cheerful, to camera] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "004",
-  "original_titel": "Nur wegen dem Geld zum Bund",
-  "kategorie": "A",
-  "format": "Perspektivdialog",
-  "ziel": "Vertrauen",
-  "logline": "Schulz rechnet am Imbiss begeistert sein künftiges Gehalt vor. Der Stabsunteroffizier nennt drei Dinge, die dazugehören, und Schulz will am Ende wissen, wofür er unterschreibt.",
-  "wissenskern": "Geld ist ein legitimer Grund für die Bundeswehr. Wer auch den Rest kennt (früh raus, weite Heimfahrt, Verpflichtung auf Zeit), entscheidet sich ehrlich.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Weckzeiten, Heimfahrten und Verpflichtungsdauer hängen von Einheit und Laufbahn ab, deshalb nur allgemein formuliert. Vor dem Dreh prüfen, dass kein Betrag und keine feste Uhrzeit im Bild oder Text auftaucht.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Er geht nur wegen dem Geld zum Bund. Guter Grund, sagt der Stabsunteroffizier, und rechnet weiter.",
-  "aenderung": "Alle Soldzahlen sind gestrichen, Geld bleibt als Motiv ausdrücklich in Ordnung und die Wende ist Ehrlichkeit statt Belehrung."
- }
+  "endcard": {
+    "still": "k_tisch",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "004",
+    "original_titel": "Nur wegen dem Geld zum Bund",
+    "kategorie": "A",
+    "format": "Perspektivdialog",
+    "ziel": "Vertrauen",
+    "logline": "Schulz rechnet am Imbiss begeistert sein künftiges Gehalt vor. Der Stabsunteroffizier nennt drei Dinge, die dazugehören, und Schulz will am Ende wissen, wofür er unterschreibt.",
+    "wissenskern": "Geld ist ein legitimer Grund für die Bundeswehr. Wer auch den Rest kennt (früh raus, weite Heimfahrt, Verpflichtung auf Zeit), entscheidet sich ehrlich.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Weckzeiten, Heimfahrten und Verpflichtungsdauer hängen von Einheit und Laufbahn ab, deshalb nur allgemein formuliert. Vor dem Dreh prüfen, dass kein Betrag und keine feste Uhrzeit im Bild oder Text auftaucht.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Er geht nur wegen dem Geld zum Bund. Guter Grund, sagt der Stabsunteroffizier, und rechnet weiter.",
+    "aenderung": "Alle Soldzahlen sind gestrichen, Geld bleibt als Motiv ausdrücklich in Ordnung und die Wende ist Ehrlichkeit statt Belehrung."
+  }
 }

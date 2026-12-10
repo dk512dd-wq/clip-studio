@@ -1,213 +1,213 @@
 {
- "id": "e061",
- "title": "Drei Taschenlampen, null Ausweis",
- "hook": "POV: Du hast an alles gedacht",
- "hook_sec": 3.5,
- "cast": {
-  "hfw": {
-   "voice": "hfw",
-   "ref": "hfw.png",
-   "soldier": true,
-   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel"
+  "id": "e061",
+  "title": "Drei Taschenlampen, null Ausweis",
+  "hook": "POV: Du hast an alles gedacht",
+  "hook_sec": 3.5,
+  "cast": {
+    "hfw": {
+      "voice": "hfw",
+      "ref": "hfw.png",
+      "soldier": true,
+      "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel"
+    },
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    }
   },
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
-  }
- },
- "stills": {
-  "k_hfw": {
-   "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing at a barracks gate in the early morning, arms behind his back, strict look into the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_hfw": {
+      "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing at a barracks gate in the early morning, arms behind his back, strict look into the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_stolz": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie with a huge overstuffed backpack at a barracks gate, proudly holding three flashlights fanned out like playing cards, big proud grin, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rucksack": {
+      "prompt": "Close-up of an open overstuffed backpack on the asphalt, flashlights, a rope, a compass, snack bars and a camping mug spilling out, no readable text, morning light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw_hand": {
+      "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps at a barracks gate holding out one open hand expectantly, one eyebrow raised, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_sucht": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a barracks gate patting his hoodie pockets with both hands, wide panicked eyes, sweat drop, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tor": {
+      "prompt": "Wide shot of a German army barracks gate with barrier and guard house in the early morning, a young man in a grey hoodie with a huge backpack standing in front of a stern sergeant in Flecktarn uniform, seen from the side, no readable text on any sign, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the stern sergeant is a Hauptfeldwebel with one double-lined head chevron pointing up inside a closed braid border on both shoulder straps",
+      "refs": [
+        "@schulz_zivil",
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw_kamera": {
+      "prompt": "Close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps holding three flashlights in one hand, staring completely deadpan straight into the camera, mouth closed, barracks gate blurred behind him, only one person in the picture, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_einsicht": {
+      "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a barracks gate, sheepish thoughtful face, scratching the back of his head, small embarrassed smile, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_schulz_stolz": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie with a huge overstuffed backpack at a barracks gate, proudly holding three flashlights fanned out like playing cards, big proud grin, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rucksack": {
-   "prompt": "Close-up of an open overstuffed backpack on the asphalt, flashlights, a rope, a compass, snack bars and a camping mug spilling out, no readable text, morning light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw_hand": {
-   "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps at a barracks gate holding out one open hand expectantly, one eyebrow raised, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_sucht": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a barracks gate patting his hoodie pockets with both hands, wide panicked eyes, sweat drop, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tor": {
-   "prompt": "Wide shot of a German army barracks gate with barrier and guard house in the early morning, a young man in a grey hoodie with a huge backpack standing in front of a stern sergeant in Flecktarn uniform, seen from the side, no readable text on any sign, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the stern sergeant is a Hauptfeldwebel with one double-lined head chevron pointing up inside a closed braid border on both shoulder straps",
-   "refs": [
-    "@schulz_zivil",
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw_kamera": {
-   "prompt": "Close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps holding three flashlights in one hand, staring completely deadpan straight into the camera, mouth closed, barracks gate blurred behind him, only one person in the picture, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_einsicht": {
-   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a barracks gate, sheepish thoughtful face, scratching the back of his head, small embarrassed smile, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[stern, commanding] Schulz. Was haben Sie dabei?",
-   "acting": "stern, chin up, short nod toward the backpack"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_stolz",
-   "line": "[excited, fast] Alles, Herr Hauptfeldwebel. Drei Taschenlampen.",
-   "acting": "beaming with pride, wiggles the three flashlights"
-  },
-  {
-   "id": "03",
-   "kind": "motion",
-   "still": "k_rucksack",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The backpack tips over, flashlights, rope, compass and snack bars roll out across the asphalt one after another, one flashlight switches itself on"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_hand",
-   "line": "[deep, calm, dry] Schön. Personalausweis?",
-   "acting": "dry, holds out his open hand, raises one eyebrow"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_sucht",
-   "line": "[high-pitched, panicking] Äh.",
-   "acting": "pats his pockets, eyes dart left and right"
-  },
-  {
-   "id": "06",
-   "kind": "react",
-   "still": "k_hfw",
-   "sec": 0.9
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_hand",
-   "line": "[deep, calm, dry] Aufforderung zum Dienstantritt? Impfpass?",
-   "acting": "unmoved, hand still open, slow blink"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_sucht",
-   "line": "[high-pitched, panicking] Äh. Äh. Liegt beides zu Hause.",
-   "acting": "freezes, shrinks a little, nervous smile"
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_tor",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Ausweis. Aufforderung. Impfpass. Karte."
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_schulz_einsicht",
-   "sec": 1.0
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_kamera",
-   "line": "[deadpan] Aber drei Taschenlampen.",
-   "acting": "turns his eyes slowly into the camera, completely still"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_einsicht",
-   "line": "[sheepish] Die Packliste lese ich jetzt wirklich.",
-   "acting": "scratches his head, nods quickly"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[deep, calm, dry] Die Liste Ihrer Einheit zählt.",
-   "acting": "calm, tiny nod, the hint of a smile"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_einsicht",
-   "line": "[cheerful, to camera] Alles erledigt? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_tor",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[stern, commanding] Schulz. Was haben Sie dabei?",
+      "acting": "stern, chin up, short nod toward the backpack"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_stolz",
+      "line": "[excited, fast] Alles, Herr Hauptfeldwebel. Drei Taschenlampen.",
+      "acting": "beaming with pride, wiggles the three flashlights"
+    },
+    {
+      "id": "03",
+      "kind": "motion",
+      "still": "k_rucksack",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The backpack tips over, flashlights, rope, compass and snack bars roll out across the asphalt one after another, one flashlight switches itself on"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_hand",
+      "line": "[deep, calm, dry] Schön. Personalausweis?",
+      "acting": "dry, holds out his open hand, raises one eyebrow"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_sucht",
+      "line": "[high-pitched, panicking] Äh.",
+      "acting": "pats his pockets, eyes dart left and right"
+    },
+    {
+      "id": "06",
+      "kind": "react",
+      "still": "k_hfw",
+      "sec": 0.9
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_hand",
+      "line": "[deep, calm, dry] Aufforderung zum Dienstantritt? Impfpass?",
+      "acting": "unmoved, hand still open, slow blink"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_sucht",
+      "line": "[high-pitched, panicking] Äh. Äh. Liegt beides zu Hause.",
+      "acting": "freezes, shrinks a little, nervous smile"
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_tor",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Ausweis. Aufforderung. Impfpass. Karte."
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_schulz_einsicht",
+      "sec": 1.0
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_kamera",
+      "line": "[deadpan] Aber drei Taschenlampen.",
+      "acting": "turns his eyes slowly into the camera, completely still"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_einsicht",
+      "line": "[sheepish] Die Packliste lese ich jetzt wirklich.",
+      "acting": "scratches his head, nods quickly"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[deep, calm, dry] Die Liste Ihrer Einheit zählt.",
+      "acting": "calm, tiny nod, the hint of a smile"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_einsicht",
+      "line": "[cheerful, to camera] Alles erledigt? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "061",
-  "original_titel": "Drei Taschenlampen, null Ausweis",
-  "kategorie": "E",
-  "format": "Sketch",
-  "ziel": "Vorbereitung",
-  "logline": "Schulz zeigt dem Hauptfeldwebel am Tor stolz seine Ausrüstung. Der fragt nur nach den Unterlagen und bekommt dreimal ein Äh.",
-  "wissenskern": "Zum Dienstantritt zählen zuerst die Unterlagen: Aufforderung zum Dienstantritt, Personalausweis, Impfpass, Bankkarte. Maßgeblich ist die Packliste der eigenen Einheit.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "geprüft",
-  "fakten_hinweis": "Die vier Unterlagen stehen in Bibel Abschnitt 6. Vor dem Dreh kurz gegen die aktuelle offizielle Packliste halten.",
-  "neue_stimmen": [],
-  "caption": "Ausrüstung top. Unterlagen zu Hause. Lies die Packliste deiner Einheit.",
-  "aenderung": "Der Schluss verweist jetzt klar auf die Packliste der Einheit, die Unterlagenliste läuft als Einblendung."
- }
+  "endcard": {
+    "still": "k_tor",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "061",
+    "original_titel": "Drei Taschenlampen, null Ausweis",
+    "kategorie": "E",
+    "format": "Sketch",
+    "ziel": "Vorbereitung",
+    "logline": "Schulz zeigt dem Hauptfeldwebel am Tor stolz seine Ausrüstung. Der fragt nur nach den Unterlagen und bekommt dreimal ein Äh.",
+    "wissenskern": "Zum Dienstantritt zählen zuerst die Unterlagen: Aufforderung zum Dienstantritt, Personalausweis, Impfpass, Bankkarte. Maßgeblich ist die Packliste der eigenen Einheit.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "geprüft",
+    "fakten_hinweis": "Die vier Unterlagen stehen in Bibel Abschnitt 6. Vor dem Dreh kurz gegen die aktuelle offizielle Packliste halten.",
+    "neue_stimmen": [],
+    "caption": "Ausrüstung top. Unterlagen zu Hause. Lies die Packliste deiner Einheit.",
+    "aenderung": "Der Schluss verweist jetzt klar auf die Packliste der Einheit, die Unterlagenliste läuft als Einblendung."
+  }
 }

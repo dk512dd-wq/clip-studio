@@ -1,224 +1,224 @@
 {
- "id": "e056",
- "title": "Ist ja nur eine kleine Rate",
- "cast": {
-  "entspannter": {
-   "voice": "entspannter",
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
-   "soldier": true
+  "id": "e056",
+  "title": "Ist ja nur eine kleine Rate",
+  "cast": {
+    "entspannter": {
+      "voice": "entspannter",
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+      "soldier": true
+    },
+    "skeptiker": {
+      "voice": "skeptiker",
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+      "soldier": true
+    },
+    "verkaeufer": {
+      "voice": "mann_b",
+      "look": "German salesman around thirty five, slick side parting, white shirt and a plain blue vest, wide professional smile",
+      "soldier": false
+    }
   },
-  "skeptiker": {
-   "voice": "skeptiker",
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
-   "soldier": true
+  "stills": {
+    "k_verk": {
+      "prompt": "Medium close-up from head to chest of a German salesman around thirty five with a slick side parting in a white shirt and a plain blue vest, face toward the camera, both hands spread invitingly toward a big screen behind him, wide professional smile, mouth closed, in a bright electronics store with shelves of plain boxes and big screens without logos, no readable text, only one person in the picture",
+      "refs": [
+        "@verkaeufer",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp_laden": {
+      "prompt": "Medium close-up from head to chest of a young German man around twenty one with longer dark hair and a sleepy relaxed grin in a plain green hoodie, face toward the camera, hands in his hoodie pocket, shrugging happily, carefree grin, mouth closed, in a bright electronics store with shelves of plain boxes and big screens without logos, no readable text, only one person in the picture",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tv": {
+      "prompt": "Close-up of a huge flat screen in a plain box without logos being pushed through a barracks room door that is slightly too narrow, two hands gripping the box, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_roller": {
+      "prompt": "Close-up of a shiny new electric scooter without logos parked next to a grey army locker in a barracks room, a ribbon still tied to the handlebar, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp_stube": {
+      "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, sitting on a bunk bed surrounded by plain delivery boxes, counting on his fingers, cheerful and carefree, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep": {
+      "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, holding up his smartphone with the screen turned away, no readable text, unusually excited, eyes bright, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stapel": {
+      "prompt": "Close-up of a tall wobbly stack of small paper slips on a bunk bed, each slip the same size, the stack taller than the pillow next to it, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp_blass": {
+      "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, holding a notepad against his chest, grin gone, pale face, staring straight ahead, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "verkaeufer": {
-   "voice": "mann_b",
-   "look": "German salesman around thirty five, slick side parting, white shirt and a plain blue vest, wide professional smile",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_verk": {
-   "prompt": "Medium close-up from head to chest of a German salesman around thirty five with a slick side parting in a white shirt and a plain blue vest, face toward the camera, both hands spread invitingly toward a big screen behind him, wide professional smile, mouth closed, in a bright electronics store with shelves of plain boxes and big screens without logos, no readable text, only one person in the picture",
-   "refs": [
-    "@verkaeufer",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp_laden": {
-   "prompt": "Medium close-up from head to chest of a young German man around twenty one with longer dark hair and a sleepy relaxed grin in a plain green hoodie, face toward the camera, hands in his hoodie pocket, shrugging happily, carefree grin, mouth closed, in a bright electronics store with shelves of plain boxes and big screens without logos, no readable text, only one person in the picture",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tv": {
-   "prompt": "Close-up of a huge flat screen in a plain box without logos being pushed through a barracks room door that is slightly too narrow, two hands gripping the box, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_roller": {
-   "prompt": "Close-up of a shiny new electric scooter without logos parked next to a grey army locker in a barracks room, a ribbon still tied to the handlebar, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp_stube": {
-   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, sitting on a bunk bed surrounded by plain delivery boxes, counting on his fingers, cheerful and carefree, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep": {
-   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps, face toward the camera, holding up his smartphone with the screen turned away, no readable text, unusually excited, eyes bright, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stapel": {
-   "prompt": "Close-up of a tall wobbly stack of small paper slips on a bunk bed, each slip the same size, the stack taller than the pillow next to it, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp_blass": {
-   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, holding a notepad against his chest, grin gone, pale face, staring straight ahead, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "verkaeufer",
-   "still": "k_verk",
-   "line": "[cheerful, fast] Null Prozent. Nur eine kleine Rate.",
-   "acting": "spreads his hands, big smile"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_laden",
-   "line": "[cheerful] Ist ja nur eine kleine Rate.",
-   "acting": "shrugs happily, nods"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_tv",
-   "sec": 1.1,
-   "zoom": "crash",
-   "sub": "Rate 1: Fernseher"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_roller",
-   "sec": 1.1,
-   "zoom": "crash",
-   "sub": "Rate 2: E-Roller"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_stube",
-   "line": "[smug] Rate fünf. Sind ja alles kleine.",
-   "acting": "pats a box next to him, carefree"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[excited] Bro. Spontan Urlaub. Bist du dabei?",
-   "acting": "waves the phone, bright eyes"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_stube",
-   "line": "[cheerful] Klar. Ich rechne kurz.",
-   "acting": "thumbs up, grabs a notepad"
-  },
-  {
-   "id": "08",
-   "kind": "motion",
-   "still": "k_entsp_stube",
-   "sec": 3.5,
-   "use": 3.0,
-   "prompt": "He counts on his fingers, then writes on a notepad, counts again more slowly, his grin fades step by step while he looks at the boxes around him"
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_stapel",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Viele kleine Raten. Eine große Summe."
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_blass",
-   "line": "[tiny voice, deadpan] Mein freies Geld ist schon verplant.",
-   "acting": "pale, barely moves his head"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[deadpan] Von wem?",
-   "acting": "lowers the phone, eyebrow up"
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_entsp_blass",
-   "sec": 1.1
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_blass",
-   "line": "[deadpan] Von mir. Vor drei Monaten.",
-   "acting": "stares ahead, slow blink"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[sarcastic, warm] Ich schick dir Fotos. Nur ganz kleine.",
-   "acting": "pats the air toward him, half grin"
-  },
-  {
-   "id": "15",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_blass",
-   "line": "[cheerful, to camera] Wo stehst du gerade? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_stapel",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "verkaeufer",
+      "still": "k_verk",
+      "line": "[cheerful, fast] Null Prozent. Nur eine kleine Rate.",
+      "acting": "spreads his hands, big smile"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_laden",
+      "line": "[cheerful] Ist ja nur eine kleine Rate.",
+      "acting": "shrugs happily, nods"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_tv",
+      "sec": 1.1,
+      "zoom": "crash",
+      "sub": "Rate 1: Fernseher"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_roller",
+      "sec": 1.1,
+      "zoom": "crash",
+      "sub": "Rate 2: E-Roller"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_stube",
+      "line": "[smug] Rate fünf. Sind ja alles kleine.",
+      "acting": "pats a box next to him, carefree"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[excited] Bro. Spontan Urlaub. Bist du dabei?",
+      "acting": "waves the phone, bright eyes"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_stube",
+      "line": "[cheerful] Klar. Ich rechne kurz.",
+      "acting": "thumbs up, grabs a notepad"
+    },
+    {
+      "id": "08",
+      "kind": "motion",
+      "still": "k_entsp_stube",
+      "sec": 3.5,
+      "use": 3.0,
+      "prompt": "He counts on his fingers, then writes on a notepad, counts again more slowly, his grin fades step by step while he looks at the boxes around him"
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_stapel",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Viele kleine Raten. Eine große Summe."
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_blass",
+      "line": "[tiny voice, deadpan] Mein freies Geld ist schon verplant.",
+      "acting": "pale, barely moves his head"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[deadpan] Von wem?",
+      "acting": "lowers the phone, eyebrow up"
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_entsp_blass",
+      "sec": 1.1
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_blass",
+      "line": "[deadpan] Von mir. Vor drei Monaten.",
+      "acting": "stares ahead, slow blink"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[sarcastic, warm] Ich schick dir Fotos. Nur ganz kleine.",
+      "acting": "pats the air toward him, half grin"
+    },
+    {
+      "id": "15",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_blass",
+      "line": "[cheerful, to camera] Wo stehst du gerade? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "056",
-  "original_titel": "Null Prozent Finanzierung",
-  "kategorie": "D",
-  "format": "Sketch",
-  "ziel": "Wissen",
-  "logline": "Der Entspannte sagt bei jedem Angebot, es sei ja nur eine kleine Rate, und sammelt Ratenkäufe wie Trophäen. Als der Kamerad spontan in den Urlaub einlädt, rechnet er zum ersten Mal alles zusammen.",
-  "wissenskern": "Viele kleine Raten ergeben eine große Summe. Vor dem nächsten Kauf alle Raten zusammenzählen.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Bewusst ohne Betrag und ohne Zinssatz. Laden und Geräte ohne Logos prüfen.",
-  "neue_stimmen": [
-   "skeptiker",
-   "entspannter"
-  ],
-  "caption": "Ist ja nur eine kleine Rate. Und noch eine. Und noch eine.",
-  "aenderung": "Der wiederholte Satz kommt ganz ohne Betrag aus, der Skeptiker dreht ihn am Ende als Pointe um."
- }
+  "endcard": {
+    "still": "k_stapel",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "056",
+    "original_titel": "Null Prozent Finanzierung",
+    "kategorie": "D",
+    "format": "Sketch",
+    "ziel": "Wissen",
+    "logline": "Der Entspannte sagt bei jedem Angebot, es sei ja nur eine kleine Rate, und sammelt Ratenkäufe wie Trophäen. Als der Kamerad spontan in den Urlaub einlädt, rechnet er zum ersten Mal alles zusammen.",
+    "wissenskern": "Viele kleine Raten ergeben eine große Summe. Vor dem nächsten Kauf alle Raten zusammenzählen.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Bewusst ohne Betrag und ohne Zinssatz. Laden und Geräte ohne Logos prüfen.",
+    "neue_stimmen": [
+      "skeptiker",
+      "entspannter"
+    ],
+    "caption": "Ist ja nur eine kleine Rate. Und noch eine. Und noch eine.",
+    "aenderung": "Der wiederholte Satz kommt ganz ohne Betrag aus, der Skeptiker dreht ihn am Ende als Pointe um."
+  }
 }

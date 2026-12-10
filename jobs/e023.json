@@ -1,214 +1,214 @@
 {
- "id": "e023",
- "title": "Der Bund zahlt doch alles",
- "hook": "Zahlt der Bund wirklich alles?",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
-   "soldier": true,
-   "ref": "rekrut.png"
+  "id": "e023",
+  "title": "Der Bund zahlt doch alles",
+  "hook": "Zahlt der Bund wirklich alles?",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "skeptiker": {
+      "voice": "skeptiker",
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
+      "soldier": true
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "skeptiker": {
-   "voice": "skeptiker",
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
-   "soldier": true
+  "stills": {
+    "k_kueche": {
+      "prompt": "Wide shot of a German army canteen at lunchtime with long tables and food trays, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps sitting opposite each other leaning over the table, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting between them at the head of the table calmly eating, bright neon light",
+      "refs": [
+        "@rekrut",
+        "@skeptiker",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting at a canteen table holding a fork with a potato, sunny convinced grin, mouth closed, army canteen, bright neon light",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep": {
+      "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, sitting at a canteen table, arms crossed over a food tray, sarcastic raised eyebrow, mouth closed, army canteen, bright neon light",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf": {
+      "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting at a canteen table, fork raised like a pointer, friendly knowing smile into the camera, mouth closed, army canteen, bright neon light",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tablett": {
+      "prompt": "Close-up from above of a canteen food tray with three compartments, potatoes, peas and a schnitzel, a fork pointing at one compartment, no readable text, bright neon light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_denkt": {
+      "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, fork with potato frozen in the air, eyes wide, slowly processing new information, mouth closed, army canteen",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep_blick": {
+      "prompt": "Close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, flat tired stare straight into the camera, one eyebrow slowly rising, mouth closed, army canteen",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_kueche": {
-   "prompt": "Wide shot of a German army canteen at lunchtime with long tables and food trays, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps sitting opposite each other leaning over the table, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting between them at the head of the table calmly eating, bright neon light",
-   "refs": [
-    "@rekrut",
-    "@skeptiker",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut": {
-   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting at a canteen table holding a fork with a potato, sunny convinced grin, mouth closed, army canteen, bright neon light",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep": {
-   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, sitting at a canteen table, arms crossed over a food tray, sarcastic raised eyebrow, mouth closed, army canteen, bright neon light",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf": {
-   "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting at a canteen table, fork raised like a pointer, friendly knowing smile into the camera, mouth closed, army canteen, bright neon light",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tablett": {
-   "prompt": "Close-up from above of a canteen food tray with three compartments, potatoes, peas and a schnitzel, a fork pointing at one compartment, no readable text, bright neon light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_denkt": {
-   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, fork with potato frozen in the air, eyes wide, slowly processing new information, mouth closed, army canteen",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep_blick": {
-   "prompt": "Close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, flat tired stare straight into the camera, one eyebrow slowly rising, mouth closed, army canteen",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, high-pitched] Der Bund zahlt doch alles.",
-   "acting": "sunny, waves his fork confidently"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[sarcastic] Falsch. Der Bund zahlt gar nichts.",
-   "acting": "sarcastic, shakes his head slowly"
-  },
-  {
-   "id": "03",
-   "kind": "motion",
-   "still": "k_kueche",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The recruit and the shaved-head soldier lean over the table and argue wildly waving their forks, the soldier at the head of the table keeps eating calmly and looks from one to the other"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[cheerful, fast] Beide falsch. Und beide ein bisschen richtig.",
-   "acting": "cheerful, points his fork left and right"
-  },
-  {
-   "id": "05",
-   "kind": "still",
-   "still": "k_tablett",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Truppenärztliche Versorgung: gratis"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_tablett",
-   "sec": 1.6,
-   "zoom": "none",
-   "sub": "Gesetzlich Pflicht: Pflegeversicherung"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_tablett",
-   "sec": 1.6,
-   "zoom": "none",
-   "sub": "Der Rest: hängt an deinem Status"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_rekrut_denkt",
-   "sec": 1.0
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[grudging] Okay. Und woher weiß ich meinen Status?",
-   "acting": "grudging, uncrosses his arms"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[warm, fast] Sozialdienst fragen. Offizielle Quellen lesen.",
-   "acting": "warm, counts two points with the fork"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[hopeful, squeaky] Also zahlt er mein Fitnessstudio?",
-   "acting": "hopeful, big innocent eyes"
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_skep_blick",
-   "sec": 0.9
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[dry] Nein, Schulz. Kenn deine eigene Lage.",
-   "acting": "dry, small head shake, then looks into the camera"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, to camera] Was passt zu dir? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_kueche",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, high-pitched] Der Bund zahlt doch alles.",
+      "acting": "sunny, waves his fork confidently"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[sarcastic] Falsch. Der Bund zahlt gar nichts.",
+      "acting": "sarcastic, shakes his head slowly"
+    },
+    {
+      "id": "03",
+      "kind": "motion",
+      "still": "k_kueche",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The recruit and the shaved-head soldier lean over the table and argue wildly waving their forks, the soldier at the head of the table keeps eating calmly and looks from one to the other"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[cheerful, fast] Beide falsch. Und beide ein bisschen richtig.",
+      "acting": "cheerful, points his fork left and right"
+    },
+    {
+      "id": "05",
+      "kind": "still",
+      "still": "k_tablett",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Truppenärztliche Versorgung: gratis"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_tablett",
+      "sec": 1.6,
+      "zoom": "none",
+      "sub": "Gesetzlich Pflicht: Pflegeversicherung"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_tablett",
+      "sec": 1.6,
+      "zoom": "none",
+      "sub": "Der Rest: hängt an deinem Status"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_rekrut_denkt",
+      "sec": 1.0
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[grudging] Okay. Und woher weiß ich meinen Status?",
+      "acting": "grudging, uncrosses his arms"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[warm, fast] Sozialdienst fragen. Offizielle Quellen lesen.",
+      "acting": "warm, counts two points with the fork"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[hopeful, squeaky] Also zahlt er mein Fitnessstudio?",
+      "acting": "hopeful, big innocent eyes"
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_skep_blick",
+      "sec": 0.9
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[dry] Nein, Schulz. Kenn deine eigene Lage.",
+      "acting": "dry, small head shake, then looks into the camera"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, to camera] Was passt zu dir? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "023",
-  "original_titel": "Der Bund zahlt doch alles",
-  "kategorie": "B",
-  "format": "Wissensvideo",
-  "ziel": "Wissen",
-  "logline": "In der Truppenküche streiten Schulz und der Skeptiker, ob der Dienstherr alles zahlt oder nichts. Der Erfahrene sortiert es auf dem Tablett in drei Fächer.",
-  "wissenskern": "Truppenärztliche Versorgung ist unentgeltlich, gesetzlich Pflicht ist nur die Pflegeversicherung, alles andere hängt an deinem Status und deiner Lage.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Truppenärztliche Versorgung und Pflegepflicht sind geprüft. Vor dem Dreh abnehmen: die Formulierung 'Der Rest hängt an deinem Status' und der Sozialdienst als Anlaufstelle gegen offizielle Quelle. Versorgung bei Dienstunfähigkeit wird bewusst nicht behauptet.",
-  "neue_stimmen": [
-   "erfahrener",
-   "skeptiker"
-  ],
-  "caption": "Zahlt der Bund alles oder nichts? Die Antwort passt auf ein Tablett.",
-  "aenderung": "Die drei Kernpunkte liegen als Einblendungen auf den drei Fächern eines Tabletts, und beide Streithähne behalten ein Stück recht."
- }
+  "endcard": {
+    "still": "k_kueche",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "023",
+    "original_titel": "Der Bund zahlt doch alles",
+    "kategorie": "B",
+    "format": "Wissensvideo",
+    "ziel": "Wissen",
+    "logline": "In der Truppenküche streiten Schulz und der Skeptiker, ob der Dienstherr alles zahlt oder nichts. Der Erfahrene sortiert es auf dem Tablett in drei Fächer.",
+    "wissenskern": "Truppenärztliche Versorgung ist unentgeltlich, gesetzlich Pflicht ist nur die Pflegeversicherung, alles andere hängt an deinem Status und deiner Lage.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Truppenärztliche Versorgung und Pflegepflicht sind geprüft. Vor dem Dreh abnehmen: die Formulierung 'Der Rest hängt an deinem Status' und der Sozialdienst als Anlaufstelle gegen offizielle Quelle. Versorgung bei Dienstunfähigkeit wird bewusst nicht behauptet.",
+    "neue_stimmen": [
+      "erfahrener",
+      "skeptiker"
+    ],
+    "caption": "Zahlt der Bund alles oder nichts? Die Antwort passt auf ein Tablett.",
+    "aenderung": "Die drei Kernpunkte liegen als Einblendungen auf den drei Fächern eines Tabletts, und beide Streithähne behalten ein Stück recht."
+  }
 }

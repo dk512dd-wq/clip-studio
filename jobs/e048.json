@@ -1,215 +1,215 @@
 {
- "id": "e048",
- "title": "Jawohl, Mama",
- "hook": "Erstes Wochenende zu Hause",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false
+  "id": "e048",
+  "title": "Jawohl, Mama",
+  "hook": "Erstes Wochenende zu Hause",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false
+    },
+    "mutter": {
+      "voice": "frau_a",
+      "look": "German mother around fifty, dark curly hair, red cardigan",
+      "soldier": false
+    }
   },
-  "mutter": {
-   "voice": "frau_a",
-   "look": "German mother around fifty, dark curly hair, red cardigan",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_mutter_tuer": {
-   "prompt": "Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red cardigan, face toward the camera, leaning in a doorway, holding a coffee mug, baffled sleepy face, eyebrows drawn together, mouth closed, in a tidy teenage bedroom at dawn, soft grey light from the window",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_mutter_tuer": {
+      "prompt": "Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red cardigan, face toward the camera, leaning in a doorway, holding a coffee mug, baffled sleepy face, eyebrows drawn together, mouth closed, in a tidy teenage bedroom at dawn, soft grey light from the window",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_bett": {
+      "prompt": "Close-up of a single bed in a teenage bedroom made with perfectly sharp military edges, the blanket folded into an exact rectangle, a pillow aligned dead center, gaming posters with no readable text on the wall, soft grey dawn light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in a grey hoodie, face toward the camera, standing rigidly at attention, chin up, arms pressed to his sides, proud wide awake face, mouth closed, in a tidy teenage bedroom at dawn, soft grey light from the window",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mutter_schlau": {
+      "prompt": "Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red cardigan, face toward the camera, eyes narrowed, a slow sly smile spreading, one finger tapping her chin, mouth closed, in a cozy German family kitchen in the morning, warm light",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_muell": {
+      "prompt": "Wide shot of a German suburban front garden in the early morning, the young man in a grey hoodie sprinting toward the garbage bins with a full garbage bag in each hand, knees high like in a drill",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mutter_kaffee": {
+      "prompt": "Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red cardigan, face toward the camera, standing at the kitchen window, coffee mug in both hands, deeply satisfied proud smile, mouth closed, in a cozy German family kitchen in the morning, warm light",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_haus": {
+      "prompt": "Wide shot of the front of a small German family house in the morning sun, the young man in a grey hoodie standing at attention next to two garbage bins and saluting toward the kitchen window, the mother visible behind the window with a mug",
+      "refs": [
+        "@schulz_zivil",
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_bett": {
-   "prompt": "Close-up of a single bed in a teenage bedroom made with perfectly sharp military edges, the blanket folded into an exact rectangle, a pillow aligned dead center, gaming posters with no readable text on the wall, soft grey dawn light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in a grey hoodie, face toward the camera, standing rigidly at attention, chin up, arms pressed to his sides, proud wide awake face, mouth closed, in a tidy teenage bedroom at dawn, soft grey light from the window",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mutter_schlau": {
-   "prompt": "Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red cardigan, face toward the camera, eyes narrowed, a slow sly smile spreading, one finger tapping her chin, mouth closed, in a cozy German family kitchen in the morning, warm light",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_muell": {
-   "prompt": "Wide shot of a German suburban front garden in the early morning, the young man in a grey hoodie sprinting toward the garbage bins with a full garbage bag in each hand, knees high like in a drill",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mutter_kaffee": {
-   "prompt": "Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red cardigan, face toward the camera, standing at the kitchen window, coffee mug in both hands, deeply satisfied proud smile, mouth closed, in a cozy German family kitchen in the morning, warm light",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_haus": {
-   "prompt": "Wide shot of the front of a small German family house in the morning sun, the young man in a grey hoodie standing at attention next to two garbage bins and saluting toward the kitchen window, the mother visible behind the window with a mug",
-   "refs": [
-    "@schulz_zivil",
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_tuer",
-   "line": "[surprised, loud] Es ist fünf Uhr. Am Samstag.",
-   "acting": "baffled, squints, lifts her mug toward him"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_bett",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Bett auf Kante. Freiwillig."
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[cheerful, fast] Guten Morgen, Mama. Stube ist abnahmebereit.",
-   "acting": "stands at attention, reports proudly, chin up"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_tuer",
-   "line": "[confused] Stube? Willst du Frühstück?",
-   "acting": "confused, tilts her head, points down the hall"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[excited, loud] Jawohl.",
-   "acting": "snaps even straighter, sharp nod"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_mutter_schlau",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Sie erkennt ihre Chance."
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_schlau",
-   "line": "[smug] Dann bring den Müll raus.",
-   "acting": "sly smile, points over her shoulder with her thumb"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[excited, loud] Jawohl.",
-   "acting": "sharp nod, already turning to go"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_schlau",
-   "line": "[commanding, playful] Im Laufschritt.",
-   "acting": "raises one finger like a drill sergeant, enjoying it"
-  },
-  {
-   "id": "10",
-   "kind": "motion",
-   "still": "k_muell",
-   "sec": 3.5,
-   "use": 2.8,
-   "prompt": "The young man sprints through the front garden with the two garbage bags, knees high, drops them into the bin, turns on the spot and sprints back"
-  },
-  {
-   "id": "11",
-   "kind": "react",
-   "still": "k_mutter_kaffee",
-   "sec": 1.1
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_kaffee",
-   "line": "[warm, proud] Die Grundausbildung. Beste Entscheidung.",
-   "acting": "sips her coffee, proud glowing smile"
-  },
-  {
-   "id": "13",
-   "kind": "still",
-   "still": "k_haus",
-   "sec": 1.2,
-   "zoom": "in",
-   "sub": "Müll: entsorgt und gemeldet."
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_kaffee",
-   "line": "[smug, cheerful] Kennt deine Mutter das? Zeig es ihr.",
-   "acting": "looks into the camera, raises her mug like a toast"
-  },
-  {
-   "id": "15",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_haus",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_tuer",
+      "line": "[surprised, loud] Es ist fünf Uhr. Am Samstag.",
+      "acting": "baffled, squints, lifts her mug toward him"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_bett",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Bett auf Kante. Freiwillig."
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[cheerful, fast] Guten Morgen, Mama. Stube ist abnahmebereit.",
+      "acting": "stands at attention, reports proudly, chin up"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_tuer",
+      "line": "[confused] Stube? Willst du Frühstück?",
+      "acting": "confused, tilts her head, points down the hall"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[excited, loud] Jawohl.",
+      "acting": "snaps even straighter, sharp nod"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_mutter_schlau",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Sie erkennt ihre Chance."
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_schlau",
+      "line": "[smug] Dann bring den Müll raus.",
+      "acting": "sly smile, points over her shoulder with her thumb"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[excited, loud] Jawohl.",
+      "acting": "sharp nod, already turning to go"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_schlau",
+      "line": "[commanding, playful] Im Laufschritt.",
+      "acting": "raises one finger like a drill sergeant, enjoying it"
+    },
+    {
+      "id": "10",
+      "kind": "motion",
+      "still": "k_muell",
+      "sec": 3.5,
+      "use": 2.8,
+      "prompt": "The young man sprints through the front garden with the two garbage bags, knees high, drops them into the bin, turns on the spot and sprints back"
+    },
+    {
+      "id": "11",
+      "kind": "react",
+      "still": "k_mutter_kaffee",
+      "sec": 1.1
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_kaffee",
+      "line": "[warm, proud] Die Grundausbildung. Beste Entscheidung.",
+      "acting": "sips her coffee, proud glowing smile"
+    },
+    {
+      "id": "13",
+      "kind": "still",
+      "still": "k_haus",
+      "sec": 1.2,
+      "zoom": "in",
+      "sub": "Müll: entsorgt und gemeldet."
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_kaffee",
+      "line": "[smug, cheerful] Kennt deine Mutter das? Zeig es ihr.",
+      "acting": "looks into the camera, raises her mug like a toast"
+    },
+    {
+      "id": "15",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "048",
-  "original_titel": "Jawohl, Mama",
-  "kategorie": "C",
-  "format": "Sketch",
-  "ziel": "Unterhaltung",
-  "logline": "Am ersten Wochenende zu Hause steht Schulz um fünf auf, baut sein Bett auf Kante und antwortet auf jede Frage mit Jawohl. Seine Mutter erkennt ihre Chance und schickt ihn im Laufschritt zum Müll.",
-  "wissenskern": "Perspektivwechsel: Die Grundausbildung verändert Gewohnheiten, und die Eltern merken es als Erste.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [],
-  "caption": "Erstes Wochenende zu Hause nach der Grundausbildung. Mama hat es sofort verstanden.",
-  "aenderung": "Die Mutter trägt die Pointe und den Schlusssatz, das Bett auf Kante ist das stumme Beweisbild."
- }
+  "endcard": {
+    "still": "k_haus",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "048",
+    "original_titel": "Jawohl, Mama",
+    "kategorie": "C",
+    "format": "Sketch",
+    "ziel": "Unterhaltung",
+    "logline": "Am ersten Wochenende zu Hause steht Schulz um fünf auf, baut sein Bett auf Kante und antwortet auf jede Frage mit Jawohl. Seine Mutter erkennt ihre Chance und schickt ihn im Laufschritt zum Müll.",
+    "wissenskern": "Perspektivwechsel: Die Grundausbildung verändert Gewohnheiten, und die Eltern merken es als Erste.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [],
+    "caption": "Erstes Wochenende zu Hause nach der Grundausbildung. Mama hat es sofort verstanden.",
+    "aenderung": "Die Mutter trägt die Pointe und den Schlusssatz, das Bett auf Kante ist das stumme Beweisbild."
+  }
 }

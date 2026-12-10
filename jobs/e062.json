@@ -1,215 +1,215 @@
 {
- "id": "e062",
- "title": "Was wird aus meiner Krankenkasse?",
- "hook": "Krankenkasse regelt sich von allein?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e062",
+  "title": "Was wird aus meiner Krankenkasse?",
+  "hook": "Krankenkasse regelt sich von allein?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "mutter": {
+      "voice": "frau_a",
+      "soldier": false,
+      "look": "German mother around fifty, dark curly hair, red cardigan"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "soldier": true,
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier"
+    }
   },
-  "mutter": {
-   "voice": "frau_a",
-   "soldier": false,
-   "look": "German mother around fifty, dark curly hair, red cardigan"
+  "stills": {
+    "k_schulz_garten": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in a small family garden in the late afternoon, holding a paper plate with a sausage, carefree grin, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mutter": {
+      "prompt": "Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan in a family garden holding a big salad bowl, one hand on her hip, skeptical raised eyebrows, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_garten": {
+      "prompt": "Wide shot of a small German family garden with a barbecue grill, a young man in a grey hoodie and his mother at a garden table, a soldier in Flecktarn uniform standing at the grill with tongs, a travel bag next to him, warm evening light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "@mutter",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_grill": {
+      "prompt": "Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps standing at a barbecue grill in a family garden, holding grill tongs up like a pointer, friendly knowing smile, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_serviette": {
+      "prompt": "Close-up of a hand with a pen over a paper napkin on a garden table, three short handwritten scribble lines that are unreadable, no readable text, a ketchup bottle without label next to it",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_gross": {
+      "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in a garden, eyes wide, sausage halfway to his mouth, suddenly thoughtful, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_handy": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in a garden holding up his phone with the screen turned away from the camera, determined cheerful look, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "soldier": true,
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier"
-  }
- },
- "stills": {
-  "k_schulz_garten": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in a small family garden in the late afternoon, holding a paper plate with a sausage, carefree grin, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mutter": {
-   "prompt": "Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan in a family garden holding a big salad bowl, one hand on her hip, skeptical raised eyebrows, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_garten": {
-   "prompt": "Wide shot of a small German family garden with a barbecue grill, a young man in a grey hoodie and his mother at a garden table, a soldier in Flecktarn uniform standing at the grill with tongs, a travel bag next to him, warm evening light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "@mutter",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_grill": {
-   "prompt": "Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps standing at a barbecue grill in a family garden, holding grill tongs up like a pointer, friendly knowing smile, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_serviette": {
-   "prompt": "Close-up of a hand with a pen over a paper napkin on a garden table, three short handwritten scribble lines that are unreadable, no readable text, a ketchup bottle without label next to it",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_gross": {
-   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in a garden, eyes wide, sausage halfway to his mouth, suddenly thoughtful, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_handy": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in a garden holding up his phone with the screen turned away from the camera, determined cheerful look, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_garten",
-   "line": "[cheerful, fast] Krankenkasse? Vergess ich einfach.",
-   "acting": "carefree, waves the topic away with his fork"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[loud, skeptical] Einfach vergessen. So wie deinen Turnbeutel?",
-   "acting": "one hand on her hip, tilts her head"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_garten",
-   "line": "[smug] Mama. Beim Bund gibt es den Truppenarzt.",
-   "acting": "smug, points upward with the fork"
-  },
-  {
-   "id": "04",
-   "kind": "motion",
-   "still": "k_garten",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The soldier at the grill slowly turns around with the tongs in his hand, the mother crosses her arms, the young man keeps chewing, smoke drifts over the garden"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_grill",
-   "line": "[warm, fast] Stimmt. Der behandelt dich unentgeltlich.",
-   "acting": "nods, clicks the tongs once"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_grill",
-   "line": "[warm, fast] Drei Fragen klärst du trotzdem vorher.",
-   "acting": "holds up three fingers next to the tongs"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_serviette",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "1. Was wird aus meiner alten Kasse?"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_garten",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "2. Was gilt nach der Dienstzeit?"
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_serviette",
-   "sec": 1.4,
-   "zoom": "crash",
-   "sub": "3. Wo läuft die Pflegeversicherung?"
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_schulz_gross",
-   "sec": 1.0
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_gross",
-   "line": "[high-pitched] Und wer beantwortet mir das?",
-   "acting": "lowers the sausage, blinks"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[loud, proud] Die Kasse. Ich hab die Nummer.",
-   "acting": "proud, taps her cardigan pocket"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_handy",
-   "line": "[determined, cheerful] Ich ruf da morgen an. Speichert euch das.",
-   "acting": "lifts the phone, firm nod"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_garten",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_garten",
+      "line": "[cheerful, fast] Krankenkasse? Vergess ich einfach.",
+      "acting": "carefree, waves the topic away with his fork"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[loud, skeptical] Einfach vergessen. So wie deinen Turnbeutel?",
+      "acting": "one hand on her hip, tilts her head"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_garten",
+      "line": "[smug] Mama. Beim Bund gibt es den Truppenarzt.",
+      "acting": "smug, points upward with the fork"
+    },
+    {
+      "id": "04",
+      "kind": "motion",
+      "still": "k_garten",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The soldier at the grill slowly turns around with the tongs in his hand, the mother crosses her arms, the young man keeps chewing, smoke drifts over the garden"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_grill",
+      "line": "[warm, fast] Stimmt. Der behandelt dich unentgeltlich.",
+      "acting": "nods, clicks the tongs once"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_grill",
+      "line": "[warm, fast] Drei Fragen klärst du trotzdem vorher.",
+      "acting": "holds up three fingers next to the tongs"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_serviette",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "1. Was wird aus meiner alten Kasse?"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_garten",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "2. Was gilt nach der Dienstzeit?"
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_serviette",
+      "sec": 1.4,
+      "zoom": "crash",
+      "sub": "3. Wo läuft die Pflegeversicherung?"
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_schulz_gross",
+      "sec": 1.0
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_gross",
+      "line": "[high-pitched] Und wer beantwortet mir das?",
+      "acting": "lowers the sausage, blinks"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[loud, proud] Die Kasse. Ich hab die Nummer.",
+      "acting": "proud, taps her cardigan pocket"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_handy",
+      "line": "[determined, cheerful] Ich ruf da morgen an. Speichert euch das.",
+      "acting": "lifts the phone, firm nod"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "062",
-  "original_titel": "Was wird aus meiner Krankenkasse?",
-  "kategorie": "E",
-  "format": "Wissensvideo",
-  "ziel": "Vorbereitung",
-  "logline": "Schulz will seine Krankenkasse beim Grillen einfach vergessen, weil es ja den Truppenarzt gibt. Der erfahrene Kamerad am Grill nennt drei Fragen, die Schulz vor dem ersten Tag klärt.",
-  "wissenskern": "Die truppenärztliche Versorgung ist unentgeltlich. Was aus der bisherigen Kasse wird, was nach der Dienstzeit gilt und wo die Pflegeversicherung läuft, klärst du vor dem Dienstantritt mit deiner Kasse.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Geprüft ist nur: truppenärztliche Versorgung unentgeltlich und Pflegeversicherung als Pflicht. Umgang mit der bisherigen gesetzlichen oder privaten Kasse (Ruhen, Anwartschaft, Meldewege) ist ungeprüft und deshalb nur als Frage formuliert.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Truppenarzt ja. Drei Fragen an deine Kasse gehören trotzdem auf den Zettel.",
-  "aenderung": "Schauplatz vom Küchentisch an den Grill verlegt, die drei Fragen laufen als Einblendungen und der Schluss ist eine konkrete Handlung."
- }
+  "endcard": {
+    "still": "k_garten",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "062",
+    "original_titel": "Was wird aus meiner Krankenkasse?",
+    "kategorie": "E",
+    "format": "Wissensvideo",
+    "ziel": "Vorbereitung",
+    "logline": "Schulz will seine Krankenkasse beim Grillen einfach vergessen, weil es ja den Truppenarzt gibt. Der erfahrene Kamerad am Grill nennt drei Fragen, die Schulz vor dem ersten Tag klärt.",
+    "wissenskern": "Die truppenärztliche Versorgung ist unentgeltlich. Was aus der bisherigen Kasse wird, was nach der Dienstzeit gilt und wo die Pflegeversicherung läuft, klärst du vor dem Dienstantritt mit deiner Kasse.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Geprüft ist nur: truppenärztliche Versorgung unentgeltlich und Pflegeversicherung als Pflicht. Umgang mit der bisherigen gesetzlichen oder privaten Kasse (Ruhen, Anwartschaft, Meldewege) ist ungeprüft und deshalb nur als Frage formuliert.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Truppenarzt ja. Drei Fragen an deine Kasse gehören trotzdem auf den Zettel.",
+    "aenderung": "Schauplatz vom Küchentisch an den Grill verlegt, die drei Fragen laufen als Einblendungen und der Schluss ist eine konkrete Handlung."
+  }
 }

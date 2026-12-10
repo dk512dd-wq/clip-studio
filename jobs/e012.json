@@ -1,217 +1,217 @@
 {
- "id": "e012",
- "title": "Drei im Zug",
- "hook": "Sind die anderen alle besser?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
+  "id": "e012",
+  "title": "Drei im Zug",
+  "hook": "Sind die anderen alle besser?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
+      "soldier": false
+    },
+    "gymtyp": {
+      "voice": "held",
+      "look": "German young man around twenty one, very muscular, broad shoulders, blond buzz cut, tight grey t-shirt, tough face with soft eyes",
+      "soldier": false
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
-   "soldier": false
+  "stills": {
+    "k_schulz_zug": {
+      "prompt": "Medium close-up of the young man in a grey hoodie in a train window seat, a big travel bag clutched on his lap, stiff posture, nervous sideways glance then eyes to the camera, moving landscape behind the window, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_gym_zug": {
+      "prompt": "Medium close-up of the very muscular young man with blond buzz cut in a tight grey t-shirt in a train seat, arms crossed to look tough, but eyes nervous and one knee bouncing, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@gymtyp",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_zug": {
+      "prompt": "Medium close-up of the blond young man with messy hair in a black t-shirt slouching in a train seat with one earphone in, trying very hard to look relaxed, stiff little smile, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_denkt": {
+      "prompt": "Close-up of the young man in a grey hoodie in a train seat staring at something off screen with awe and worry, eyebrows pulled together, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_abteil_total": {
+      "prompt": "Wide shot of a four seat group in a regional train, three young men with big travel bags sitting stiffly, one slim in a grey hoodie, one very muscular in a grey t-shirt, one blond in a black t-shirt, all three avoiding eye contact, awkward silence, morning light",
+      "refs": [
+        "@schulz_zivil",
+        "@gymtyp",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_zwei_starren": {
+      "prompt": "Two-shot of the very muscular young man and the blond young man in train seats, both turning their heads and staring in the same direction with caught expressions, mouths closed",
+      "refs": [
+        "@gymtyp",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_abteil_lachen": {
+      "prompt": "Wide shot of the same four seat group in a regional train, the three young men now leaning toward each other, shoulders dropped, laughing with relief, travel bags pushed aside, warm morning sun through the window",
+      "refs": [
+        "@schulz_zivil",
+        "@gymtyp",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "gymtyp": {
-   "voice": "held",
-   "look": "German young man around twenty one, very muscular, broad shoulders, blond buzz cut, tight grey t-shirt, tough face with soft eyes",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_schulz_zug": {
-   "prompt": "Medium close-up of the young man in a grey hoodie in a train window seat, a big travel bag clutched on his lap, stiff posture, nervous sideways glance then eyes to the camera, moving landscape behind the window, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_gym_zug": {
-   "prompt": "Medium close-up of the very muscular young man with blond buzz cut in a tight grey t-shirt in a train seat, arms crossed to look tough, but eyes nervous and one knee bouncing, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@gymtyp",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_zug": {
-   "prompt": "Medium close-up of the blond young man with messy hair in a black t-shirt slouching in a train seat with one earphone in, trying very hard to look relaxed, stiff little smile, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_denkt": {
-   "prompt": "Close-up of the young man in a grey hoodie in a train seat staring at something off screen with awe and worry, eyebrows pulled together, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_abteil_total": {
-   "prompt": "Wide shot of a four seat group in a regional train, three young men with big travel bags sitting stiffly, one slim in a grey hoodie, one very muscular in a grey t-shirt, one blond in a black t-shirt, all three avoiding eye contact, awkward silence, morning light",
-   "refs": [
-    "@schulz_zivil",
-    "@gymtyp",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_zwei_starren": {
-   "prompt": "Two-shot of the very muscular young man and the blond young man in train seats, both turning their heads and staring in the same direction with caught expressions, mouths closed",
-   "refs": [
-    "@gymtyp",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_abteil_lachen": {
-   "prompt": "Wide shot of the same four seat group in a regional train, the three young men now leaning toward each other, shoulders dropped, laughing with relief, travel bags pushed aside, warm morning sun through the window",
-   "refs": [
-    "@schulz_zivil",
-    "@gymtyp",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_zug",
-   "line": "[dramatic whisper] Die zwei sind bestimmt viel besser.",
-   "acting": "whispers to the camera behind his travel bag"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_gym_zug",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Er denkt: Der Dünne läuft mir davon"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_kumpel_zug",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Er denkt: Die haben beide gelernt"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_schulz_denkt",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Er denkt: Der hat Arme wie Beine"
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_abteil_total",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The train rocks gently, the three young men sit in silence, their eyes dart toward each other and quickly away again, one clears his throat"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "gymtyp",
-   "still": "k_gym_zug",
-   "line": "[deep, tough] Na. Auch zur Grundausbildung?",
-   "acting": "tough nod, knee still bouncing"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_zug",
-   "line": "[relaxed, fake cool] Jo. Easy. Total entspannt.",
-   "acting": "fake cool shrug, pulls the earphone out"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_zug",
-   "line": "[high-pitched, blurting out] Seid ihr auch so nervös?",
-   "acting": "blurts it out, then freezes"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_zwei_starren",
-   "sec": 1.1
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "gymtyp",
-   "still": "k_gym_zug",
-   "line": "[deep, relieved, fast] Bro. Ich bin seit vier wach.",
-   "acting": "arms drop, whole body relaxes, huge exhale"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_zug",
-   "line": "[cheerful, relieved] Ich hab dreimal meinen Ausweis gecheckt.",
-   "acting": "relieved laugh, pats his jacket pocket"
-  },
-  {
-   "id": "12",
-   "kind": "motion",
-   "still": "k_abteil_lachen",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "All three breathe out at the same time and start laughing, the muscular one slaps the slim one on the shoulder, the slim one almost falls off his seat"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_zug",
-   "line": "[warm, cheerful, to camera] Alle nervös. Selber Zug. Mit wem reist du an?",
-   "acting": "warm grin into the camera, loosens his grip on the bag"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_zug",
-   "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_abteil_lachen",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_zug",
+      "line": "[dramatic whisper] Die zwei sind bestimmt viel besser.",
+      "acting": "whispers to the camera behind his travel bag"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_gym_zug",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Er denkt: Der Dünne läuft mir davon"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_kumpel_zug",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Er denkt: Die haben beide gelernt"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_schulz_denkt",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Er denkt: Der hat Arme wie Beine"
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_abteil_total",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The train rocks gently, the three young men sit in silence, their eyes dart toward each other and quickly away again, one clears his throat"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "gymtyp",
+      "still": "k_gym_zug",
+      "line": "[deep, tough] Na. Auch zur Grundausbildung?",
+      "acting": "tough nod, knee still bouncing"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_zug",
+      "line": "[relaxed, fake cool] Jo. Easy. Total entspannt.",
+      "acting": "fake cool shrug, pulls the earphone out"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_zug",
+      "line": "[high-pitched, blurting out] Seid ihr auch so nervös?",
+      "acting": "blurts it out, then freezes"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_zwei_starren",
+      "sec": 1.1
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "gymtyp",
+      "still": "k_gym_zug",
+      "line": "[deep, relieved, fast] Bro. Ich bin seit vier wach.",
+      "acting": "arms drop, whole body relaxes, huge exhale"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_zug",
+      "line": "[cheerful, relieved] Ich hab dreimal meinen Ausweis gecheckt.",
+      "acting": "relieved laugh, pats his jacket pocket"
+    },
+    {
+      "id": "12",
+      "kind": "motion",
+      "still": "k_abteil_lachen",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "All three breathe out at the same time and start laughing, the muscular one slaps the slim one on the shoulder, the slim one almost falls off his seat"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_zug",
+      "line": "[warm, cheerful, to camera] Alle nervös. Selber Zug. Mit wem reist du an?",
+      "acting": "warm grin into the camera, loosens his grip on the bag"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_zug",
+      "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "012",
-  "original_titel": "Drei im Zug",
-  "kategorie": "A",
-  "format": "Sketch",
-  "ziel": "Vertrauen",
-  "logline": "Drei angehende Rekruten sitzen im Zug zur Kaserne und jeder hält die anderen für fitter, schlauer oder lockerer. Dann fragt Schulz laut, ob die anderen auch so nervös sind, und alle drei atmen aus.",
-  "wissenskern": "Perspektivwechsel: Die anderen sind genauso nervös wie du. Wer es ausspricht, hat schon die ersten Kameraden.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [],
-  "caption": "Drei im Zug zur Kaserne. Jeder denkt, die anderen sind besser. Bis einer fragt.",
-  "aenderung": "Die Gedankenstimmen laufen als Einblendung über stummen Nahaufnahmen, gesprochen wird erst ab dem ersten lauten Satz."
- }
+  "endcard": {
+    "still": "k_abteil_lachen",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "012",
+    "original_titel": "Drei im Zug",
+    "kategorie": "A",
+    "format": "Sketch",
+    "ziel": "Vertrauen",
+    "logline": "Drei angehende Rekruten sitzen im Zug zur Kaserne und jeder hält die anderen für fitter, schlauer oder lockerer. Dann fragt Schulz laut, ob die anderen auch so nervös sind, und alle drei atmen aus.",
+    "wissenskern": "Perspektivwechsel: Die anderen sind genauso nervös wie du. Wer es ausspricht, hat schon die ersten Kameraden.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [],
+    "caption": "Drei im Zug zur Kaserne. Jeder denkt, die anderen sind besser. Bis einer fragt.",
+    "aenderung": "Die Gedankenstimmen laufen als Einblendung über stummen Nahaufnahmen, gesprochen wird erst ab dem ersten lauten Satz."
+  }
 }

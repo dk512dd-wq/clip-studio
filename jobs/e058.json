@@ -1,207 +1,207 @@
 {
- "id": "e058",
- "title": "Ich krieg doch später Pension",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
-   "soldier": true
+  "id": "e058",
+  "title": "Ich krieg doch später Pension",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+      "soldier": true
+    },
+    "familienvater": {
+      "voice": "familienvater",
+      "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn uniform, rank Oberfeldwebel",
+      "soldier": true
+    }
   },
-  "familienvater": {
-   "voice": "familienvater",
-   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn uniform, rank Oberfeldwebel",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_rekrut_kaffee": {
-   "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty leaning back against a counter with a plain coffee mug, free hand behind his head, completely carefree smug smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_kaffee": {
+      "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty leaning back against a counter with a plain coffee mug, free hand behind his head, completely carefree smug smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_fv": {
+      "prompt": "the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Oberfeldwebel shown in black on both shoulder straps: two chevrons pointing up inside a closed braid border holding a plain coffee mug at chest height, warm patient look, head slightly tilted, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
+      "refs": [
+        "@familienvater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_fv_blick": {
+      "prompt": "Close-up of the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Oberfeldwebel shown in black on both shoulder straps: two chevrons pointing up inside a closed braid border, eyebrows raised high over the rim of his coffee mug, kind knowing eyes, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
+      "refs": [
+        "@familienvater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tassen": {
+      "prompt": "Close-up of two coffee mugs standing far apart on a counter, a large plain dark green mug on the left and a small plain white mug on the right, steam rising from both, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_staunt": {
+      "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty with his coffee mug lowered, eyes wide, eyebrows up, the smug smile gone, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_rechnet": {
+      "prompt": "Medium shot of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty hunched over his smartphone typing with both thumbs, lips pressed together in concentration, the phone screen is turned away from the camera, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ecke": {
+      "prompt": "Wide shot of two soldiers standing at a counter with coffee mugs: the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Oberfeldwebel shown in black on both shoulder straps: two chevrons pointing up inside a closed braid border on the left, and on the right the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
+      "refs": [
+        "@familienvater",
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_fv": {
-   "prompt": "the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Oberfeldwebel shown in black on both shoulder straps: two chevrons pointing up inside a closed braid border holding a plain coffee mug at chest height, warm patient look, head slightly tilted, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
-   "refs": [
-    "@familienvater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_fv_blick": {
-   "prompt": "Close-up of the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Oberfeldwebel shown in black on both shoulder straps: two chevrons pointing up inside a closed braid border, eyebrows raised high over the rim of his coffee mug, kind knowing eyes, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
-   "refs": [
-    "@familienvater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tassen": {
-   "prompt": "Close-up of two coffee mugs standing far apart on a counter, a large plain dark green mug on the left and a small plain white mug on the right, steam rising from both, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_staunt": {
-   "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty with his coffee mug lowered, eyes wide, eyebrows up, the smug smile gone, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_rechnet": {
-   "prompt": "Medium shot of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty hunched over his smartphone typing with both thumbs, lips pressed together in concentration, the phone screen is turned away from the camera, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ecke": {
-   "prompt": "Wide shot of two soldiers standing at a counter with coffee mugs: the soldier in his mid thirties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Oberfeldwebel shown in black on both shoulder straps: two chevrons pointing up inside a closed braid border on the left, and on the right the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty, small barracks coffee corner with a filter coffee machine and an empty cork pin board, neutral daylight, no readable text",
-   "refs": [
-    "@familienvater",
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_kaffee",
-   "line": "[cheerful, smug] Ich krieg ja später Pension.",
-   "acting": "leans back, waves his mug casually"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_fv",
-   "line": "[bright, curious] Sind Sie Berufssoldat, Schulz?",
-   "acting": "tilts his head, friendly"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_kaffee",
-   "line": "[cheerful, fast] Nein, Herr Oberfeldwebel. Zeitsoldat. Vier Jahre.",
-   "acting": "shrugs, still carefree"
-  },
-  {
-   "id": "04",
-   "kind": "react",
-   "still": "k_fv_blick",
-   "sec": 1.0
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_fv",
-   "line": "[warm, amused] Pension bekommen Berufssoldaten, Schulz.",
-   "acting": "calm, gentle nod"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_tassen",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Berufssoldat: Pension"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_rekrut_staunt",
-   "sec": 1.8,
-   "zoom": "in",
-   "sub": "Soldat auf Zeit: Nachversicherung Rente"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_fv",
-   "line": "[warm, bright] Sie werden in der gesetzlichen Rente nachversichert.",
-   "acting": "explains with one open hand"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_staunt",
-   "line": "[high-pitched, gasps] Also Rente statt Pension?",
-   "acting": "eyes wide, points at himself"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_fv",
-   "line": "[cheerful, dry] Genau. Anderes System. Andere Rechnung.",
-   "acting": "nods twice, small smile"
-  },
-  {
-   "id": "11",
-   "kind": "motion",
-   "still": "k_rekrut_rechnet",
-   "sec": 3.5,
-   "use": 2.8,
-   "prompt": "The recruit pulls out his phone and types frantically with both thumbs, stops, looks up at the ceiling thinking, then types again"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_staunt",
-   "line": "[deadpan] Okay. Dann rechne ich noch mal.",
-   "acting": "slow nod, puts the mug down"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_fv",
-   "line": "[warm, dry] Rechnen Sie in Ruhe, Schulz.",
-   "acting": "small smile, raises his mug"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_kaffee",
-   "line": "[cheerful, to camera] Zeitsoldat mit Plan? Mach den Check. Link in der Bio.",
-   "acting": "looks straight into the camera, lifts his mug, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_ecke",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_kaffee",
+      "line": "[cheerful, smug] Ich krieg ja später Pension.",
+      "acting": "leans back, waves his mug casually"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_fv",
+      "line": "[bright, curious] Sind Sie Berufssoldat, Schulz?",
+      "acting": "tilts his head, friendly"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_kaffee",
+      "line": "[cheerful, fast] Nein, Herr Oberfeldwebel. Zeitsoldat. Vier Jahre.",
+      "acting": "shrugs, still carefree"
+    },
+    {
+      "id": "04",
+      "kind": "react",
+      "still": "k_fv_blick",
+      "sec": 1.0
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_fv",
+      "line": "[warm, amused] Pension bekommen Berufssoldaten, Schulz.",
+      "acting": "calm, gentle nod"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_tassen",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Berufssoldat: Pension"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_rekrut_staunt",
+      "sec": 1.8,
+      "zoom": "in",
+      "sub": "Soldat auf Zeit: Nachversicherung Rente"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_fv",
+      "line": "[warm, bright] Sie werden in der gesetzlichen Rente nachversichert.",
+      "acting": "explains with one open hand"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_staunt",
+      "line": "[high-pitched, gasps] Also Rente statt Pension?",
+      "acting": "eyes wide, points at himself"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_fv",
+      "line": "[cheerful, dry] Genau. Anderes System. Andere Rechnung.",
+      "acting": "nods twice, small smile"
+    },
+    {
+      "id": "11",
+      "kind": "motion",
+      "still": "k_rekrut_rechnet",
+      "sec": 3.5,
+      "use": 2.8,
+      "prompt": "The recruit pulls out his phone and types frantically with both thumbs, stops, looks up at the ceiling thinking, then types again"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_staunt",
+      "line": "[deadpan] Okay. Dann rechne ich noch mal.",
+      "acting": "slow nod, puts the mug down"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_fv",
+      "line": "[warm, dry] Rechnen Sie in Ruhe, Schulz.",
+      "acting": "small smile, raises his mug"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_kaffee",
+      "line": "[cheerful, to camera] Zeitsoldat mit Plan? Mach den Check. Link in der Bio.",
+      "acting": "looks straight into the camera, lifts his mug, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "058",
-  "original_titel": "Ich krieg doch später Pension",
-  "kategorie": "D",
-  "format": "Wissensvideo",
-  "ziel": "Wissen",
-  "logline": "Schulz plant entspannt mit einer Pension, bis der Oberfeldwebel fragt, ob er Berufssoldat ist. In drei kurzen Sätzen sortieren beide den Unterschied.",
-  "wissenskern": "Pension bekommen Berufssoldaten. Soldaten auf Zeit werden nach der Dienstzeit in der gesetzlichen Rente nachversichert.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "geprüft",
-  "fakten_hinweis": "Grundsatz belegt (Faktencheck Punkt 4, Stand 09.12.2026). Vor dem Dreh die Begriffe noch einmal gegen die Quelle lesen. Prozentwerte und Übergangsleistungen bleiben draußen.",
-  "neue_stimmen": [
-   "familienvater"
-  ],
-  "caption": "Pension oder Rente? Für Soldaten auf Zeit gilt ein anderes System. Schick das dem Kameraden, der es auch glaubt.",
-  "aenderung": "Den Unterschied erklärt der Oberfeldwebel im Sie mit korrekter Anrede, die zwei Kernbegriffe stehen als Einblendung auf stummen Bildern, den Aufruf spricht der Rekrut."
- }
+  "endcard": {
+    "still": "k_ecke",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "058",
+    "original_titel": "Ich krieg doch später Pension",
+    "kategorie": "D",
+    "format": "Wissensvideo",
+    "ziel": "Wissen",
+    "logline": "Schulz plant entspannt mit einer Pension, bis der Oberfeldwebel fragt, ob er Berufssoldat ist. In drei kurzen Sätzen sortieren beide den Unterschied.",
+    "wissenskern": "Pension bekommen Berufssoldaten. Soldaten auf Zeit werden nach der Dienstzeit in der gesetzlichen Rente nachversichert.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "geprüft",
+    "fakten_hinweis": "Grundsatz belegt (Faktencheck Punkt 4, Stand 09.12.2026). Vor dem Dreh die Begriffe noch einmal gegen die Quelle lesen. Prozentwerte und Übergangsleistungen bleiben draußen.",
+    "neue_stimmen": [
+      "familienvater"
+    ],
+    "caption": "Pension oder Rente? Für Soldaten auf Zeit gilt ein anderes System. Schick das dem Kameraden, der es auch glaubt.",
+    "aenderung": "Den Unterschied erklärt der Oberfeldwebel im Sie mit korrekter Anrede, die zwei Kernbegriffe stehen als Einblendung auf stummen Bildern, den Aufruf spricht der Rekrut."
+  }
 }

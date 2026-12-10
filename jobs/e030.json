@@ -1,208 +1,208 @@
 {
- "id": "e030",
- "title": "Ich bleib nur kurz",
- "hook": "Sieben Monate Bund. Vierzig Jahre Vertrag?",
- "hook_sec": 3.5,
- "cast": {
-  "entspannter": {
-   "voice": "entspannter",
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
-   "soldier": true
+  "id": "e030",
+  "title": "Ich bleib nur kurz",
+  "hook": "Sieben Monate Bund. Vierzig Jahre Vertrag?",
+  "hook_sec": 3.5,
+  "cast": {
+    "entspannter": {
+      "voice": "entspannter",
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+      "soldier": true
+    },
+    "berater": {
+      "voice": "berater",
+      "look": "German man around thirty in a navy polo shirt, short hair, open friendly face, sitting at a laptop",
+      "soldier": false
+    }
   },
-  "berater": {
-   "voice": "berater",
-   "look": "German man around thirty in a navy polo shirt, short hair, open friendly face, sitting at a laptop",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_raum": {
-   "prompt": "Wide shot of a small bright meeting room with a round table, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting relaxed on one side, the man around thirty in a navy polo shirt with short hair and an open friendly face sitting on the other side with a laptop and a closed folder, daylight from a big window",
-   "refs": [
-    "@entspannter",
-    "@berater",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_raum": {
+      "prompt": "Wide shot of a small bright meeting room with a round table, the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting relaxed on one side, the man around thirty in a navy polo shirt with short hair and an open friendly face sitting on the other side with a laptop and a closed folder, daylight from a big window",
+      "refs": [
+        "@entspannter",
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ent": {
+      "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, leaning back in a chair with his hands behind his head, sleepy relaxed grin, mouth closed, bright meeting room, daylight",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ber": {
+      "prompt": "Medium close-up of the man around thirty in a navy polo shirt with short hair and an open friendly face, sitting at a table with a laptop, one hand resting on a closed folder, attentive friendly smile, mouth closed, bright meeting room, daylight",
+      "refs": [
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_traum": {
+      "prompt": "Wide shot of a hammock between two palm trees on a tropical beach, a big travel backpack and a pair of black combat boots standing in the sand next to it, bright sunny light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ent_rechnet": {
+      "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, counting on the fingers of both hands, eyes looking up at the ceiling, concentrated puzzled face, mouth closed, bright meeting room",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ber_nickt": {
+      "prompt": "Close-up of the man around thirty in a navy polo shirt with short hair and an open friendly face, head slightly tilted, calm understanding look, small thoughtful nod, mouth closed",
+      "refs": [
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mappe": {
+      "prompt": "Close-up of two hands gently closing a navy blue folder on a round table next to a laptop, no readable text, daylight",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_ent": {
-   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, leaning back in a chair with his hands behind his head, sleepy relaxed grin, mouth closed, bright meeting room, daylight",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ber": {
-   "prompt": "Medium close-up of the man around thirty in a navy polo shirt with short hair and an open friendly face, sitting at a table with a laptop, one hand resting on a closed folder, attentive friendly smile, mouth closed, bright meeting room, daylight",
-   "refs": [
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_traum": {
-   "prompt": "Wide shot of a hammock between two palm trees on a tropical beach, a big travel backpack and a pair of black combat boots standing in the sand next to it, bright sunny light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ent_rechnet": {
-   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, counting on the fingers of both hands, eyes looking up at the ceiling, concentrated puzzled face, mouth closed, bright meeting room",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ber_nickt": {
-   "prompt": "Close-up of the man around thirty in a navy polo shirt with short hair and an open friendly face, head slightly tilted, calm understanding look, small thoughtful nod, mouth closed",
-   "refs": [
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mappe": {
-   "prompt": "Close-up of two hands gently closing a navy blue folder on a round table next to a laptop, no readable text, daylight",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[relaxed, cheerful] Ich mach nur sieben Monate Bund.",
-   "acting": "relaxed, hands behind his head"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[friendly, fast] Schön. Und danach?",
-   "acting": "friendly, leans in with interest"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[dreamy] Rucksack. Asien. Hängematte.",
-   "acting": "dreamy, looks into the distance"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_traum",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Plan: 7 Monate Bund, dann die Welt"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[friendly] Ich hätte hier etwas mit vierzig Jahren Laufzeit.",
-   "acting": "friendly, taps the folder lightly"
-  },
-  {
-   "id": "06",
-   "kind": "motion",
-   "still": "k_raum",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The soldier counts on his fingers, runs out of fingers, starts again and looks up at the ceiling, the advisor waits patiently"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent_rechnet",
-   "line": "[calculating, slow] Vierzig Jahre. Da bin ich einundsechzig.",
-   "acting": "slowly lowers his hands, surprised by his own result"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[friendly, relaxed] Passt gerade nicht zu meinem Plan.",
-   "acting": "friendly, open palms"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_ber_nickt",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[warm] Verstehe. Dann passt es heute nicht.",
-   "acting": "warm, nods, pulls the folder toward himself"
-  },
-  {
-   "id": "11",
-   "kind": "still",
-   "still": "k_mappe",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Ein Nein ist ein gutes Ergebnis"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[cheerful] Melden Sie sich, wenn Sie zurück sind.",
-   "acting": "cheerful, small wave"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[grinning] Ich schick eine Postkarte.",
-   "acting": "grins, lazy two finger salute"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_raum",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[relaxed, cheerful] Ich mach nur sieben Monate Bund.",
+      "acting": "relaxed, hands behind his head"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[friendly, fast] Schön. Und danach?",
+      "acting": "friendly, leans in with interest"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[dreamy] Rucksack. Asien. Hängematte.",
+      "acting": "dreamy, looks into the distance"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_traum",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Plan: 7 Monate Bund, dann die Welt"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[friendly] Ich hätte hier etwas mit vierzig Jahren Laufzeit.",
+      "acting": "friendly, taps the folder lightly"
+    },
+    {
+      "id": "06",
+      "kind": "motion",
+      "still": "k_raum",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The soldier counts on his fingers, runs out of fingers, starts again and looks up at the ceiling, the advisor waits patiently"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent_rechnet",
+      "line": "[calculating, slow] Vierzig Jahre. Da bin ich einundsechzig.",
+      "acting": "slowly lowers his hands, surprised by his own result"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[friendly, relaxed] Passt gerade nicht zu meinem Plan.",
+      "acting": "friendly, open palms"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_ber_nickt",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[warm] Verstehe. Dann passt es heute nicht.",
+      "acting": "warm, nods, pulls the folder toward himself"
+    },
+    {
+      "id": "11",
+      "kind": "still",
+      "still": "k_mappe",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Ein Nein ist ein gutes Ergebnis"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[cheerful] Melden Sie sich, wenn Sie zurück sind.",
+      "acting": "cheerful, small wave"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[grinning] Ich schick eine Postkarte.",
+      "acting": "grins, lazy two finger salute"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "030",
-  "original_titel": "Ich bleib nur kurz",
-  "kategorie": "B",
-  "format": "Sketch",
-  "ziel": "Vertrauen",
-  "logline": "Der Entspannte bleibt sieben Monate und will danach reisen. Als ein Vertrag über vierzig Jahre auf dem Tisch liegt, rechnet er laut nach, sagt freundlich ab, und der Berater klappt die Mappe zu.",
-  "wissenskern": "Ein Vertrag muss zum eigenen Plan passen. Passt er gerade nicht, ist ein freundliches Nein ein gutes Ergebnis.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Sieben Monate entspricht dem freiwilligen Wehrdienst (6 bis 11 Monate). Mit Abstand zu 035 posten.",
-  "neue_stimmen": [
-   "entspannter",
-   "berater"
-  ],
-  "caption": "Sieben Monate Bund, dann Hängematte. Und ein Vertrag über vierzig Jahre.",
-  "aenderung": "Der Berater hat jetzt die feste Berater-Stimme, fragt zuerst nach dem Plan und nimmt das Nein sofort an. Die Postkarte ersetzt den Aufruf."
- }
+  "endcard": {
+    "still": "k_raum",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "030",
+    "original_titel": "Ich bleib nur kurz",
+    "kategorie": "B",
+    "format": "Sketch",
+    "ziel": "Vertrauen",
+    "logline": "Der Entspannte bleibt sieben Monate und will danach reisen. Als ein Vertrag über vierzig Jahre auf dem Tisch liegt, rechnet er laut nach, sagt freundlich ab, und der Berater klappt die Mappe zu.",
+    "wissenskern": "Ein Vertrag muss zum eigenen Plan passen. Passt er gerade nicht, ist ein freundliches Nein ein gutes Ergebnis.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Sieben Monate entspricht dem freiwilligen Wehrdienst (6 bis 11 Monate). Mit Abstand zu 035 posten.",
+    "neue_stimmen": [
+      "entspannter",
+      "berater"
+    ],
+    "caption": "Sieben Monate Bund, dann Hängematte. Und ein Vertrag über vierzig Jahre.",
+    "aenderung": "Der Berater hat jetzt die feste Berater-Stimme, fragt zuerst nach dem Plan und nimmt das Nein sofort an. Die Postkarte ersetzt den Aufruf."
+  }
 }

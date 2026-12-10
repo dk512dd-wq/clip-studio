@@ -1,201 +1,201 @@
 {
- "id": "e089",
- "title": "Du bist anders geworden",
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference after basic training, tidy short haircut, upright posture, in civilian clothes, clean grey hoodie"
+  "id": "e089",
+  "title": "Du bist anders geworden",
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference after basic training, tidy short haircut, upright posture, in civilian clothes, clean grey hoodie"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "soldier": false,
+      "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "soldier": false,
-   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
-  }
- },
- "stills": {
-  "k_imbiss": {
-   "prompt": "Wide shot of a small kebab shop at night with neon light, two young men standing at a high table with plates of fries and kebab, one slouching, one standing very straight",
-   "refs": [
-    "@schulz_zivil",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_imbiss": {
+      "prompt": "Wide shot of a small kebab shop at night with neon light, two young men standing at a high table with plates of fries and kebab, one slouching, one standing very straight",
+      "refs": [
+        "@schulz_zivil",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_imbiss": {
+      "prompt": "The blond young man in a black t-shirt leaning on a high table in a kebab shop at night, holding a single french fry, squinting suspiciously, neon light on his face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_imbiss": {
+      "prompt": "The slim young man in a clean grey hoodie standing very upright at a high table in a kebab shop at night, tidy short haircut, hands flat on the table, innocent look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_uhr": {
+      "prompt": "Close-up of a high table in a kebab shop, a wrist with a simple watch next to a perfectly folded paper napkin and neatly aligned plastic cutlery, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_gaehnt": {
+      "prompt": "The slim young man in a grey hoodie at a kebab shop table at night, eyelids heavy, rubbing one eye with his fist, sleepy face, neon light",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_fragt": {
+      "prompt": "The slim young man in a grey hoodie in a kebab shop at night, head slightly tilted, sincere slightly worried eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_teller": {
+      "prompt": "Close-up of two hands stacking two empty plates on a tray on a high table in a kebab shop and wiping the table with a napkin, neon reflections",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_grinst": {
+      "prompt": "The blond young man in a black t-shirt in a kebab shop at night, pointing at an empty spot on the table in front of him, broad warm grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_kumpel_imbiss": {
-   "prompt": "The blond young man in a black t-shirt leaning on a high table in a kebab shop at night, holding a single french fry, squinting suspiciously, neon light on his face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_imbiss": {
-   "prompt": "The slim young man in a clean grey hoodie standing very upright at a high table in a kebab shop at night, tidy short haircut, hands flat on the table, innocent look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_uhr": {
-   "prompt": "Close-up of a high table in a kebab shop, a wrist with a simple watch next to a perfectly folded paper napkin and neatly aligned plastic cutlery, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_gaehnt": {
-   "prompt": "The slim young man in a grey hoodie at a kebab shop table at night, eyelids heavy, rubbing one eye with his fist, sleepy face, neon light",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_fragt": {
-   "prompt": "The slim young man in a grey hoodie in a kebab shop at night, head slightly tilted, sincere slightly worried eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_teller": {
-   "prompt": "Close-up of two hands stacking two empty plates on a tray on a high table in a kebab shop and wiping the table with a napkin, neon reflections",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_grinst": {
-   "prompt": "The blond young man in a black t-shirt in a kebab shop at night, pointing at an empty spot on the table in front of him, broad warm grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_imbiss",
-   "line": "[suspicious, slow] Du bist irgendwie anders geworden.",
-   "acting": "squints, points with a french fry"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_imbiss",
-   "line": "[high-pitched, confused] Ich? Wieso das denn?",
-   "acting": "blinks, stands even straighter"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_imbiss",
-   "line": "[fast, accusing] Du warst pünktlich. Fünf Minuten zu früh.",
-   "acting": "counts on his fingers, mock outrage"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_uhr",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Pünktlich. Ordentlich. Früh müde."
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_imbiss",
-   "line": "[deadpan] Und du hast deine Serviette gefaltet.",
-   "acting": "flat stare, nods toward the table"
-  },
-  {
-   "id": "06",
-   "kind": "react",
-   "still": "k_schulz_gaehnt",
-   "sec": 1.0
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_imbiss",
-   "line": "[amused] Es ist halb zehn, Bro.",
-   "acting": "shakes his head, amused"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_fragt",
-   "line": "[quiet, sincere] Ist das schlecht?",
-   "acting": "tilts his head, honest worried look"
-  },
-  {
-   "id": "09",
-   "kind": "motion",
-   "still": "k_teller",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "Two hands stack both empty plates on a tray, wipe the table with a napkin in one quick routine move and lift the tray away"
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_kumpel_grinst",
-   "sec": 1.0
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_grinst",
-   "line": "[laughs, warm] Du hast gerade meinen Teller weggeräumt.",
-   "acting": "laughs, points at the empty table"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_grinst",
-   "line": "[warm, cheerful] Bleib so.",
-   "acting": "warm nod, relaxed grin"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_imbiss",
-   "line": "[cheerful, bright] Was hat der Bund an euch verändert?",
-   "acting": "relieved smile, looks into the camera"
-  }
- ],
- "endcard": {
-  "still": "k_imbiss",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_imbiss",
+      "line": "[suspicious, slow] Du bist irgendwie anders geworden.",
+      "acting": "squints, points with a french fry"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_imbiss",
+      "line": "[high-pitched, confused] Ich? Wieso das denn?",
+      "acting": "blinks, stands even straighter"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_imbiss",
+      "line": "[fast, accusing] Du warst pünktlich. Fünf Minuten zu früh.",
+      "acting": "counts on his fingers, mock outrage"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_uhr",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Pünktlich. Ordentlich. Früh müde."
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_imbiss",
+      "line": "[deadpan] Und du hast deine Serviette gefaltet.",
+      "acting": "flat stare, nods toward the table"
+    },
+    {
+      "id": "06",
+      "kind": "react",
+      "still": "k_schulz_gaehnt",
+      "sec": 1.0
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_imbiss",
+      "line": "[amused] Es ist halb zehn, Bro.",
+      "acting": "shakes his head, amused"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_fragt",
+      "line": "[quiet, sincere] Ist das schlecht?",
+      "acting": "tilts his head, honest worried look"
+    },
+    {
+      "id": "09",
+      "kind": "motion",
+      "still": "k_teller",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "Two hands stack both empty plates on a tray, wipe the table with a napkin in one quick routine move and lift the tray away"
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_kumpel_grinst",
+      "sec": 1.0
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_grinst",
+      "line": "[laughs, warm] Du hast gerade meinen Teller weggeräumt.",
+      "acting": "laughs, points at the empty table"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_grinst",
+      "line": "[warm, cheerful] Bleib so.",
+      "acting": "warm nod, relaxed grin"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_imbiss",
+      "line": "[cheerful, bright] Was hat der Bund an euch verändert?",
+      "acting": "relieved smile, looks into the camera"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "089",
-  "original_titel": "\"Du bist anders geworden\"",
-  "kategorie": "G",
-  "format": "Perspektivdialog",
-  "ziel": "Emotion",
-  "logline": "Nach der Grundausbildung zählt der beste Freund am Imbiss auf, was sich verändert hat: pünktlich, ordentlich, früh müde. Auf die ernste Frage, ob das schlecht ist, antwortet er mit einem Grinsen.",
-  "wissenskern": "Perspektivwechsel: Veränderung durch den Dienst fällt Freunden auf, und oft mögen sie die neue Version.",
-  "cta": "Check, Link in der Bio (nur Endcard)",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [],
-  "caption": "Pünktlich, ordentlich, um halb zehn müde. Was hat der Bund an dir verändert?",
-  "aenderung": "Die ernste Frage steht genau in der Mitte, und der weggeräumte Teller ist als eigenes Bild zu sehen."
- }
+  "endcard": {
+    "still": "k_imbiss",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "089",
+    "original_titel": "\"Du bist anders geworden\"",
+    "kategorie": "G",
+    "format": "Perspektivdialog",
+    "ziel": "Emotion",
+    "logline": "Nach der Grundausbildung zählt der beste Freund am Imbiss auf, was sich verändert hat: pünktlich, ordentlich, früh müde. Auf die ernste Frage, ob das schlecht ist, antwortet er mit einem Grinsen.",
+    "wissenskern": "Perspektivwechsel: Veränderung durch den Dienst fällt Freunden auf, und oft mögen sie die neue Version.",
+    "cta": "Check, Link in der Bio (nur Endcard)",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [],
+    "caption": "Pünktlich, ordentlich, um halb zehn müde. Was hat der Bund an dir verändert?",
+    "aenderung": "Die ernste Frage steht genau in der Mitte, und der weggeräumte Teller ist als eigenes Bild zu sehen."
+  }
 }

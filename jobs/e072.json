@@ -1,205 +1,205 @@
 {
- "id": "e072",
- "title": "Schützengraben oder Serverraum",
- "hook": "Eine Uniform. Zwei Welten.",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": true,
-   "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+  "id": "e072",
+  "title": "Schützengraben oder Serverraum",
+  "hook": "Eine Uniform. Zwei Welten.",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": true,
+      "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "soldier": true,
+      "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform, rank Gefreiter"
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "soldier": true,
-   "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform, rank Gefreiter"
-  }
- },
- "stills": {
-  "k_rekrut_matsch": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps lying on his belly in deep mud on a rainy training ground, helmet on, face smeared with mud, exhausted wide eyes, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_matsch": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps lying on his belly in deep mud on a rainy training ground, helmet on, face smeared with mud, exhausted wide eyes, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_server": {
+      "prompt": "Medium close-up from head to chest of the blond young soldier with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps, sitting in a dim server room lit by monitors, headset around his neck, dark circles under his eyes, empty stare, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_matsch_totale": {
+      "prompt": "Wide shot of a rainy German army training ground with deep mud and a low wire obstacle, one young recruit in Flecktarn and helmet crawling through the mud, grey sky, pine trees in the background, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_server_totale": {
+      "prompt": "Wide shot of a windowless army server room with rows of blinking server racks, one young soldier in Flecktarn alone at a desk with four monitors showing abstract red graphs, a tower of coffee cups next to him, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the blond soldier is a Gefreiter with one black diagonal stripe on both shoulder straps",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_kaffee": {
+      "prompt": "Close-up of the blond young soldier with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps, staring into a completely empty coffee mug without any print, hollow eyes, lit by monitor light, face toward the camera, mouth closed, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_bahnhof": {
+      "prompt": "Wide shot of a German train station platform on a Friday afternoon, two young soldiers in Flecktarn with big duffel bags standing opposite each other, one with dried mud on his boots, one with a laptop bag, no logos, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the blond soldier is a Gefreiter with one black diagonal stripe on both shoulder straps",
+      "refs": [
+        "@rekrut",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_bahnhof": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps on a train station platform with a duffel bag over his shoulder, dried mud on his cheek, dramatic suffering look, one finger raised, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_bahnhof": {
+      "prompt": "Medium close-up from head to chest of the blond young soldier with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps, on a train station platform with a laptop bag, dark circles under his eyes, dramatic suffering look, one finger raised, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_kumpel_server": {
-   "prompt": "Medium close-up from head to chest of the blond young soldier with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps, sitting in a dim server room lit by monitors, headset around his neck, dark circles under his eyes, empty stare, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_matsch_totale": {
-   "prompt": "Wide shot of a rainy German army training ground with deep mud and a low wire obstacle, one young recruit in Flecktarn and helmet crawling through the mud, grey sky, pine trees in the background, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_server_totale": {
-   "prompt": "Wide shot of a windowless army server room with rows of blinking server racks, one young soldier in Flecktarn alone at a desk with four monitors showing abstract red graphs, a tower of coffee cups next to him, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the blond soldier is a Gefreiter with one black diagonal stripe on both shoulder straps",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_kaffee": {
-   "prompt": "Close-up of the blond young soldier with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps, staring into a completely empty coffee mug without any print, hollow eyes, lit by monitor light, face toward the camera, mouth closed, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_bahnhof": {
-   "prompt": "Wide shot of a German train station platform on a Friday afternoon, two young soldiers in Flecktarn with big duffel bags standing opposite each other, one with dried mud on his boots, one with a laptop bag, no logos, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the blond soldier is a Gefreiter with one black diagonal stripe on both shoulder straps",
-   "refs": [
-    "@rekrut",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_bahnhof": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps on a train station platform with a duffel bag over his shoulder, dried mud on his cheek, dramatic suffering look, one finger raised, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_bahnhof": {
-   "prompt": "Medium close-up from head to chest of the blond young soldier with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Gefreiter: one black diagonal stripe on both shoulder straps, on a train station platform with a laptop bag, dark circles under his eyes, dramatic suffering look, one finger raised, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_matsch",
-   "line": "[high-pitched, panicking] Montag. Matsch im Ohr. Beide Ohren.",
-   "acting": "spits out a bit of mud, blinks"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_server",
-   "line": "[deadpan] Montag. Server tot. Alle gucken mich an.",
-   "acting": "does not move, only the eyes go left and right"
-  },
-  {
-   "id": "03",
-   "kind": "motion",
-   "still": "k_matsch_totale",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The recruit crawls forward under the low wire through the mud in the rain, slips, pushes himself up again and keeps crawling"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_matsch",
-   "line": "[high-pitched] Mittwoch. Meine Beine sind ein Gerücht.",
-   "acting": "lets his helmet sink into the mud"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_server",
-   "line": "[deadpan] Mittwoch. Vierhundert Tickets. Eins heißt: Hilfe.",
-   "acting": "slow blink, one eye twitches"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_server_totale",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Gleiche Uniform. Anderer Alltag."
-  },
-  {
-   "id": "07",
-   "kind": "react",
-   "still": "k_kumpel_kaffee",
-   "sec": 1.0
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_bahnhof",
-   "sec": 1.2,
-   "zoom": "in",
-   "sub": "Freitag. Bahnhof."
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bahnhof",
-   "line": "[dramatic] Du hast keine Ahnung, wie hart das war.",
-   "acting": "raises one finger, suffering face"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_bahnhof",
-   "line": "[dramatic] Du hast keine Ahnung, wie hart das war.",
-   "acting": "raises one finger at exactly the same moment"
-  },
-  {
-   "id": "11",
-   "kind": "react",
-   "still": "k_bahnhof",
-   "sec": 0.9
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_bahnhof",
-   "line": "[cheerful] Und ihr? Team Grün oder Team IT?",
-   "acting": "breaks into a grin, points at the camera"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bahnhof",
-   "line": "[cheerful, to camera] Passt das zu dir? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_bahnhof",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_matsch",
+      "line": "[high-pitched, panicking] Montag. Matsch im Ohr. Beide Ohren.",
+      "acting": "spits out a bit of mud, blinks"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_server",
+      "line": "[deadpan] Montag. Server tot. Alle gucken mich an.",
+      "acting": "does not move, only the eyes go left and right"
+    },
+    {
+      "id": "03",
+      "kind": "motion",
+      "still": "k_matsch_totale",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The recruit crawls forward under the low wire through the mud in the rain, slips, pushes himself up again and keeps crawling"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_matsch",
+      "line": "[high-pitched] Mittwoch. Meine Beine sind ein Gerücht.",
+      "acting": "lets his helmet sink into the mud"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_server",
+      "line": "[deadpan] Mittwoch. Vierhundert Tickets. Eins heißt: Hilfe.",
+      "acting": "slow blink, one eye twitches"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_server_totale",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Gleiche Uniform. Anderer Alltag."
+    },
+    {
+      "id": "07",
+      "kind": "react",
+      "still": "k_kumpel_kaffee",
+      "sec": 1.0
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_bahnhof",
+      "sec": 1.2,
+      "zoom": "in",
+      "sub": "Freitag. Bahnhof."
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bahnhof",
+      "line": "[dramatic] Du hast keine Ahnung, wie hart das war.",
+      "acting": "raises one finger, suffering face"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_bahnhof",
+      "line": "[dramatic] Du hast keine Ahnung, wie hart das war.",
+      "acting": "raises one finger at exactly the same moment"
+    },
+    {
+      "id": "11",
+      "kind": "react",
+      "still": "k_bahnhof",
+      "sec": 0.9
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_bahnhof",
+      "line": "[cheerful] Und ihr? Team Grün oder Team IT?",
+      "acting": "breaks into a grin, points at the camera"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bahnhof",
+      "line": "[cheerful, to camera] Passt das zu dir? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "072",
-  "original_titel": "Schützengraben oder Serverraum",
-  "kategorie": "F",
-  "format": "Wechselschnitt",
-  "ziel": "Unterhaltung",
-  "logline": "Zwei Freunde gehen zusammen zum Bund, einer landet im Matsch, einer im Serverraum. Am Freitag am Bahnhof sagen beide denselben Satz über ihre harte Woche.",
-  "wissenskern": "Gleiche Uniform, anderer Alltag: Beide Wochen sind anstrengend, nur auf verschiedene Art.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Beide Arbeitswelten sind überzeichnet. Daniel bitte die IT-Seite gegenlesen (Tickets, Serverraum, Dienstgrad so früh in einer IT-Verwendung). Beide Figuren tragen bewusst keinen Dienstgrad.",
-  "neue_stimmen": [],
-  "caption": "Einer hat Matsch im Ohr, einer vierhundert Tickets. Team Grün oder Team IT?",
-  "aenderung": "Strenger Wechselschnitt über Wochentage mit dem gleichzeitigen Satz am Bahnhof als Pointe."
- }
+  "endcard": {
+    "still": "k_bahnhof",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "072",
+    "original_titel": "Schützengraben oder Serverraum",
+    "kategorie": "F",
+    "format": "Wechselschnitt",
+    "ziel": "Unterhaltung",
+    "logline": "Zwei Freunde gehen zusammen zum Bund, einer landet im Matsch, einer im Serverraum. Am Freitag am Bahnhof sagen beide denselben Satz über ihre harte Woche.",
+    "wissenskern": "Gleiche Uniform, anderer Alltag: Beide Wochen sind anstrengend, nur auf verschiedene Art.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Beide Arbeitswelten sind überzeichnet. Daniel bitte die IT-Seite gegenlesen (Tickets, Serverraum, Dienstgrad so früh in einer IT-Verwendung). Beide Figuren tragen bewusst keinen Dienstgrad.",
+    "neue_stimmen": [],
+    "caption": "Einer hat Matsch im Ohr, einer vierhundert Tickets. Team Grün oder Team IT?",
+    "aenderung": "Strenger Wechselschnitt über Wochentage mit dem gleichzeitigen Satz am Bahnhof als Pointe."
+  }
 }

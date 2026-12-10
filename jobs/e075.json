@@ -1,235 +1,235 @@
 {
- "id": "e075",
- "title": "Drei Uhr nachts vor dem Assessment",
- "hook": "Die Nacht vor dem Karrierecenter",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e075",
+  "title": "Drei Uhr nachts vor dem Assessment",
+  "hook": "Die Nacht vor dem Karrierecenter",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "soldier": false,
+      "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+    },
+    "empfang": {
+      "voice": "frau_b",
+      "soldier": false,
+      "look": "friendly German woman around forty, short blond hair, light blue blouse, clipboard, civilian staff at a reception"
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "soldier": false,
-   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+  "stills": {
+    "k_schulz_nacht": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at his desk in a dark teenage bedroom at night, lit only by a laptop, bloodshot wide eyes, hair messy, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_schlaeft": {
+      "prompt": "Medium shot of the blond young man with messy hair in a black t-shirt sleeping peacefully in a bed under a striped blanket, one arm hanging out, a small alarm clock without numbers on the nightstand, moonlight, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_nacht_totale": {
+      "prompt": "Wide shot of a dark teenage bedroom at night, a young man in a grey hoodie hunched over a glowing laptop, empty energy drink cans without labels on the desk, sticky notes without writing all over the wall, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_warten": {
+      "prompt": "Wide shot of a plain waiting area in a German career center in the morning, a row of grey chairs, two young men sitting next to each other, one upright and fresh, one slumped, a reception desk in the background, no readable text, no logos",
+      "refs": [
+        "@schulz_zivil",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_wach": {
+      "prompt": "Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt sitting upright in a waiting room chair, fresh and rested, bright cheerful face to the camera, mouth closed, a folder on his knees, only one person in the picture, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_muede": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie slumped in a waiting room chair, huge dark circles under his eyes, eyelids half closed, staring straight ahead, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_schlaeft": {
+      "prompt": "Close-up of the young man from the reference in civilian clothes, grey hoodie asleep while sitting in a waiting room chair, head tipped back against the wall, eyes closed, a folder sliding off his lap, mouth closed, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_empfang": {
+      "prompt": "Medium close-up from head to chest of a friendly German woman around forty with short blond hair and a light blue blouse standing in an office doorway with a clipboard, looking into the waiting room, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@empfang",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_schreck": {
+      "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie jolting awake in a waiting room chair, eyes huge, hair standing up, one hand raised like in school, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "empfang": {
-   "voice": "frau_b",
-   "soldier": false,
-   "look": "friendly German woman around forty, short blond hair, light blue blouse, clipboard, civilian staff at a reception"
-  }
- },
- "stills": {
-  "k_schulz_nacht": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at his desk in a dark teenage bedroom at night, lit only by a laptop, bloodshot wide eyes, hair messy, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_schlaeft": {
-   "prompt": "Medium shot of the blond young man with messy hair in a black t-shirt sleeping peacefully in a bed under a striped blanket, one arm hanging out, a small alarm clock without numbers on the nightstand, moonlight, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_nacht_totale": {
-   "prompt": "Wide shot of a dark teenage bedroom at night, a young man in a grey hoodie hunched over a glowing laptop, empty energy drink cans without labels on the desk, sticky notes without writing all over the wall, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_warten": {
-   "prompt": "Wide shot of a plain waiting area in a German career center in the morning, a row of grey chairs, two young men sitting next to each other, one upright and fresh, one slumped, a reception desk in the background, no readable text, no logos",
-   "refs": [
-    "@schulz_zivil",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_wach": {
-   "prompt": "Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt sitting upright in a waiting room chair, fresh and rested, bright cheerful face to the camera, mouth closed, a folder on his knees, only one person in the picture, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_muede": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie slumped in a waiting room chair, huge dark circles under his eyes, eyelids half closed, staring straight ahead, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_schlaeft": {
-   "prompt": "Close-up of the young man from the reference in civilian clothes, grey hoodie asleep while sitting in a waiting room chair, head tipped back against the wall, eyes closed, a folder sliding off his lap, mouth closed, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_empfang": {
-   "prompt": "Medium close-up from head to chest of a friendly German woman around forty with short blond hair and a light blue blouse standing in an office doorway with a clipboard, looking into the waiting room, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@empfang",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_schreck": {
-   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie jolting awake in a waiting room chair, eyes huge, hair standing up, one hand raised like in school, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_nacht",
-   "line": "[high-pitched, panicking] Drei Uhr. Noch vierzig Fragen offen.",
-   "acting": "eyes glued to the laptop, types frantically"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_kumpel_schlaeft",
-   "sec": 1.2,
-   "zoom": "in",
-   "sub": "Kumpel: seit 22 Uhr im Bett"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_nacht",
-   "line": "[dramatic whisper] Was, wenn die meinen Lieblingspanzer wissen wollen?",
-   "acting": "leans closer to the screen, whispers"
-  },
-  {
-   "id": "04",
-   "kind": "motion",
-   "still": "k_nacht_totale",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The young man scrolls faster and faster, grabs an energy drink can, drinks it in one go, crushes it and adds it to the pile, the laptop light flickers"
-  },
-  {
-   "id": "05",
-   "kind": "still",
-   "still": "k_warten",
-   "sec": 1.2,
-   "zoom": "in",
-   "sub": "08:00 Uhr. Wartebereich."
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_wach",
-   "line": "[cheerful, fast] Morgen. Acht Stunden geschlafen. Herrlich.",
-   "acting": "stretches happily, big smile"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_muede",
-   "line": "[deadpan] Ich kenne jetzt alle Panzer. Persönlich.",
-   "acting": "does not blink, barely moves"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_kumpel_schlaeft",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Beste Vorbereitung am Vorabend: Schlaf"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_schulz_schlaeft",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "empfang",
-   "still": "k_empfang",
-   "line": "[friendly, clear] Herr Schulz, bitte.",
-   "acting": "looks up from the clipboard, friendly"
-  },
-  {
-   "id": "11",
-   "kind": "motion",
-   "still": "k_schulz_schlaeft",
-   "sec": 4,
-   "use": 2.5,
-   "prompt": "He keeps sleeping sitting up, his head slowly tips to the side, the folder slides off his lap, an elbow from the left nudges him twice"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_wach",
-   "line": "[amused] Bro. Dein Lieblingspanzer ruft.",
-   "acting": "nudges to the side with his elbow, grins"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_schreck",
-   "line": "[high-pitched, panicking] Leopard. Äh. Anwesend.",
-   "acting": "jolts up, raises his hand"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_wach",
-   "line": "[smug] Abend davor: schlafen.",
-   "acting": "taps his temple, smug smile"
-  },
-  {
-   "id": "15",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_schreck",
-   "line": "[cheerful, to camera] Bereit für die Musterung? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_warten",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_nacht",
+      "line": "[high-pitched, panicking] Drei Uhr. Noch vierzig Fragen offen.",
+      "acting": "eyes glued to the laptop, types frantically"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_kumpel_schlaeft",
+      "sec": 1.2,
+      "zoom": "in",
+      "sub": "Kumpel: seit 22 Uhr im Bett"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_nacht",
+      "line": "[dramatic whisper] Was, wenn die meinen Lieblingspanzer wissen wollen?",
+      "acting": "leans closer to the screen, whispers"
+    },
+    {
+      "id": "04",
+      "kind": "motion",
+      "still": "k_nacht_totale",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The young man scrolls faster and faster, grabs an energy drink can, drinks it in one go, crushes it and adds it to the pile, the laptop light flickers"
+    },
+    {
+      "id": "05",
+      "kind": "still",
+      "still": "k_warten",
+      "sec": 1.2,
+      "zoom": "in",
+      "sub": "08:00 Uhr. Wartebereich."
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_wach",
+      "line": "[cheerful, fast] Morgen. Acht Stunden geschlafen. Herrlich.",
+      "acting": "stretches happily, big smile"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_muede",
+      "line": "[deadpan] Ich kenne jetzt alle Panzer. Persönlich.",
+      "acting": "does not blink, barely moves"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_kumpel_schlaeft",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Beste Vorbereitung am Vorabend: Schlaf"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_schulz_schlaeft",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "empfang",
+      "still": "k_empfang",
+      "line": "[friendly, clear] Herr Schulz, bitte.",
+      "acting": "looks up from the clipboard, friendly"
+    },
+    {
+      "id": "11",
+      "kind": "motion",
+      "still": "k_schulz_schlaeft",
+      "sec": 4,
+      "use": 2.5,
+      "prompt": "He keeps sleeping sitting up, his head slowly tips to the side, the folder slides off his lap, an elbow from the left nudges him twice"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_wach",
+      "line": "[amused] Bro. Dein Lieblingspanzer ruft.",
+      "acting": "nudges to the side with his elbow, grins"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_schreck",
+      "line": "[high-pitched, panicking] Leopard. Äh. Anwesend.",
+      "acting": "jolts up, raises his hand"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_wach",
+      "line": "[smug] Abend davor: schlafen.",
+      "acting": "taps his temple, smug smile"
+    },
+    {
+      "id": "15",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_schreck",
+      "line": "[cheerful, to camera] Bereit für die Musterung? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "075",
-  "original_titel": "Drei Uhr nachts vor dem Assessment",
-  "kategorie": "F",
-  "format": "Wechselschnitt",
-  "ziel": "Vorbereitung",
-  "logline": "Schulz sucht bis drei Uhr nachts nach jeder möglichen Frage, sein Kumpel schläft seit zehn. Am Morgen sitzt der eine frisch im Wartebereich und der andere schläft ein, genau als sein Name fällt.",
-  "wissenskern": "Die beste Vorbereitung am Abend vor dem Termin im Karrierecenter ist Schlaf. Vorbereiten ja, verrückt machen lassen kannst du sein.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Aktuellen Begriff und Ablauf prüfen (Assessment im Karrierecenter, Musterung im neuen Wehrdienst), die Begriffe ändern sich gerade. Der Aufruf kommt von einer sichtbaren Mitarbeiterin am Empfang, weil es keine Stimme aus dem Off gibt. Der Lieblingspanzer ist erkennbar ein Witz und keine echte Prüfungsfrage.",
-  "neue_stimmen": [],
-  "caption": "Vierzig offene Fragen um drei Uhr nachts. Oder einfach acht Stunden Schlaf.",
-  "aenderung": "Der Aufruf kommt von einer sichtbaren Figur, der Lieblingspanzer trägt als Running Gag bis zum Aufwachen."
- }
+  "endcard": {
+    "still": "k_warten",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "075",
+    "original_titel": "Drei Uhr nachts vor dem Assessment",
+    "kategorie": "F",
+    "format": "Wechselschnitt",
+    "ziel": "Vorbereitung",
+    "logline": "Schulz sucht bis drei Uhr nachts nach jeder möglichen Frage, sein Kumpel schläft seit zehn. Am Morgen sitzt der eine frisch im Wartebereich und der andere schläft ein, genau als sein Name fällt.",
+    "wissenskern": "Die beste Vorbereitung am Abend vor dem Termin im Karrierecenter ist Schlaf. Vorbereiten ja, verrückt machen lassen kannst du sein.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Aktuellen Begriff und Ablauf prüfen (Assessment im Karrierecenter, Musterung im neuen Wehrdienst), die Begriffe ändern sich gerade. Der Aufruf kommt von einer sichtbaren Mitarbeiterin am Empfang, weil es keine Stimme aus dem Off gibt. Der Lieblingspanzer ist erkennbar ein Witz und keine echte Prüfungsfrage.",
+    "neue_stimmen": [],
+    "caption": "Vierzig offene Fragen um drei Uhr nachts. Oder einfach acht Stunden Schlaf.",
+    "aenderung": "Der Aufruf kommt von einer sichtbaren Figur, der Lieblingspanzer trägt als Running Gag bis zum Aufwachen."
+  }
 }

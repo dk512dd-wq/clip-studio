@@ -1,217 +1,217 @@
 {
- "id": "e005",
- "title": "Klassenfahrt mit Stahlhelm",
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
+  "id": "e005",
+  "title": "Klassenfahrt mit Stahlhelm",
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
+      "soldier": false
+    },
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "entspannter": {
+      "voice": "entspannter",
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+      "soldier": true
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
-   "soldier": false
+  "stills": {
+    "k_schulz_bahnhof": {
+      "prompt": "Medium close-up of the young man in a grey hoodie on a sunny train platform, a huge travel bag over his shoulder and a giant bag of crisps clamped under his arm, carefree holiday grin, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_bahnhof": {
+      "prompt": "Medium close-up of the blond young man in a black t-shirt on a sunny train platform, hands in his pockets, amused disbelieving look, one eyebrow up, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_bahnsteig": {
+      "prompt": "Wide shot of a sunny small town train platform, a red regional train with open doors, the young man in a grey hoodie stepping in with a travel bag and three bags of crisps, the blond young man in a black t-shirt waving on the platform",
+      "refs": [
+        "@schulz_zivil",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_regen_total": {
+      "prompt": "Wide shot of a muddy military training area in heavy grey rain, a line of German soldiers in Flecktarn uniform and helmets lying in the wet grass, puddles everywhere, low dark clouds",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_regen": {
+      "prompt": "Medium close-up of the young recruit in soaking wet Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, helmet on, rain dripping from the rim, mud on one cheek, blank thousand yard stare straight into the lens, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp_regen": {
+      "prompt": "Medium close-up of the soldier with longer dark hair in wet Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, helmet pushed back, leaning against a tree in the rain as if on a beach, sleepy relaxed grin, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_chips_nah": {
+      "prompt": "Close-up of two muddy hands pulling a badly crumpled bag of crisps out of a wet olive green field pack in the rain, no readable text on the bag, raindrops on the foil",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_regen_zwei": {
+      "prompt": "Wide shot of two German soldiers in Flecktarn uniform and helmets sitting close together under a small olive green tarp in pouring rain, sharing a crumpled bag of crisps, muddy training area around them, one warm spot in a grey picture",
+      "refs": [
+        "@rekrut",
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
-   "soldier": true,
-   "ref": "rekrut.png"
-  },
-  "entspannter": {
-   "voice": "entspannter",
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_schulz_bahnhof": {
-   "prompt": "Medium close-up of the young man in a grey hoodie on a sunny train platform, a huge travel bag over his shoulder and a giant bag of crisps clamped under his arm, carefree holiday grin, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_bahnhof": {
-   "prompt": "Medium close-up of the blond young man in a black t-shirt on a sunny train platform, hands in his pockets, amused disbelieving look, one eyebrow up, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_bahnsteig": {
-   "prompt": "Wide shot of a sunny small town train platform, a red regional train with open doors, the young man in a grey hoodie stepping in with a travel bag and three bags of crisps, the blond young man in a black t-shirt waving on the platform",
-   "refs": [
-    "@schulz_zivil",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_regen_total": {
-   "prompt": "Wide shot of a muddy military training area in heavy grey rain, a line of German soldiers in Flecktarn uniform and helmets lying in the wet grass, puddles everywhere, low dark clouds",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_regen": {
-   "prompt": "Medium close-up of the young recruit in soaking wet Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, helmet on, rain dripping from the rim, mud on one cheek, blank thousand yard stare straight into the lens, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp_regen": {
-   "prompt": "Medium close-up of the soldier with longer dark hair in wet Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, helmet pushed back, leaning against a tree in the rain as if on a beach, sleepy relaxed grin, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_chips_nah": {
-   "prompt": "Close-up of two muddy hands pulling a badly crumpled bag of crisps out of a wet olive green field pack in the rain, no readable text on the bag, raindrops on the foil",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_regen_zwei": {
-   "prompt": "Wide shot of two German soldiers in Flecktarn uniform and helmets sitting close together under a small olive green tarp in pouring rain, sharing a crumpled bag of crisps, muddy training area around them, one warm spot in a grey picture",
-   "refs": [
-    "@rekrut",
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_bahnhof",
-   "line": "[cheerful, fast] Bundeswehr ist wie Klassenfahrt, Bro.",
-   "acting": "carefree, squeezes the crisps bag under his arm"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_bahnhof",
-   "line": "[amused] Du nimmst Chips mit zum Bund?",
-   "acting": "amused, nods at the crisps"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_bahnhof",
-   "line": "[smug] Drei Tüten. Paprika. Für die Stimmung.",
-   "acting": "smug, holds up three fingers"
-  },
-  {
-   "id": "04",
-   "kind": "motion",
-   "still": "k_bahnsteig",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The young man in the hoodie hops into the train and waves with a bag of crisps, the doors close, the blond young man on the platform waves back laughing"
-  },
-  {
-   "id": "05",
-   "kind": "still",
-   "still": "k_regen_total",
-   "sec": 1.5,
-   "zoom": "crash",
-   "sub": "Woche zwei"
-  },
-  {
-   "id": "06",
-   "kind": "react",
-   "still": "k_rekrut_regen",
-   "sec": 1.1
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_regen",
-   "line": "[deadpan] Korrektur. Klassenfahrt mit Stahlhelm.",
-   "acting": "deadpan stare into the camera, one slow blink, rain dripping"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_regen",
-   "line": "[sleepy, relaxed] Entspann dich. Regen geht vorbei.",
-   "acting": "relaxed, shrugs slowly, looks up at the sky"
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_chips_nah",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Tüte drei. Leicht zerdrückt."
-  },
-  {
-   "id": "10",
-   "kind": "motion",
-   "still": "k_regen_zwei",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The recruit holds the open bag of crisps out to the soldier next to him, both take a handful and chew, rain pours off the edge of the tarp"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_regen",
-   "line": "[delighted, laughs] Bro. Paprika. Du bist ein Held.",
-   "acting": "delighted, raises a crisp like a medal"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_regen",
-   "line": "[soft, warm, to camera] Die Chips waren eine gute Idee.",
-   "acting": "small warm smile breaks through, tiny nod into the camera"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_regen",
-   "line": "[cheerful, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_regen_zwei",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_bahnhof",
+      "line": "[cheerful, fast] Bundeswehr ist wie Klassenfahrt, Bro.",
+      "acting": "carefree, squeezes the crisps bag under his arm"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_bahnhof",
+      "line": "[amused] Du nimmst Chips mit zum Bund?",
+      "acting": "amused, nods at the crisps"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_bahnhof",
+      "line": "[smug] Drei Tüten. Paprika. Für die Stimmung.",
+      "acting": "smug, holds up three fingers"
+    },
+    {
+      "id": "04",
+      "kind": "motion",
+      "still": "k_bahnsteig",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The young man in the hoodie hops into the train and waves with a bag of crisps, the doors close, the blond young man on the platform waves back laughing"
+    },
+    {
+      "id": "05",
+      "kind": "still",
+      "still": "k_regen_total",
+      "sec": 1.5,
+      "zoom": "crash",
+      "sub": "Woche zwei"
+    },
+    {
+      "id": "06",
+      "kind": "react",
+      "still": "k_rekrut_regen",
+      "sec": 1.1
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_regen",
+      "line": "[deadpan] Korrektur. Klassenfahrt mit Stahlhelm.",
+      "acting": "deadpan stare into the camera, one slow blink, rain dripping"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_regen",
+      "line": "[sleepy, relaxed] Entspann dich. Regen geht vorbei.",
+      "acting": "relaxed, shrugs slowly, looks up at the sky"
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_chips_nah",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Tüte drei. Leicht zerdrückt."
+    },
+    {
+      "id": "10",
+      "kind": "motion",
+      "still": "k_regen_zwei",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The recruit holds the open bag of crisps out to the soldier next to him, both take a handful and chew, rain pours off the edge of the tarp"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_regen",
+      "line": "[delighted, laughs] Bro. Paprika. Du bist ein Held.",
+      "acting": "delighted, raises a crisp like a medal"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_regen",
+      "line": "[soft, warm, to camera] Die Chips waren eine gute Idee.",
+      "acting": "small warm smile breaks through, tiny nod into the camera"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_regen",
+      "line": "[cheerful, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "005",
-  "original_titel": "Klassenfahrt mit Stahlhelm",
-  "kategorie": "A",
-  "format": "Sketch",
-  "ziel": "Unterhaltung",
-  "logline": "Schulz steigt mit drei Tüten Chips in den Zug und hält die Bundeswehr für eine Klassenfahrt. Zwei Wochen später liegt er im Regen und teilt die letzte Tüte mit einem Kameraden.",
-  "wissenskern": "Es wird härter als eine Klassenfahrt, und genau dann zählt Kameradschaft. Teilen macht den nassen Tag leichter.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [
-   "entspannter"
-  ],
-  "caption": "Woche zwei. Regen. Tüte drei ist leicht zerdrückt.",
-  "aenderung": "Statt einer Belehrung tragen die Chips als Running Gag durch das Video und das Ende zeigt Kameradschaft unter der Plane."
- }
+  "endcard": {
+    "still": "k_regen_zwei",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "005",
+    "original_titel": "Klassenfahrt mit Stahlhelm",
+    "kategorie": "A",
+    "format": "Sketch",
+    "ziel": "Unterhaltung",
+    "logline": "Schulz steigt mit drei Tüten Chips in den Zug und hält die Bundeswehr für eine Klassenfahrt. Zwei Wochen später liegt er im Regen und teilt die letzte Tüte mit einem Kameraden.",
+    "wissenskern": "Es wird härter als eine Klassenfahrt, und genau dann zählt Kameradschaft. Teilen macht den nassen Tag leichter.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [
+      "entspannter"
+    ],
+    "caption": "Woche zwei. Regen. Tüte drei ist leicht zerdrückt.",
+    "aenderung": "Statt einer Belehrung tragen die Chips als Running Gag durch das Video und das Ende zeigt Kameradschaft unter der Plane."
+  }
 }

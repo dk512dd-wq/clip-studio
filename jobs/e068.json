@@ -1,220 +1,220 @@
 {
- "id": "e068",
- "title": "Der erste Monat ohne Sold",
- "hook": "Tag zwölf. Konto macht Echo.",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": true,
-   "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+  "id": "e068",
+  "title": "Der erste Monat ohne Sold",
+  "hook": "Tag zwölf. Konto macht Echo.",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": true,
+      "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+    },
+    "entspannter": {
+      "voice": "entspannter",
+      "soldier": true,
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter"
+    }
   },
-  "entspannter": {
-   "voice": "entspannter",
-   "soldier": true,
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter"
-  }
- },
- "stills": {
-  "k_rekrut_handy": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on a bunk bed in a barracks room in the morning, staring down at his phone held in both hands, nervous worried face, face toward the camera, mouth closed, the phone screen is turned away, no readable text, only one person in the picture",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_handy": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on a bunk bed in a barracks room in the morning, staring down at his phone held in both hands, nervous worried face, face toward the camera, mouth closed, the phone screen is turned away, no readable text, only one person in the picture",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ent_bett": {
+      "prompt": "Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps lying relaxed on a lower bunk bed with his hands behind his head, sleepy calm grin, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy_decke": {
+      "prompt": "Close-up of a phone lying on a grey wool army blanket, the screen shows only a plain empty glowing rectangle, no readable text, cold morning light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ent_snack": {
+      "prompt": "Close-up of the soldier around twenty one with slightly longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps calmly biting into a chocolate bar without any label, eyes half closed, totally at peace, face to the camera, mouth closed around the bar, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_umschlag": {
+      "prompt": "Close-up of an open metal locker shelf with a plain paper envelope leaning against folded Flecktarn shirts, a few banknote edges without visible numbers sticking out, no readable text, warm light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_denkt": {
+      "prompt": "Close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps staring into the distance with a slow dawning realization, one finger on his chin, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_heim": {
+      "prompt": "Wide shot of a simple soldiers canteen lounge in the evening, two young soldiers in Flecktarn sitting at a small table, one big plate of pasta in the middle, two forks, vending machine without logos in the background, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the soldier with longer dark hair is an Obergefreiter with two black diagonal stripes on both shoulder straps",
+      "refs": [
+        "@rekrut",
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ent_gabel": {
+      "prompt": "Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps at a canteen table holding out a second fork toward the camera with a warm relaxed grin, a big plate of pasta in front of him, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_nudeln": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps at a canteen table with a fork full of pasta, happy relieved face, cheeks slightly red, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_ent_bett": {
-   "prompt": "Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps lying relaxed on a lower bunk bed with his hands behind his head, sleepy calm grin, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handy_decke": {
-   "prompt": "Close-up of a phone lying on a grey wool army blanket, the screen shows only a plain empty glowing rectangle, no readable text, cold morning light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ent_snack": {
-   "prompt": "Close-up of the soldier around twenty one with slightly longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps calmly biting into a chocolate bar without any label, eyes half closed, totally at peace, face to the camera, mouth closed around the bar, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_umschlag": {
-   "prompt": "Close-up of an open metal locker shelf with a plain paper envelope leaning against folded Flecktarn shirts, a few banknote edges without visible numbers sticking out, no readable text, warm light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_denkt": {
-   "prompt": "Close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps staring into the distance with a slow dawning realization, one finger on his chin, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_heim": {
-   "prompt": "Wide shot of a simple soldiers canteen lounge in the evening, two young soldiers in Flecktarn sitting at a small table, one big plate of pasta in the middle, two forks, vending machine without logos in the background, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the soldier with longer dark hair is an Obergefreiter with two black diagonal stripes on both shoulder straps",
-   "refs": [
-    "@rekrut",
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ent_gabel": {
-   "prompt": "Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps at a canteen table holding out a second fork toward the camera with a warm relaxed grin, a big plate of pasta in front of him, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_nudeln": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps at a canteen table with a fork full of pasta, happy relieved face, cheeks slightly red, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_handy",
-   "line": "[high-pitched, panicking] Tag drei. Immer noch kein Sold.",
-   "acting": "stares at the phone, refreshes with his thumb"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent_bett",
-   "line": "[sleepy, relaxed] Entspann dich. Der kommt schon.",
-   "acting": "eyes half closed, lazy wave of one hand"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_handy_decke",
-   "sec": 1.3,
-   "zoom": "crash",
-   "sub": "Tag 7. Konto: Ebbe."
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_handy",
-   "line": "[high-pitched, panicking] Tag zwölf. Mein Konto macht Echo.",
-   "acting": "shakes the phone next to his ear"
-  },
-  {
-   "id": "05",
-   "kind": "react",
-   "still": "k_ent_snack",
-   "sec": 1.0
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_handy",
-   "line": "[high-pitched] Warum bist du so ruhig?",
-   "acting": "looks up from the phone, accusing"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent_bett",
-   "line": "[relaxed, smug] Puffer. Vorher zurückgelegt. Bisschen Bargeld.",
-   "acting": "taps his temple slowly, grins"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_umschlag",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Vorher: Geld für die ersten Wochen"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_rekrut_denkt",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_denkt",
-   "line": "[deadpan] Ich hab vorher drei Taschenlampen gekauft.",
-   "acting": "finger on his chin, empty stare"
-  },
-  {
-   "id": "11",
-   "kind": "motion",
-   "still": "k_heim",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The relaxed soldier pushes the big plate of pasta into the middle of the table and slides a second fork across to the recruit, steam rises from the plate"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent_gabel",
-   "line": "[warm, relaxed] Komm. Eine Portion, zwei Gabeln.",
-   "acting": "holds out the fork, nods toward the plate"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_nudeln",
-   "line": "[cheerful] Schickt das jedem, der bald anfängt.",
-   "acting": "happy, lifts the fork like a toast"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent_gabel",
-   "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_heim",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_handy",
+      "line": "[high-pitched, panicking] Tag drei. Immer noch kein Sold.",
+      "acting": "stares at the phone, refreshes with his thumb"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent_bett",
+      "line": "[sleepy, relaxed] Entspann dich. Der kommt schon.",
+      "acting": "eyes half closed, lazy wave of one hand"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_handy_decke",
+      "sec": 1.3,
+      "zoom": "crash",
+      "sub": "Tag 7. Konto: Ebbe."
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_handy",
+      "line": "[high-pitched, panicking] Tag zwölf. Mein Konto macht Echo.",
+      "acting": "shakes the phone next to his ear"
+    },
+    {
+      "id": "05",
+      "kind": "react",
+      "still": "k_ent_snack",
+      "sec": 1.0
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_handy",
+      "line": "[high-pitched] Warum bist du so ruhig?",
+      "acting": "looks up from the phone, accusing"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent_bett",
+      "line": "[relaxed, smug] Puffer. Vorher zurückgelegt. Bisschen Bargeld.",
+      "acting": "taps his temple slowly, grins"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_umschlag",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Vorher: Geld für die ersten Wochen"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_rekrut_denkt",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_denkt",
+      "line": "[deadpan] Ich hab vorher drei Taschenlampen gekauft.",
+      "acting": "finger on his chin, empty stare"
+    },
+    {
+      "id": "11",
+      "kind": "motion",
+      "still": "k_heim",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The relaxed soldier pushes the big plate of pasta into the middle of the table and slides a second fork across to the recruit, steam rises from the plate"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent_gabel",
+      "line": "[warm, relaxed] Komm. Eine Portion, zwei Gabeln.",
+      "acting": "holds out the fork, nods toward the plate"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_nudeln",
+      "line": "[cheerful] Schickt das jedem, der bald anfängt.",
+      "acting": "happy, lifts the fork like a toast"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent_gabel",
+      "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "068",
-  "original_titel": "Der erste Monat ohne Sold",
-  "kategorie": "E",
-  "format": "Zeitraffer",
-  "ziel": "Vorbereitung",
-  "logline": "Schulz schaut an Tag drei, sieben und zwölf aufs Konto und wird immer nervöser. Sein Kamerad bleibt ruhig, weil er vor dem Dienstantritt einen Puffer zurückgelegt hat, und teilt am Ende seine Nudeln.",
-  "wissenskern": "Nimm Geld für die ersten Wochen mit. Die offizielle Packliste nennt Bankkarte und etwas Bargeld für den Anfang.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Wann die erste Besoldung üblicherweise ankommt, ist ungeprüft. Das Video nennt deshalb keinen Termin und keinen Betrag, die Tageszahlen sind erkennbar fiktiv. Belegt ist nur der Packlisten-Hinweis auf Bargeld für die ersten zwei bis drei Wochen.",
-  "neue_stimmen": [
-   "entspannter"
-  ],
-  "caption": "Tag zwölf und das Konto macht Echo. Ein kleiner Puffer macht den Start entspannt.",
-  "aenderung": "Kontostand ohne Euro-Zahl, Tageszähler als Einblendung und die Taschenlampen aus 061 als Rückbezug."
- }
+  "endcard": {
+    "still": "k_heim",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "068",
+    "original_titel": "Der erste Monat ohne Sold",
+    "kategorie": "E",
+    "format": "Zeitraffer",
+    "ziel": "Vorbereitung",
+    "logline": "Schulz schaut an Tag drei, sieben und zwölf aufs Konto und wird immer nervöser. Sein Kamerad bleibt ruhig, weil er vor dem Dienstantritt einen Puffer zurückgelegt hat, und teilt am Ende seine Nudeln.",
+    "wissenskern": "Nimm Geld für die ersten Wochen mit. Die offizielle Packliste nennt Bankkarte und etwas Bargeld für den Anfang.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Wann die erste Besoldung üblicherweise ankommt, ist ungeprüft. Das Video nennt deshalb keinen Termin und keinen Betrag, die Tageszahlen sind erkennbar fiktiv. Belegt ist nur der Packlisten-Hinweis auf Bargeld für die ersten zwei bis drei Wochen.",
+    "neue_stimmen": [
+      "entspannter"
+    ],
+    "caption": "Tag zwölf und das Konto macht Echo. Ein kleiner Puffer macht den Start entspannt.",
+    "aenderung": "Kontostand ohne Euro-Zahl, Tageszähler als Einblendung und die Taschenlampen aus 061 als Rückbezug."
+  }
 }

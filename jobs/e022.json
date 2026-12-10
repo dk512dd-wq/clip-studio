@@ -1,217 +1,217 @@
 {
- "id": "e022",
- "title": "Mein Onkel macht das",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
-   "soldier": true,
-   "ref": "rekrut.png"
+  "id": "e022",
+  "title": "Mein Onkel macht das",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    },
+    "onkel": {
+      "voice": "mann_a",
+      "look": "German man in his fifties, bald, grey moustache, checked shirt, jovial round face",
+      "soldier": false
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
+  "stills": {
+    "k_treppe": {
+      "prompt": "Wide shot of the concrete entrance steps of a German army barracks building in the late afternoon, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on the steps with a phone, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps leaning on the railing with a coffee mug, low golden sun",
+      "refs": [
+        "@rekrut",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on concrete steps, proud carefree grin, thumb pointing at himself, mouth closed, barracks building behind him, golden afternoon light",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf": {
+      "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, leaning on a metal railing with a coffee mug, friendly knowing smile into the camera, mouth closed, barracks building behind him, golden afternoon light",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_blick": {
+      "prompt": "Close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, coffee mug frozen halfway to his mouth, slow deadpan look straight into the camera, mouth closed",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_zettel": {
+      "prompt": "Close-up of a hand holding a small notepad with three short handwritten scribble lines, no readable text, a pen in the other hand, concrete steps in the background, golden light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_handy": {
+      "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, holding a phone to his ear, nervous wide eyes, free hand clutching a small notepad, mouth closed, concrete steps, golden afternoon light",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_onkel": {
+      "prompt": "Medium close-up of the bald man in his fifties with a moustache and a checked shirt, holding a phone to his ear at a family dinner table with a coffee cake, surprised impressed face, mouth closed, cosy living room, warm lamp light",
+      "refs": [
+        "@onkel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_daumen": {
+      "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, phone still at his ear, huge relieved grin, giving a thumbs up toward the camera, mouth closed",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "onkel": {
-   "voice": "mann_a",
-   "look": "German man in his fifties, bald, grey moustache, checked shirt, jovial round face",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_treppe": {
-   "prompt": "Wide shot of the concrete entrance steps of a German army barracks building in the late afternoon, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on the steps with a phone, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps leaning on the railing with a coffee mug, low golden sun",
-   "refs": [
-    "@rekrut",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut": {
-   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on concrete steps, proud carefree grin, thumb pointing at himself, mouth closed, barracks building behind him, golden afternoon light",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf": {
-   "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, leaning on a metal railing with a coffee mug, friendly knowing smile into the camera, mouth closed, barracks building behind him, golden afternoon light",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_blick": {
-   "prompt": "Close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, coffee mug frozen halfway to his mouth, slow deadpan look straight into the camera, mouth closed",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_zettel": {
-   "prompt": "Close-up of a hand holding a small notepad with three short handwritten scribble lines, no readable text, a pen in the other hand, concrete steps in the background, golden light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_handy": {
-   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, holding a phone to his ear, nervous wide eyes, free hand clutching a small notepad, mouth closed, concrete steps, golden afternoon light",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_onkel": {
-   "prompt": "Medium close-up of the bald man in his fifties with a moustache and a checked shirt, holding a phone to his ear at a family dinner table with a coffee cake, surprised impressed face, mouth closed, cosy living room, warm lamp light",
-   "refs": [
-    "@onkel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_daumen": {
-   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, phone still at his ear, huge relieved grin, giving a thumbs up toward the camera, mouth closed",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, fast] Versicherungen? Macht alles mein Onkel.",
-   "acting": "carefree, points at himself with his thumb"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[amused] Stark. Was hast du denn?",
-   "acting": "amused, tilts his head"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[proud, high-pitched] Keine Ahnung. Onkel Uwe weiß das.",
-   "acting": "proud, shrugs happily"
-  },
-  {
-   "id": "04",
-   "kind": "react",
-   "still": "k_erf_blick",
-   "sec": 1.0
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[warm, fast] Onkel ist top. Frag ihn drei Sachen.",
-   "acting": "warm, holds up three fingers"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_zettel",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "1. Gilt das für Soldaten?"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_zettel",
-   "sec": 1.5,
-   "zoom": "none",
-   "sub": "2. Wie lange läuft das?"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_zettel",
-   "sec": 1.5,
-   "zoom": "none",
-   "sub": "3. Was ist mit Einsatz?"
-  },
-  {
-   "id": "09",
-   "kind": "motion",
-   "still": "k_rekrut_handy",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "He bounces nervously on the step, presses the phone to his ear and glances at the notepad in his hand"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_handy",
-   "line": "[nervous, fast] Onkel Uwe? Ich hab drei Fragen.",
-   "acting": "nervous, reads from the notepad, phone at his ear"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "onkel",
-   "still": "k_onkel",
-   "line": "[jovial, surprised] Oha. Gute Fragen. Ich schau nach.",
-   "acting": "surprised, then nods impressed, phone at his ear"
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_rekrut_daumen",
-   "sec": 1.0
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[dry, cheerful] Onkel bleibt Onkel. Fragen speichern.",
-   "acting": "dry smile, raises his mug to the camera"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "onkel",
-   "still": "k_onkel",
-   "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_treppe",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, fast] Versicherungen? Macht alles mein Onkel.",
+      "acting": "carefree, points at himself with his thumb"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[amused] Stark. Was hast du denn?",
+      "acting": "amused, tilts his head"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[proud, high-pitched] Keine Ahnung. Onkel Uwe weiß das.",
+      "acting": "proud, shrugs happily"
+    },
+    {
+      "id": "04",
+      "kind": "react",
+      "still": "k_erf_blick",
+      "sec": 1.0
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[warm, fast] Onkel ist top. Frag ihn drei Sachen.",
+      "acting": "warm, holds up three fingers"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_zettel",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "1. Gilt das für Soldaten?"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_zettel",
+      "sec": 1.5,
+      "zoom": "none",
+      "sub": "2. Wie lange läuft das?"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_zettel",
+      "sec": 1.5,
+      "zoom": "none",
+      "sub": "3. Was ist mit Einsatz?"
+    },
+    {
+      "id": "09",
+      "kind": "motion",
+      "still": "k_rekrut_handy",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "He bounces nervously on the step, presses the phone to his ear and glances at the notepad in his hand"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_handy",
+      "line": "[nervous, fast] Onkel Uwe? Ich hab drei Fragen.",
+      "acting": "nervous, reads from the notepad, phone at his ear"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "onkel",
+      "still": "k_onkel",
+      "line": "[jovial, surprised] Oha. Gute Fragen. Ich schau nach.",
+      "acting": "surprised, then nods impressed, phone at his ear"
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_rekrut_daumen",
+      "sec": 1.0
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[dry, cheerful] Onkel bleibt Onkel. Fragen speichern.",
+      "acting": "dry smile, raises his mug to the camera"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "onkel",
+      "still": "k_onkel",
+      "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "022",
-  "original_titel": "Mein Onkel macht das",
-  "kategorie": "B",
-  "format": "Perspektivdialog",
-  "ziel": "Wissen",
-  "logline": "Schulz überlässt alles seinem Onkel, und das darf er auch. Der Erfahrene gibt ihm drei Fragen mit, und der Onkel antwortet am Telefon: Gute Fragen, ich schau nach.",
-  "wissenskern": "Vertrauen ist gut, drei Fragen machen es besser: Gilt das für Soldaten? Wie lange läuft das? Was ist mit Einsatz?",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Die drei Fragen vor dem Dreh fachlich von Daniel abnehmen lassen (Formulierung und Reihenfolge).",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Dein Onkel regelt das? Stark. Gib ihm diese drei Fragen mit.",
-  "aenderung": "Ort auf die Treppe vor dem Block verlegt, die drei Fragen laufen als speicherbare Einblendungen und der Onkel bleibt sympathisch und kompetent."
- }
+  "endcard": {
+    "still": "k_treppe",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "022",
+    "original_titel": "Mein Onkel macht das",
+    "kategorie": "B",
+    "format": "Perspektivdialog",
+    "ziel": "Wissen",
+    "logline": "Schulz überlässt alles seinem Onkel, und das darf er auch. Der Erfahrene gibt ihm drei Fragen mit, und der Onkel antwortet am Telefon: Gute Fragen, ich schau nach.",
+    "wissenskern": "Vertrauen ist gut, drei Fragen machen es besser: Gilt das für Soldaten? Wie lange läuft das? Was ist mit Einsatz?",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Die drei Fragen vor dem Dreh fachlich von Daniel abnehmen lassen (Formulierung und Reihenfolge).",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Dein Onkel regelt das? Stark. Gib ihm diese drei Fragen mit.",
+    "aenderung": "Ort auf die Treppe vor dem Block verlegt, die drei Fragen laufen als speicherbare Einblendungen und der Onkel bleibt sympathisch und kompetent."
+  }
 }

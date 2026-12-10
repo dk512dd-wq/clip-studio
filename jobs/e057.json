@@ -1,203 +1,203 @@
 {
- "id": "e057",
- "title": "Und nach den vier Jahren?",
- "cast": {
-  "max": {
-   "voice": "held",
-   "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn uniform, rank Obergefreiter",
-   "soldier": true
+  "id": "e057",
+  "title": "Und nach den vier Jahren?",
+  "cast": {
+    "max": {
+      "voice": "held",
+      "look": "German man in his early twenties, short dark hair, strong jaw, calm confident look, Flecktarn uniform, rank Obergefreiter",
+      "soldier": true
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier",
+      "soldier": true
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_max_bank": {
-   "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, sitting on a bench, a small notebook held up proudly in one hand, calm very confident look, mouth closed, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, only one person in the picture, no readable text",
-   "refs": [
-    "@max",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_max_bank": {
+      "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, sitting on a bench, a small notebook held up proudly in one hand, calm very confident look, mouth closed, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, only one person in the picture, no readable text",
+      "refs": [
+        "@max",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_bank": {
+      "prompt": "Wide shot of two soldiers in Flecktarn uniforms sitting on a wooden bench in front of a barracks block in the evening, one holding a small notebook, the other a steaming coffee mug, warm low sun, a tree behind them, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short dark hair and a strong jaw is an Obergefreiter with two black diagonal stripes on both shoulder straps, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, no readable text",
+      "refs": [
+        "@max",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_bank": {
+      "prompt": "Medium close-up from head to chest of a German soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, face toward the camera, sitting on a bench with a steaming coffee mug in both hands, friendly curious smile, head slightly tilted, mouth closed, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, only one person in the picture, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_max_leer": {
+      "prompt": "Extreme close-up of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, completely blank face, eyes fixed on nothing, one eyebrow twitching, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, no readable text",
+      "refs": [
+        "@max",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kalender": {
+      "prompt": "Close-up of a wall calendar in a barracks room with four years of pages densely filled with colored crosses and one single final page left completely blank and bright white, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_notiz": {
+      "prompt": "Close-up of a hand with a pen hovering over a blank first page of a small notebook resting on a knee in Flecktarn trousers, evening light, no readable text, no rank insignia visible",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_max_schreibt": {
+      "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, sitting on a bench, pen in one hand and the open notebook in the other, thoughtful determined look, mouth closed, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, only one person in the picture, no readable text",
+      "refs": [
+        "@max",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_bank": {
-   "prompt": "Wide shot of two soldiers in Flecktarn uniforms sitting on a wooden bench in front of a barracks block in the evening, one holding a small notebook, the other a steaming coffee mug, warm low sun, a tree behind them, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short dark hair and a strong jaw is an Obergefreiter with two black diagonal stripes on both shoulder straps, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps, no readable text",
-   "refs": [
-    "@max",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_bank": {
-   "prompt": "Medium close-up from head to chest of a German soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, face toward the camera, sitting on a bench with a steaming coffee mug in both hands, friendly curious smile, head slightly tilted, mouth closed, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, only one person in the picture, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_max_leer": {
-   "prompt": "Extreme close-up of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, completely blank face, eyes fixed on nothing, one eyebrow twitching, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, no readable text",
-   "refs": [
-    "@max",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kalender": {
-   "prompt": "Close-up of a wall calendar in a barracks room with four years of pages densely filled with colored crosses and one single final page left completely blank and bright white, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_notiz": {
-   "prompt": "Close-up of a hand with a pen hovering over a blank first page of a small notebook resting on a knee in Flecktarn trousers, evening light, no readable text, no rank insignia visible",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_max_schreibt": {
-   "prompt": "Medium close-up from head to chest of a German soldier in his early twenties with short dark hair and a strong jaw in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, sitting on a bench, pen in one hand and the open notebook in the other, thoughtful determined look, mouth closed, on a wooden bench in front of a barracks block in the evening, warm low sun, a tree behind, only one person in the picture, no readable text",
-   "refs": [
-    "@max",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "max",
-   "still": "k_max_bank",
-   "line": "[deep, calm, confident] Mein Plan steht. Vier Jahre, lückenlos.",
-   "acting": "holds up the notebook, slow proud nod"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_bank",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Lehrgänge. Führerschein. Beförderung."
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm, curious] Stark. Und am Tag danach?",
-   "acting": "friendly, tilts his head, sips"
-  },
-  {
-   "id": "04",
-   "kind": "motion",
-   "still": "k_bank",
-   "sec": 3.5,
-   "use": 3.0,
-   "prompt": "Complete stillness: the soldier with the notebook stares straight ahead without moving, a small bird lands on the backrest between them, leaves move in the wind, the other soldier calmly sips his coffee"
-  },
-  {
-   "id": "05",
-   "kind": "react",
-   "still": "k_max_leer",
-   "sec": 1.1
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "max",
-   "still": "k_max_bank",
-   "line": "[deep, slow] Gute Frage. Ich hab ja noch vier Jahre.",
-   "acting": "recovers, shrugs slowly, lowers the notebook"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[amused, warm] Die vergehen schneller als die Grundausbildung.",
-   "acting": "chuckles softly, raises the mug"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_kalender",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Der Tag danach gehört in den Plan."
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "max",
-   "still": "k_max_bank",
-   "line": "[deep, calm] Und dein Plan für danach?",
-   "acting": "turns his head, honest interest"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[cheerful, fast] Meister machen. Steht seit Jahr eins.",
-   "acting": "cheerful, taps his temple"
-  },
-  {
-   "id": "11",
-   "kind": "react",
-   "still": "k_notiz",
-   "sec": 1.0
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "max",
-   "still": "k_max_schreibt",
-   "line": "[deep, dry] Neue Seite eins. Der Tag danach.",
-   "acting": "starts writing, determined"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm] Und du? Was machst du nach der Dienstzeit?",
-   "acting": "looks into the camera, friendly nod"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "max",
-   "still": "k_max_schreibt",
-   "line": "[calm, confident, to camera] Hol dir den Überblick. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_bank",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "max",
+      "still": "k_max_bank",
+      "line": "[deep, calm, confident] Mein Plan steht. Vier Jahre, lückenlos.",
+      "acting": "holds up the notebook, slow proud nod"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_bank",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Lehrgänge. Führerschein. Beförderung."
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm, curious] Stark. Und am Tag danach?",
+      "acting": "friendly, tilts his head, sips"
+    },
+    {
+      "id": "04",
+      "kind": "motion",
+      "still": "k_bank",
+      "sec": 3.5,
+      "use": 3.0,
+      "prompt": "Complete stillness: the soldier with the notebook stares straight ahead without moving, a small bird lands on the backrest between them, leaves move in the wind, the other soldier calmly sips his coffee"
+    },
+    {
+      "id": "05",
+      "kind": "react",
+      "still": "k_max_leer",
+      "sec": 1.1
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "max",
+      "still": "k_max_bank",
+      "line": "[deep, slow] Gute Frage. Ich hab ja noch vier Jahre.",
+      "acting": "recovers, shrugs slowly, lowers the notebook"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[amused, warm] Die vergehen schneller als die Grundausbildung.",
+      "acting": "chuckles softly, raises the mug"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_kalender",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Der Tag danach gehört in den Plan."
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "max",
+      "still": "k_max_bank",
+      "line": "[deep, calm] Und dein Plan für danach?",
+      "acting": "turns his head, honest interest"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[cheerful, fast] Meister machen. Steht seit Jahr eins.",
+      "acting": "cheerful, taps his temple"
+    },
+    {
+      "id": "11",
+      "kind": "react",
+      "still": "k_notiz",
+      "sec": 1.0
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "max",
+      "still": "k_max_schreibt",
+      "line": "[deep, dry] Neue Seite eins. Der Tag danach.",
+      "acting": "starts writing, determined"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm] Und du? Was machst du nach der Dienstzeit?",
+      "acting": "looks into the camera, friendly nod"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "max",
+      "still": "k_max_schreibt",
+      "line": "[calm, confident, to camera] Hol dir den Überblick. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "057",
-  "original_titel": "Und nach den vier Jahren?",
-  "kategorie": "D",
-  "format": "Perspektivdialog",
-  "ziel": "Wissen",
-  "logline": "Ein Zeitsoldat hat seinen Plan bis zum letzten Diensttag fertig, und der Stabsunteroffizier stellt nur eine Frage: Und am Tag danach? Nach einer langen Stille schlägt er eine neue Seite auf.",
-  "wissenskern": "Die Dienstzeit hat ein Enddatum. Der Tag danach gehört von Anfang an in den Plan.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Berufsförderung und Übergangsleistungen bleiben bewusst unerwähnt und bekommen ein eigenes Video.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Vier Jahre perfekt geplant. Und am Tag danach? Was machst du nach deiner Dienstzeit?",
-  "aenderung": "Die Stille ist ein eigenes Bewegungsbild, und der Erfahrene nennt als Gegenbeispiel kurz seinen eigenen Plan."
- }
+  "endcard": {
+    "still": "k_bank",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "057",
+    "original_titel": "Und nach den vier Jahren?",
+    "kategorie": "D",
+    "format": "Perspektivdialog",
+    "ziel": "Wissen",
+    "logline": "Ein Zeitsoldat hat seinen Plan bis zum letzten Diensttag fertig, und der Stabsunteroffizier stellt nur eine Frage: Und am Tag danach? Nach einer langen Stille schlägt er eine neue Seite auf.",
+    "wissenskern": "Die Dienstzeit hat ein Enddatum. Der Tag danach gehört von Anfang an in den Plan.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Berufsförderung und Übergangsleistungen bleiben bewusst unerwähnt und bekommen ein eigenes Video.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Vier Jahre perfekt geplant. Und am Tag danach? Was machst du nach deiner Dienstzeit?",
+    "aenderung": "Die Stille ist ein eigenes Bewegungsbild, und der Erfahrene nennt als Gegenbeispiel kurz seinen eigenen Plan."
+  }
 }

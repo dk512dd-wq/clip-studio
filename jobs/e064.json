@@ -1,204 +1,204 @@
 {
- "id": "e064",
- "title": "Eigene Wohnung, eigene Fragen",
- "hook": "Eigene Wohnung und Soldat?",
- "hook_sec": 3.5,
- "cast": {
-  "kumpel": {
-   "voice": "mann_c",
-   "soldier": true,
-   "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform without rank insignia"
+  "id": "e064",
+  "title": "Eigene Wohnung, eigene Fragen",
+  "hook": "Eigene Wohnung und Soldat?",
+  "hook_sec": 3.5,
+  "cast": {
+    "kumpel": {
+      "voice": "mann_c",
+      "soldier": true,
+      "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform without rank insignia"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "soldier": true,
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier"
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "soldier": true,
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier"
-  }
- },
- "stills": {
-  "k_erf_stube": {
-   "prompt": "Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting on a stool in a barracks room in the evening, polishing a boot, looking up surprised with raised eyebrows, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_erf_stube": {
+      "prompt": "Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting on a stool in a barracks room in the evening, polishing a boot, looking up surprised with raised eyebrows, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_stube": {
+      "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on a lower bunk bed in a barracks room, relaxed, spinning an apartment key on one finger, amused face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_schulter": {
+      "prompt": "Close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps shrugging with both shoulders up to his ears and palms open, clueless friendly face, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_pflanze": {
+      "prompt": "Close-up of a slightly droopy potted plant on a sunny windowsill in a small empty apartment, a tiny watering can next to it, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schluessel": {
+      "prompt": "Close-up of a single apartment key with a plain blank key tag lying on a metal locker shelf next to a folded Flecktarn cap, no readable text, warm lamp light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_gezi_tuer": {
+      "prompt": "Wide shot of a barracks office corridor in the morning, a blond young recruit in Flecktarn seen from behind standing in front of a closed office door with a blank door sign, holding a key and a thin folder, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the blond recruit has no rank insignia on the shoulder straps",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_tuer": {
+      "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing in a barracks corridor in front of an office door, holding up a thin folder and a key, cheerful confident face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_kumpel_stube": {
-   "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on a lower bunk bed in a barracks room, relaxed, spinning an apartment key on one finger, amused face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_schulter": {
-   "prompt": "Close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps shrugging with both shoulders up to his ears and palms open, clueless friendly face, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_pflanze": {
-   "prompt": "Close-up of a slightly droopy potted plant on a sunny windowsill in a small empty apartment, a tiny watering can next to it, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schluessel": {
-   "prompt": "Close-up of a single apartment key with a plain blank key tag lying on a metal locker shelf next to a folded Flecktarn cap, no readable text, warm lamp light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_gezi_tuer": {
-   "prompt": "Wide shot of a barracks office corridor in the morning, a blond young recruit in Flecktarn seen from behind standing in front of a closed office door with a blank door sign, holding a key and a thin folder, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the blond recruit has no rank insignia on the shoulder straps",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_tuer": {
-   "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing in a barracks corridor in front of an office door, holding up a thin folder and a key, cheerful confident face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_stube",
-   "line": "[surprised, fast] Moment. Du hast eine eigene Wohnung?",
-   "acting": "stops polishing, looks up, eyebrows raised"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_stube",
-   "line": "[relaxed] Klar. Zwei Zimmer, Balkon, Zimmerpflanze Horst.",
-   "acting": "spins the key on his finger, proud little grin"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_stube",
-   "line": "[warm, fast] Hast du die beim Dienstantritt angegeben?",
-   "acting": "leans forward, points with the boot brush"
-  },
-  {
-   "id": "04",
-   "kind": "react",
-   "still": "k_kumpel_schulter",
-   "sec": 1.0
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_schulter",
-   "line": "[deadpan] Ich hab Horst angegeben. Als Notfallkontakt.",
-   "acting": "shrugs, completely serious"
-  },
-  {
-   "id": "06",
-   "kind": "react",
-   "still": "k_pflanze",
-   "sec": 0.9
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_schluessel",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Eigene Wohnung: Ansprüche prüfen lassen"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_stube",
-   "line": "[warm] Kann sich lohnen. Muss aber geprüft werden.",
-   "acting": "tilts his head, honest open hand"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_stube",
-   "line": "[curious] Und wer prüft das?",
-   "acting": "stops spinning the key, curious"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_stube",
-   "line": "[warm, fast] Das Geschäftszimmer. Frag da morgen früh.",
-   "acting": "points toward the door with his thumb"
-  },
-  {
-   "id": "11",
-   "kind": "motion",
-   "still": "k_gezi_tuer",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The recruit takes a deep breath, straightens his cap, knocks twice on the office door and the door opens a little, light falls into the corridor"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_tuer",
-   "line": "[deadpan] Horst kommt mit. Als Zeuge.",
-   "acting": "holds up the key like evidence"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_tuer",
-   "line": "[cheerful] Schickt das dem Kameraden mit eigener Wohnung.",
-   "acting": "grins, points the folder at the camera"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_stube",
-   "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_gezi_tuer",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_stube",
+      "line": "[surprised, fast] Moment. Du hast eine eigene Wohnung?",
+      "acting": "stops polishing, looks up, eyebrows raised"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_stube",
+      "line": "[relaxed] Klar. Zwei Zimmer, Balkon, Zimmerpflanze Horst.",
+      "acting": "spins the key on his finger, proud little grin"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_stube",
+      "line": "[warm, fast] Hast du die beim Dienstantritt angegeben?",
+      "acting": "leans forward, points with the boot brush"
+    },
+    {
+      "id": "04",
+      "kind": "react",
+      "still": "k_kumpel_schulter",
+      "sec": 1.0
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_schulter",
+      "line": "[deadpan] Ich hab Horst angegeben. Als Notfallkontakt.",
+      "acting": "shrugs, completely serious"
+    },
+    {
+      "id": "06",
+      "kind": "react",
+      "still": "k_pflanze",
+      "sec": 0.9
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_schluessel",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Eigene Wohnung: Ansprüche prüfen lassen"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_stube",
+      "line": "[warm] Kann sich lohnen. Muss aber geprüft werden.",
+      "acting": "tilts his head, honest open hand"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_stube",
+      "line": "[curious] Und wer prüft das?",
+      "acting": "stops spinning the key, curious"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_stube",
+      "line": "[warm, fast] Das Geschäftszimmer. Frag da morgen früh.",
+      "acting": "points toward the door with his thumb"
+    },
+    {
+      "id": "11",
+      "kind": "motion",
+      "still": "k_gezi_tuer",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The recruit takes a deep breath, straightens his cap, knocks twice on the office door and the door opens a little, light falls into the corridor"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_tuer",
+      "line": "[deadpan] Horst kommt mit. Als Zeuge.",
+      "acting": "holds up the key like evidence"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_tuer",
+      "line": "[cheerful] Schickt das dem Kameraden mit eigener Wohnung.",
+      "acting": "grins, points the folder at the camera"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_stube",
+      "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "064",
-  "original_titel": "Eigene Wohnung, eigene Fragen",
-  "kategorie": "E",
-  "format": "Perspektivdialog",
-  "ziel": "Wissen",
-  "logline": "Ein neuer Rekrut erwähnt nebenbei seine eigene Wohnung samt Zimmerpflanze Horst. Der erfahrene Kamerad wird hellhörig und schickt ihn zum Nachfragen ins Geschäftszimmer.",
-  "wissenskern": "Wer mit eigener Wohnung zum Bund kommt, lässt mögliche Ansprüche im Geschäftszimmer prüfen. Es kann sich lohnen und hängt von der eigenen Situation ab.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Voraussetzungen für die Anerkennung der Wohnung, Trennungsgeld, Reisebeihilfen und die zuständige Stelle sind ungeprüft. Im Video steht deshalb nur prüfen lassen, ohne Anspruch und ohne Betrag. Prüfen, ob Geschäftszimmer als erste Anlaufstelle so stimmt.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Eigene Wohnung und frisch beim Bund? Frag im Geschäftszimmer nach. Horst würde es auch tun.",
-  "aenderung": "Zimmerpflanze Horst als Running Gag ergänzt und der Schluss ist der konkrete Gang zum Geschäftszimmer."
- }
+  "endcard": {
+    "still": "k_gezi_tuer",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "064",
+    "original_titel": "Eigene Wohnung, eigene Fragen",
+    "kategorie": "E",
+    "format": "Perspektivdialog",
+    "ziel": "Wissen",
+    "logline": "Ein neuer Rekrut erwähnt nebenbei seine eigene Wohnung samt Zimmerpflanze Horst. Der erfahrene Kamerad wird hellhörig und schickt ihn zum Nachfragen ins Geschäftszimmer.",
+    "wissenskern": "Wer mit eigener Wohnung zum Bund kommt, lässt mögliche Ansprüche im Geschäftszimmer prüfen. Es kann sich lohnen und hängt von der eigenen Situation ab.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Voraussetzungen für die Anerkennung der Wohnung, Trennungsgeld, Reisebeihilfen und die zuständige Stelle sind ungeprüft. Im Video steht deshalb nur prüfen lassen, ohne Anspruch und ohne Betrag. Prüfen, ob Geschäftszimmer als erste Anlaufstelle so stimmt.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Eigene Wohnung und frisch beim Bund? Frag im Geschäftszimmer nach. Horst würde es auch tun.",
+    "aenderung": "Zimmerpflanze Horst als Running Gag ergänzt und der Schluss ist der konkrete Gang zum Geschäftszimmer."
+  }
 }

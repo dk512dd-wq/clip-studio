@@ -1,218 +1,218 @@
 {
- "id": "e028",
- "title": "Meiner ist billiger",
- "hook": "Billiger ist besser. Oder?",
- "hook_sec": 3.5,
- "cast": {
-  "skeptiker": {
-   "voice": "skeptiker",
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
-   "soldier": true
+  "id": "e028",
+  "title": "Meiner ist billiger",
+  "hook": "Billiger ist besser. Oder?",
+  "hook_sec": 3.5,
+  "cast": {
+    "skeptiker": {
+      "voice": "skeptiker",
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
+      "soldier": true
+    },
+    "entspannter": {
+      "voice": "entspannter",
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
+      "soldier": true
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "entspannter": {
-   "voice": "entspannter",
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin",
-   "soldier": true
+  "stills": {
+    "k_hof": {
+      "prompt": "Wide shot of a German army motor pool yard in the afternoon sun, the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting on wooden crates next to a parked olive military truck, each proudly holding up a smartphone, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps walking past carrying a jerrycan",
+      "refs": [
+        "@skeptiker",
+        "@entspannter",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep": {
+      "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, sitting on a wooden crate, holding up his smartphone like a trophy, smug raised eyebrow, mouth closed, olive military truck behind him, afternoon sun",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ent": {
+      "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, sitting on a wooden crate, lazily holding a smartphone against his chest, sleepy relaxed grin, mouth closed, olive military truck behind him, afternoon sun",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf": {
+      "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, standing with a jerrycan in one hand, head tilted, friendly curious smile, mouth closed, motor pool yard, afternoon sun",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_starr": {
+      "prompt": "Medium shot of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting side by side on wooden crates, both frozen with completely blank stares, smartphones lowered, olive military truck behind them",
+      "refs": [
+        "@skeptiker",
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handys": {
+      "prompt": "Close-up of two smartphones lying side by side on a wooden crate, both screens showing blurred grey document pages, no readable text, afternoon sun",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_lesen": {
+      "prompt": "Medium shot of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting side by side on wooden crates, both squinting at their smartphones and scrolling with one finger, deeply concentrated, olive military truck behind them",
+      "refs": [
+        "@skeptiker",
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_hof": {
-   "prompt": "Wide shot of a German army motor pool yard in the afternoon sun, the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting on wooden crates next to a parked olive military truck, each proudly holding up a smartphone, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps walking past carrying a jerrycan",
-   "refs": [
-    "@skeptiker",
-    "@entspannter",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep": {
-   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, sitting on a wooden crate, holding up his smartphone like a trophy, smug raised eyebrow, mouth closed, olive military truck behind him, afternoon sun",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ent": {
-   "prompt": "Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, sitting on a wooden crate, lazily holding a smartphone against his chest, sleepy relaxed grin, mouth closed, olive military truck behind him, afternoon sun",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf": {
-   "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, standing with a jerrycan in one hand, head tilted, friendly curious smile, mouth closed, motor pool yard, afternoon sun",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_starr": {
-   "prompt": "Medium shot of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting side by side on wooden crates, both frozen with completely blank stares, smartphones lowered, olive military truck behind them",
-   "refs": [
-    "@skeptiker",
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handys": {
-   "prompt": "Close-up of two smartphones lying side by side on a wooden crate, both screens showing blurred grey document pages, no readable text, afternoon sun",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_lesen": {
-   "prompt": "Medium shot of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps and the soldier around twenty one with longer dark hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps sitting side by side on wooden crates, both squinting at their smartphones and scrolling with one finger, deeply concentrated, olive military truck behind them",
-   "refs": [
-    "@skeptiker",
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[smug] Meine kostet die Hälfte, Bro.",
-   "acting": "smug, waves his phone like a trophy"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[relaxed, grinning] Dafür klingt meine teurer. Premium.",
-   "acting": "relaxed, taps the phone on his chest"
-  },
-  {
-   "id": "03",
-   "kind": "motion",
-   "still": "k_hof",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "Both soldiers on the crates hold their smartphones higher and higher to outdo each other, the soldier with the jerrycan stops walking and watches them"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[cheerful, fast] Und was steht jeweils drin?",
-   "acting": "cheerful, tilts his head"
-  },
-  {
-   "id": "05",
-   "kind": "react",
-   "still": "k_starr",
-   "sec": 1.1
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[deadpan] Wörter. Viele Wörter.",
-   "acting": "deadpan, glances at his phone"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[sleepy] Meine hat ein schönes Logo.",
-   "acting": "sleepy nod, fully convinced"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_handys",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Preis: verglichen. Inhalt: unbekannt."
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[warm, fast] Erst Inhalt. Dann Preis. Dann angeben.",
-   "acting": "counts three steps with his free hand"
-  },
-  {
-   "id": "10",
-   "kind": "motion",
-   "still": "k_lesen",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "Both soldiers scroll slowly on their smartphones, squint, lean closer to the screens and raise their eyebrows at the same time"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[grudging] Meine kann weniger. Passt mir trotzdem.",
-   "acting": "grudging, small shrug"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[surprised, slow] Meine kann mehr. Brauch ich das?",
-   "acting": "surprised, scratches his head with the phone"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[lively, to camera] Preis oder Leistung. Worauf schaust du?",
-   "acting": "looks into the camera, lifts the jerrycan slightly like a scale"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_ent",
-   "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_hof",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[smug] Meine kostet die Hälfte, Bro.",
+      "acting": "smug, waves his phone like a trophy"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[relaxed, grinning] Dafür klingt meine teurer. Premium.",
+      "acting": "relaxed, taps the phone on his chest"
+    },
+    {
+      "id": "03",
+      "kind": "motion",
+      "still": "k_hof",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "Both soldiers on the crates hold their smartphones higher and higher to outdo each other, the soldier with the jerrycan stops walking and watches them"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[cheerful, fast] Und was steht jeweils drin?",
+      "acting": "cheerful, tilts his head"
+    },
+    {
+      "id": "05",
+      "kind": "react",
+      "still": "k_starr",
+      "sec": 1.1
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[deadpan] Wörter. Viele Wörter.",
+      "acting": "deadpan, glances at his phone"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[sleepy] Meine hat ein schönes Logo.",
+      "acting": "sleepy nod, fully convinced"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_handys",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Preis: verglichen. Inhalt: unbekannt."
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[warm, fast] Erst Inhalt. Dann Preis. Dann angeben.",
+      "acting": "counts three steps with his free hand"
+    },
+    {
+      "id": "10",
+      "kind": "motion",
+      "still": "k_lesen",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "Both soldiers scroll slowly on their smartphones, squint, lean closer to the screens and raise their eyebrows at the same time"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[grudging] Meine kann weniger. Passt mir trotzdem.",
+      "acting": "grudging, small shrug"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[surprised, slow] Meine kann mehr. Brauch ich das?",
+      "acting": "surprised, scratches his head with the phone"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[lively, to camera] Preis oder Leistung. Worauf schaust du?",
+      "acting": "looks into the camera, lifts the jerrycan slightly like a scale"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "028",
-  "original_titel": "Meiner ist billiger",
-  "kategorie": "B",
-  "format": "Perspektivdialog",
-  "ziel": "Wissen",
-  "logline": "Zwei Soldaten geben mit ihren Monatsbeiträgen an, einer zahlt die Hälfte, einer hat Premium. Der Erfahrene fragt, was jeweils drinsteht, und beide lesen zum ersten Mal ihre Unterlagen.",
-  "wissenskern": "Erst Inhalt, dann Preis. Günstig kann passen, teuer kann passen, das zeigt erst der Blick in den Vertrag.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Ohne Beträge und ohne Produktnamen. Offenes Ende, kein Vertrag gewinnt.",
-  "neue_stimmen": [
-   "erfahrener",
-   "skeptiker",
-   "entspannter"
-  ],
-  "caption": "Seiner kostet die Hälfte. Seiner klingt nach Premium. Und was steht drin?",
-  "aenderung": "Vom Tisch in den Technikbereich verlegt, und beide Verträge dürfen am Ende passen: weniger Leistung reicht dem einen, der andere fragt sich, ob er mehr braucht."
- }
+  "endcard": {
+    "still": "k_hof",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "028",
+    "original_titel": "Meiner ist billiger",
+    "kategorie": "B",
+    "format": "Perspektivdialog",
+    "ziel": "Wissen",
+    "logline": "Zwei Soldaten geben mit ihren Monatsbeiträgen an, einer zahlt die Hälfte, einer hat Premium. Der Erfahrene fragt, was jeweils drinsteht, und beide lesen zum ersten Mal ihre Unterlagen.",
+    "wissenskern": "Erst Inhalt, dann Preis. Günstig kann passen, teuer kann passen, das zeigt erst der Blick in den Vertrag.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Ohne Beträge und ohne Produktnamen. Offenes Ende, kein Vertrag gewinnt.",
+    "neue_stimmen": [
+      "erfahrener",
+      "skeptiker",
+      "entspannter"
+    ],
+    "caption": "Seiner kostet die Hälfte. Seiner klingt nach Premium. Und was steht drin?",
+    "aenderung": "Vom Tisch in den Technikbereich verlegt, und beide Verträge dürfen am Ende passen: weniger Leistung reicht dem einen, der andere fragt sich, ob er mehr braucht."
+  }
 }

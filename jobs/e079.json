@@ -1,198 +1,198 @@
 {
- "id": "e079",
- "title": "Absage ist ein Zwischenstand",
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e079",
+  "title": "Absage ist ein Zwischenstand",
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "soldier": true,
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier"
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "soldier": true,
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn uniform, rank Stabsunteroffizier"
-  }
- },
- "stills": {
-  "k_schulz_bank": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting on a bench on a small train station platform in the late afternoon, clutching a folder to his chest, knees bouncing, anxious wide eyes, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_schulz_bank": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting on a bench on a small train station platform in the late afternoon, clutching a folder to his chest, knees bouncing, anxious wide eyes, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_bank": {
+      "prompt": "Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting on a train platform bench with a duffel bag at his feet, relaxed, warm calm smile, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_jung": {
+      "prompt": "Wide shot of a younger version of the brown-haired man, around nineteen, in a cheap suit jacket, walking away from a grey office building in the rain with a letter in his hand and his shoulders down, puddles, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_werkstatt": {
+      "prompt": "Wide shot of a bright army aircraft hangar, the soldier in his late twenties in an olive work overall standing on a small ladder at the open engine cover of a grey military helicopter, wrench in hand, happy grin, oil on his cheek, no readable text, small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps of the overall",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_nickt": {
+      "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie on a platform bench, grip on the folder loosened, slowly nodding, relieved thoughtful face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_kamera": {
+      "prompt": "Close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps on a train platform, warm open look straight into the camera, one hand raised in a small inviting gesture, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_bahnsteig": {
+      "prompt": "Wide shot of a small German train station platform in golden evening light, a young man in a grey hoodie and a soldier in Flecktarn sitting side by side on a bench, tracks leading into the distance, no logos, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps",
+      "refs": [
+        "@schulz_zivil",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_erf_bank": {
-   "prompt": "Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting on a train platform bench with a duffel bag at his feet, relaxed, warm calm smile, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_jung": {
-   "prompt": "Wide shot of a younger version of the brown-haired man, around nineteen, in a cheap suit jacket, walking away from a grey office building in the rain with a letter in his hand and his shoulders down, puddles, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_werkstatt": {
-   "prompt": "Wide shot of a bright army aircraft hangar, the soldier in his late twenties in an olive work overall standing on a small ladder at the open engine cover of a grey military helicopter, wrench in hand, happy grin, oil on his cheek, no readable text, small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps of the overall",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_nickt": {
-   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie on a platform bench, grip on the folder loosened, slowly nodding, relieved thoughtful face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_kamera": {
-   "prompt": "Close-up from head to chest of the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps on a train platform, warm open look straight into the camera, one hand raised in a small inviting gesture, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_bahnsteig": {
-   "prompt": "Wide shot of a small German train station platform in golden evening light, a young man in a grey hoodie and a soldier in Flecktarn sitting side by side on a bench, tracks leading into the distance, no logos, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with short brown hair and light stubble is a Stabsunteroffizier with a closed braid border on both shoulder straps",
-   "refs": [
-    "@schulz_zivil",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_bank",
-   "line": "[high-pitched, panicking] Was, wenn die mich ablehnen?",
-   "acting": "clutches the folder, knees bouncing"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm, calm] Dann bist du in guter Gesellschaft.",
-   "acting": "calm smile, points at himself with his thumb"
-  },
-  {
-   "id": "03",
-   "kind": "motion",
-   "still": "k_erf_jung",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The young man in the suit jacket walks slowly through the rain away from the building, looks at the letter once more, folds it and puts it in his pocket"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm] Ich wollte Pilot werden. Antwort: leider nein.",
-   "acting": "shrugs lightly, honest smile"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_bank",
-   "line": "[gasps] Und dann? Alles vorbei?",
-   "acting": "turns his whole body toward him"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_werkstatt",
-   "sec": 1.8,
-   "zoom": "in",
-   "sub": "Absage heißt: Zwischenstand"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm, proud] Heute schraub ich an den Dingern.",
-   "acting": "mimes turning a wrench, proud"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_schulz_nickt",
-   "sec": 1.0
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_nickt",
-   "line": "[soft, relieved] Also Absage. Und trotzdem angekommen.",
-   "acting": "nods slowly, breathes out"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm, dry] Genau. Nur mit Umweg. Und mehr Öl.",
-   "acting": "wipes an imaginary oil stain from his cheek"
-  },
-  {
-   "id": "11",
-   "kind": "react",
-   "still": "k_bahnsteig",
-   "sec": 0.9
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_kamera",
-   "line": "[warm] Wurdet ihr mal abgelehnt? Wie ging es weiter?",
-   "acting": "inviting gesture toward the camera"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_nickt",
-   "line": "[cheerful, to camera] Bereit für die Musterung? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_bahnsteig",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_bank",
+      "line": "[high-pitched, panicking] Was, wenn die mich ablehnen?",
+      "acting": "clutches the folder, knees bouncing"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm, calm] Dann bist du in guter Gesellschaft.",
+      "acting": "calm smile, points at himself with his thumb"
+    },
+    {
+      "id": "03",
+      "kind": "motion",
+      "still": "k_erf_jung",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The young man in the suit jacket walks slowly through the rain away from the building, looks at the letter once more, folds it and puts it in his pocket"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm] Ich wollte Pilot werden. Antwort: leider nein.",
+      "acting": "shrugs lightly, honest smile"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_bank",
+      "line": "[gasps] Und dann? Alles vorbei?",
+      "acting": "turns his whole body toward him"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_werkstatt",
+      "sec": 1.8,
+      "zoom": "in",
+      "sub": "Absage heißt: Zwischenstand"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm, proud] Heute schraub ich an den Dingern.",
+      "acting": "mimes turning a wrench, proud"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_schulz_nickt",
+      "sec": 1.0
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_nickt",
+      "line": "[soft, relieved] Also Absage. Und trotzdem angekommen.",
+      "acting": "nods slowly, breathes out"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm, dry] Genau. Nur mit Umweg. Und mehr Öl.",
+      "acting": "wipes an imaginary oil stain from his cheek"
+    },
+    {
+      "id": "11",
+      "kind": "react",
+      "still": "k_bahnsteig",
+      "sec": 0.9
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_kamera",
+      "line": "[warm] Wurdet ihr mal abgelehnt? Wie ging es weiter?",
+      "acting": "inviting gesture toward the camera"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_nickt",
+      "line": "[cheerful, to camera] Bereit für die Musterung? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "079",
-  "original_titel": "Absage ist ein Zwischenstand",
-  "kategorie": "F",
-  "format": "Perspektivdialog",
-  "ziel": "Vertrauen",
-  "logline": "Schulz steigert sich vor seinem Termin in die Angst vor einer Absage. Der erfahrene Kamerad erzählt, dass er selbst Pilot werden wollte, eine Absage bekam und heute glücklich an Hubschraubern schraubt.",
-  "wissenskern": "Perspektivwechsel: Eine Absage für die Wunschverwendung ist ein Zwischenstand. Es kann über einen Umweg weitergehen.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Was nach einer Ablehnung möglich ist (andere Verwendung, erneute Bewerbung, Fristen), ist ungeprüft. Die Geschichte ist klar die einer erzählten Figur und verspricht nichts. Prüfen, ob Stabsunteroffizier in der Hubschrauber-Instandsetzung als Beispiel stimmig ist, dazu Overall und Hubschrauber im Bild.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Er wollte Pilot werden und bekam eine Absage. Heute schraubt er an den Dingern.",
-  "aenderung": "Die Gegenfigur bekommt eine eigene Geschichte mit Rückblende, und die Kommentarfrage lädt abgelehnte Bewerber ein."
- }
+  "endcard": {
+    "still": "k_bahnsteig",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "079",
+    "original_titel": "Absage ist ein Zwischenstand",
+    "kategorie": "F",
+    "format": "Perspektivdialog",
+    "ziel": "Vertrauen",
+    "logline": "Schulz steigert sich vor seinem Termin in die Angst vor einer Absage. Der erfahrene Kamerad erzählt, dass er selbst Pilot werden wollte, eine Absage bekam und heute glücklich an Hubschraubern schraubt.",
+    "wissenskern": "Perspektivwechsel: Eine Absage für die Wunschverwendung ist ein Zwischenstand. Es kann über einen Umweg weitergehen.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Was nach einer Ablehnung möglich ist (andere Verwendung, erneute Bewerbung, Fristen), ist ungeprüft. Die Geschichte ist klar die einer erzählten Figur und verspricht nichts. Prüfen, ob Stabsunteroffizier in der Hubschrauber-Instandsetzung als Beispiel stimmig ist, dazu Overall und Hubschrauber im Bild.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Er wollte Pilot werden und bekam eine Absage. Heute schraubt er an den Dingern.",
+    "aenderung": "Die Gegenfigur bekommt eine eigene Geschichte mit Rückblende, und die Kommentarfrage lädt abgelehnte Bewerber ein."
+  }
 }

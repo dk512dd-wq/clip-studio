@@ -1,207 +1,207 @@
 {
- "id": "e007",
- "title": "Zwei Wege, beide angekommen",
- "cast": {
-  "skeptiker": {
-   "voice": "skeptiker",
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
-   "soldier": true
+  "id": "e007",
+  "title": "Zwei Wege, beide angekommen",
+  "cast": {
+    "skeptiker": {
+      "voice": "skeptiker",
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
+      "soldier": true
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_skep_kaffee": {
-   "prompt": "Medium close-up of the soldier with shaved head in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, leaning against a brick wall behind a barracks building with a paper coffee cup, one eyebrow raised, sarcastic half smile, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_skep_kaffee": {
+      "prompt": "Medium close-up of the soldier with shaved head in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, leaning against a brick wall behind a barracks building with a paper coffee cup, one eyebrow raised, sarcastic half smile, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_kaffee": {
+      "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a low wall behind a barracks building with a steaming coffee mug, friendly knowing smile, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ecke_total": {
+      "prompt": "Wide shot of a quiet corner behind a red brick barracks building in the afternoon sun, two German soldiers in Flecktarn uniform on a break, one leaning on the wall, one sitting on a low wall, both with coffee, a coffee machine on a small table",
+      "refs": [
+        "@skeptiker",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rueck_skep": {
+      "prompt": "Flashback shot, slightly desaturated: the soldier with shaved head as a fresh recruit in Flecktarn uniform with no rank insignia on the shoulder straps and a small German flag patch on the upper arm, standing on a parade ground completely lost, staring at three sergeants with different shoulder straps, sweat drop on his forehead, mouth closed",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rueck_erf": {
+      "prompt": "Flashback shot, slightly desaturated: the soldier with short brown hair as a fresh recruit in Flecktarn uniform with no rank insignia on the shoulder straps and a small German flag patch on the upper arm, standing on a parade ground calm and smiling, a small stack of index cards sticking out of his chest pocket, no readable text, mouth closed",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep_denkt": {
+      "prompt": "Close-up of the soldier with shaved head in Flecktarn uniform, coffee cup stopped just below his chin, slow reluctant nod, eyebrow still raised, mouth closed",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tassen": {
+      "prompt": "Close-up of a paper coffee cup and a ceramic coffee mug held by two hands in Flecktarn sleeves, about to clink together, red brick wall behind, afternoon sun",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_erf_kaffee": {
-   "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a low wall behind a barracks building with a steaming coffee mug, friendly knowing smile, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ecke_total": {
-   "prompt": "Wide shot of a quiet corner behind a red brick barracks building in the afternoon sun, two German soldiers in Flecktarn uniform on a break, one leaning on the wall, one sitting on a low wall, both with coffee, a coffee machine on a small table",
-   "refs": [
-    "@skeptiker",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rueck_skep": {
-   "prompt": "Flashback shot, slightly desaturated: the soldier with shaved head as a fresh recruit in Flecktarn uniform with no rank insignia on the shoulder straps and a small German flag patch on the upper arm, standing on a parade ground completely lost, staring at three sergeants with different shoulder straps, sweat drop on his forehead, mouth closed",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rueck_erf": {
-   "prompt": "Flashback shot, slightly desaturated: the soldier with short brown hair as a fresh recruit in Flecktarn uniform with no rank insignia on the shoulder straps and a small German flag patch on the upper arm, standing on a parade ground calm and smiling, a small stack of index cards sticking out of his chest pocket, no readable text, mouth closed",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep_denkt": {
-   "prompt": "Close-up of the soldier with shaved head in Flecktarn uniform, coffee cup stopped just below his chin, slow reluctant nod, eyebrow still raised, mouth closed",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tassen": {
-   "prompt": "Close-up of a paper coffee cup and a ceramic coffee mug held by two hands in Flecktarn sleeves, about to clink together, red brick wall behind, afternoon sun",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep_kaffee",
-   "line": "[smug, sarcastic] Ich wusste vorher gar nichts. Null.",
-   "acting": "smug, makes a zero with his fingers"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_kaffee",
-   "line": "[warm, fast] Und ich konnte alle Dienstgrade.",
-   "acting": "warm, taps his own shoulder strap"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep_kaffee",
-   "line": "[sarcastic] Streber. Geschafft haben wir es beide.",
-   "acting": "sarcastic, lifts the cup toward him"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_ecke_total",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Zwei Wege. Gleiche Grundausbildung."
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_kaffee",
-   "line": "[cheerful] Stimmt. Meine ersten Wochen waren halt leichter.",
-   "acting": "cheerful, relaxed shrug"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep_kaffee",
-   "line": "[deadpan] Meine waren eine Überraschung. Täglich.",
-   "acting": "deadpan, stares into the distance like a veteran"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_rueck_skep",
-   "sec": 1.5,
-   "zoom": "crash",
-   "sub": "Tag 1 ohne Plan: Wer ist hier wer?"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_rueck_erf",
-   "sec": 1.5,
-   "zoom": "crash",
-   "sub": "Tag 1 mit Plan: Karten gelernt"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_skep_denkt",
-   "sec": 1.1
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_kaffee",
-   "line": "[warm, knowing] Jeder erzählt nur seine eigene Grundausbildung.",
-   "acting": "warm, points at himself and then at him"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep_kaffee",
-   "line": "[conceding, dry] Ja gut. Deine klingt entspannter.",
-   "acting": "dry, tilts his head, almost a smile"
-  },
-  {
-   "id": "12",
-   "kind": "motion",
-   "still": "k_tassen",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The paper cup and the ceramic mug clink together, a little coffee splashes over the rim, both hands pull back"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep_kaffee",
-   "line": "[dry, to camera] Und bei euch? Wie war eure?",
-   "acting": "looks straight into the camera, eyebrow up"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_kaffee",
-   "line": "[cheerful, to camera] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_ecke_total",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep_kaffee",
+      "line": "[smug, sarcastic] Ich wusste vorher gar nichts. Null.",
+      "acting": "smug, makes a zero with his fingers"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_kaffee",
+      "line": "[warm, fast] Und ich konnte alle Dienstgrade.",
+      "acting": "warm, taps his own shoulder strap"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep_kaffee",
+      "line": "[sarcastic] Streber. Geschafft haben wir es beide.",
+      "acting": "sarcastic, lifts the cup toward him"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_ecke_total",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Zwei Wege. Gleiche Grundausbildung."
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_kaffee",
+      "line": "[cheerful] Stimmt. Meine ersten Wochen waren halt leichter.",
+      "acting": "cheerful, relaxed shrug"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep_kaffee",
+      "line": "[deadpan] Meine waren eine Überraschung. Täglich.",
+      "acting": "deadpan, stares into the distance like a veteran"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_rueck_skep",
+      "sec": 1.5,
+      "zoom": "crash",
+      "sub": "Tag 1 ohne Plan: Wer ist hier wer?"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_rueck_erf",
+      "sec": 1.5,
+      "zoom": "crash",
+      "sub": "Tag 1 mit Plan: Karten gelernt"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_skep_denkt",
+      "sec": 1.1
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_kaffee",
+      "line": "[warm, knowing] Jeder erzählt nur seine eigene Grundausbildung.",
+      "acting": "warm, points at himself and then at him"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep_kaffee",
+      "line": "[conceding, dry] Ja gut. Deine klingt entspannter.",
+      "acting": "dry, tilts his head, almost a smile"
+    },
+    {
+      "id": "12",
+      "kind": "motion",
+      "still": "k_tassen",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The paper cup and the ceramic mug clink together, a little coffee splashes over the rim, both hands pull back"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep_kaffee",
+      "line": "[dry, to camera] Und bei euch? Wie war eure?",
+      "acting": "looks straight into the camera, eyebrow up"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_kaffee",
+      "line": "[cheerful, to camera] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "007",
-  "original_titel": "Zwei Wege, beide angekommen",
-  "kategorie": "A",
-  "format": "Perspektivdialog",
-  "ziel": "Vertrauen",
-  "logline": "In der Kaffeepause erzählt der Hauptgefreite, dass er ohne jede Vorbereitung kam und es geschafft hat. Der Stabsunteroffizier hatte gelernt und es dadurch leichter, und beide merken: Jeder erzählt nur seine eigene Grundausbildung.",
-  "wissenskern": "Es gibt mehrere Wege durch die Grundausbildung. Vorbereitung ist freiwillig und macht den Start leichter, und jeder Erfahrungsbericht ist nur eine einzelne Geschichte.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [
-   "erfahrener",
-   "skeptiker"
-  ],
-  "caption": "Einer kam mit Karteikarten, einer mit null Plan. Geschafft haben es beide.",
-  "aenderung": "Der zweite Erfahrene ist jetzt der Skeptiker mit eigenem starken Satz, zwei kurze Rückblenden zeigen beide Wege und der Schlusssatz ist die Kernbotschaft der Serie."
- }
+  "endcard": {
+    "still": "k_ecke_total",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "007",
+    "original_titel": "Zwei Wege, beide angekommen",
+    "kategorie": "A",
+    "format": "Perspektivdialog",
+    "ziel": "Vertrauen",
+    "logline": "In der Kaffeepause erzählt der Hauptgefreite, dass er ohne jede Vorbereitung kam und es geschafft hat. Der Stabsunteroffizier hatte gelernt und es dadurch leichter, und beide merken: Jeder erzählt nur seine eigene Grundausbildung.",
+    "wissenskern": "Es gibt mehrere Wege durch die Grundausbildung. Vorbereitung ist freiwillig und macht den Start leichter, und jeder Erfahrungsbericht ist nur eine einzelne Geschichte.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [
+      "erfahrener",
+      "skeptiker"
+    ],
+    "caption": "Einer kam mit Karteikarten, einer mit null Plan. Geschafft haben es beide.",
+    "aenderung": "Der zweite Erfahrene ist jetzt der Skeptiker mit eigenem starken Satz, zwei kurze Rückblenden zeigen beide Wege und der Schlusssatz ist die Kernbotschaft der Serie."
+  }
 }

@@ -1,205 +1,205 @@
 {
- "id": "e031",
- "title": "Erst das Budget",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
-   "soldier": true,
-   "ref": "rekrut.png"
+  "id": "e031",
+  "title": "Erst das Budget",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "berater": {
+      "voice": "berater",
+      "look": "German man around thirty in a navy polo shirt, short hair, open friendly face, sitting at a laptop",
+      "soldier": false
+    }
   },
-  "berater": {
-   "voice": "berater",
-   "look": "German man around thirty in a navy polo shirt, short hair, open friendly face, sitting at a laptop",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_call": {
-   "prompt": "Wide shot of a German army barracks room in the evening, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting cross-legged on a lower bunk bed with an open laptop on his knees, receipts and snack wrappers spread around him, warm ceiling light, glow from the laptop screen",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_call": {
+      "prompt": "Wide shot of a German army barracks room in the evening, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting cross-legged on a lower bunk bed with an open laptop on his knees, receipts and snack wrappers spread around him, warm ceiling light, glow from the laptop screen",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed facing the camera like in a video call, hands in his hair, panicked honest face, mouth closed, barracks room, laptop glow on his face",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ber": {
+      "prompt": "Medium close-up of the man around thirty in a navy polo shirt with short hair and an open friendly face, sitting at a desk facing the camera like in a video call, calm attentive smile, a pen in his hand, mouth closed, tidy home office, soft daylight",
+      "refs": [
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_bons": {
+      "prompt": "Close-up of a pile of crumpled shopping receipts, kebab wrappers and an empty wallet on an army blanket, no readable text, warm ceiling light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ber_mappe": {
+      "prompt": "Medium shot of the man around thirty in a navy polo shirt with short hair and an open friendly face, sitting at a desk, one hand pushing a navy blue folder to the side of the desk, the other hand placing an empty sheet of paper in front of him, tidy home office, soft daylight",
+      "refs": [
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_denkt": {
+      "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, eyes looking up, tongue pressed into his cheek, thinking very hard, mouth closed, laptop glow on his face",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_zettel": {
+      "prompt": "Close-up of a white sheet of paper on a desk with three short handwritten scribble lines, the lowest one circled, a pen lying next to it, no readable text, soft daylight",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_rekrut": {
-   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed facing the camera like in a video call, hands in his hair, panicked honest face, mouth closed, barracks room, laptop glow on his face",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ber": {
-   "prompt": "Medium close-up of the man around thirty in a navy polo shirt with short hair and an open friendly face, sitting at a desk facing the camera like in a video call, calm attentive smile, a pen in his hand, mouth closed, tidy home office, soft daylight",
-   "refs": [
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_bons": {
-   "prompt": "Close-up of a pile of crumpled shopping receipts, kebab wrappers and an empty wallet on an army blanket, no readable text, warm ceiling light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ber_mappe": {
-   "prompt": "Medium shot of the man around thirty in a navy polo shirt with short hair and an open friendly face, sitting at a desk, one hand pushing a navy blue folder to the side of the desk, the other hand placing an empty sheet of paper in front of him, tidy home office, soft daylight",
-   "refs": [
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_denkt": {
-   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, eyes looking up, tongue pressed into his cheek, thinking very hard, mouth closed, laptop glow on his face",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_zettel": {
-   "prompt": "Close-up of a white sheet of paper on a desk with three short handwritten scribble lines, the lowest one circled, a pen lying next to it, no readable text, soft daylight",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[high-pitched, panicking] Ich hab kein Geld für Versicherungen.",
-   "acting": "panicking, hands in his hair"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[friendly, calm] Alles gut. Was geht monatlich raus?",
-   "acting": "calm, friendly open hand"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[fast, counting] Handy. Auto. Döner. Viel Döner.",
-   "acting": "counts fast on his fingers, runs out of fingers"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_bons",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Übrig am Monatsende: wenig"
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_ber_mappe",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "He closes the navy blue folder, pushes it far to the side of the desk and pulls the empty sheet of paper in front of him"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[warm] Dann erst Budget. Was haben Sie schon?",
-   "acting": "warm, pen ready over the paper"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[thinking, squeaky] Äh. Irgendwas über Mama. Glaub ich.",
-   "acting": "unsure, scratches his neck"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[friendly] Erst prüfen. Was ist Ihnen am wichtigsten?",
-   "acting": "friendly nod, writes a short note"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_rekrut_denkt",
-   "sec": 1.1
-  },
-  {
-   "id": "10",
-   "kind": "still",
-   "still": "k_zettel",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Reihenfolge: Budget. Bestand. Wunsch."
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[amazed] Eine Sache statt fünf?",
-   "acting": "amazed, holds up one finger"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[warm, cheerful] Eine reicht für heute. Oder keine.",
-   "acting": "cheerful, small shrug, puts the pen down"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, to camera] Was wäre deine eine Sache?",
-   "acting": "relieved grin, points at the camera"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[cheerful, to camera] Was passt zu dir? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_call",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[high-pitched, panicking] Ich hab kein Geld für Versicherungen.",
+      "acting": "panicking, hands in his hair"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[friendly, calm] Alles gut. Was geht monatlich raus?",
+      "acting": "calm, friendly open hand"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[fast, counting] Handy. Auto. Döner. Viel Döner.",
+      "acting": "counts fast on his fingers, runs out of fingers"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_bons",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Übrig am Monatsende: wenig"
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_ber_mappe",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "He closes the navy blue folder, pushes it far to the side of the desk and pulls the empty sheet of paper in front of him"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[warm] Dann erst Budget. Was haben Sie schon?",
+      "acting": "warm, pen ready over the paper"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[thinking, squeaky] Äh. Irgendwas über Mama. Glaub ich.",
+      "acting": "unsure, scratches his neck"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[friendly] Erst prüfen. Was ist Ihnen am wichtigsten?",
+      "acting": "friendly nod, writes a short note"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_rekrut_denkt",
+      "sec": 1.1
+    },
+    {
+      "id": "10",
+      "kind": "still",
+      "still": "k_zettel",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Reihenfolge: Budget. Bestand. Wunsch."
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[amazed] Eine Sache statt fünf?",
+      "acting": "amazed, holds up one finger"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[warm, cheerful] Eine reicht für heute. Oder keine.",
+      "acting": "cheerful, small shrug, puts the pen down"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, to camera] Was wäre deine eine Sache?",
+      "acting": "relieved grin, points at the camera"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[cheerful, to camera] Was passt zu dir? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "031",
-  "original_titel": "Erst das Budget",
-  "kategorie": "B",
-  "format": "Wechselschnitt",
-  "ziel": "Vertrauen",
-  "logline": "Schulz zählt im Videocall seine Ausgaben auf und es bleibt wenig übrig. Der Berater schiebt die Mappe weg und fragt zuerst nach Budget, Bestand und dem wichtigsten Wunsch.",
-  "wissenskern": "Die Reihenfolge zählt: erst Budget, dann prüfen, was schon da ist, dann eine Priorität. Eine Sache reicht, oder keine.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Keine Beträge, keine Aussage zu Sold oder bestehendem Schutz über die Eltern ('Erst prüfen'). Ablauf mit Daniels echter Gesprächsführung abgleichen.",
-  "neue_stimmen": [
-   "berater"
-  ],
-  "caption": "Wenig Geld übrig und fünf Angebote im Kopf? Fang mit einer Frage an.",
-  "aenderung": "Als Videocall im Wechselschnitt erzählt, der Berater legt die Mappe sichtbar weg und lässt ausdrücklich auch 'keine' als Ergebnis zu."
- }
+  "endcard": {
+    "still": "k_call",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "031",
+    "original_titel": "Erst das Budget",
+    "kategorie": "B",
+    "format": "Wechselschnitt",
+    "ziel": "Vertrauen",
+    "logline": "Schulz zählt im Videocall seine Ausgaben auf und es bleibt wenig übrig. Der Berater schiebt die Mappe weg und fragt zuerst nach Budget, Bestand und dem wichtigsten Wunsch.",
+    "wissenskern": "Die Reihenfolge zählt: erst Budget, dann prüfen, was schon da ist, dann eine Priorität. Eine Sache reicht, oder keine.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Keine Beträge, keine Aussage zu Sold oder bestehendem Schutz über die Eltern ('Erst prüfen'). Ablauf mit Daniels echter Gesprächsführung abgleichen.",
+    "neue_stimmen": [
+      "berater"
+    ],
+    "caption": "Wenig Geld übrig und fünf Angebote im Kopf? Fang mit einer Frage an.",
+    "aenderung": "Als Videocall im Wechselschnitt erzählt, der Berater legt die Mappe sichtbar weg und lässt ausdrücklich auch 'keine' als Ergebnis zu."
+  }
 }

@@ -1,206 +1,206 @@
 {
- "id": "e066",
- "title": "Und was ist mit dem Kindergeld?",
- "hook": "Kindergeld trotz Sold?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e066",
+  "title": "Und was ist mit dem Kindergeld?",
+  "hook": "Kindergeld trotz Sold?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "mutter": {
+      "voice": "frau_a",
+      "soldier": false,
+      "look": "German mother around fifty, dark curly hair, red cardigan"
+    }
   },
-  "mutter": {
-   "voice": "frau_a",
-   "soldier": false,
-   "look": "German mother around fifty, dark curly hair, red cardigan"
-  }
- },
- "stills": {
-  "k_mutter": {
-   "prompt": "Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan sitting at a kitchen table in the evening, holding an opened envelope, suspicious narrowed eyes, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_mutter": {
+      "prompt": "Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan sitting at a kitchen table in the evening, holding an opened envelope, suspicious narrowed eyes, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting at a kitchen table with a bowl of cereal, leaning back with a smug know-it-all grin, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_beide": {
+      "prompt": "Wide shot of a small German kitchen in the evening, a mother in a red cardigan and her son in a grey hoodie sitting opposite each other at the kitchen table, staring at each other like in a duel, a letter between them, warm ceiling lamp, no readable text",
+      "refs": [
+        "@mutter",
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_brief": {
+      "prompt": "Close-up of an official looking letter lying on a wooden kitchen table next to a cereal bowl and a coffee cup, the letter shows only unreadable grey lines, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_denkt": {
+      "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a kitchen table, spoon frozen in the air, smug grin gone, unsure sideways look, face to the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy_tisch": {
+      "prompt": "Wide shot of a kitchen table seen from the side, the mother in a red cardigan placing a phone in the middle of the table, her son in a grey hoodie leaning in, both looking at the phone, warm lamp light, no readable text",
+      "refs": [
+        "@mutter",
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mutter_handy": {
+      "prompt": "Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan at a kitchen table, proudly holding up a phone with the screen turned away from the camera, triumphant warm smile, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_schulz": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie sitting at a kitchen table with a bowl of cereal, leaning back with a smug know-it-all grin, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_beide": {
-   "prompt": "Wide shot of a small German kitchen in the evening, a mother in a red cardigan and her son in a grey hoodie sitting opposite each other at the kitchen table, staring at each other like in a duel, a letter between them, warm ceiling lamp, no readable text",
-   "refs": [
-    "@mutter",
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_brief": {
-   "prompt": "Close-up of an official looking letter lying on a wooden kitchen table next to a cereal bowl and a coffee cup, the letter shows only unreadable grey lines, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_denkt": {
-   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a kitchen table, spoon frozen in the air, smug grin gone, unsure sideways look, face to the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handy_tisch": {
-   "prompt": "Wide shot of a kitchen table seen from the side, the mother in a red cardigan placing a phone in the middle of the table, her son in a grey hoodie leaning in, both looking at the phone, warm lamp light, no readable text",
-   "refs": [
-    "@mutter",
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mutter_handy": {
-   "prompt": "Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red cardigan at a kitchen table, proudly holding up a phone with the screen turned away from the camera, triumphant warm smile, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[loud, suspicious] Und was ist mit dem Kindergeld?",
-   "acting": "waves the envelope, narrows her eyes"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[smug] Bleibt, Mama. Ich bin ja noch dein Kind.",
-   "acting": "leans back, spoon as a pointer"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[loud, confident] Falsch. Du kriegst Sold. Das fällt weg.",
-   "acting": "shakes her head firmly, taps the table"
-  },
-  {
-   "id": "04",
-   "kind": "react",
-   "still": "k_beide",
-   "sec": 1.0
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[high-pitched] Sagt wer?",
-   "acting": "leans forward, eyebrows up"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[loud, proud] Die Gisela. Vom Friseur.",
-   "acting": "proud, chin up"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_denkt",
-   "line": "[deadpan] Meine Quelle ist ein Kommentar auf TikTok.",
-   "acting": "spoon frozen, slow blink"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_brief",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Kindergeld: kommt auf die Situation an"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_schulz_denkt",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[warm, laughs] Wir wissen es beide nicht, oder?",
-   "acting": "lowers the envelope, starts to laugh"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[cheerful] Wir rufen einfach die Familienkasse an.",
-   "acting": "grins, points at her with the spoon"
-  },
-  {
-   "id": "12",
-   "kind": "motion",
-   "still": "k_handy_tisch",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The mother puts her phone in the middle of the table and taps it, the son pushes his cereal bowl aside and both lean over the phone"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_handy",
-   "line": "[loud, proud] Speichern. Und an Mama schicken.",
-   "acting": "holds the phone up like a trophy"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_beide",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[loud, suspicious] Und was ist mit dem Kindergeld?",
+      "acting": "waves the envelope, narrows her eyes"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[smug] Bleibt, Mama. Ich bin ja noch dein Kind.",
+      "acting": "leans back, spoon as a pointer"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[loud, confident] Falsch. Du kriegst Sold. Das fällt weg.",
+      "acting": "shakes her head firmly, taps the table"
+    },
+    {
+      "id": "04",
+      "kind": "react",
+      "still": "k_beide",
+      "sec": 1.0
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[high-pitched] Sagt wer?",
+      "acting": "leans forward, eyebrows up"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[loud, proud] Die Gisela. Vom Friseur.",
+      "acting": "proud, chin up"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_denkt",
+      "line": "[deadpan] Meine Quelle ist ein Kommentar auf TikTok.",
+      "acting": "spoon frozen, slow blink"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_brief",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Kindergeld: kommt auf die Situation an"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_schulz_denkt",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[warm, laughs] Wir wissen es beide nicht, oder?",
+      "acting": "lowers the envelope, starts to laugh"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[cheerful] Wir rufen einfach die Familienkasse an.",
+      "acting": "grins, points at her with the spoon"
+    },
+    {
+      "id": "12",
+      "kind": "motion",
+      "still": "k_handy_tisch",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The mother puts her phone in the middle of the table and taps it, the son pushes his cereal bowl aside and both lean over the phone"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_handy",
+      "line": "[loud, proud] Speichern. Und an Mama schicken.",
+      "acting": "holds the phone up like a trophy"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[cheerful, to camera] Was fehlt dir noch? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "066",
-  "original_titel": "Und was ist mit dem Kindergeld?",
-  "kategorie": "E",
-  "format": "Perspektivdialog",
-  "ziel": "Wissen",
-  "logline": "Am Küchentisch fragt die Mutter nach dem Kindergeld und beide raten selbstbewusst in entgegengesetzte Richtungen. Ihre Quellen sind Gisela vom Friseur und ein Kommentar auf TikTok, also rufen sie gemeinsam die Familienkasse an.",
-  "wissenskern": "Ob es während des Dienstes Kindergeld gibt, hängt von der eigenen Situation ab. Die verlässliche Antwort gibt die Familienkasse.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Kindergeldanspruch während des Dienstes (Alter, Status, Ausbildungssituation) und die Mitteilungspflicht gegenüber der Familienkasse sind ungeprüft. Das Video behauptet deshalb keine Richtung und verweist auf die Familienkasse.",
-  "neue_stimmen": [],
-  "caption": "Mama sagt weg. Er sagt bleibt. Die Familienkasse weiß es genau.",
-  "aenderung": "Beide bekommen eine komische Quelle und lösen die Frage gemeinsam, das Video legt sich bewusst auf keine Antwort fest."
- }
+  "endcard": {
+    "still": "k_beide",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "066",
+    "original_titel": "Und was ist mit dem Kindergeld?",
+    "kategorie": "E",
+    "format": "Perspektivdialog",
+    "ziel": "Wissen",
+    "logline": "Am Küchentisch fragt die Mutter nach dem Kindergeld und beide raten selbstbewusst in entgegengesetzte Richtungen. Ihre Quellen sind Gisela vom Friseur und ein Kommentar auf TikTok, also rufen sie gemeinsam die Familienkasse an.",
+    "wissenskern": "Ob es während des Dienstes Kindergeld gibt, hängt von der eigenen Situation ab. Die verlässliche Antwort gibt die Familienkasse.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Kindergeldanspruch während des Dienstes (Alter, Status, Ausbildungssituation) und die Mitteilungspflicht gegenüber der Familienkasse sind ungeprüft. Das Video behauptet deshalb keine Richtung und verweist auf die Familienkasse.",
+    "neue_stimmen": [],
+    "caption": "Mama sagt weg. Er sagt bleibt. Die Familienkasse weiß es genau.",
+    "aenderung": "Beide bekommen eine komische Quelle und lösen die Frage gemeinsam, das Video legt sich bewusst auf keine Antwort fest."
+  }
 }

@@ -1,212 +1,212 @@
 {
- "id": "e041",
- "title": "Der Rekrut mit dem Warum",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
-   "soldier": true
+  "id": "e041",
+  "title": "Der Rekrut mit dem Warum",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+      "soldier": true
+    },
+    "hfw": {
+      "voice": "hfw",
+      "ref": "hfw.png",
+      "look": "the same stern German sergeant as the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel",
+      "soldier": true
+    }
   },
-  "hfw": {
-   "voice": "hfw",
-   "ref": "hfw.png",
-   "look": "the same stern German sergeant as the reference, around forty, Flecktarn uniform, rank Hauptfeldwebel",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_hfw": {
-   "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, face toward the camera, arms behind his back, strict look, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_hfw": {
+      "prompt": "Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, face toward the camera, arms behind his back, strict look, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, index finger raised like a keen student, bright curious eyes, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw_muede": {
+      "prompt": "Close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, eyes half closed, tired long stare past the camera, deep sigh pose, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw_stirn": {
+      "prompt": "Close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, one hand pressed flat on his forehead, eyes squeezed shut, comically exhausted, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_platz": {
+      "prompt": "Wide shot of an empty parade ground, a stern sergeant and one young recruit in Flecktarn uniforms standing face to face, seen from the side, long morning shadows, a few dry leaves on the ground",
+      "refs": [
+        "@hfw",
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_still": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, finger slowly sinking, eyes wide and searching, speechless for the first time, lips pressed together, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stiefel": {
+      "prompt": "Close-up of a pair of black army boots being polished with a brush by two hands, shoe polish tin next to them, no readable text, concrete floor, morning light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_rekrut": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, index finger raised like a keen student, bright curious eyes, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw_muede": {
-   "prompt": "Close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, eyes half closed, tired long stare past the camera, deep sigh pose, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw_stirn": {
-   "prompt": "Close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, one hand pressed flat on his forehead, eyes squeezed shut, comically exhausted, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_platz": {
-   "prompt": "Wide shot of an empty parade ground, a stern sergeant and one young recruit in Flecktarn uniforms standing face to face, seen from the side, long morning shadows, a few dry leaves on the ground",
-   "refs": [
-    "@hfw",
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_still": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, finger slowly sinking, eyes wide and searching, speechless for the first time, lips pressed together, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stiefel": {
-   "prompt": "Close-up of a pair of black army boots being polished with a brush by two hands, shoe polish tin next to them, no readable text, concrete floor, morning light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[stern, commanding] Schulz. Stiefel putzen.",
-   "acting": "stern, short nod toward the ground"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, fast] Warum, Herr Hauptfeldwebel? Mit Quelle bitte.",
-   "acting": "eager, raises his index finger, bright smile"
-  },
-  {
-   "id": "03",
-   "kind": "react",
-   "still": "k_hfw_muede",
-   "sec": 1.0
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[deep, calm, dry] Weil Leder Pflege braucht, Schulz.",
-   "acting": "dry, slow blink, barely moves"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[excited, high-pitched] Und warum Antreten um fünf?",
-   "acting": "excited, leans forward, finger still up"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_hfw_stirn",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Frage 47 an diesem Morgen"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[deep, calm, dry] Fragen ist gut. Jetzt frage ich.",
-   "acting": "calm, takes one slow breath, chin up"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[stern, slow] Warum sind Sie hier, Schulz?",
-   "acting": "leans in slightly, steady stare"
-  },
-  {
-   "id": "09",
-   "kind": "motion",
-   "still": "k_platz",
-   "sec": 3.5,
-   "use": 2.8,
-   "prompt": "Both men stand completely still, dry leaves drift slowly across the parade ground, the recruit's raised hand sinks very slowly, the camera pushes in gently"
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_rekrut_still",
-   "sec": 1.1
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_still",
-   "line": "[soft, warm] Weil ich was Echtes machen will.",
-   "acting": "quiet, honest, looks straight ahead, small nod"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[deep, calm, dry] Gute Antwort. Trotzdem Stiefel putzen.",
-   "acting": "tiny approving nod, then dry stare"
-  },
-  {
-   "id": "13",
-   "kind": "still",
-   "still": "k_stiefel",
-   "sec": 1.2,
-   "zoom": "in",
-   "sub": "Stiefel geputzt. Warum geklärt."
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, fast] Jawohl. Und warum seid ihr hier?",
-   "acting": "cheerful, points his raised finger at the camera"
-  },
-  {
-   "id": "15",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[deep, calm, dry, to camera] Bereit für den Alltag beim Bund? Check in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_platz",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[stern, commanding] Schulz. Stiefel putzen.",
+      "acting": "stern, short nod toward the ground"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, fast] Warum, Herr Hauptfeldwebel? Mit Quelle bitte.",
+      "acting": "eager, raises his index finger, bright smile"
+    },
+    {
+      "id": "03",
+      "kind": "react",
+      "still": "k_hfw_muede",
+      "sec": 1.0
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[deep, calm, dry] Weil Leder Pflege braucht, Schulz.",
+      "acting": "dry, slow blink, barely moves"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[excited, high-pitched] Und warum Antreten um fünf?",
+      "acting": "excited, leans forward, finger still up"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_hfw_stirn",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Frage 47 an diesem Morgen"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[deep, calm, dry] Fragen ist gut. Jetzt frage ich.",
+      "acting": "calm, takes one slow breath, chin up"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[stern, slow] Warum sind Sie hier, Schulz?",
+      "acting": "leans in slightly, steady stare"
+    },
+    {
+      "id": "09",
+      "kind": "motion",
+      "still": "k_platz",
+      "sec": 3.5,
+      "use": 2.8,
+      "prompt": "Both men stand completely still, dry leaves drift slowly across the parade ground, the recruit's raised hand sinks very slowly, the camera pushes in gently"
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_rekrut_still",
+      "sec": 1.1
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_still",
+      "line": "[soft, warm] Weil ich was Echtes machen will.",
+      "acting": "quiet, honest, looks straight ahead, small nod"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[deep, calm, dry] Gute Antwort. Trotzdem Stiefel putzen.",
+      "acting": "tiny approving nod, then dry stare"
+    },
+    {
+      "id": "13",
+      "kind": "still",
+      "still": "k_stiefel",
+      "sec": 1.2,
+      "zoom": "in",
+      "sub": "Stiefel geputzt. Warum geklärt."
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, fast] Jawohl. Und warum seid ihr hier?",
+      "acting": "cheerful, points his raised finger at the camera"
+    },
+    {
+      "id": "15",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[deep, calm, dry, to camera] Bereit für den Alltag beim Bund? Check in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "041",
-  "original_titel": "Der Rekrut mit dem Warum",
-  "kategorie": "C",
-  "format": "Sketch",
-  "ziel": "Unterhaltung",
-  "logline": "Schütze Schulz will zu jedem Befehl eine Begründung mit Quelle und der Hauptfeldwebel wird von Frage zu Frage müder. Dann stellt er die Gegenfrage, und Schulz ist zum ersten Mal still.",
-  "wissenskern": "Nachfragen ist gut. Am stärksten ist, wer sein eigenes Warum kennt.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [],
-  "caption": "Er fragt bei jedem Befehl nach dem Warum. Dann fragt der Hauptfeldwebel zurück. Warum bist du hier?",
-  "aenderung": "Schulz findet nach der Stille eine ehrliche Antwort, und die Gegenfrage geht am Ende an die Zuschauer."
- }
+  "endcard": {
+    "still": "k_platz",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "041",
+    "original_titel": "Der Rekrut mit dem Warum",
+    "kategorie": "C",
+    "format": "Sketch",
+    "ziel": "Unterhaltung",
+    "logline": "Schütze Schulz will zu jedem Befehl eine Begründung mit Quelle und der Hauptfeldwebel wird von Frage zu Frage müder. Dann stellt er die Gegenfrage, und Schulz ist zum ersten Mal still.",
+    "wissenskern": "Nachfragen ist gut. Am stärksten ist, wer sein eigenes Warum kennt.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [],
+    "caption": "Er fragt bei jedem Befehl nach dem Warum. Dann fragt der Hauptfeldwebel zurück. Warum bist du hier?",
+    "aenderung": "Schulz findet nach der Stille eine ehrliche Antwort, und die Gegenfrage geht am Ende an die Zuschauer."
+  }
 }

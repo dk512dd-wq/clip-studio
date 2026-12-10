@@ -1,205 +1,205 @@
 {
- "id": "e078",
- "title": "Erwartung: Hubschrauber. Realität: Montag.",
- "hook": "Wegen TikTok zum Bund?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e078",
+  "title": "Erwartung: Hubschrauber. Realität: Montag.",
+  "hook": "Wegen TikTok zum Bund?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "skeptiker": {
+      "voice": "skeptiker",
+      "soldier": true,
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter"
+    }
   },
-  "skeptiker": {
-   "voice": "skeptiker",
-   "soldier": true,
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter"
-  }
- },
- "stills": {
-  "k_schulz_handy": {
-   "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a standing table of a kebab snack bar in the evening, holding his phone in one hand with the screen turned away and a kebab in the other, eyes shining with excitement, face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_schulz_handy": {
+      "prompt": "Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a standing table of a kebab snack bar in the evening, holding his phone in one hand with the screen turned away and a kebab in the other, eyes shining with excitement, face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep": {
+      "prompt": "Medium close-up from head to chest of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps leaning at a standing table of a kebab snack bar, arms crossed, one eyebrow raised, sarcastic half smile, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_antreten": {
+      "prompt": "Wide shot of a barracks yard at dawn in drizzle, three rows of German soldiers in Flecktarn standing in formation, grey sky, wet asphalt, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm and two black diagonal stripes (Obergefreiter) on both shoulder straps",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_unterricht": {
+      "prompt": "Wide shot of a plain barracks classroom, soldiers in Flecktarn sitting at tables with notebooks, one fighting to keep his eyes open, a blank whiteboard at the front, neon light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm and two black diagonal stripes (Obergefreiter) on both shoulder straps",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_fegen": {
+      "prompt": "Wide shot of a very long empty barracks corridor with linoleum floor, one soldier with a shaved head in Flecktarn sweeping with a wide broom, seen from behind, neon light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_plan": {
+      "prompt": "Close-up of a hand in a Flecktarn sleeve pointing at a weekly plan pinned to a cork board, the plan is a grid of empty grey boxes with one small box marked with a red dot, no readable text, no rank insignia visible",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_kaut": {
+      "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a snack bar table, cheeks full, chewing stopped, phone lowered, thinking, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep_kamera": {
+      "prompt": "Close-up from head to chest of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps at a snack bar table, pointing one finger straight at the camera, dry challenging look, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_skep": {
-   "prompt": "Medium close-up from head to chest of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps leaning at a standing table of a kebab snack bar, arms crossed, one eyebrow raised, sarcastic half smile, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_antreten": {
-   "prompt": "Wide shot of a barracks yard at dawn in drizzle, three rows of German soldiers in Flecktarn standing in formation, grey sky, wet asphalt, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm and two black diagonal stripes (Obergefreiter) on both shoulder straps",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_unterricht": {
-   "prompt": "Wide shot of a plain barracks classroom, soldiers in Flecktarn sitting at tables with notebooks, one fighting to keep his eyes open, a blank whiteboard at the front, neon light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm and two black diagonal stripes (Obergefreiter) on both shoulder straps",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_fegen": {
-   "prompt": "Wide shot of a very long empty barracks corridor with linoleum floor, one soldier with a shaved head in Flecktarn sweeping with a wide broom, seen from behind, neon light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_plan": {
-   "prompt": "Close-up of a hand in a Flecktarn sleeve pointing at a weekly plan pinned to a cork board, the plan is a grid of empty grey boxes with one small box marked with a red dot, no readable text, no rank insignia visible",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_kaut": {
-   "prompt": "Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie at a snack bar table, cheeks full, chewing stopped, phone lowered, thinking, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep_kamera": {
-   "prompt": "Close-up from head to chest of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five black diagonal stripes on both shoulder straps at a snack bar table, pointing one finger straight at the camera, dry challenging look, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_handy",
-   "line": "[excited, fast] Hubschrauber. Nebel. Ich unterschreib morgen.",
-   "acting": "waves the phone, eyes shining"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[sarcastic, dry] Schön. Willst du meinen Montag sehen?",
-   "acting": "raises one eyebrow, arms stay crossed"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_antreten",
-   "sec": 1.0,
-   "zoom": "crash",
-   "sub": "06:45 Antreten"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_unterricht",
-   "sec": 1.0,
-   "zoom": "crash",
-   "sub": "08:00 Unterricht"
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_fegen",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The soldier sweeps the endless corridor with slow steady strokes, stops, looks at the broom for a moment, then keeps sweeping"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[deadpan] Revierreinigen. Mein Besen heißt Thorsten.",
-   "acting": "no expression at all"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_handy",
-   "line": "[high-pitched] Und die Hubschrauber?",
-   "acting": "holds the phone up hopefully"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_plan",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Alltag: Antreten, Unterricht, Technik"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_schulz_kaut",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[dry, warm] Die Action kommt auch. Dienstags. Wenn es läuft.",
-   "acting": "half smile, shrugs one shoulder"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_kaut",
-   "line": "[cheerful] Dienstag reicht mir. Und Thorsten lern ich kennen.",
-   "acting": "swallows, grins"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep_kamera",
-   "line": "[dry] Aktive Kameraden. Was fehlt in den Clips?",
-   "acting": "points at the camera"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_kaut",
-   "line": "[cheerful, to camera] Passt das zu dir? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_fegen",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_handy",
+      "line": "[excited, fast] Hubschrauber. Nebel. Ich unterschreib morgen.",
+      "acting": "waves the phone, eyes shining"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[sarcastic, dry] Schön. Willst du meinen Montag sehen?",
+      "acting": "raises one eyebrow, arms stay crossed"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_antreten",
+      "sec": 1.0,
+      "zoom": "crash",
+      "sub": "06:45 Antreten"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_unterricht",
+      "sec": 1.0,
+      "zoom": "crash",
+      "sub": "08:00 Unterricht"
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_fegen",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The soldier sweeps the endless corridor with slow steady strokes, stops, looks at the broom for a moment, then keeps sweeping"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[deadpan] Revierreinigen. Mein Besen heißt Thorsten.",
+      "acting": "no expression at all"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_handy",
+      "line": "[high-pitched] Und die Hubschrauber?",
+      "acting": "holds the phone up hopefully"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_plan",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Alltag: Antreten, Unterricht, Technik"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_schulz_kaut",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[dry, warm] Die Action kommt auch. Dienstags. Wenn es läuft.",
+      "acting": "half smile, shrugs one shoulder"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_kaut",
+      "line": "[cheerful] Dienstag reicht mir. Und Thorsten lern ich kennen.",
+      "acting": "swallows, grins"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep_kamera",
+      "line": "[dry] Aktive Kameraden. Was fehlt in den Clips?",
+      "acting": "points at the camera"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_kaut",
+      "line": "[cheerful, to camera] Passt das zu dir? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "078",
-  "original_titel": "Erwartung: Hubschrauber. Realität: Montag.",
-  "kategorie": "F",
-  "format": "Wechselschnitt",
-  "ziel": "Vertrauen",
-  "logline": "Schulz sieht spektakuläre Clips und will morgen unterschreiben. Der Hauptgefreite zeigt ihm am Imbiss seinen echten Montag mit Antreten, Unterricht und einem Besen namens Thorsten.",
-  "wissenskern": "Clips zeigen die Höhepunkte. Der Alltag besteht aus Antreten, Unterricht, Technischem Dienst und Revierreinigen, und die Action kommt trotzdem.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Alltagsdarstellung und Uhrzeiten sind Beispiele einer Figur. Daniel bitte gegenlesen, ob Antreten 06:45 und Unterricht 08:00 plausibel sind.",
-  "neue_stimmen": [
-   "skeptiker"
-  ],
-  "caption": "Im Clip: Hubschrauber. Am Montag: Besen. Aktive Kameraden, was fehlt in den Clips?",
-  "aenderung": "Der Skeptiker übernimmt die Gegenrolle am Imbiss, der Wochenplan läuft als schnelle stumme Bilder und der Schluss bleibt positiv."
- }
+  "endcard": {
+    "still": "k_fegen",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "078",
+    "original_titel": "Erwartung: Hubschrauber. Realität: Montag.",
+    "kategorie": "F",
+    "format": "Wechselschnitt",
+    "ziel": "Vertrauen",
+    "logline": "Schulz sieht spektakuläre Clips und will morgen unterschreiben. Der Hauptgefreite zeigt ihm am Imbiss seinen echten Montag mit Antreten, Unterricht und einem Besen namens Thorsten.",
+    "wissenskern": "Clips zeigen die Höhepunkte. Der Alltag besteht aus Antreten, Unterricht, Technischem Dienst und Revierreinigen, und die Action kommt trotzdem.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Alltagsdarstellung und Uhrzeiten sind Beispiele einer Figur. Daniel bitte gegenlesen, ob Antreten 06:45 und Unterricht 08:00 plausibel sind.",
+    "neue_stimmen": [
+      "skeptiker"
+    ],
+    "caption": "Im Clip: Hubschrauber. Am Montag: Besen. Aktive Kameraden, was fehlt in den Clips?",
+    "aenderung": "Der Skeptiker übernimmt die Gegenrolle am Imbiss, der Wochenplan läuft als schnelle stumme Bilder und der Schluss bleibt positiv."
+  }
 }

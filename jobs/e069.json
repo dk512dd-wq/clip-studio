@@ -1,225 +1,225 @@
 {
- "id": "e069",
- "title": "Der Kamerad mit dem Ordner",
- "hook": "Alle lachen über seinen Ordner",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": true,
-   "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+  "id": "e069",
+  "title": "Der Kamerad mit dem Ordner",
+  "hook": "Alle lachen über seinen Ordner",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": true,
+      "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "soldier": true,
+      "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform without rank insignia"
+    },
+    "gezi": {
+      "voice": "mann_b",
+      "soldier": true,
+      "look": "German office sergeant in his mid forties, grey moustache, reading glasses, Flecktarn uniform, rank Oberfeldwebel"
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "soldier": true,
-   "look": "German young man around twenty, blond messy hair, relaxed amused face, Flecktarn uniform without rank insignia"
+  "stills": {
+    "k_kumpel_lacht": {
+      "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on a bunk bed in a barracks room, laughing with his eyes squeezed shut and pointing forward with one finger, face to the camera, mouth closed in a wide grin, only one person in the picture, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_ordner": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps in a barracks room hugging a thick ring binder with colorful blank register tabs to his chest, proud cheerful face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_gezi_totale": {
+      "prompt": "Wide shot of a barracks office in the early morning, a line of young recruits in Flecktarn waiting in front of a desk, an older sergeant with a moustache sitting behind the desk with a stamp, grey filing cabinets, neon light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the office sergeant with the moustache is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, the waiting recruits have no rank insignia on the shoulder straps",
+      "refs": [
+        "@gezi",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_gezi": {
+      "prompt": "Medium close-up from head to chest of the office sergeant in his mid forties with a grey moustache in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps sitting behind an office desk, one hand held out flat, strict tired look over the rim of his reading glasses, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@gezi",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_panik": {
+      "prompt": "Close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps in a barracks office, turning his empty trouser pockets inside out, panicked wide eyes, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ordner_auf": {
+      "prompt": "Medium shot of the young recruit in Flecktarn opening a thick ring binder on an office desk with a big confident gesture, clear plastic sleeves and colorful blank register tabs catching the light, seen from the side, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ordner_nah": {
+      "prompt": "Close-up of an open ring binder with neat clear plastic sleeves and yellow, red and blue blank register tabs, a hand in a Flecktarn sleeve pulling out one sleeve, no readable text, no rank insignia visible",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_gezi_nickt": {
+      "prompt": "Close-up from head to chest of the office sergeant in his mid forties with a grey moustache in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, reading glasses pushed up on his forehead, eyebrows raised, impressed slow nod, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@gezi",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_respekt": {
+      "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps in a barracks office, one hand on his chest, looking deadly serious and respectful, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "gezi": {
-   "voice": "mann_b",
-   "soldier": true,
-   "look": "German office sergeant in his mid forties, grey moustache, reading glasses, Flecktarn uniform, rank Oberfeldwebel"
-  }
- },
- "stills": {
-  "k_kumpel_lacht": {
-   "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on a bunk bed in a barracks room, laughing with his eyes squeezed shut and pointing forward with one finger, face to the camera, mouth closed in a wide grin, only one person in the picture, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_ordner": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps in a barracks room hugging a thick ring binder with colorful blank register tabs to his chest, proud cheerful face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_gezi_totale": {
-   "prompt": "Wide shot of a barracks office in the early morning, a line of young recruits in Flecktarn waiting in front of a desk, an older sergeant with a moustache sitting behind the desk with a stamp, grey filing cabinets, neon light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the office sergeant with the moustache is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, the waiting recruits have no rank insignia on the shoulder straps",
-   "refs": [
-    "@gezi",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_gezi": {
-   "prompt": "Medium close-up from head to chest of the office sergeant in his mid forties with a grey moustache in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps sitting behind an office desk, one hand held out flat, strict tired look over the rim of his reading glasses, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@gezi",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_panik": {
-   "prompt": "Close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps in a barracks office, turning his empty trouser pockets inside out, panicked wide eyes, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ordner_auf": {
-   "prompt": "Medium shot of the young recruit in Flecktarn opening a thick ring binder on an office desk with a big confident gesture, clear plastic sleeves and colorful blank register tabs catching the light, seen from the side, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ordner_nah": {
-   "prompt": "Close-up of an open ring binder with neat clear plastic sleeves and yellow, red and blue blank register tabs, a hand in a Flecktarn sleeve pulling out one sleeve, no readable text, no rank insignia visible",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_gezi_nickt": {
-   "prompt": "Close-up from head to chest of the office sergeant in his mid forties with a grey moustache in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberfeldwebel: two chevrons pointing up inside a closed braid border on both shoulder straps, reading glasses pushed up on his forehead, eyebrows raised, impressed slow nod, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@gezi",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_respekt": {
-   "prompt": "Medium close-up from head to chest of the blond young recruit with messy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps in a barracks office, one hand on his chest, looking deadly serious and respectful, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_lacht",
-   "line": "[laughs] Bro. Du hast einen Ordner dabei?",
-   "acting": "laughing, points at the binder"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_ordner",
-   "line": "[cheerful, proud] Mit Register. Und Klarsichthüllen.",
-   "acting": "pats the binder lovingly"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_lacht",
-   "line": "[teasing] Trennblätter nach Farben. Ich kann nicht mehr.",
-   "acting": "wipes a laughing tear away"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_gezi_totale",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Geschäftszimmer. 07:15 Uhr."
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "gezi",
-   "still": "k_gezi",
-   "line": "[stern, fast] Aufforderung. Personalausweis. Impfpass.",
-   "acting": "holds out his flat hand, taps the desk three times"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_panik",
-   "line": "[high-pitched, panicking] Äh. Der Impfpass liegt bei Mama.",
-   "acting": "turns his pockets inside out"
-  },
-  {
-   "id": "07",
-   "kind": "motion",
-   "still": "k_ordner_auf",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The recruit sets the binder on the desk, flips it open with a flourish, a yellow register tab flicks up and he pulls out a clear sleeve in one smooth move"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_ordner",
-   "line": "[smug] Register drei. Gelb.",
-   "acting": "smug little smile, one finger raised"
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_ordner_nah",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Alle Unterlagen. Ein Ordner. Ein Griff."
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_gezi_nickt",
-   "sec": 1.0
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "gezi",
-   "still": "k_gezi_nickt",
-   "line": "[deep, impressed] Sauber. Wie heißen Sie?",
-   "acting": "impressed, slow nod"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_respekt",
-   "line": "[deadpan] Das ist der Ordner. Einfach der Ordner.",
-   "acting": "hand on his chest, solemn"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_ordner",
-   "line": "[cheerful] Sei der Ordner.",
-   "acting": "hugs the binder, grins into the camera"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_respekt",
-   "line": "[cheerful, to camera] Alles erledigt? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_ordner_auf",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_lacht",
+      "line": "[laughs] Bro. Du hast einen Ordner dabei?",
+      "acting": "laughing, points at the binder"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_ordner",
+      "line": "[cheerful, proud] Mit Register. Und Klarsichthüllen.",
+      "acting": "pats the binder lovingly"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_lacht",
+      "line": "[teasing] Trennblätter nach Farben. Ich kann nicht mehr.",
+      "acting": "wipes a laughing tear away"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_gezi_totale",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Geschäftszimmer. 07:15 Uhr."
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "gezi",
+      "still": "k_gezi",
+      "line": "[stern, fast] Aufforderung. Personalausweis. Impfpass.",
+      "acting": "holds out his flat hand, taps the desk three times"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_panik",
+      "line": "[high-pitched, panicking] Äh. Der Impfpass liegt bei Mama.",
+      "acting": "turns his pockets inside out"
+    },
+    {
+      "id": "07",
+      "kind": "motion",
+      "still": "k_ordner_auf",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The recruit sets the binder on the desk, flips it open with a flourish, a yellow register tab flicks up and he pulls out a clear sleeve in one smooth move"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_ordner",
+      "line": "[smug] Register drei. Gelb.",
+      "acting": "smug little smile, one finger raised"
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_ordner_nah",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Alle Unterlagen. Ein Ordner. Ein Griff."
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_gezi_nickt",
+      "sec": 1.0
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "gezi",
+      "still": "k_gezi_nickt",
+      "line": "[deep, impressed] Sauber. Wie heißen Sie?",
+      "acting": "impressed, slow nod"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_respekt",
+      "line": "[deadpan] Das ist der Ordner. Einfach der Ordner.",
+      "acting": "hand on his chest, solemn"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_ordner",
+      "line": "[cheerful] Sei der Ordner.",
+      "acting": "hugs the binder, grins into the camera"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_respekt",
+      "line": "[cheerful, to camera] Alles erledigt? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "069",
-  "original_titel": "Der Kamerad mit dem Ordner",
-  "kategorie": "E",
-  "format": "Sketch",
-  "ziel": "Vorbereitung",
-  "logline": "Schulz reist mit einem sauber sortierten Ordner an und wird auf der Stube dafür ausgelacht. Im Geschäftszimmer hat er als Einziger alles mit einem Griff parat und heißt ab da nur noch der Ordner.",
-  "wissenskern": "Wer seine Unterlagen sortiert in einem Ordner mitbringt, hat im Geschäftszimmer alles mit einem Griff parat.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "geprüft",
-  "fakten_hinweis": "Genannt werden nur die geprüften Unterlagen Aufforderung zum Dienstantritt, Personalausweis und Impfpass. Was die Einheit darüber hinaus verlangt, steht in ihrem Schreiben. Dienstgrad des Geschäftszimmer-Soldaten (Oberfeldwebel) von Daniel gegenlesen lassen.",
-  "neue_stimmen": [],
-  "caption": "Erst lachen alle über den Ordner. Dann will jeder einer sein.",
-  "aenderung": "Schulz zeigt nur seine eigenen Unterlagen statt Kopien für alle, das bleibt glaubwürdig und macht ihn einmal zum Helden."
- }
+  "endcard": {
+    "still": "k_ordner_auf",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "069",
+    "original_titel": "Der Kamerad mit dem Ordner",
+    "kategorie": "E",
+    "format": "Sketch",
+    "ziel": "Vorbereitung",
+    "logline": "Schulz reist mit einem sauber sortierten Ordner an und wird auf der Stube dafür ausgelacht. Im Geschäftszimmer hat er als Einziger alles mit einem Griff parat und heißt ab da nur noch der Ordner.",
+    "wissenskern": "Wer seine Unterlagen sortiert in einem Ordner mitbringt, hat im Geschäftszimmer alles mit einem Griff parat.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "geprüft",
+    "fakten_hinweis": "Genannt werden nur die geprüften Unterlagen Aufforderung zum Dienstantritt, Personalausweis und Impfpass. Was die Einheit darüber hinaus verlangt, steht in ihrem Schreiben. Dienstgrad des Geschäftszimmer-Soldaten (Oberfeldwebel) von Daniel gegenlesen lassen.",
+    "neue_stimmen": [],
+    "caption": "Erst lachen alle über den Ordner. Dann will jeder einer sein.",
+    "aenderung": "Schulz zeigt nur seine eigenen Unterlagen statt Kopien für alle, das bleibt glaubwürdig und macht ihn einmal zum Helden."
+  }
 }

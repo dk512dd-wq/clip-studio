@@ -1,216 +1,216 @@
 {
- "id": "e009",
- "title": "Der Ausbilder in meinem Kopf",
- "hook": "Angst vor dem Anschreien?",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
-   "soldier": true,
-   "ref": "rekrut.png"
+  "id": "e009",
+  "title": "Der Ausbilder in meinem Kopf",
+  "hook": "Angst vor dem Anschreien?",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "hfw": {
+      "voice": "hfw",
+      "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+      "soldier": true,
+      "ref": "hfw.png"
+    }
   },
-  "hfw": {
-   "voice": "hfw",
-   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
-   "soldier": true,
-   "ref": "hfw.png"
-  }
- },
- "stills": {
-  "k_rekrut_bett": {
-   "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty sitting on the lower bunk, hugging a pillow to his chest, big worried eyes, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, barracks room at night with metal lockers and bunk beds, a small bedside lamp glowing warm, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_bett": {
+      "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty sitting on the lower bunk, hugging a pillow to his chest, big worried eyes, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, barracks room at night with metal lockers and bunk beds, a small bedside lamp glowing warm, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kopfkino": {
+      "prompt": "Nightmare fantasy shot from a dramatic low camera angle: a gigantic three metre tall version of the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border, glowing red eyes, steam shooting from his ears, flames behind him, towering over a tiny trembling version of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty, harsh red light, no readable text",
+      "refs": [
+        "@hfw",
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_antreten_total": {
+      "prompt": "Wide shot of a row of young recruits standing at attention, all in Flecktarn camouflage uniform with a small German flag patch on the upper arm and no rank insignia on the shoulder straps, the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border of completely normal height walking along the row with his hands behind his back, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw_laut": {
+      "prompt": "the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border leaning slightly forward, intense strict glare, jaw tight, one finger pointing at collar height, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_zuckt": {
+      "prompt": "Close-up of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty flinching, shoulders pulled up to his ears, eyes huge, uniform collar sticking up crooked on one side, mouth closed, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_kragen": {
+      "prompt": "Medium shot of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty with both hands at his crooked uniform collar, concentrated face, other recruits in Flecktarn blurred in a row behind him, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_antreten": {
+      "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty standing straight with a now perfect collar, surprised relieved look, eyebrows up, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_flur_abend": {
+      "prompt": "Wide shot of a quiet barracks corridor in the evening with warm ceiling lights: the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty carrying a folded towel, and walking past him in the other direction the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border, no readable text",
+      "refs": [
+        "@rekrut",
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw_ruhig": {
+      "prompt": "the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border with his field cap under his arm, calm tired face, the hint of a nod, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, quiet barracks corridor in warm evening light, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_kopfkino": {
-   "prompt": "Nightmare fantasy shot from a dramatic low camera angle: a gigantic three metre tall version of the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border, glowing red eyes, steam shooting from his ears, flames behind him, towering over a tiny trembling version of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty, harsh red light, no readable text",
-   "refs": [
-    "@hfw",
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_antreten_total": {
-   "prompt": "Wide shot of a row of young recruits standing at attention, all in Flecktarn camouflage uniform with a small German flag patch on the upper arm and no rank insignia on the shoulder straps, the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border of completely normal height walking along the row with his hands behind his back, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw_laut": {
-   "prompt": "the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border leaning slightly forward, intense strict glare, jaw tight, one finger pointing at collar height, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_zuckt": {
-   "prompt": "Close-up of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty flinching, shoulders pulled up to his ears, eyes huge, uniform collar sticking up crooked on one side, mouth closed, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_kragen": {
-   "prompt": "Medium shot of the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty with both hands at his crooked uniform collar, concentrated face, other recruits in Flecktarn blurred in a row behind him, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_antreten": {
-   "prompt": "the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty standing straight with a now perfect collar, surprised relieved look, eyebrows up, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, barracks parade ground on a clear cold morning, low sun, long shadows, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_flur_abend": {
-   "prompt": "Wide shot of a quiet barracks corridor in the evening with warm ceiling lights: the young recruit from the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, no rank insignia, both shoulder straps are plain and empty carrying a folded towel, and walking past him in the other direction the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border, no readable text",
-   "refs": [
-    "@rekrut",
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw_ruhig": {
-   "prompt": "the stern bald sergeant from the reference (around forty, grey stubble, broad neck) in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Hauptfeldwebel shown in black on both shoulder straps: one double-lined head chevron pointing up inside a closed braid border with his field cap under his arm, calm tired face, the hint of a nod, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, quiet barracks corridor in warm evening light, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bett",
-   "line": "[dramatic whisper] Morgen schreit er mich an.",
-   "acting": "whispers, squeezes the pillow tighter"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_kopfkino",
-   "sec": 1.5,
-   "zoom": "crash",
-   "sub": "Sein Kopfkino"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bett",
-   "line": "[high-pitched, panicking] Drei Meter groß. Mit Feueratem.",
-   "acting": "panicking, shows the height with one hand above his head"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_antreten_total",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Der nächste Morgen"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_laut",
-   "line": "[shouting] Schulz. Kragen richten. Sofort.",
-   "acting": "loud and sharp, points at the collar"
-  },
-  {
-   "id": "06",
-   "kind": "react",
-   "still": "k_rekrut_zuckt",
-   "sec": 1.0
-  },
-  {
-   "id": "07",
-   "kind": "motion",
-   "still": "k_rekrut_kragen",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The recruit hastily fixes his crooked collar with both hands, smooths it down and snaps to attention"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_laut",
-   "line": "[stern, commanding] Geht doch, Schulz. Weitermachen.",
-   "acting": "short approving nod, already turning to the next one"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_antreten",
-   "line": "[surprised, bright] Das war alles? Und normal groß.",
-   "acting": "surprised, eyes follow the sergeant, small relieved breath"
-  },
-  {
-   "id": "10",
-   "kind": "still",
-   "still": "k_flur_abend",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Laut. Klar. Und dann vorbei."
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_ruhig",
-   "line": "[deep, calm, dry] Heute war ordentlich, Schulz.",
-   "acting": "calm, barely visible nod while passing"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bett",
-   "line": "[soft, amazed] Laut. Klar. Fair.",
-   "acting": "amazed little smile, puts the pillow down"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_ruhig",
-   "line": "[deep, calm, dry, to camera] Kopfkino vorm Dienstantritt? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_antreten_total",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bett",
+      "line": "[dramatic whisper] Morgen schreit er mich an.",
+      "acting": "whispers, squeezes the pillow tighter"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_kopfkino",
+      "sec": 1.5,
+      "zoom": "crash",
+      "sub": "Sein Kopfkino"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bett",
+      "line": "[high-pitched, panicking] Drei Meter groß. Mit Feueratem.",
+      "acting": "panicking, shows the height with one hand above his head"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_antreten_total",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Der nächste Morgen"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_laut",
+      "line": "[shouting] Schulz. Kragen richten. Sofort.",
+      "acting": "loud and sharp, points at the collar"
+    },
+    {
+      "id": "06",
+      "kind": "react",
+      "still": "k_rekrut_zuckt",
+      "sec": 1.0
+    },
+    {
+      "id": "07",
+      "kind": "motion",
+      "still": "k_rekrut_kragen",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The recruit hastily fixes his crooked collar with both hands, smooths it down and snaps to attention"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_laut",
+      "line": "[stern, commanding] Geht doch, Schulz. Weitermachen.",
+      "acting": "short approving nod, already turning to the next one"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_antreten",
+      "line": "[surprised, bright] Das war alles? Und normal groß.",
+      "acting": "surprised, eyes follow the sergeant, small relieved breath"
+    },
+    {
+      "id": "10",
+      "kind": "still",
+      "still": "k_flur_abend",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Laut. Klar. Und dann vorbei."
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_ruhig",
+      "line": "[deep, calm, dry] Heute war ordentlich, Schulz.",
+      "acting": "calm, barely visible nod while passing"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bett",
+      "line": "[soft, amazed] Laut. Klar. Fair.",
+      "acting": "amazed little smile, puts the pillow down"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_ruhig",
+      "line": "[deep, calm, dry, to camera] Kopfkino vorm Dienstantritt? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "009",
-  "original_titel": "Der Ausbilder in meinem Kopf",
-  "kategorie": "A",
-  "format": "Sketch",
-  "ziel": "Vertrauen",
-  "logline": "Am Abend davor malt sich Schulz den Ausbilder als drei Meter großes Ungeheuer aus. Der echte Hauptfeldwebel ist laut und klar, und abends sagt er im Vorbeigehen einen einzigen ruhigen Satz.",
-  "wissenskern": "Ausbilder sind laut und klar, weil alle es hören sollen. Der Ton gilt der Sache, danach ist es erledigt.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [],
-  "caption": "Im Kopf ist der Ausbilder drei Meter groß und spuckt Feuer. In echt will er einen geraden Kragen.",
-  "aenderung": "Laut bleibt laut, das Kopfkino läuft als ein überzeichnetes Standbild und das Lob am Ende ist bewusst klein gehalten."
- }
+  "endcard": {
+    "still": "k_antreten_total",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "009",
+    "original_titel": "Der Ausbilder in meinem Kopf",
+    "kategorie": "A",
+    "format": "Sketch",
+    "ziel": "Vertrauen",
+    "logline": "Am Abend davor malt sich Schulz den Ausbilder als drei Meter großes Ungeheuer aus. Der echte Hauptfeldwebel ist laut und klar, und abends sagt er im Vorbeigehen einen einzigen ruhigen Satz.",
+    "wissenskern": "Ausbilder sind laut und klar, weil alle es hören sollen. Der Ton gilt der Sache, danach ist es erledigt.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [],
+    "caption": "Im Kopf ist der Ausbilder drei Meter groß und spuckt Feuer. In echt will er einen geraden Kragen.",
+    "aenderung": "Laut bleibt laut, das Kopfkino läuft als ein überzeichnetes Standbild und das Lob am Ende ist bewusst klein gehalten."
+  }
 }

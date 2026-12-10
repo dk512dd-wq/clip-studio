@@ -1,206 +1,206 @@
 {
- "id": "e021",
- "title": "Alle Versicherungen sind Scam",
- "cast": {
-  "skeptiker": {
-   "voice": "skeptiker",
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
-   "soldier": true
+  "id": "e021",
+  "title": "Alle Versicherungen sind Scam",
+  "cast": {
+    "skeptiker": {
+      "voice": "skeptiker",
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed",
+      "soldier": true
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_stube": {
-   "prompt": "Wide shot of a German army barracks room in the evening with bunk beds and metal lockers, the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps sitting on a lower bunk with arms crossed, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting on a stool polishing a black boot, warm ceiling light",
-   "refs": [
-    "@skeptiker",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_stube": {
+      "prompt": "Wide shot of a German army barracks room in the evening with bunk beds and metal lockers, the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps sitting on a lower bunk with arms crossed, the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps sitting on a stool polishing a black boot, warm ceiling light",
+      "refs": [
+        "@skeptiker",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep": {
+      "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, sitting on a bunk bed, arms crossed, one eyebrow raised, smug look into the camera, mouth closed, barracks room, warm evening light",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf": {
+      "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a stool holding a black boot and a polishing brush, friendly knowing smile into the camera, mouth closed, barracks room, warm evening light",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_brief": {
+      "prompt": "Close-up of a hand holding an old crumpled letter with a red stamp shape on it, no readable text, kitchen table in the background, dim grey light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_garten": {
+      "prompt": "Wide shot of a middle aged man on crutches standing in a sunny small garden, smiling and waving, a garden chair behind him, bright afternoon light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep_denkt": {
+      "prompt": "Close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, arms still crossed, eyes looking up to the side, thinking hard with a dry frown, mouth closed, barracks room",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ordner": {
+      "prompt": "Medium shot of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps standing at an open metal locker, reaching for a dusty grey folder on the top shelf, no readable text, barracks room, warm evening light",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_skep": {
-   "prompt": "Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, sitting on a bunk bed, arms crossed, one eyebrow raised, smug look into the camera, mouth closed, barracks room, warm evening light",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf": {
-   "prompt": "Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a stool holding a black boot and a polishing brush, friendly knowing smile into the camera, mouth closed, barracks room, warm evening light",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_brief": {
-   "prompt": "Close-up of a hand holding an old crumpled letter with a red stamp shape on it, no readable text, kitchen table in the background, dim grey light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_garten": {
-   "prompt": "Wide shot of a middle aged man on crutches standing in a sunny small garden, smiling and waving, a garden chair behind him, bright afternoon light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep_denkt": {
-   "prompt": "Close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, arms still crossed, eyes looking up to the side, thinking hard with a dry frown, mouth closed, barracks room",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ordner": {
-   "prompt": "Medium shot of the soldier in his mid twenties with a shaved head in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps standing at an open metal locker, reaching for a dusty grey folder on the top shelf, no readable text, barracks room, warm evening light",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[smug, loud] Versicherungen? Alles Scam, Bro.",
-   "acting": "smug, leans back, waves one hand dismissively"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[cheerful, fast] Starke These. Woher?",
-   "acting": "amused, points the brush at him"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[indignant, high-pitched] Mein Vater. Schaden gemeldet. Abgelehnt.",
-   "acting": "counts three points on his fingers, indignant"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_brief",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Papa damals: abgelehnt"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[soft, warm] Verstehe ich. Das sitzt.",
-   "acting": "nods slowly, lowers the boot"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[lively] Bei meinem Vater kam jahrelang Hilfe.",
-   "acting": "lively, raises his eyebrows, small shrug"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_garten",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Papa damals: jahrelang Hilfe"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_skep_denkt",
-   "sec": 1.0
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[deadpan] Also Glückssache.",
-   "acting": "deadpan, flat stare"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[dry, smug] Nee. Lesesache.",
-   "acting": "dry grin, taps his temple with the brush"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[grumbling] Ich hasse Kleingedrucktes.",
-   "acting": "grumbles, rolls his eyes"
-  },
-  {
-   "id": "12",
-   "kind": "motion",
-   "still": "k_ordner",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "He pulls the dusty folder from the locker shelf, blows a big cloud of dust off it and coughs once"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[deadpan, to camera] Lies, was drinsteht. Wie siehst du das?",
-   "acting": "looks straight into the camera, one eyebrow up"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[cheerful, to camera] Was passt zu dir? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_stube",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[smug, loud] Versicherungen? Alles Scam, Bro.",
+      "acting": "smug, leans back, waves one hand dismissively"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[cheerful, fast] Starke These. Woher?",
+      "acting": "amused, points the brush at him"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[indignant, high-pitched] Mein Vater. Schaden gemeldet. Abgelehnt.",
+      "acting": "counts three points on his fingers, indignant"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_brief",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Papa damals: abgelehnt"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[soft, warm] Verstehe ich. Das sitzt.",
+      "acting": "nods slowly, lowers the boot"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[lively] Bei meinem Vater kam jahrelang Hilfe.",
+      "acting": "lively, raises his eyebrows, small shrug"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_garten",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Papa damals: jahrelang Hilfe"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_skep_denkt",
+      "sec": 1.0
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[deadpan] Also Glückssache.",
+      "acting": "deadpan, flat stare"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[dry, smug] Nee. Lesesache.",
+      "acting": "dry grin, taps his temple with the brush"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[grumbling] Ich hasse Kleingedrucktes.",
+      "acting": "grumbles, rolls his eyes"
+    },
+    {
+      "id": "12",
+      "kind": "motion",
+      "still": "k_ordner",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "He pulls the dusty folder from the locker shelf, blows a big cloud of dust off it and coughs once"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[deadpan, to camera] Lies, was drinsteht. Wie siehst du das?",
+      "acting": "looks straight into the camera, one eyebrow up"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[cheerful, to camera] Was passt zu dir? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "021",
-  "original_titel": "Alle Versicherungen sind Scam",
-  "kategorie": "B",
-  "format": "Perspektivdialog",
-  "ziel": "Vertrauen",
-  "logline": "Der Skeptiker hält alle Versicherungen für Scam, weil bei seinem Vater abgelehnt wurde. Der Erfahrene erzählt die Gegengeschichte seines Vaters, und beide landen beim selben Satz: Lies, was drinsteht.",
-  "wissenskern": "Zwei echte Erfahrungen, zwei Ergebnisse. Entscheidend ist, was im Vertrag steht: Lesesache statt Glückssache.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Beide Vatergeschichten sind erfundene Szenen und bleiben als Anekdote erkennbar. Kein Versprechen, dass eine Versicherung zahlt.",
-  "neue_stimmen": [
-   "erfahrener",
-   "skeptiker"
-  ],
-  "caption": "Scam oder Rettung? Zwei Väter, zwei Geschichten. Wie siehst du das?",
-  "aenderung": "Die Wende sitzt jetzt in zwei Wörtern (Glückssache gegen Lesesache), und der Skeptiker holt am Ende selbst seinen Ordner."
- }
+  "endcard": {
+    "still": "k_stube",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "021",
+    "original_titel": "Alle Versicherungen sind Scam",
+    "kategorie": "B",
+    "format": "Perspektivdialog",
+    "ziel": "Vertrauen",
+    "logline": "Der Skeptiker hält alle Versicherungen für Scam, weil bei seinem Vater abgelehnt wurde. Der Erfahrene erzählt die Gegengeschichte seines Vaters, und beide landen beim selben Satz: Lies, was drinsteht.",
+    "wissenskern": "Zwei echte Erfahrungen, zwei Ergebnisse. Entscheidend ist, was im Vertrag steht: Lesesache statt Glückssache.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Beide Vatergeschichten sind erfundene Szenen und bleiben als Anekdote erkennbar. Kein Versprechen, dass eine Versicherung zahlt.",
+    "neue_stimmen": [
+      "erfahrener",
+      "skeptiker"
+    ],
+    "caption": "Scam oder Rettung? Zwei Väter, zwei Geschichten. Wie siehst du das?",
+    "aenderung": "Die Wende sitzt jetzt in zwei Wörtern (Glückssache gegen Lesesache), und der Skeptiker holt am Ende selbst seinen Ordner."
+  }
 }

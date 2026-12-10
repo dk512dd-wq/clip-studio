@@ -1,198 +1,198 @@
 {
- "id": "e085",
- "title": "Ich seh sie zwei Wochen nicht",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": true,
-   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  "id": "e085",
+  "title": "Ich seh sie zwei Wochen nicht",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": true,
+      "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+    },
+    "familienvater": {
+      "voice": "familienvater",
+      "soldier": true,
+      "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps"
+    }
   },
-  "familienvater": {
-   "voice": "familienvater",
-   "soldier": true,
-   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps"
-  }
- },
- "stills": {
-  "k_rekrut_jammer": {
-   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed clutching his phone to his chest with both hands, head thrown back, theatrically suffering face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_jammer": {
+      "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed clutching his phone to his chest with both hands, head thrown back, theatrically suffering face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater": {
+      "prompt": "The soldier with a short dark beard in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps, standing at an open metal locker in a barracks room, one hand on the locker door, kind tired eyes, patient smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@familienvater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stube_wide": {
+      "prompt": "Wide shot of a barracks room in the evening, a young recruit slumped dramatically on a bunk bed with his phone, an older bearded soldier calmly sorting things at an open metal locker, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, no readable text",
+      "refs": [
+        "@rekrut",
+        "@familienvater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_zeichnung": {
+      "prompt": "Close-up of the inside of a metal locker door, a child's crayon drawing taped to it showing a stick figure soldier holding hands with two small children next to a house and a yellow sun, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_leise": {
+      "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting upright on a bunk bed, phone lowered into his lap, big soft eyes, humbled quiet face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater_laechelt": {
+      "prompt": "The soldier with a short dark beard in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps, holding a child's crayon drawing gently against his chest with one hand, soft proud smile, no readable text, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@familienvater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_beide_spind": {
+      "prompt": "Wide shot of two soldiers in Flecktarn uniform standing side by side in front of an open metal locker, both looking at a child's drawing taped inside the door, warm evening light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, no readable text",
+      "refs": [
+        "@rekrut",
+        "@familienvater",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_vater": {
-   "prompt": "The soldier with a short dark beard in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps, standing at an open metal locker in a barracks room, one hand on the locker door, kind tired eyes, patient smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@familienvater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stube_wide": {
-   "prompt": "Wide shot of a barracks room in the evening, a young recruit slumped dramatically on a bunk bed with his phone, an older bearded soldier calmly sorting things at an open metal locker, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, no readable text",
-   "refs": [
-    "@rekrut",
-    "@familienvater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_zeichnung": {
-   "prompt": "Close-up of the inside of a metal locker door, a child's crayon drawing taped to it showing a stick figure soldier holding hands with two small children next to a house and a yellow sun, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_leise": {
-   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting upright on a bunk bed, phone lowered into his lap, big soft eyes, humbled quiet face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_vater_laechelt": {
-   "prompt": "The soldier with a short dark beard in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps, holding a child's crayon drawing gently against his chest with one hand, soft proud smile, no readable text, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@familienvater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_beide_spind": {
-   "prompt": "Wide shot of two soldiers in Flecktarn uniform standing side by side in front of an open metal locker, both looking at a child's drawing taped inside the door, warm evening light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the bearded soldier is an Oberfeldwebel with two chevrons pointing up inside a closed braid border on both shoulder straps, no readable text",
-   "refs": [
-    "@rekrut",
-    "@familienvater",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_jammer",
-   "line": "[high-pitched, dramatic] Zwei Wochen ohne sie. Ich sterbe.",
-   "acting": "clutches the phone to his chest, head back, suffering"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_jammer",
-   "line": "[whining, fast] Vierzehn Tage. Über dreihundert Stunden.",
-   "acting": "counts on his fingers, eyes wide in despair"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_stube_wide",
-   "sec": 1.3,
-   "zoom": "in"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_vater",
-   "line": "[warm, calm] Ja. Das zieht ganz schön.",
-   "acting": "nods slowly, patient smile, hand on the locker door"
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_zeichnung",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The metal locker door swings open slowly and reveals a child's crayon drawing taped inside, the paper edge flutters slightly"
-  },
-  {
-   "id": "06",
-   "kind": "react",
-   "still": "k_rekrut_leise",
-   "sec": 1.1
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_leise",
-   "line": "[soft, quiet] Wie alt?",
-   "acting": "leans forward, quiet, eyes on the drawing"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_vater_laechelt",
-   "line": "[soft, warm, bright] Vier. Und der Große ist sieben.",
-   "acting": "looks down at the drawing, proud small smile"
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_zeichnung",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Jeder hier vermisst jemanden."
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_leise",
-   "line": "[embarrassed, high-pitched] Und ich heul wegen zwei Wochen.",
-   "acting": "scratches his neck, embarrassed half laugh"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_vater_laechelt",
-   "line": "[warm, firm] Hey. Vermissen ist Vermissen.",
-   "acting": "shakes his head gently, warm firm look"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_vater_laechelt",
-   "line": "[warm, cheerful] Ruf sie an. Ich ruf auch gleich an.",
-   "acting": "nods toward the phone, smiles"
-  },
-  {
-   "id": "13",
-   "kind": "still",
-   "still": "k_beide_spind",
-   "sec": 1.4,
-   "zoom": "out"
-  }
- ],
- "endcard": {
-  "still": "k_beide_spind",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_jammer",
+      "line": "[high-pitched, dramatic] Zwei Wochen ohne sie. Ich sterbe.",
+      "acting": "clutches the phone to his chest, head back, suffering"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_jammer",
+      "line": "[whining, fast] Vierzehn Tage. Über dreihundert Stunden.",
+      "acting": "counts on his fingers, eyes wide in despair"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_stube_wide",
+      "sec": 1.3,
+      "zoom": "in"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_vater",
+      "line": "[warm, calm] Ja. Das zieht ganz schön.",
+      "acting": "nods slowly, patient smile, hand on the locker door"
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_zeichnung",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The metal locker door swings open slowly and reveals a child's crayon drawing taped inside, the paper edge flutters slightly"
+    },
+    {
+      "id": "06",
+      "kind": "react",
+      "still": "k_rekrut_leise",
+      "sec": 1.1
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_leise",
+      "line": "[soft, quiet] Wie alt?",
+      "acting": "leans forward, quiet, eyes on the drawing"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_vater_laechelt",
+      "line": "[soft, warm, bright] Vier. Und der Große ist sieben.",
+      "acting": "looks down at the drawing, proud small smile"
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_zeichnung",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Jeder hier vermisst jemanden."
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_leise",
+      "line": "[embarrassed, high-pitched] Und ich heul wegen zwei Wochen.",
+      "acting": "scratches his neck, embarrassed half laugh"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_vater_laechelt",
+      "line": "[warm, firm] Hey. Vermissen ist Vermissen.",
+      "acting": "shakes his head gently, warm firm look"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_vater_laechelt",
+      "line": "[warm, cheerful] Ruf sie an. Ich ruf auch gleich an.",
+      "acting": "nods toward the phone, smiles"
+    },
+    {
+      "id": "13",
+      "kind": "still",
+      "still": "k_beide_spind",
+      "sec": 1.4,
+      "zoom": "out"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "085",
-  "original_titel": "\"Ich seh sie zwei Wochen nicht\"",
-  "kategorie": "G",
-  "format": "Perspektivdialog",
-  "ziel": "Emotion",
-  "logline": "Ein junger Rekrut leidet laut unter zwei Wochen ohne seine Freundin. Sein älterer Kamerad öffnet wortlos den Spind mit einer Kinderzeichnung, und beide Gefühle dürfen gelten.",
-  "wissenskern": "Perspektivwechsel: Vermissen ist Vermissen, egal ob Freundin oder Kinder. Jeder hier vermisst jemanden.",
-  "cta": "Check, Link in der Bio (nur Endcard)",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [
-   "familienvater"
-  ],
-  "caption": "Vermissen ist Vermissen. Ruf heute jemanden an.",
-  "aenderung": "Die Kinderzeichnung im Spind zeigt die Wende ohne Belehrung, und der Vater wertet das Gefühl des Jüngeren ausdrücklich auf."
- }
+  "endcard": {
+    "still": "k_beide_spind",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "085",
+    "original_titel": "\"Ich seh sie zwei Wochen nicht\"",
+    "kategorie": "G",
+    "format": "Perspektivdialog",
+    "ziel": "Emotion",
+    "logline": "Ein junger Rekrut leidet laut unter zwei Wochen ohne seine Freundin. Sein älterer Kamerad öffnet wortlos den Spind mit einer Kinderzeichnung, und beide Gefühle dürfen gelten.",
+    "wissenskern": "Perspektivwechsel: Vermissen ist Vermissen, egal ob Freundin oder Kinder. Jeder hier vermisst jemanden.",
+    "cta": "Check, Link in der Bio (nur Endcard)",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [
+      "familienvater"
+    ],
+    "caption": "Vermissen ist Vermissen. Ruf heute jemanden an.",
+    "aenderung": "Die Kinderzeichnung im Spind zeigt die Wende ohne Belehrung, und der Vater wertet das Gefühl des Jüngeren ausdrücklich auf."
+  }
 }

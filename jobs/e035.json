@@ -1,201 +1,201 @@
 {
- "id": "e035",
- "title": "Der Soldat, der Nein sagt",
- "hook": "Er hat Nein gesagt. Und dann?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
+  "id": "e035",
+  "title": "Der Soldat, der Nein sagt",
+  "hook": "Er hat Nein gesagt. Und dann?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    },
+    "berater": {
+      "voice": "berater",
+      "look": "German man around thirty in a navy polo shirt, short hair, open friendly face, sitting at a laptop",
+      "soldier": false
+    }
   },
-  "berater": {
-   "voice": "berater",
-   "look": "German man around thirty in a navy polo shirt, short hair, open friendly face, sitting at a laptop",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_cafe": {
-   "prompt": "Wide shot of two men at a cafe table: the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting with a cup of cocoa, and the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shirt standing up from the opposite chair with a laptop bag over his shoulder and reaching out his hand, small bright cafe with wooden tables, daylight from big windows, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "@berater",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_cafe": {
+      "prompt": "Wide shot of two men at a cafe table: the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting with a cup of cocoa, and the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shirt standing up from the opposite chair with a laptop bag over his shoulder and reaching out his hand, small bright cafe with wooden tables, daylight from big windows, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting at a cafe table holding a cup of cocoa with both hands, nervous brave face, shoulders tense, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_ber": {
+      "prompt": "the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shirt sitting at a cafe table next to a closed laptop, relaxed warm smile, hands folded on the table, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
+      "refs": [
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_misstrauisch": {
+      "prompt": "Close-up of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie, eyes narrowed to slits, head pulled back, deeply suspicious, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tisch": {
+      "prompt": "Close-up of a cafe table with a closed laptop, a closed plain navy blue folder, a coffee cup and a cup of cocoa, small bright cafe with wooden tables, daylight from big windows, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_allein": {
+      "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting alone at a cafe table and bending down to look under the table, the opposite chair empty, small bright cafe with wooden tables, daylight from big windows, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_kamera": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting alone at a cafe table, completely baffled face, both palms turned up, looking straight into the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_schulz": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting at a cafe table holding a cup of cocoa with both hands, nervous brave face, shoulders tense, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_ber": {
-   "prompt": "the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shirt sitting at a cafe table next to a closed laptop, relaxed warm smile, hands folded on the table, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
-   "refs": [
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_misstrauisch": {
-   "prompt": "Close-up of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie, eyes narrowed to slits, head pulled back, deeply suspicious, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tisch": {
-   "prompt": "Close-up of a cafe table with a closed laptop, a closed plain navy blue folder, a coffee cup and a cup of cocoa, small bright cafe with wooden tables, daylight from big windows, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_allein": {
-   "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting alone at a cafe table and bending down to look under the table, the opposite chair empty, small bright cafe with wooden tables, daylight from big windows, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_kamera": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting alone at a cafe table, completely baffled face, both palms turned up, looking straight into the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small bright cafe with wooden tables, daylight from big windows, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[nervous, high-pitched] Danke. Ich lasse es erstmal.",
-   "acting": "nervous, grips the cup, brave nod"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[bright, warm] Alles klar. Gute Entscheidung für heute.",
-   "acting": "warm, relaxed nod"
-  },
-  {
-   "id": "03",
-   "kind": "react",
-   "still": "k_schulz_misstrauisch",
-   "sec": 1.0
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[suspicious] Okay. Und jetzt kommt der Haken.",
-   "acting": "suspicious, leans back, braces himself"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[cheerful, puzzled] Welcher Haken?",
-   "acting": "puzzled, tilts his head"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_tisch",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Schulz wartet auf den Haken"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[dramatic whisper, fast] Rabatt nur heute? Formular? Schlechtes Gewissen?",
-   "acting": "counts three suspicions on his fingers"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[laughs] Nein. Ich wünsche Ihnen eine gute Grundausbildung.",
-   "acting": "laughs warmly, picks up his laptop"
-  },
-  {
-   "id": "09",
-   "kind": "motion",
-   "still": "k_cafe",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The advisor shakes the young man's hand, waves friendly and walks out of the cafe, the young man stays seated and stares after him without moving"
-  },
-  {
-   "id": "10",
-   "kind": "still",
-   "still": "k_schulz_allein",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Minute 3: Der Haken bleibt aus"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_kamera",
-   "line": "[amazed, small voice] Ein Nein. Und er bleibt freundlich.",
-   "acting": "amazed, slowly shakes his head"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_kamera",
-   "line": "[deadpan, to camera] Ich warte trotzdem noch kurz.",
-   "acting": "deadpan, glances left and right, then back into the camera"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_ber",
-   "line": "[cheerful, to camera] Deine Entscheidung, dein Tempo. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_cafe",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[nervous, high-pitched] Danke. Ich lasse es erstmal.",
+      "acting": "nervous, grips the cup, brave nod"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[bright, warm] Alles klar. Gute Entscheidung für heute.",
+      "acting": "warm, relaxed nod"
+    },
+    {
+      "id": "03",
+      "kind": "react",
+      "still": "k_schulz_misstrauisch",
+      "sec": 1.0
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[suspicious] Okay. Und jetzt kommt der Haken.",
+      "acting": "suspicious, leans back, braces himself"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[cheerful, puzzled] Welcher Haken?",
+      "acting": "puzzled, tilts his head"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_tisch",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Schulz wartet auf den Haken"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[dramatic whisper, fast] Rabatt nur heute? Formular? Schlechtes Gewissen?",
+      "acting": "counts three suspicions on his fingers"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[laughs] Nein. Ich wünsche Ihnen eine gute Grundausbildung.",
+      "acting": "laughs warmly, picks up his laptop"
+    },
+    {
+      "id": "09",
+      "kind": "motion",
+      "still": "k_cafe",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The advisor shakes the young man's hand, waves friendly and walks out of the cafe, the young man stays seated and stares after him without moving"
+    },
+    {
+      "id": "10",
+      "kind": "still",
+      "still": "k_schulz_allein",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Minute 3: Der Haken bleibt aus"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_kamera",
+      "line": "[amazed, small voice] Ein Nein. Und er bleibt freundlich.",
+      "acting": "amazed, slowly shakes his head"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_kamera",
+      "line": "[deadpan, to camera] Ich warte trotzdem noch kurz.",
+      "acting": "deadpan, glances left and right, then back into the camera"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_ber",
+      "line": "[cheerful, to camera] Deine Entscheidung, dein Tempo. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "035",
-  "original_titel": "Der Soldat, der Nein sagt",
-  "kategorie": "B",
-  "format": "Sketch",
-  "ziel": "Vertrauen",
-  "logline": "Schulz sagt nach einem langen Gespräch: Danke, ich lasse es erstmal. Der Berater wünscht eine gute Grundausbildung und geht, und Schulz wartet vergeblich auf den Haken.",
-  "wissenskern": "Ein Nein ist ein gutes Ende. Ein faires Gespräch endet auch ohne Abschluss freundlich.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Nur zeigen, was Daniel real so handhabt: Ablauf nach einem Nein mit ihm abgleichen. Mit Abstand zu 030 posten.",
-  "neue_stimmen": [
-   "berater"
-  ],
-  "caption": "Er hat Nein gesagt. Dann hat er drei Minuten auf den Haken gewartet.",
-  "aenderung": "Ins Café vor dem Dienstantritt verlegt, die Dreierliste der erwarteten Haken baut den Erwartungsbruch auf und der Blick in die Kamera bleibt die Schlusspointe."
- }
+  "endcard": {
+    "still": "k_cafe",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "035",
+    "original_titel": "Der Soldat, der Nein sagt",
+    "kategorie": "B",
+    "format": "Sketch",
+    "ziel": "Vertrauen",
+    "logline": "Schulz sagt nach einem langen Gespräch: Danke, ich lasse es erstmal. Der Berater wünscht eine gute Grundausbildung und geht, und Schulz wartet vergeblich auf den Haken.",
+    "wissenskern": "Ein Nein ist ein gutes Ende. Ein faires Gespräch endet auch ohne Abschluss freundlich.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Nur zeigen, was Daniel real so handhabt: Ablauf nach einem Nein mit ihm abgleichen. Mit Abstand zu 030 posten.",
+    "neue_stimmen": [
+      "berater"
+    ],
+    "caption": "Er hat Nein gesagt. Dann hat er drei Minuten auf den Haken gewartet.",
+    "aenderung": "Ins Café vor dem Dienstantritt verlegt, die Dreierliste der erwarteten Haken baut den Erwartungsbruch auf und der Blick in die Kamera bleibt die Schlusspointe."
+  }
 }

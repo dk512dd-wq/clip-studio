@@ -1,197 +1,197 @@
 {
- "id": "e096",
- "title": "Dein Charakter vor Dienstantritt",
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e096",
+  "title": "Dein Charakter vor Dienstantritt",
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "hfw": {
+      "voice": "hfw",
+      "ref": "hfw.png",
+      "soldier": true,
+      "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+    }
   },
-  "hfw": {
-   "voice": "hfw",
-   "ref": "hfw.png",
-   "soldier": true,
-   "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
-  }
- },
- "stills": {
-  "k_hfw_menue": {
-   "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, holding a clipboard, strict look into the camera, the clipboard faces away, no readable text, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_hfw_menue": {
+      "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, holding a clipboard, strict look into the camera, the clipboard faces away, no readable text, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_auswahl": {
+      "prompt": "Full body wide shot of the slim young man in a grey hoodie in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, arms slightly away from his body like a game character waiting to be selected, neutral face, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_liegestuetz": {
+      "prompt": "Wide shot of the slim young man in a grey hoodie doing a push-up on a round glowing platform in a dark empty space, face red with effort, single spotlight, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_karten": {
+      "prompt": "Medium shot of the slim young man in a grey hoodie on a round glowing platform in a dark empty space, a stack of index cards flying out of his hands in all directions, startled face, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_koffer": {
+      "prompt": "Close-up of an open travel bag on a round glowing platform in a dark empty space, clothes spilling out in a mess, single socks, three flashlights and a tangled charger cable, single spotlight, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_menue": {
+      "prompt": "The slim young man in a grey hoodie in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, chest out, fists on his hips, proud eager smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_protest": {
+      "prompt": "The slim young man in a grey hoodie in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, index finger raised in protest, indignant wide eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_auswahl": {
-   "prompt": "Full body wide shot of the slim young man in a grey hoodie in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, arms slightly away from his body like a game character waiting to be selected, neutral face, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_liegestuetz": {
-   "prompt": "Wide shot of the slim young man in a grey hoodie doing a push-up on a round glowing platform in a dark empty space, face red with effort, single spotlight, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_karten": {
-   "prompt": "Medium shot of the slim young man in a grey hoodie on a round glowing platform in a dark empty space, a stack of index cards flying out of his hands in all directions, startled face, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_koffer": {
-   "prompt": "Close-up of an open travel bag on a round glowing platform in a dark empty space, clothes spilling out in a mess, single socks, three flashlights and a tangled charger cable, single spotlight, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_menue": {
-   "prompt": "The slim young man in a grey hoodie in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, chest out, fists on his hips, proud eager smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_protest": {
-   "prompt": "The slim young man in a grey hoodie in a dark empty space like a video game character selection screen, standing on a round glowing platform under a single spotlight, index finger raised in protest, indignant wide eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_menue",
-   "line": "[stern, commanding] Neuer Charakter. Schulz. Level eins.",
-   "acting": "reads from the clipboard, looks up sternly"
-  },
-  {
-   "id": "02",
-   "kind": "motion",
-   "still": "k_auswahl",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The young man rotates slowly on the glowing platform like a character in a selection screen, the spotlight flickers once"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_schulz_liegestuetz",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Fitness: solide"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_menue",
-   "line": "[deep, calm, dry] Fitness: solide. Immerhin.",
-   "acting": "one eyebrow up, tiny nod"
-  },
-  {
-   "id": "05",
-   "kind": "still",
-   "still": "k_schulz_karten",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Wissen: ausbaufähig"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_menue",
-   "line": "[high-pitched, proud] Ich kann das NATO-Alphabet. Fast.",
-   "acting": "chest out, then a small unsure glance"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_koffer",
-   "sec": 1.4,
-   "zoom": "crash",
-   "sub": "Organisation: fragen wir lieber nicht"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_menue",
-   "line": "[deep, dry] Organisation. Fragen wir lieber nicht.",
-   "acting": "lowers the clipboard, long dry stare"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_schulz_protest",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_protest",
-   "line": "[high-pitched, indignant] Einspruch. Ich bin viel besser.",
-   "acting": "finger up, stands on his toes"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_menue",
-   "line": "[shouting] Dann beweisen Sie es. Selbstcheck. Wegtreten.",
-   "acting": "points the clipboard at the camera, sharp nod"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_menue",
-   "line": "[excited, fast] Und eure Werte?",
-   "acting": "grins at the camera, points downward"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_menue",
-   "line": "[deep, calm, dry, to camera] Wo stehst du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_auswahl",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_menue",
+      "line": "[stern, commanding] Neuer Charakter. Schulz. Level eins.",
+      "acting": "reads from the clipboard, looks up sternly"
+    },
+    {
+      "id": "02",
+      "kind": "motion",
+      "still": "k_auswahl",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The young man rotates slowly on the glowing platform like a character in a selection screen, the spotlight flickers once"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_schulz_liegestuetz",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Fitness: solide"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_menue",
+      "line": "[deep, calm, dry] Fitness: solide. Immerhin.",
+      "acting": "one eyebrow up, tiny nod"
+    },
+    {
+      "id": "05",
+      "kind": "still",
+      "still": "k_schulz_karten",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Wissen: ausbaufähig"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_menue",
+      "line": "[high-pitched, proud] Ich kann das NATO-Alphabet. Fast.",
+      "acting": "chest out, then a small unsure glance"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_koffer",
+      "sec": 1.4,
+      "zoom": "crash",
+      "sub": "Organisation: fragen wir lieber nicht"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_menue",
+      "line": "[deep, dry] Organisation. Fragen wir lieber nicht.",
+      "acting": "lowers the clipboard, long dry stare"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_schulz_protest",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_protest",
+      "line": "[high-pitched, indignant] Einspruch. Ich bin viel besser.",
+      "acting": "finger up, stands on his toes"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_menue",
+      "line": "[shouting] Dann beweisen Sie es. Selbstcheck. Wegtreten.",
+      "acting": "points the clipboard at the camera, sharp nod"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_menue",
+      "line": "[excited, fast] Und eure Werte?",
+      "acting": "grins at the camera, points downward"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_menue",
+      "line": "[deep, calm, dry, to camera] Wo stehst du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "096",
-  "original_titel": "Dein Charakter vor Dienstantritt",
-  "kategorie": "I",
-  "format": "Mission",
-  "ziel": "Selbstcheck",
-  "logline": "Schulz steht wie in einem Auswahlbildschirm, und der Hauptfeldwebel verliest seine Startwerte. Schulz legt Einspruch ein und bekommt den Auftrag, es zu beweisen.",
-  "wissenskern": "Vor dem Dienstantritt lohnt ein ehrlicher Blick auf Fitness, Wissen und Organisation. Der Selbstcheck zeigt dir deinen Stand.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Die drei Werte Fitness, Wissen, Organisation mit den echten Kategorien und der Auswertung des Selbstchecks abgleichen. Caption-Hinweis privates Angebot ergänzen.",
-  "neue_stimmen": [],
-  "caption": "Charakter erstellen: Rekrut, Level 1. Wie sind deine Werte? Selbstcheck im Profil.",
-  "aenderung": "Der Hauptfeldwebel verliest die Werte, jede Kategorie bekommt ein eigenes Bild mit Einblendung, und der Einspruch führt direkt zum Selbstcheck."
- }
+  "endcard": {
+    "still": "k_auswahl",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "096",
+    "original_titel": "Dein Charakter vor Dienstantritt",
+    "kategorie": "I",
+    "format": "Mission",
+    "ziel": "Selbstcheck",
+    "logline": "Schulz steht wie in einem Auswahlbildschirm, und der Hauptfeldwebel verliest seine Startwerte. Schulz legt Einspruch ein und bekommt den Auftrag, es zu beweisen.",
+    "wissenskern": "Vor dem Dienstantritt lohnt ein ehrlicher Blick auf Fitness, Wissen und Organisation. Der Selbstcheck zeigt dir deinen Stand.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Die drei Werte Fitness, Wissen, Organisation mit den echten Kategorien und der Auswertung des Selbstchecks abgleichen. Caption-Hinweis privates Angebot ergänzen.",
+    "neue_stimmen": [],
+    "caption": "Charakter erstellen: Rekrut, Level 1. Wie sind deine Werte? Selbstcheck im Profil.",
+    "aenderung": "Der Hauptfeldwebel verliest die Werte, jede Kategorie bekommt ein eigenes Bild mit Einblendung, und der Einspruch führt direkt zum Selbstcheck."
+  }
 }

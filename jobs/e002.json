@@ -1,222 +1,222 @@
 {
- "id": "e002",
- "title": "Zwei Rekruten, 90 Tage",
- "hook": "Laufen oder zocken bis Dienstantritt?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
+  "id": "e002",
+  "title": "Zwei Rekruten, 90 Tage",
+  "hook": "Laufen oder zocken bis Dienstantritt?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
+      "soldier": false
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
-   "soldier": false
-  }
- },
- "stills": {
-  "k_schulz_park": {
-   "prompt": "Medium close-up of the young man in a grey hoodie with small earphones in a city park at sunrise, red cheeks, sweaty hair, proud eager look, clenched fist raised, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_schulz_park": {
+      "prompt": "Medium close-up of the young man in a grey hoodie with small earphones in a city park at sunrise, red cheeks, sweaty hair, proud eager look, clenched fist raised, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_zock": {
+      "prompt": "Medium close-up of the blond young man in a black t-shirt with a gaming headset in a dark bedroom at night, face lit blue by a monitor, energy drink can raised like a toast, sleepy happy grin, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_park_total": {
+      "prompt": "Wide shot from behind of the young man in a grey hoodie jogging on a gravel path through an empty city park at sunrise, long shadows, morning mist, a single duck watching him",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_zimmer_nacht": {
+      "prompt": "Wide shot of a messy teenage bedroom at night, the blond young man slumped in a gaming chair in front of a glowing monitor, pizza boxes and empty cans around him, only blue screen light, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy": {
+      "prompt": "Close-up of a hand holding a smartphone in a dark room, the screen shows a group chat with many small round profile pictures and coloured message bubbles, no readable text, blue monitor glow behind",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tor": {
+      "prompt": "Wide shot of a German army barracks gate with barrier and guard house in the early morning, two young men in civilian clothes with big travel bags standing side by side in front of it, seen from behind, both shoulders pulled up tensely",
+      "refs": [
+        "@schulz_zivil",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_tor": {
+      "prompt": "Medium close-up of the young man in a grey hoodie with a big travel bag over his shoulder in front of a barracks gate in the early morning, wide nervous eyes, lips pressed together, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_tor": {
+      "prompt": "Medium close-up of the blond young man in a black t-shirt and an open jacket with a travel bag in front of a barracks gate in the early morning, red face, one hand pressed to his side, crooked nervous smile, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_beide_blick": {
+      "prompt": "Two-shot of the young man in a grey hoodie and the blond young man in a black t-shirt in front of a barracks gate, slowly turning their heads toward each other, both with the same nervous half smile",
+      "refs": [
+        "@schulz_zivil",
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_kumpel_zock": {
-   "prompt": "Medium close-up of the blond young man in a black t-shirt with a gaming headset in a dark bedroom at night, face lit blue by a monitor, energy drink can raised like a toast, sleepy happy grin, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_park_total": {
-   "prompt": "Wide shot from behind of the young man in a grey hoodie jogging on a gravel path through an empty city park at sunrise, long shadows, morning mist, a single duck watching him",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_zimmer_nacht": {
-   "prompt": "Wide shot of a messy teenage bedroom at night, the blond young man slumped in a gaming chair in front of a glowing monitor, pizza boxes and empty cans around him, only blue screen light, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handy": {
-   "prompt": "Close-up of a hand holding a smartphone in a dark room, the screen shows a group chat with many small round profile pictures and coloured message bubbles, no readable text, blue monitor glow behind",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tor": {
-   "prompt": "Wide shot of a German army barracks gate with barrier and guard house in the early morning, two young men in civilian clothes with big travel bags standing side by side in front of it, seen from behind, both shoulders pulled up tensely",
-   "refs": [
-    "@schulz_zivil",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_tor": {
-   "prompt": "Medium close-up of the young man in a grey hoodie with a big travel bag over his shoulder in front of a barracks gate in the early morning, wide nervous eyes, lips pressed together, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_tor": {
-   "prompt": "Medium close-up of the blond young man in a black t-shirt and an open jacket with a travel bag in front of a barracks gate in the early morning, red face, one hand pressed to his side, crooked nervous smile, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_beide_blick": {
-   "prompt": "Two-shot of the young man in a grey hoodie and the blond young man in a black t-shirt in front of a barracks gate, slowly turning their heads toward each other, both with the same nervous half smile",
-   "refs": [
-    "@schulz_zivil",
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_park",
-   "line": "[excited, out of breath] Tag eins von neunzig. Laufen.",
-   "acting": "panting, pumps his fist once"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_zock",
-   "line": "[sleepy, cheerful] Tag eins von neunzig. Ranked.",
-   "acting": "lifts the can slightly, sleepy grin"
-  },
-  {
-   "id": "03",
-   "kind": "motion",
-   "still": "k_park_total",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The young man jogs away from the camera along the park path with slightly clumsy steps, mist drifting, the duck turns its head after him"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_zimmer_nacht",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "03:14 Uhr. Noch eine Runde."
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_zock",
-   "line": "[smug] Der läuft. Ich kenn schon die Stube.",
-   "acting": "smug, taps his headset with one finger"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_handy",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Gleicher Standort. Gleiches Startdatum."
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_tor",
-   "sec": 1.3,
-   "zoom": "crash",
-   "sub": "Tag 90"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_tor",
-   "line": "[high-pitched, nervous] Ich hab Puste. Und kenn niemanden.",
-   "acting": "nervous, eyes dart left and right"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_tor",
-   "line": "[wheezing, nervous laugh] Ich kenn alle. Und keuche vom Parkplatz.",
-   "acting": "out of breath, holds his side, crooked smile"
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_beide_blick",
-   "sec": 1.1
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_tor",
-   "line": "[cheerful, relieved] Deal. Ich zieh dich beim Laufen.",
-   "acting": "relieved, nods quickly, points forward"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_tor",
-   "line": "[warm, grinning] Und ich stell dich allen vor.",
-   "acting": "warm grin, thumb pointing toward the gate"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_tor",
-   "line": "[cheerful, to camera] Und du? Läufer oder Zocker?",
-   "acting": "looks into the camera, tilts his head"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_tor",
-   "line": "[cheerful, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_tor",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_park",
+      "line": "[excited, out of breath] Tag eins von neunzig. Laufen.",
+      "acting": "panting, pumps his fist once"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_zock",
+      "line": "[sleepy, cheerful] Tag eins von neunzig. Ranked.",
+      "acting": "lifts the can slightly, sleepy grin"
+    },
+    {
+      "id": "03",
+      "kind": "motion",
+      "still": "k_park_total",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The young man jogs away from the camera along the park path with slightly clumsy steps, mist drifting, the duck turns its head after him"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_zimmer_nacht",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "03:14 Uhr. Noch eine Runde."
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_zock",
+      "line": "[smug] Der läuft. Ich kenn schon die Stube.",
+      "acting": "smug, taps his headset with one finger"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_handy",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Gleicher Standort. Gleiches Startdatum."
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_tor",
+      "sec": 1.3,
+      "zoom": "crash",
+      "sub": "Tag 90"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_tor",
+      "line": "[high-pitched, nervous] Ich hab Puste. Und kenn niemanden.",
+      "acting": "nervous, eyes dart left and right"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_tor",
+      "line": "[wheezing, nervous laugh] Ich kenn alle. Und keuche vom Parkplatz.",
+      "acting": "out of breath, holds his side, crooked smile"
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_beide_blick",
+      "sec": 1.1
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_tor",
+      "line": "[cheerful, relieved] Deal. Ich zieh dich beim Laufen.",
+      "acting": "relieved, nods quickly, points forward"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_tor",
+      "line": "[warm, grinning] Und ich stell dich allen vor.",
+      "acting": "warm grin, thumb pointing toward the gate"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_tor",
+      "line": "[cheerful, to camera] Und du? Läufer oder Zocker?",
+      "acting": "looks into the camera, tilts his head"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_tor",
+      "line": "[cheerful, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "002",
-  "original_titel": "Zwei Rekruten, 90 Tage",
-  "kategorie": "A",
-  "format": "Wechselschnitt",
-  "ziel": "Vorbereitung",
-  "logline": "Im harten Wechselschnitt läuft Schulz morgens seine Runde, sein Kumpel zockt bis nachts und lernt dabei seine künftige Stube im Chat kennen. Am Tor stehen beide gleich nervös und merken, dass jeder dem anderen etwas voraus hat.",
-  "wissenskern": "Vorbereitung hat mehrere Seiten: Ausdauer hilft, und Kameraden schon vorher zu kennen hilft auch. Am besten ergänzt ihr euch.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "geprüft",
-  "fakten_hinweis": "Die Chat-Szene zeigt die Community-Funktion der App (gleicher Standort, gleiches Startdatum). Vor dem Dreh prüfen, ob die Funktion live ist.",
-  "neue_stimmen": [],
-  "caption": "90 Tage bis Dienstantritt. Einer läuft, einer zockt. Am Tor sind beide gleich nervös.",
-  "aenderung": "Split-Screen wurde zum Wechselschnitt, der Zocker bekommt mit dem Gruppenchat eine echte Stärke und das Ende ist ein Deal zwischen beiden."
- }
+  "endcard": {
+    "still": "k_tor",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "002",
+    "original_titel": "Zwei Rekruten, 90 Tage",
+    "kategorie": "A",
+    "format": "Wechselschnitt",
+    "ziel": "Vorbereitung",
+    "logline": "Im harten Wechselschnitt läuft Schulz morgens seine Runde, sein Kumpel zockt bis nachts und lernt dabei seine künftige Stube im Chat kennen. Am Tor stehen beide gleich nervös und merken, dass jeder dem anderen etwas voraus hat.",
+    "wissenskern": "Vorbereitung hat mehrere Seiten: Ausdauer hilft, und Kameraden schon vorher zu kennen hilft auch. Am besten ergänzt ihr euch.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "geprüft",
+    "fakten_hinweis": "Die Chat-Szene zeigt die Community-Funktion der App (gleicher Standort, gleiches Startdatum). Vor dem Dreh prüfen, ob die Funktion live ist.",
+    "neue_stimmen": [],
+    "caption": "90 Tage bis Dienstantritt. Einer läuft, einer zockt. Am Tor sind beide gleich nervös.",
+    "aenderung": "Split-Screen wurde zum Wechselschnitt, der Zocker bekommt mit dem Gruppenchat eine echte Stärke und das Ende ist ein Deal zwischen beiden."
+  }
 }

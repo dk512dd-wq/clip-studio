@@ -1,206 +1,206 @@
 {
- "id": "e018",
- "title": "Sechs Monate oder zwei Wochen",
- "hook": "Wann fängt Vorbereitung an?",
- "hook_sec": 3.5,
- "cast": {
-  "kumpel": {
-   "voice": "mann_c",
-   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
-   "soldier": false
+  "id": "e018",
+  "title": "Sechs Monate oder zwei Wochen",
+  "hook": "Wann fängt Vorbereitung an?",
+  "hook_sec": 3.5,
+  "cast": {
+    "kumpel": {
+      "voice": "mann_c",
+      "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face",
+      "soldier": false
+    },
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
+  "stills": {
+    "k_kumpel_bank": {
+      "prompt": "Medium close-up of the blond young man with messy hair in a black t-shirt on a park bench in the afternoon, both hands in his hair, wide panicked eyes, a crumpled letter sticking out of his pocket, no readable text, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_bank": {
+      "prompt": "Medium close-up of the young man in a grey hoodie on a park bench in the afternoon, leaning back comfortably with a thick ring binder on his lap, pleased smug smile, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_bank": {
+      "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a park bench in the afternoon sun with a takeaway coffee cup, calm friendly knowing smile, one hand raised in a calming gesture, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schuhe_bank": {
+      "prompt": "Close-up of a pair of running shoes and a stack of index cards with simple black military rank shapes lying on a wooden park bench, a calendar page with many empty boxes next to them, no readable text, afternoon sun",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mappe_bank": {
+      "prompt": "Close-up of a blue document folder, a single sheet with a short check list and an alarm clock lying on a wooden park bench, an identity card on top, no readable text, afternoon sun",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_erleichtert": {
+      "prompt": "Close-up of the blond young man in a black t-shirt on the park bench, hands sliding out of his hair, long relieved exhale through the nose, shoulders dropping, surprised little smile, mouth closed",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_bank_total": {
+      "prompt": "Wide shot of a city park in the afternoon sun, three people on one wooden bench: the blond young man in a black t-shirt, a soldier in Flecktarn uniform with a coffee cup in the middle, the young man in a grey hoodie with a binder, trees and a pond behind them",
+      "refs": [
+        "@kumpel",
+        "@erfahrener",
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_kumpel_bank": {
-   "prompt": "Medium close-up of the blond young man with messy hair in a black t-shirt on a park bench in the afternoon, both hands in his hair, wide panicked eyes, a crumpled letter sticking out of his pocket, no readable text, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_bank": {
-   "prompt": "Medium close-up of the young man in a grey hoodie on a park bench in the afternoon, leaning back comfortably with a thick ring binder on his lap, pleased smug smile, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_bank": {
-   "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a park bench in the afternoon sun with a takeaway coffee cup, calm friendly knowing smile, one hand raised in a calming gesture, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schuhe_bank": {
-   "prompt": "Close-up of a pair of running shoes and a stack of index cards with simple black military rank shapes lying on a wooden park bench, a calendar page with many empty boxes next to them, no readable text, afternoon sun",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mappe_bank": {
-   "prompt": "Close-up of a blue document folder, a single sheet with a short check list and an alarm clock lying on a wooden park bench, an identity card on top, no readable text, afternoon sun",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_erleichtert": {
-   "prompt": "Close-up of the blond young man in a black t-shirt on the park bench, hands sliding out of his hair, long relieved exhale through the nose, shoulders dropping, surprised little smile, mouth closed",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_bank_total": {
-   "prompt": "Wide shot of a city park in the afternoon sun, three people on one wooden bench: the blond young man in a black t-shirt, a soldier in Flecktarn uniform with a coffee cup in the middle, the young man in a grey hoodie with a binder, trees and a pond behind them",
-   "refs": [
-    "@kumpel",
-    "@erfahrener",
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_bank",
-   "line": "[high-pitched, panicking] Zwei Wochen noch. Ich hab nichts.",
-   "acting": "panicking, pulls at his hair"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_bank",
-   "line": "[cheerful, smug] Sechs Monate noch. Ich hab einen Ordner.",
-   "acting": "smug, pats the binder on his lap"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm, fast] Ruhig. Jeder kriegt drei Aufgaben.",
-   "acting": "calming hand gesture to both sides"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_schuhe_bank",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "6 Monate: Laufen, Rumpf, Dienstgrade"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm] Du baust Ausdauer auf. Schritt für Schritt.",
-   "acting": "turns slightly to one side, walks two fingers through the air"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_mappe_bank",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "2 Wochen: Unterlagen, Packliste, Schlaf"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[warm, fast] Und du: Papiere, Packliste, früh ins Bett.",
-   "acting": "turns to the other side, counts three fingers"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_bank",
-   "line": "[surprised, relieved] Das ist alles? Das schaff ich.",
-   "acting": "hands come down from his hair, surprised"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_kumpel_erleichtert",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[knowing smile] Den Rest lernt ihr dort. Dafür ist sie da.",
-   "acting": "knowing smile, lifts the coffee cup"
-  },
-  {
-   "id": "11",
-   "kind": "motion",
-   "still": "k_bank_total",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The two young men stand up from the bench and bump fists over the head of the soldier, who stays seated and calmly sips his coffee"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_bank",
-   "line": "[cheerful, to camera] Und du? Wie viele Tage noch?",
-   "acting": "looks into the camera, taps an imaginary watch"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_bank",
-   "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_bank_total",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_bank",
+      "line": "[high-pitched, panicking] Zwei Wochen noch. Ich hab nichts.",
+      "acting": "panicking, pulls at his hair"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_bank",
+      "line": "[cheerful, smug] Sechs Monate noch. Ich hab einen Ordner.",
+      "acting": "smug, pats the binder on his lap"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm, fast] Ruhig. Jeder kriegt drei Aufgaben.",
+      "acting": "calming hand gesture to both sides"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_schuhe_bank",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "6 Monate: Laufen, Rumpf, Dienstgrade"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm] Du baust Ausdauer auf. Schritt für Schritt.",
+      "acting": "turns slightly to one side, walks two fingers through the air"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_mappe_bank",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "2 Wochen: Unterlagen, Packliste, Schlaf"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[warm, fast] Und du: Papiere, Packliste, früh ins Bett.",
+      "acting": "turns to the other side, counts three fingers"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_bank",
+      "line": "[surprised, relieved] Das ist alles? Das schaff ich.",
+      "acting": "hands come down from his hair, surprised"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_kumpel_erleichtert",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[knowing smile] Den Rest lernt ihr dort. Dafür ist sie da.",
+      "acting": "knowing smile, lifts the coffee cup"
+    },
+    {
+      "id": "11",
+      "kind": "motion",
+      "still": "k_bank_total",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The two young men stand up from the bench and bump fists over the head of the soldier, who stays seated and calmly sips his coffee"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_bank",
+      "line": "[cheerful, to camera] Und du? Wie viele Tage noch?",
+      "acting": "looks into the camera, taps an imaginary watch"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_bank",
+      "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "018",
-  "original_titel": "Sechs Monate oder zwei Wochen",
-  "kategorie": "A",
-  "format": "Wissensvideo",
-  "ziel": "Wissen",
-  "logline": "Einer hat noch sechs Monate bis zum Dienstantritt, einer nur zwei Wochen. Der Stabsunteroffizier gibt jedem drei passende Aufgaben, und beide gehen mit einem machbaren Plan von der Parkbank.",
-  "wissenskern": "Der Plan richtet sich nach deiner Zeit. Sechs Monate: Laufen, Rumpf, Dienstgrade. Zwei Wochen: Unterlagen, Packliste der Einheit, Schlaf. Den Rest lernst du in der Grundausbildung.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "geprüft",
-  "fakten_hinweis": "Laufen, Rumpfkräftigung, Dienstgrade, Unterlagen und Packliste der Einheit sind durch offizielle Empfehlungen gedeckt. Schlaf ist ein allgemeiner Alltagstipp ohne Quelle.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Sechs Monate oder zwei Wochen bis Dienstantritt. Für beide gibt es einen Plan mit drei Aufgaben.",
-  "aenderung": "Jeder bekommt drei konkrete Aufgaben als Einblendung, der Kumpel mit zwei Wochen startet in Panik und geht erleichtert raus."
- }
+  "endcard": {
+    "still": "k_bank_total",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "018",
+    "original_titel": "Sechs Monate oder zwei Wochen",
+    "kategorie": "A",
+    "format": "Wissensvideo",
+    "ziel": "Wissen",
+    "logline": "Einer hat noch sechs Monate bis zum Dienstantritt, einer nur zwei Wochen. Der Stabsunteroffizier gibt jedem drei passende Aufgaben, und beide gehen mit einem machbaren Plan von der Parkbank.",
+    "wissenskern": "Der Plan richtet sich nach deiner Zeit. Sechs Monate: Laufen, Rumpf, Dienstgrade. Zwei Wochen: Unterlagen, Packliste der Einheit, Schlaf. Den Rest lernst du in der Grundausbildung.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "geprüft",
+    "fakten_hinweis": "Laufen, Rumpfkräftigung, Dienstgrade, Unterlagen und Packliste der Einheit sind durch offizielle Empfehlungen gedeckt. Schlaf ist ein allgemeiner Alltagstipp ohne Quelle.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Sechs Monate oder zwei Wochen bis Dienstantritt. Für beide gibt es einen Plan mit drei Aufgaben.",
+    "aenderung": "Jeder bekommt drei konkrete Aufgaben als Einblendung, der Kumpel mit zwei Wochen startet in Panik und geht erleichtert raus."
+  }
 }

@@ -1,205 +1,205 @@
 {
- "id": "e065",
- "title": "Der Rekrut mit Kinderfoto im Spind",
- "hook": "Gleiche Stube. Anderes Leben.",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": true,
-   "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+  "id": "e065",
+  "title": "Der Rekrut mit Kinderfoto im Spind",
+  "hook": "Gleiche Stube. Anderes Leben.",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": true,
+      "look": "the young recruit from the reference, nineteen, slim, Flecktarn uniform without rank insignia"
+    },
+    "stubenkamerad": {
+      "voice": "familienvater",
+      "soldier": true,
+      "look": "German recruit in his late twenties, short dark beard, kind tired eyes, calm and warm, Flecktarn uniform without rank insignia"
+    }
   },
-  "stubenkamerad": {
-   "voice": "familienvater",
-   "soldier": true,
-   "look": "German recruit in his late twenties, short dark beard, kind tired eyes, calm and warm, Flecktarn uniform without rank insignia"
-  }
- },
- "stills": {
-  "k_rekrut_poster": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing at an open metal locker in a barracks room, proudly smoothing a poster of a green dragon on the inside of the locker door, excited face to the camera, mouth closed, no readable text, only one person in the picture",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_poster": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing at an open metal locker in a barracks room, proudly smoothing a poster of a green dragon on the inside of the locker door, excited face to the camera, mouth closed, no readable text, only one person in the picture",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_spind_foto": {
+      "prompt": "Close-up of the inside of a metal locker door, a small photo held by a magnet showing a toddler from behind holding a red balloon, the face is not visible, neatly folded Flecktarn shirts below, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater": {
+      "prompt": "Medium close-up from head to chest of the calm recruit in his late twenties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing at his open metal locker in a barracks room, one hand resting on the locker door, soft warm smile, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@stubenkamerad",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mappe": {
+      "prompt": "Close-up of two hands in Flecktarn sleeves holding an open thin document folder with several blank sheets and a paper clip, no readable text, a barracks bunk bed blurred behind, no rank insignia visible",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_denkt": {
+      "prompt": "Close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, poster roll under his arm, mouth slightly pressed, thoughtful impressed look, face to the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater_handy": {
+      "prompt": "Medium close-up of the calm recruit in his late twenties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on the edge of a lower bunk bed in the evening, holding a phone to his ear, eyes soft, quiet happy smile, face to the camera, mouth closed, warm lamp light, no readable text",
+      "refs": [
+        "@stubenkamerad",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stube": {
+      "prompt": "Wide shot of a German barracks room in the evening with two bunk beds and two open metal lockers side by side, one locker door with a dragon poster, the other with a small photo, two recruits in Flecktarn standing in front of them, warm lamp light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the bearded recruit has no rank insignia on the shoulder straps",
+      "refs": [
+        "@rekrut",
+        "@stubenkamerad",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_spind_foto": {
-   "prompt": "Close-up of the inside of a metal locker door, a small photo held by a magnet showing a toddler from behind holding a red balloon, the face is not visible, neatly folded Flecktarn shirts below, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_vater": {
-   "prompt": "Medium close-up from head to chest of the calm recruit in his late twenties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing at his open metal locker in a barracks room, one hand resting on the locker door, soft warm smile, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@stubenkamerad",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mappe": {
-   "prompt": "Close-up of two hands in Flecktarn sleeves holding an open thin document folder with several blank sheets and a paper clip, no readable text, a barracks bunk bed blurred behind, no rank insignia visible",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_denkt": {
-   "prompt": "Close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, poster roll under his arm, mouth slightly pressed, thoughtful impressed look, face to the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_vater_handy": {
-   "prompt": "Medium close-up of the calm recruit in his late twenties with a short dark beard and kind tired eyes in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps sitting on the edge of a lower bunk bed in the evening, holding a phone to his ear, eyes soft, quiet happy smile, face to the camera, mouth closed, warm lamp light, no readable text",
-   "refs": [
-    "@stubenkamerad",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stube": {
-   "prompt": "Wide shot of a German barracks room in the evening with two bunk beds and two open metal lockers side by side, one locker door with a dragon poster, the other with a small photo, two recruits in Flecktarn standing in front of them, warm lamp light, no readable text, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, the bearded recruit has no rank insignia on the shoulder straps",
-   "refs": [
-    "@rekrut",
-    "@stubenkamerad",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_poster",
-   "line": "[excited] Mein Drache hängt. Und bei dir?",
-   "acting": "smooths the poster, turns his head proudly"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_spind_foto",
-   "sec": 1.5,
-   "zoom": "in"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_denkt",
-   "line": "[gasps] Warte. Du hast ein Kind?",
-   "acting": "eyes wide, leans forward"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "stubenkamerad",
-   "still": "k_vater",
-   "line": "[soft, warm] Mila. Zwei Jahre. Chefin zu Hause.",
-   "acting": "soft smile, taps the locker door gently"
-  },
-  {
-   "id": "05",
-   "kind": "react",
-   "still": "k_spind_foto",
-   "sec": 0.9
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_poster",
-   "line": "[curious, high-pitched] Läuft bei dir dann was anders?",
-   "acting": "curious, lets go of the poster"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "stubenkamerad",
-   "still": "k_vater",
-   "line": "[warm] Bisschen mehr Papier. Geburtsurkunde, Nachweise.",
-   "acting": "calm, counts on two fingers"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_mappe",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Mit Kind: Zuschläge prüfen, beantragen"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_rekrut_denkt",
-   "sec": 1.0
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "stubenkamerad",
-   "still": "k_vater",
-   "line": "[soft, warm] Und neunzehn Uhr. Da ruf ich an.",
-   "acting": "glances at his wrist watch, small smile"
-  },
-  {
-   "id": "11",
-   "kind": "motion",
-   "still": "k_vater_handy",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "He sits on the bunk, the phone at his ear, he listens, his face lights up and he laughs silently, nodding"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_denkt",
-   "line": "[soft] Okay. Mein Drache wirkt gerade sehr klein.",
-   "acting": "looks at his poster roll, humble little smile"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "stubenkamerad",
-   "still": "k_vater",
-   "line": "[warm, laughs] Lass hängen. Mila mag Drachen.",
-   "acting": "warm laugh, nods toward the other locker"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_denkt",
-   "line": "[cheerful, to camera] Alles erledigt? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_stube",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_poster",
+      "line": "[excited] Mein Drache hängt. Und bei dir?",
+      "acting": "smooths the poster, turns his head proudly"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_spind_foto",
+      "sec": 1.5,
+      "zoom": "in"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_denkt",
+      "line": "[gasps] Warte. Du hast ein Kind?",
+      "acting": "eyes wide, leans forward"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "stubenkamerad",
+      "still": "k_vater",
+      "line": "[soft, warm] Mila. Zwei Jahre. Chefin zu Hause.",
+      "acting": "soft smile, taps the locker door gently"
+    },
+    {
+      "id": "05",
+      "kind": "react",
+      "still": "k_spind_foto",
+      "sec": 0.9
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_poster",
+      "line": "[curious, high-pitched] Läuft bei dir dann was anders?",
+      "acting": "curious, lets go of the poster"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "stubenkamerad",
+      "still": "k_vater",
+      "line": "[warm] Bisschen mehr Papier. Geburtsurkunde, Nachweise.",
+      "acting": "calm, counts on two fingers"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_mappe",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Mit Kind: Zuschläge prüfen, beantragen"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_rekrut_denkt",
+      "sec": 1.0
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "stubenkamerad",
+      "still": "k_vater",
+      "line": "[soft, warm] Und neunzehn Uhr. Da ruf ich an.",
+      "acting": "glances at his wrist watch, small smile"
+    },
+    {
+      "id": "11",
+      "kind": "motion",
+      "still": "k_vater_handy",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "He sits on the bunk, the phone at his ear, he listens, his face lights up and he laughs silently, nodding"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_denkt",
+      "line": "[soft] Okay. Mein Drache wirkt gerade sehr klein.",
+      "acting": "looks at his poster roll, humble little smile"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "stubenkamerad",
+      "still": "k_vater",
+      "line": "[warm, laughs] Lass hängen. Mila mag Drachen.",
+      "acting": "warm laugh, nods toward the other locker"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_denkt",
+      "line": "[cheerful, to camera] Alles erledigt? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "065",
-  "original_titel": "Der Rekrut mit Kinderfoto im Spind",
-  "kategorie": "E",
-  "format": "Emotionale Story",
-  "ziel": "Emotion",
-  "logline": "Schulz hängt einen Drachen in den Spind, sein älterer Stubenkamerad ein Kinderfoto. Auf die Frage, was bei ihm anders läuft, kommen Papierkram, Nachweise und ein Anruf um neunzehn Uhr.",
-  "wissenskern": "Gleiche Stube, anderes Leben: Wer mit Kind zum Bund geht, bringt Nachweise mit, lässt Zuschläge prüfen und plant feste Zeiten für zu Hause.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Familienzuschlag und nötige Nachweise sind ungeprüft, deshalb nur prüfen und beantragen. Der Stubenkamerad ist eine einmalige Nebenfigur (Rekrut, Ende zwanzig) mit der Stimme familienvater, damit der Dienstgrad zur gemeinsamen Stube passt.",
-  "neue_stimmen": [
-   "familienvater"
-  ],
-  "caption": "Gleiche Stube. Einer hängt ein Poster auf, einer ein Foto.",
-  "aenderung": "Spind als Bildkontrast, Abendanruf als stummer Bewegtmoment und ein warmer Schluss über den Drachen."
- }
+  "endcard": {
+    "still": "k_stube",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "065",
+    "original_titel": "Der Rekrut mit Kinderfoto im Spind",
+    "kategorie": "E",
+    "format": "Emotionale Story",
+    "ziel": "Emotion",
+    "logline": "Schulz hängt einen Drachen in den Spind, sein älterer Stubenkamerad ein Kinderfoto. Auf die Frage, was bei ihm anders läuft, kommen Papierkram, Nachweise und ein Anruf um neunzehn Uhr.",
+    "wissenskern": "Gleiche Stube, anderes Leben: Wer mit Kind zum Bund geht, bringt Nachweise mit, lässt Zuschläge prüfen und plant feste Zeiten für zu Hause.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Familienzuschlag und nötige Nachweise sind ungeprüft, deshalb nur prüfen und beantragen. Der Stubenkamerad ist eine einmalige Nebenfigur (Rekrut, Ende zwanzig) mit der Stimme familienvater, damit der Dienstgrad zur gemeinsamen Stube passt.",
+    "neue_stimmen": [
+      "familienvater"
+    ],
+    "caption": "Gleiche Stube. Einer hängt ein Poster auf, einer ein Foto.",
+    "aenderung": "Spind als Bildkontrast, Abendanruf als stummer Bewegtmoment und ein warmer Schluss über den Drachen."
+  }
 }

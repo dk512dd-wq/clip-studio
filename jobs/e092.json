@@ -1,217 +1,217 @@
 {
- "id": "e092",
- "title": "An welchem Standort startest du?",
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e092",
+  "title": "An welchem Standort startest du?",
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "freundin": {
+      "voice": "frau_c",
+      "soldier": false,
+      "look": "German young woman around twenty, long brown hair, denim jacket"
+    }
   },
-  "freundin": {
-   "voice": "frau_c",
-   "soldier": false,
-   "look": "German young woman around twenty, long brown hair, denim jacket"
-  }
- },
- "stills": {
-  "k_schulz_tippt": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting cross-legged on his bed, typing on his phone with both thumbs, cheerful carefree face, the phone screen is turned away from the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_schulz_tippt": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting cross-legged on his bed, typing on his phone with both thumbs, cheerful carefree face, the phone screen is turned away from the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy_bett": {
+      "prompt": "Close-up of a smartphone lying on a blue bed cover, the screen glowing with one blurred empty chat bubble shape, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_kamera": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting on his bed, phone lowered in one hand, looking straight into the camera with a flat baffled face, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_liest": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting on his bed, holding his phone close to his face with both hands, delighted wide smile with closed lips, the phone screen is turned away from the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_freundin": {
+      "prompt": "the young woman around twenty with long brown hair in a denim jacket sitting backwards on a desk chair, arms crossed on the backrest, one eyebrow raised, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "@freundin",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_freundin_grinst": {
+      "prompt": "the young woman around twenty with long brown hair in a denim jacket sitting on a desk chair, chin resting on her hand, small knowing smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "@freundin",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy_still": {
+      "prompt": "Close-up of a smartphone lying on a blue bed cover, the screen dark and silent, a finger hovering above it, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_zimmer2": {
+      "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie and the young woman around twenty with long brown hair in a denim jacket sitting side by side on the bed, both staring at a dark silent phone lying between them, small teenage bedroom in the evening, warm desk lamp light, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "@freundin",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_handy_bett": {
-   "prompt": "Close-up of a smartphone lying on a blue bed cover, the screen glowing with one blurred empty chat bubble shape, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_kamera": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting on his bed, phone lowered in one hand, looking straight into the camera with a flat baffled face, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_liest": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie sitting on his bed, holding his phone close to his face with both hands, delighted wide smile with closed lips, the phone screen is turned away from the camera, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_freundin": {
-   "prompt": "the young woman around twenty with long brown hair in a denim jacket sitting backwards on a desk chair, arms crossed on the backrest, one eyebrow raised, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "@freundin",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_freundin_grinst": {
-   "prompt": "the young woman around twenty with long brown hair in a denim jacket sitting on a desk chair, chin resting on her hand, small knowing smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "@freundin",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handy_still": {
-   "prompt": "Close-up of a smartphone lying on a blue bed cover, the screen dark and silent, a finger hovering above it, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_zimmer2": {
-   "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie and the young woman around twenty with long brown hair in a denim jacket sitting side by side on the bed, both staring at a dark silent phone lying between them, small teenage bedroom in the evening, warm desk lamp light, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "@freundin",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_liest",
-   "line": "[excited, high-pitched] Hey Kamerad, wir starten zusammen.",
-   "acting": "reads from his phone, lights up"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_liest",
-   "line": "[cheerful, fast] Der kommt auch nach Hagenow. Mega nett.",
-   "acting": "shows the phone around proudly, nods"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_handy_bett",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Kenne einen, der sich auskennt."
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_handy_bett",
-   "sec": 1.3,
-   "zoom": "crash",
-   "sub": "Mit Versicherungen. Soll ich?"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "freundin",
-   "still": "k_freundin",
-   "line": "[deadpan, dry] Dritte Nachricht. Schon ein Versicherungstipp.",
-   "acting": "raises an eyebrow, holds up three fingers"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_liest",
-   "line": "[defensive, high-pitched] Er ist halt hilfsbereit.",
-   "acting": "hugs the phone, defensive pout"
-  },
-  {
-   "id": "07",
-   "kind": "react",
-   "still": "k_freundin",
-   "sec": 1.0
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "freundin",
-   "still": "k_freundin_grinst",
-   "line": "[smug, calm] Dann frag ihn nach seiner Kompanie.",
-   "acting": "small knowing smile, nods toward the phone"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_tippt",
-   "line": "[cheerful, typing] Cool. In welcher Kompanie bist du?",
-   "acting": "types with both thumbs, speaks along"
-  },
-  {
-   "id": "10",
-   "kind": "motion",
-   "still": "k_handy_still",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The phone lies on the bed cover, the screen dims and goes dark, a finger taps it once, nothing happens"
-  },
-  {
-   "id": "11",
-   "kind": "still",
-   "still": "k_handy_still",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Gelesen. Stille."
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_zimmer2",
-   "sec": 1.0
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_kamera",
-   "line": "[deadpan] Er startet wohl doch woanders.",
-   "acting": "flat look into the camera, slow blink"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "freundin",
-   "still": "k_freundin_grinst",
-   "line": "[smug, bright] Eine Frage reicht. Merk dir die.",
-   "acting": "smiles, taps her temple with one finger"
-  },
-  {
-   "id": "15",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_kamera",
-   "line": "[cheerful, to camera] Gut informiert starten? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_zimmer2",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_liest",
+      "line": "[excited, high-pitched] Hey Kamerad, wir starten zusammen.",
+      "acting": "reads from his phone, lights up"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_liest",
+      "line": "[cheerful, fast] Der kommt auch nach Hagenow. Mega nett.",
+      "acting": "shows the phone around proudly, nods"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_handy_bett",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Kenne einen, der sich auskennt."
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_handy_bett",
+      "sec": 1.3,
+      "zoom": "crash",
+      "sub": "Mit Versicherungen. Soll ich?"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "freundin",
+      "still": "k_freundin",
+      "line": "[deadpan, dry] Dritte Nachricht. Schon ein Versicherungstipp.",
+      "acting": "raises an eyebrow, holds up three fingers"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_liest",
+      "line": "[defensive, high-pitched] Er ist halt hilfsbereit.",
+      "acting": "hugs the phone, defensive pout"
+    },
+    {
+      "id": "07",
+      "kind": "react",
+      "still": "k_freundin",
+      "sec": 1.0
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "freundin",
+      "still": "k_freundin_grinst",
+      "line": "[smug, calm] Dann frag ihn nach seiner Kompanie.",
+      "acting": "small knowing smile, nods toward the phone"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_tippt",
+      "line": "[cheerful, typing] Cool. In welcher Kompanie bist du?",
+      "acting": "types with both thumbs, speaks along"
+    },
+    {
+      "id": "10",
+      "kind": "motion",
+      "still": "k_handy_still",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The phone lies on the bed cover, the screen dims and goes dark, a finger taps it once, nothing happens"
+    },
+    {
+      "id": "11",
+      "kind": "still",
+      "still": "k_handy_still",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Gelesen. Stille."
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_zimmer2",
+      "sec": 1.0
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_kamera",
+      "line": "[deadpan] Er startet wohl doch woanders.",
+      "acting": "flat look into the camera, slow blink"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "freundin",
+      "still": "k_freundin_grinst",
+      "line": "[smug, bright] Eine Frage reicht. Merk dir die.",
+      "acting": "smiles, taps her temple with one finger"
+    },
+    {
+      "id": "15",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_kamera",
+      "line": "[cheerful, to camera] Gut informiert starten? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "092",
-  "original_titel": "\"An welchem Standort startest du?\"",
-  "kategorie": "H",
-  "format": "Sketch",
-  "ziel": "Wissen",
-  "logline": "Ein angeblicher künftiger Kamerad schreibt herzlich und empfiehlt nach drei Nachrichten jemanden für Versicherungen. Schulz fragt nach der Kompanie und bekommt nur noch Stille.",
-  "wissenskern": "Eine konkrete Rückfrage reicht als Test: Ein echter Kamerad nennt dir seine Kompanie.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Erfundene Szene, zeigt ein Verhalten, ohne Accountnamen und ohne erkennbare Anbieter. Kennzeichnung in der Caption lassen. Nutzt Bilder aus 091 (k_schulz_tippt, k_handy_bett, k_schulz_kamera).",
-  "neue_stimmen": [],
-  "caption": "Erfundene Szene, Teil 2. Ein kleiner Test für jeden, der bald zum Bund geht.",
-  "aenderung": "Die Freundin liefert den Test als starke Zeile, die Chat-Nachrichten laufen als Einblendung, und die Stille danach ist die Pointe."
- }
+  "endcard": {
+    "still": "k_zimmer2",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "092",
+    "original_titel": "\"An welchem Standort startest du?\"",
+    "kategorie": "H",
+    "format": "Sketch",
+    "ziel": "Wissen",
+    "logline": "Ein angeblicher künftiger Kamerad schreibt herzlich und empfiehlt nach drei Nachrichten jemanden für Versicherungen. Schulz fragt nach der Kompanie und bekommt nur noch Stille.",
+    "wissenskern": "Eine konkrete Rückfrage reicht als Test: Ein echter Kamerad nennt dir seine Kompanie.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Erfundene Szene, zeigt ein Verhalten, ohne Accountnamen und ohne erkennbare Anbieter. Kennzeichnung in der Caption lassen. Nutzt Bilder aus 091 (k_schulz_tippt, k_handy_bett, k_schulz_kamera).",
+    "neue_stimmen": [],
+    "caption": "Erfundene Szene, Teil 2. Ein kleiner Test für jeden, der bald zum Bund geht.",
+    "aenderung": "Die Freundin liefert den Test als starke Zeile, die Chat-Nachrichten laufen als Einblendung, und die Stille danach ist die Pointe."
+  }
 }

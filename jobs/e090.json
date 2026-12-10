@@ -1,217 +1,217 @@
 {
- "id": "e090",
- "title": "Das letzte Mal in Uniform",
- "hook": "Dein letzter Tag in Uniform",
- "hook_sec": 3.5,
- "cast": {
-  "erfahrener": {
-   "voice": "erfahrener",
-   "soldier": true,
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps"
+  "id": "e090",
+  "title": "Das letzte Mal in Uniform",
+  "hook": "Dein letzter Tag in Uniform",
+  "hook_sec": 3.5,
+  "cast": {
+    "erfahrener": {
+      "voice": "erfahrener",
+      "soldier": true,
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps"
+    },
+    "hfw": {
+      "voice": "hfw",
+      "ref": "hfw.png",
+      "soldier": true,
+      "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+    }
   },
-  "hfw": {
-   "voice": "hfw",
-   "ref": "hfw.png",
-   "soldier": true,
-   "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
-  }
- },
- "stills": {
-  "k_erf_kammer": {
-   "prompt": "The man in his late twenties with short brown hair and light stubble in an olive green t-shirt, standing at the counter of a military clothing store room, holding a folded camouflage field blouse in both hands, warm thoughtful smile, shelves with gear behind him, medium close-up from head to chest, face toward the camera, mouth closed, no rank insignia visible, only one person in the picture",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_erf_kammer": {
+      "prompt": "The man in his late twenties with short brown hair and light stubble in an olive green t-shirt, standing at the counter of a military clothing store room, holding a folded camouflage field blouse in both hands, warm thoughtful smile, shelves with gear behind him, medium close-up from head to chest, face toward the camera, mouth closed, no rank insignia visible, only one person in the picture",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_falten": {
+      "prompt": "Close-up of two hands folding a Flecktarn camouflage field blouse on a wooden counter, the shoulder strap with closed braid border visible, a small German flag patch on the sleeve, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stube_alt": {
+      "prompt": "Wide shot of a bare barracks room with metal bunk beds in faded warm light like an old memory, a very young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing lost in the middle with a huge bag, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_jung": {
+      "prompt": "The same man as a nineteen year old recruit, clean shaven, very short hair, in a brand new Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, eyes wide with panic, helmet slightly crooked, faded warm light like a memory, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw": {
+      "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, hands on his hips on a parade ground, strict look into the camera, faded warm light like a memory, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kameraden": {
+      "prompt": "Wide shot of six young soldiers in Flecktarn uniform sitting in the grass after a march, dirty and laughing, helmets off, passing a canteen around, golden evening light like a memory, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, all recruits without rank insignia on the shoulder straps, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_karton": {
+      "prompt": "Close-up of a plain cardboard box on the counter of a military clothing store room, neatly folded camouflage uniform parts and a pair of boots inside, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_namensband": {
+      "prompt": "Close-up of fingers peeling a small olive name tape off the chest of a folded Flecktarn field blouse, the tape seen from the back side, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_laechelt": {
+      "prompt": "The man in his late twenties with short brown hair and light stubble in a civilian denim jacket, holding his closed fist against his chest, soft bright smile, a barracks corridor behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tor_abend": {
+      "prompt": "Wide shot of a German army barracks gate in golden evening sun, a man in a civilian denim jacket with a small bag walking out past the barrier, seen from behind, long shadow",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_falten": {
-   "prompt": "Close-up of two hands folding a Flecktarn camouflage field blouse on a wooden counter, the shoulder strap with closed braid border visible, a small German flag patch on the sleeve, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stube_alt": {
-   "prompt": "Wide shot of a bare barracks room with metal bunk beds in faded warm light like an old memory, a very young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing lost in the middle with a huge bag, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_jung": {
-   "prompt": "The same man as a nineteen year old recruit, clean shaven, very short hair, in a brand new Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, eyes wide with panic, helmet slightly crooked, faded warm light like a memory, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw": {
-   "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, hands on his hips on a parade ground, strict look into the camera, faded warm light like a memory, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kameraden": {
-   "prompt": "Wide shot of six young soldiers in Flecktarn uniform sitting in the grass after a march, dirty and laughing, helmets off, passing a canteen around, golden evening light like a memory, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, all recruits without rank insignia on the shoulder straps, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_karton": {
-   "prompt": "Close-up of a plain cardboard box on the counter of a military clothing store room, neatly folded camouflage uniform parts and a pair of boots inside, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_namensband": {
-   "prompt": "Close-up of fingers peeling a small olive name tape off the chest of a folded Flecktarn field blouse, the tape seen from the back side, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_laechelt": {
-   "prompt": "The man in his late twenties with short brown hair and light stubble in a civilian denim jacket, holding his closed fist against his chest, soft bright smile, a barracks corridor behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tor_abend": {
-   "prompt": "Wide shot of a German army barracks gate in golden evening sun, a man in a civilian denim jacket with a small bag walking out past the barrier, seen from behind, long shadow",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_kammer",
-   "line": "[soft, warm] Sieben Jahre. Passt in einen Karton.",
-   "acting": "looks down at the blouse in his hands, small smile"
-  },
-  {
-   "id": "02",
-   "kind": "motion",
-   "still": "k_falten",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "Two hands fold the camouflage field blouse carefully and smooth the sleeve flat, slow and precise"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_stube_alt",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Tag 1. Damals."
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_jung",
-   "line": "[high-pitched, panicking] Wo ist denn hier vorne?",
-   "acting": "spins his head left and right, helmet wobbles"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[shouting] Da, wo ich stehe, Brandt.",
-   "acting": "points at the ground in front of him, strict"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_kameraden",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Dazwischen: die besten Leute."
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_karton",
-   "sec": 1.3,
-   "zoom": "in"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_kammer",
-   "line": "[quiet, warm] So. Das war alles.",
-   "acting": "exhales, nods once"
-  },
-  {
-   "id": "09",
-   "kind": "motion",
-   "still": "k_namensband",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "Fingers pause over the folded blouse, then peel off the small name tape and close around it"
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_erf_laechelt",
-   "sec": 1.1
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_laechelt",
-   "line": "[soft, bright] Das Namensband bleibt bei mir.",
-   "acting": "presses his fist to his chest, soft smile"
-  },
-  {
-   "id": "12",
-   "kind": "still",
-   "still": "k_tor_abend",
-   "sec": 1.5,
-   "zoom": "out"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_laechelt",
-   "line": "[warm, cheerful] Ehemalige. Was habt ihr behalten?",
-   "acting": "looks into the camera, lifts his fist slightly"
-  }
- ],
- "endcard": {
-  "still": "k_tor_abend",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_kammer",
+      "line": "[soft, warm] Sieben Jahre. Passt in einen Karton.",
+      "acting": "looks down at the blouse in his hands, small smile"
+    },
+    {
+      "id": "02",
+      "kind": "motion",
+      "still": "k_falten",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "Two hands fold the camouflage field blouse carefully and smooth the sleeve flat, slow and precise"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_stube_alt",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Tag 1. Damals."
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_jung",
+      "line": "[high-pitched, panicking] Wo ist denn hier vorne?",
+      "acting": "spins his head left and right, helmet wobbles"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[shouting] Da, wo ich stehe, Brandt.",
+      "acting": "points at the ground in front of him, strict"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_kameraden",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Dazwischen: die besten Leute."
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_karton",
+      "sec": 1.3,
+      "zoom": "in"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_kammer",
+      "line": "[quiet, warm] So. Das war alles.",
+      "acting": "exhales, nods once"
+    },
+    {
+      "id": "09",
+      "kind": "motion",
+      "still": "k_namensband",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "Fingers pause over the folded blouse, then peel off the small name tape and close around it"
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_erf_laechelt",
+      "sec": 1.1
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_laechelt",
+      "line": "[soft, bright] Das Namensband bleibt bei mir.",
+      "acting": "presses his fist to his chest, soft smile"
+    },
+    {
+      "id": "12",
+      "kind": "still",
+      "still": "k_tor_abend",
+      "sec": 1.5,
+      "zoom": "out"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_laechelt",
+      "line": "[warm, cheerful] Ehemalige. Was habt ihr behalten?",
+      "acting": "looks into the camera, lifts his fist slightly"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "090",
-  "original_titel": "Das letzte Mal in Uniform",
-  "kategorie": "G",
-  "format": "Emotionale Story",
-  "ziel": "Emotion",
-  "logline": "Ein Stabsunteroffizier faltet am letzten Diensttag seine Feldbluse, und in kurzen Rückblenden sieht man seinen ersten Tag und seine Kameraden. Die Bluse geht in den Karton, das Namensband nimmt er mit.",
-  "wissenskern": "Perspektivwechsel: Die Uniform gibt man ab, die Jahre und die Menschen nimmt man mit.",
-  "cta": "Check, Link in der Bio (nur Endcard)",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Ablauf der Abgabe in der Bekleidungskammer und das Mitnehmen des Namensbands von Daniel bestätigen lassen. Abzeichen Stabsunteroffizier im Bild prüfen.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Der letzte Tag in Uniform. Ehemalige, was habt ihr behalten?",
-  "aenderung": "Auf zehn Bilder verdichtet, die Rückblende bekommt einen lauten Lacher, und das Namensband ist das stille Schlussbild."
- }
+  "endcard": {
+    "still": "k_tor_abend",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "090",
+    "original_titel": "Das letzte Mal in Uniform",
+    "kategorie": "G",
+    "format": "Emotionale Story",
+    "ziel": "Emotion",
+    "logline": "Ein Stabsunteroffizier faltet am letzten Diensttag seine Feldbluse, und in kurzen Rückblenden sieht man seinen ersten Tag und seine Kameraden. Die Bluse geht in den Karton, das Namensband nimmt er mit.",
+    "wissenskern": "Perspektivwechsel: Die Uniform gibt man ab, die Jahre und die Menschen nimmt man mit.",
+    "cta": "Check, Link in der Bio (nur Endcard)",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Ablauf der Abgabe in der Bekleidungskammer und das Mitnehmen des Namensbands von Daniel bestätigen lassen. Abzeichen Stabsunteroffizier im Bild prüfen.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Der letzte Tag in Uniform. Ehemalige, was habt ihr behalten?",
+    "aenderung": "Auf zehn Bilder verdichtet, die Rückblende bekommt einen lauten Lacher, und das Namensband ist das stille Schlussbild."
+  }
 }

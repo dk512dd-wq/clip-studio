@@ -1,218 +1,218 @@
 {
- "id": "e051",
- "title": "Das erste Gehalt hält vier Tage",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
-   "soldier": true
+  "id": "e051",
+  "title": "Das erste Gehalt hält vier Tage",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+      "soldier": true
+    },
+    "entspannter": {
+      "voice": "entspannter",
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+      "soldier": true
+    }
   },
-  "entspannter": {
-   "voice": "entspannter",
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_rekrut_handy": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding his smartphone high above his head like a trophy, screen turned away, no readable text, ecstatic sparkling eyes, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_handy": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding his smartphone high above his head like a trophy, screen turned away, no readable text, ecstatic sparkling eyes, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kauf1": {
+      "prompt": "Close-up of two hands unboxing a brand new smartphone from a plain white box on a bunk bed, shiny protective foil, no logos, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kauf2": {
+      "prompt": "Close-up of a plain game console box without logos squeezed into a narrow grey army locker between folded Flecktarn uniforms, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kauf3": {
+      "prompt": "Close-up of a pair of bright white sneakers without logos standing on a neatly made army bunk bed next to black combat boots, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_stolz": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, sitting between stacked plain shopping boxes, arms crossed like a boss, very pleased with himself, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp": {
+      "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, leaning against a locker with a paper coffee cup, calm amused look, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_automat": {
+      "prompt": "Wide shot of a barracks corridor with a coffee vending machine without logos, the young recruit in Flecktarn uniform standing in front of it with both trouser pockets pulled inside out, neon light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_bitte": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, both empty palms held out, huge pleading puppy eyes, lower lip pushed forward, mouth closed, in a barracks corridor next to a coffee vending machine without logos, neon light, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp_flur": {
+      "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, taking a slow sip from a paper coffee cup, eyebrows raised, totally relaxed, mouth closed, in a barracks corridor next to a coffee vending machine without logos, neon light, only one person in the picture, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_kauf1": {
-   "prompt": "Close-up of two hands unboxing a brand new smartphone from a plain white box on a bunk bed, shiny protective foil, no logos, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kauf2": {
-   "prompt": "Close-up of a plain game console box without logos squeezed into a narrow grey army locker between folded Flecktarn uniforms, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kauf3": {
-   "prompt": "Close-up of a pair of bright white sneakers without logos standing on a neatly made army bunk bed next to black combat boots, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_stolz": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, sitting between stacked plain shopping boxes, arms crossed like a boss, very pleased with himself, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp": {
-   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, leaning against a locker with a paper coffee cup, calm amused look, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window, only one person in the picture, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_automat": {
-   "prompt": "Wide shot of a barracks corridor with a coffee vending machine without logos, the young recruit in Flecktarn uniform standing in front of it with both trouser pockets pulled inside out, neon light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the young recruit has no rank insignia on the shoulder straps, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_bitte": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, both empty palms held out, huge pleading puppy eyes, lower lip pushed forward, mouth closed, in a barracks corridor next to a coffee vending machine without logos, neon light, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp_flur": {
-   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two black diagonal stripes on both shoulder straps, face toward the camera, taking a slow sip from a paper coffee cup, eyebrows raised, totally relaxed, mouth closed, in a barracks corridor next to a coffee vending machine without logos, neon light, only one person in the picture, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_handy",
-   "line": "[excited, loud] Mein erster Sold ist da.",
-   "acting": "jumps, holds the phone up, beaming"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_kauf1",
-   "sec": 1.0,
-   "zoom": "crash",
-   "sub": "Tag 1: neues Handy"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_kauf2",
-   "sec": 1.0,
-   "zoom": "crash",
-   "sub": "Tag 2: Konsole"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_kauf3",
-   "sec": 1.0,
-   "zoom": "crash",
-   "sub": "Tag 3: Sneaker"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_stolz",
-   "line": "[smug] Tag vier. Ich bin Geschäftsmann.",
-   "acting": "arms crossed, nods slowly like a boss"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp",
-   "line": "[deadpan] Du bist Kunde.",
-   "acting": "dry, lifts his cup an inch"
-  },
-  {
-   "id": "07",
-   "kind": "motion",
-   "still": "k_automat",
-   "sec": 3.5,
-   "use": 2.8,
-   "prompt": "The recruit pats all his pockets one after another in front of the vending machine, turns them inside out, a single button falls to the floor, he looks at the machine longingly"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bitte",
-   "line": "[high-pitched, pleading] Tag fünf. Leihst du mir Kaffeegeld?",
-   "acting": "pleading, holds out both palms, puppy eyes"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_flur",
-   "line": "[deadpan] Frag deine Konsole.",
-   "acting": "slow sip, does not move otherwise"
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_rekrut_bitte",
-   "sec": 1.1
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_flur",
-   "line": "[cheerful, calm] Erst was zur Seite. Dann Spielzeug.",
-   "acting": "friendly, taps his chest pocket, then points at him"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bitte",
-   "line": "[deadpan, tiny voice] Die Konsole sagt, sie ist blank.",
-   "acting": "tiny voice, stares into the distance"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_flur",
-   "line": "[amused] Wer ist bei euch am Fünften pleite?",
-   "acting": "grins into the camera, raises his cup"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bitte",
-   "line": "[cheerful, to camera] Sold im Griff? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_automat",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_handy",
+      "line": "[excited, loud] Mein erster Sold ist da.",
+      "acting": "jumps, holds the phone up, beaming"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_kauf1",
+      "sec": 1.0,
+      "zoom": "crash",
+      "sub": "Tag 1: neues Handy"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_kauf2",
+      "sec": 1.0,
+      "zoom": "crash",
+      "sub": "Tag 2: Konsole"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_kauf3",
+      "sec": 1.0,
+      "zoom": "crash",
+      "sub": "Tag 3: Sneaker"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_stolz",
+      "line": "[smug] Tag vier. Ich bin Geschäftsmann.",
+      "acting": "arms crossed, nods slowly like a boss"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp",
+      "line": "[deadpan] Du bist Kunde.",
+      "acting": "dry, lifts his cup an inch"
+    },
+    {
+      "id": "07",
+      "kind": "motion",
+      "still": "k_automat",
+      "sec": 3.5,
+      "use": 2.8,
+      "prompt": "The recruit pats all his pockets one after another in front of the vending machine, turns them inside out, a single button falls to the floor, he looks at the machine longingly"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bitte",
+      "line": "[high-pitched, pleading] Tag fünf. Leihst du mir Kaffeegeld?",
+      "acting": "pleading, holds out both palms, puppy eyes"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_flur",
+      "line": "[deadpan] Frag deine Konsole.",
+      "acting": "slow sip, does not move otherwise"
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_rekrut_bitte",
+      "sec": 1.1
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_flur",
+      "line": "[cheerful, calm] Erst was zur Seite. Dann Spielzeug.",
+      "acting": "friendly, taps his chest pocket, then points at him"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bitte",
+      "line": "[deadpan, tiny voice] Die Konsole sagt, sie ist blank.",
+      "acting": "tiny voice, stares into the distance"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_flur",
+      "line": "[amused] Wer ist bei euch am Fünften pleite?",
+      "acting": "grins into the camera, raises his cup"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bitte",
+      "line": "[cheerful, to camera] Sold im Griff? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "051",
-  "original_titel": "Das erste Gehalt hält vier Tage",
-  "kategorie": "D",
-  "format": "Sketch",
-  "ziel": "Unterhaltung",
-  "logline": "Schulz feiert seinen ersten Sold und kauft in drei Tagen Handy, Konsole und Sneaker. Am fünften Tag fragt er am Kaffeeautomaten den entspannten Kameraden nach Kleingeld.",
-  "wissenskern": "Erst einen Teil zur Seite legen, dann Spielzeug kaufen.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [
-   "entspannter"
-  ],
-  "caption": "Der erste Sold ist da. Tag fünf wird spannend. Schick das dem Kameraden, den du meinst.",
-  "aenderung": "Die Einkäufe laufen als drei schnelle Bilder mit Tageszähler, der Entspannte gibt nach der Pointe eine einfache Reihenfolge mit."
- }
+  "endcard": {
+    "still": "k_automat",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "051",
+    "original_titel": "Das erste Gehalt hält vier Tage",
+    "kategorie": "D",
+    "format": "Sketch",
+    "ziel": "Unterhaltung",
+    "logline": "Schulz feiert seinen ersten Sold und kauft in drei Tagen Handy, Konsole und Sneaker. Am fünften Tag fragt er am Kaffeeautomaten den entspannten Kameraden nach Kleingeld.",
+    "wissenskern": "Erst einen Teil zur Seite legen, dann Spielzeug kaufen.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [
+      "entspannter"
+    ],
+    "caption": "Der erste Sold ist da. Tag fünf wird spannend. Schick das dem Kameraden, den du meinst.",
+    "aenderung": "Die Einkäufe laufen als drei schnelle Bilder mit Tageszähler, der Entspannte gibt nach der Pointe eine einfache Reihenfolge mit."
+  }
 }

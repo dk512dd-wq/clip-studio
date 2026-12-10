@@ -1,209 +1,209 @@
 {
- "id": "e084",
- "title": "Der Gruppenchat läuft weiter",
- "hook": "Deine Freunde. Samstagabend. Ohne dich.",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": true,
-   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+  "id": "e084",
+  "title": "Der Gruppenchat läuft weiter",
+  "hook": "Deine Freunde. Samstagabend. Ohne dich.",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": true,
+      "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+    },
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "kumpel": {
+      "voice": "mann_c",
+      "soldier": false,
+      "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
+    }
   },
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "stills": {
+    "k_kumpel_grill": {
+      "prompt": "The blond young man in a black t-shirt standing at a smoking barbecue in a garden at dusk, holding his phone in front of his mouth like a microphone, barbecue tongs in the other hand, big grin, string lights behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_clique": {
+      "prompt": "Wide shot of a garden party at dusk, five young people around a barbecue laughing, string lights, camping chairs, one empty chair in the foreground",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_bett": {
+      "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, lying on a bunk bed in a barracks room in the evening, phone held to his ear, wistful little smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy": {
+      "prompt": "Close-up of a smartphone lying on a grey army blanket, screen glowing softly in a dim barracks room, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_garten_ankunft": {
+      "prompt": "Wide shot of a garden at dusk, a young man in a grey hoodie with a travel bag standing alone at the garden gate in the foreground, a laughing group around a barbecue in the background",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_garten": {
+      "prompt": "The young man in a grey hoodie with a travel bag strap over his shoulder in a garden at dusk, hands in his pockets, awkward unsure smile, string lights behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kumpel_getraenk": {
+      "prompt": "The blond young man in a black t-shirt in a garden at dusk, holding out a cold glass bottle of lemonade toward the camera, warm welcoming grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@kumpel",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_lacht": {
+      "prompt": "The young man in a grey hoodie sitting in a camping chair in a garden at dusk, lemonade bottle in his hand, relieved bright smile, string lights behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "kumpel": {
-   "voice": "mann_c",
-   "soldier": false,
-   "look": "German young man around twenty, blond messy hair, black t-shirt, relaxed amused face"
-  }
- },
- "stills": {
-  "k_kumpel_grill": {
-   "prompt": "The blond young man in a black t-shirt standing at a smoking barbecue in a garden at dusk, holding his phone in front of his mouth like a microphone, barbecue tongs in the other hand, big grin, string lights behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_clique": {
-   "prompt": "Wide shot of a garden party at dusk, five young people around a barbecue laughing, string lights, camping chairs, one empty chair in the foreground",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_bett": {
-   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, lying on a bunk bed in a barracks room in the evening, phone held to his ear, wistful little smile, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handy": {
-   "prompt": "Close-up of a smartphone lying on a grey army blanket, screen glowing softly in a dim barracks room, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_garten_ankunft": {
-   "prompt": "Wide shot of a garden at dusk, a young man in a grey hoodie with a travel bag standing alone at the garden gate in the foreground, a laughing group around a barbecue in the background",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_garten": {
-   "prompt": "The young man in a grey hoodie with a travel bag strap over his shoulder in a garden at dusk, hands in his pockets, awkward unsure smile, string lights behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kumpel_getraenk": {
-   "prompt": "The blond young man in a black t-shirt in a garden at dusk, holding out a cold glass bottle of lemonade toward the camera, warm welcoming grin, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@kumpel",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_lacht": {
-   "prompt": "The young man in a grey hoodie sitting in a camping chair in a garden at dusk, lemonade bottle in his hand, relieved bright smile, string lights behind him, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_grill",
-   "line": "[cheerful, loud] Schulz. Wir grillen. Du fehlst hier.",
-   "acting": "talks into his phone like a microphone, waves the tongs"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_clique",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Samstagabend. Die Clique. Ohne dich."
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bett",
-   "line": "[high-pitched, wistful] Lasst mir eine Wurst übrig.",
-   "acting": "phone at his ear, small sad smile, eyes to the ceiling"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_handy",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Der Chat läuft weiter."
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_garten_ankunft",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The young man with the travel bag stops at the garden gate, the group keeps laughing in the background, he shifts his weight and hesitates"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_rekrut_garten",
-   "line": "[nervous, quiet] Hi. Ich bin wieder da. Kurz.",
-   "acting": "awkward little wave, hands back in his pockets"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_rekrut_garten",
-   "line": "[high-pitched, unsure] Über was lacht ihr eigentlich?",
-   "acting": "looks around, forced smile"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_kumpel_getraenk",
-   "sec": 1.0
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_getraenk",
-   "line": "[warm, cheerful] Setz dich, Bro. Erzähl.",
-   "acting": "pushes the bottle forward, nods toward a chair"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_getraenk",
-   "line": "[excited, curious] Was machen die da mit euch?",
-   "acting": "leans in, eyebrows up, curious grin"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_rekrut_lacht",
-   "line": "[excited, fast] Bro. Ich falte Hemden auf DIN A4.",
-   "acting": "lights up, shows a sheet size with both hands"
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_clique",
-   "sec": 1.0
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "kumpel",
-   "still": "k_kumpel_getraenk",
-   "line": "[laughs, warm] Das will ich sehen. Schickt das euren Jungs.",
-   "acting": "laughs, points at the camera with the bottle"
-  }
- ],
- "endcard": {
-  "still": "k_clique",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_grill",
+      "line": "[cheerful, loud] Schulz. Wir grillen. Du fehlst hier.",
+      "acting": "talks into his phone like a microphone, waves the tongs"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_clique",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Samstagabend. Die Clique. Ohne dich."
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bett",
+      "line": "[high-pitched, wistful] Lasst mir eine Wurst übrig.",
+      "acting": "phone at his ear, small sad smile, eyes to the ceiling"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_handy",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Der Chat läuft weiter."
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_garten_ankunft",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The young man with the travel bag stops at the garden gate, the group keeps laughing in the background, he shifts his weight and hesitates"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_rekrut_garten",
+      "line": "[nervous, quiet] Hi. Ich bin wieder da. Kurz.",
+      "acting": "awkward little wave, hands back in his pockets"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_rekrut_garten",
+      "line": "[high-pitched, unsure] Über was lacht ihr eigentlich?",
+      "acting": "looks around, forced smile"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_kumpel_getraenk",
+      "sec": 1.0
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_getraenk",
+      "line": "[warm, cheerful] Setz dich, Bro. Erzähl.",
+      "acting": "pushes the bottle forward, nods toward a chair"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_getraenk",
+      "line": "[excited, curious] Was machen die da mit euch?",
+      "acting": "leans in, eyebrows up, curious grin"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_rekrut_lacht",
+      "line": "[excited, fast] Bro. Ich falte Hemden auf DIN A4.",
+      "acting": "lights up, shows a sheet size with both hands"
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_clique",
+      "sec": 1.0
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "kumpel",
+      "still": "k_kumpel_getraenk",
+      "line": "[laughs, warm] Das will ich sehen. Schickt das euren Jungs.",
+      "acting": "laughs, points at the camera with the bottle"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "084",
-  "original_titel": "Der Gruppenchat läuft weiter",
-  "kategorie": "G",
-  "format": "Emotionale Story",
-  "ziel": "Emotion",
-  "logline": "Der Rekrut hört auf der Stube die Sprachnachricht vom Grillabend seiner Clique. Am Wochenende steht er kurz fremd am Gartentor, bis sein bester Freund ihm ein Getränk hinhält und fragt.",
-  "wissenskern": "Perspektivwechsel: Freundschaft bleibt, wenn einer fragt und der andere erzählt.",
-  "cta": "Check, Link in der Bio (nur Endcard)",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [],
-  "caption": "Schick das deinen Jungs von zu Hause. Die warten auf deine Geschichten.",
-  "aenderung": "Die Sprachnachricht spricht der Freund sichtbar am Grill ein, und das Ende ist warm: Er öffnet die Tür mit einer einzigen Frage."
- }
+  "endcard": {
+    "still": "k_clique",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "084",
+    "original_titel": "Der Gruppenchat läuft weiter",
+    "kategorie": "G",
+    "format": "Emotionale Story",
+    "ziel": "Emotion",
+    "logline": "Der Rekrut hört auf der Stube die Sprachnachricht vom Grillabend seiner Clique. Am Wochenende steht er kurz fremd am Gartentor, bis sein bester Freund ihm ein Getränk hinhält und fragt.",
+    "wissenskern": "Perspektivwechsel: Freundschaft bleibt, wenn einer fragt und der andere erzählt.",
+    "cta": "Check, Link in der Bio (nur Endcard)",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [],
+    "caption": "Schick das deinen Jungs von zu Hause. Die warten auf deine Geschichten.",
+    "aenderung": "Die Sprachnachricht spricht der Freund sichtbar am Grill ein, und das Ende ist warm: Er öffnet die Tür mit einer einzigen Frage."
+  }
 }

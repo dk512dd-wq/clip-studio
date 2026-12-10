@@ -1,189 +1,189 @@
 {
- "id": "e081",
- "title": "Mama freut sich. Und hat Angst.",
- "hook": "Du zeigst Mama deine Zusage",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": false,
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+  "id": "e081",
+  "title": "Mama freut sich. Und hat Angst.",
+  "hook": "Du zeigst Mama deine Zusage",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": false,
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie"
+    },
+    "mutter": {
+      "voice": "frau_d",
+      "soldier": false,
+      "look": "German mother around fifty, dark curly hair, red cardigan"
+    }
   },
-  "mutter": {
-   "voice": "frau_d",
-   "soldier": false,
-   "look": "German mother around fifty, dark curly hair, red cardigan"
-  }
- },
- "stills": {
-  "k_sohn_brief": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie holding a letter up next to his face, only the blank back of the sheet is visible, beaming with pride with closed lips, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_sohn_brief": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie holding a letter up next to his face, only the blank back of the sheet is visible, beaming with pride with closed lips, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mutter": {
+      "prompt": "the German mother around fifty with dark curly hair in a red cardigan, dish towel over her shoulder, both hands on her cheeks, wide proud smile with closed lips, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_umarmung": {
+      "prompt": "Wide shot of the German mother around fifty with dark curly hair in a red cardigan hugging her tall son tightly, standing on her toes, her son is the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie and grins over her shoulder, cosy German family kitchen, warm afternoon light, no readable text",
+      "refs": [
+        "@mutter",
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mutter_allein": {
+      "prompt": "Medium shot of the German mother around fifty with dark curly hair in a red cardigan alone at the kitchen counter, her smile fading, one hand resting on a letter with blurred grey lines on the table, eyes lowered, cosy German family kitchen, quiet soft light, no readable text",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_brief": {
+      "prompt": "Close-up of an official letter with only blurred grey lines lying on a wooden kitchen table next to a half full coffee cup, a woman's hand in a red cardigan sleeve resting on the paper, quiet soft light, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_sohn_tuer": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie leaning in the kitchen doorway, one hand on the door frame, gentle understanding look, soft smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_mutter_feucht": {
+      "prompt": "the German mother around fifty with dark curly hair in a red cardigan, eyes shiny with tears, brave little smile, dish towel pressed to her chest with one hand, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
+      "refs": [
+        "@mutter",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_mutter": {
-   "prompt": "the German mother around fifty with dark curly hair in a red cardigan, dish towel over her shoulder, both hands on her cheeks, wide proud smile with closed lips, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_umarmung": {
-   "prompt": "Wide shot of the German mother around fifty with dark curly hair in a red cardigan hugging her tall son tightly, standing on her toes, her son is the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie and grins over her shoulder, cosy German family kitchen, warm afternoon light, no readable text",
-   "refs": [
-    "@mutter",
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mutter_allein": {
-   "prompt": "Medium shot of the German mother around fifty with dark curly hair in a red cardigan alone at the kitchen counter, her smile fading, one hand resting on a letter with blurred grey lines on the table, eyes lowered, cosy German family kitchen, quiet soft light, no readable text",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_brief": {
-   "prompt": "Close-up of an official letter with only blurred grey lines lying on a wooden kitchen table next to a half full coffee cup, a woman's hand in a red cardigan sleeve resting on the paper, quiet soft light, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_sohn_tuer": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie leaning in the kitchen doorway, one hand on the door frame, gentle understanding look, soft smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_mutter_feucht": {
-   "prompt": "the German mother around fifty with dark curly hair in a red cardigan, eyes shiny with tears, brave little smile, dish towel pressed to her chest with one hand, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, cosy German family kitchen, warm afternoon light, no readable text",
-   "refs": [
-    "@mutter",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_sohn_brief",
-   "line": "[excited, high-pitched] Mama. Ich hab die Zusage.",
-   "acting": "beaming, waves the letter next to his face"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter",
-   "line": "[cheerful, warm, bright] Ach Junge. Ich bin so stolz.",
-   "acting": "hands on her cheeks, wide smile, nods quickly"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_umarmung",
-   "sec": 1.4,
-   "zoom": "in"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_sohn_brief",
-   "line": "[cheerful, fast] Ich ruf sofort Opa an.",
-   "acting": "bouncing with joy, already turning away"
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_mutter_allein",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The mother's smile slowly fades, she looks down at the letter on the table and breathes out, her hand strokes the paper once"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_brief",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Sie freut sich. Und hat Angst."
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_sohn_tuer",
-   "line": "[soft, warm] Mama. Ich weiß, dass du Angst hast.",
-   "acting": "leans in the doorway, gentle look, small nod"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_mutter_feucht",
-   "sec": 1.1
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_feucht",
-   "line": "[soft, trembling, smiling] Ich? Quatsch. Nur ein kleines bisschen.",
-   "acting": "blinks tears away, tiny brave laugh, presses the towel to her chest"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_sohn_tuer",
-   "line": "[soft, warm, bright] Ich ruf jeden Sonntag an. Versprochen.",
-   "acting": "sincere, hand on his heart, warm smile"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "mutter",
-   "still": "k_mutter_feucht",
-   "line": "[warm, teasing] Um elf. Und zieh dir was Warmes an.",
-   "acting": "raises a finger playfully, smiles through tears"
-  },
-  {
-   "id": "12",
-   "kind": "still",
-   "still": "k_umarmung",
-   "sec": 1.5,
-   "zoom": "out"
-  }
- ],
- "endcard": {
-  "still": "k_umarmung",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_sohn_brief",
+      "line": "[excited, high-pitched] Mama. Ich hab die Zusage.",
+      "acting": "beaming, waves the letter next to his face"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter",
+      "line": "[cheerful, warm, bright] Ach Junge. Ich bin so stolz.",
+      "acting": "hands on her cheeks, wide smile, nods quickly"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_umarmung",
+      "sec": 1.4,
+      "zoom": "in"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_sohn_brief",
+      "line": "[cheerful, fast] Ich ruf sofort Opa an.",
+      "acting": "bouncing with joy, already turning away"
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_mutter_allein",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The mother's smile slowly fades, she looks down at the letter on the table and breathes out, her hand strokes the paper once"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_brief",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Sie freut sich. Und hat Angst."
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_sohn_tuer",
+      "line": "[soft, warm] Mama. Ich weiß, dass du Angst hast.",
+      "acting": "leans in the doorway, gentle look, small nod"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_mutter_feucht",
+      "sec": 1.1
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_feucht",
+      "line": "[soft, trembling, smiling] Ich? Quatsch. Nur ein kleines bisschen.",
+      "acting": "blinks tears away, tiny brave laugh, presses the towel to her chest"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_sohn_tuer",
+      "line": "[soft, warm, bright] Ich ruf jeden Sonntag an. Versprochen.",
+      "acting": "sincere, hand on his heart, warm smile"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "mutter",
+      "still": "k_mutter_feucht",
+      "line": "[warm, teasing] Um elf. Und zieh dir was Warmes an.",
+      "acting": "raises a finger playfully, smiles through tears"
+    },
+    {
+      "id": "12",
+      "kind": "still",
+      "still": "k_umarmung",
+      "sec": 1.5,
+      "zoom": "out"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "081",
-  "original_titel": "Mama freut sich. Und hat Angst.",
-  "kategorie": "G",
-  "format": "Emotionale Story",
-  "ziel": "Emotion",
-  "logline": "Der Sohn platzt mit der Zusage in die Küche und die Mutter sagt alles Richtige. Als er kurz weg ist, sieht man ihre Sorge, und er kommt zurück mit einem Versprechen.",
-  "wissenskern": "Perspektivwechsel: Eltern können stolz sein und zugleich Angst haben. Ein fester Anruf am Sonntag hilft beiden.",
-  "cta": "Check, Link in der Bio (nur Endcard)",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [],
-  "caption": "Sie freut sich. Und sie hat Angst. Beides stimmt.",
-  "aenderung": "Der stille Moment der Mutter ist jetzt ein eigenes Bild, und das Sonntagsversprechen bekommt eine liebevolle Pointe von ihr."
- }
+  "endcard": {
+    "still": "k_umarmung",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "081",
+    "original_titel": "Mama freut sich. Und hat Angst.",
+    "kategorie": "G",
+    "format": "Emotionale Story",
+    "ziel": "Emotion",
+    "logline": "Der Sohn platzt mit der Zusage in die Küche und die Mutter sagt alles Richtige. Als er kurz weg ist, sieht man ihre Sorge, und er kommt zurück mit einem Versprechen.",
+    "wissenskern": "Perspektivwechsel: Eltern können stolz sein und zugleich Angst haben. Ein fester Anruf am Sonntag hilft beiden.",
+    "cta": "Check, Link in der Bio (nur Endcard)",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [],
+    "caption": "Sie freut sich. Und sie hat Angst. Beides stimmt.",
+    "aenderung": "Der stille Moment der Mutter ist jetzt ein eigenes Bild, und das Sonntagsversprechen bekommt eine liebevolle Pointe von ihr."
+  }
 }

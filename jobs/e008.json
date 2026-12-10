@@ -1,214 +1,214 @@
 {
- "id": "e008",
- "title": "Fünf Taschenlampen, null Kugelschreiber",
- "hook": "Großeinkauf für die Grundausbildung?",
- "hook_sec": 3.5,
- "cast": {
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
+  "id": "e008",
+  "title": "Fünf Taschenlampen, null Kugelschreiber",
+  "hook": "Großeinkauf für die Grundausbildung?",
+  "hook_sec": 3.5,
+  "cast": {
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_schulz_pakete": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie proudly holding a big black tactical flashlight next to his face like a trophy, shining eyes, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_schulz_pakete": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie proudly holding a big black tactical flashlight next to his face like a trophy, shining eyes, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_zimmer_pakete": {
+      "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie kneeling in the middle of the room between piles of outdoor gear, several flashlights, a compass and camouflage face paint sticks, plain boxes without labels, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_tuer": {
+      "prompt": "the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Stabsunteroffizier shown in black on both shoulder straps: closed braid border (a plain braid line running around the edge of each strap, nothing inside it) leaning in the door frame with his arms loosely crossed, friendly amused smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, door frame of a small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_starr": {
+      "prompt": "Close-up of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie frozen in the middle of his parcels, flashlight still raised, blank stare, one eye twitching slightly, mouth closed, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_packliste": {
+      "prompt": "Close-up of a tidy desk corner: one single sheet of paper with blurred grey lines, a blank identity card, a small yellow vaccination booklet, a plain blank bank card and one plain blue ballpoint pen neatly side by side, soft afternoon daylight, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_wuehlt": {
+      "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie digging head first into a large cardboard box, bubble wrap and flashlights flying through the air behind him, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_lampen": {
+      "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie hugging five different flashlights in his arms, bubble wrap stuck in his hair, sheepish defeated look, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stift": {
+      "prompt": "Close-up of a hand in a Flecktarn camouflage sleeve holding out one plain blue ballpoint pen toward the camera, cardboard boxes blurred in the background, soft afternoon daylight, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_zimmer_pakete": {
-   "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie kneeling in the middle of the room between piles of outdoor gear, several flashlights, a compass and camouflage face paint sticks, plain boxes without labels, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_tuer": {
-   "prompt": "the friendly soldier in his late twenties with short brown hair and light stubble in Flecktarn camouflage uniform (green, brown and black spots) with a small German flag patch (black, red, gold) on the upper arm, rank Stabsunteroffizier shown in black on both shoulder straps: closed braid border (a plain braid line running around the edge of each strap, nothing inside it) leaning in the door frame with his arms loosely crossed, friendly amused smile, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, door frame of a small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_starr": {
-   "prompt": "Close-up of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie frozen in the middle of his parcels, flashlight still raised, blank stare, one eye twitching slightly, mouth closed, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_packliste": {
-   "prompt": "Close-up of a tidy desk corner: one single sheet of paper with blurred grey lines, a blank identity card, a small yellow vaccination booklet, a plain blank bank card and one plain blue ballpoint pen neatly side by side, soft afternoon daylight, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_wuehlt": {
-   "prompt": "Wide shot of the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie digging head first into a large cardboard box, bubble wrap and flashlights flying through the air behind him, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_lampen": {
-   "prompt": "the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, clean-shaven, eager boyish face) in civilian clothes, a plain grey hoodie hugging five different flashlights in his arms, bubble wrap stuck in his hair, sheepish defeated look, exactly one person in the frame, medium close-up from head to chest, face toward the camera, mouth closed, small teenage bedroom full of open cardboard delivery boxes and bubble wrap, soft afternoon daylight from a window, no readable text",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stift": {
-   "prompt": "Close-up of a hand in a Flecktarn camouflage sleeve holding out one plain blue ballpoint pen toward the camera, cardboard boxes blurred in the background, soft afternoon daylight, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_pakete",
-   "line": "[excited, fast] Ich hab alles für die Grundausbildung.",
-   "acting": "excited, shakes the flashlight proudly"
-  },
-  {
-   "id": "02",
-   "kind": "motion",
-   "still": "k_zimmer_pakete",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The young man proudly pulls one flashlight after another out of the boxes and lines them up on the floor in a neat row"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_pakete",
-   "line": "[cheerful, fast] Fünf Taschenlampen. Drei Tarnstifte. Ein Kompass.",
-   "acting": "counts on his fingers with the flashlight, more proud each time"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_tuer",
-   "line": "[bright, amused] Stark. Hast du einen Kugelschreiber?",
-   "acting": "amused, one small nod toward the boxes"
-  },
-  {
-   "id": "05",
-   "kind": "react",
-   "still": "k_schulz_starr",
-   "sec": 1.1
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_pakete",
-   "line": "[high-pitched, squeaky] Einen Kugelschreiber? Für die Bundeswehr?",
-   "acting": "voice cracks, lowers the flashlight slowly"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_tuer",
-   "line": "[cheerful, knowing] Erster Tag. Erstes Formular.",
-   "acting": "knowing smile, writes a signature in the air"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_packliste",
-   "sec": 1.7,
-   "zoom": "in",
-   "sub": "Wichtig: Ausweis, Impfpass, Bankkarte"
-  },
-  {
-   "id": "09",
-   "kind": "motion",
-   "still": "k_schulz_wuehlt",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The young man dives into the big box and throws bubble wrap and flashlights over his shoulder while searching frantically"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_lampen",
-   "line": "[deadpan] Lampe. Lampe. Lampe. Lampe. Lampe.",
-   "acting": "deadpan, looks at each flashlight in his arms one by one"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_tuer",
-   "line": "[bright, fast] Warte auf die Packliste deiner Einheit.",
-   "acting": "warm, calming hand gesture"
-  },
-  {
-   "id": "12",
-   "kind": "still",
-   "still": "k_stift",
-   "sec": 1.3,
-   "zoom": "crash",
-   "sub": "Eine kleine Lampe reicht. Plus Stift."
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz_lampen",
-   "line": "[sheepish, cheerful] Braucht jemand vier Taschenlampen?",
-   "acting": "sheepish grin into the camera, lifts the flashlights slightly"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_tuer",
-   "line": "[cheerful, to camera] Packliste im Griff? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_zimmer_pakete",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_pakete",
+      "line": "[excited, fast] Ich hab alles für die Grundausbildung.",
+      "acting": "excited, shakes the flashlight proudly"
+    },
+    {
+      "id": "02",
+      "kind": "motion",
+      "still": "k_zimmer_pakete",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The young man proudly pulls one flashlight after another out of the boxes and lines them up on the floor in a neat row"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_pakete",
+      "line": "[cheerful, fast] Fünf Taschenlampen. Drei Tarnstifte. Ein Kompass.",
+      "acting": "counts on his fingers with the flashlight, more proud each time"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_tuer",
+      "line": "[bright, amused] Stark. Hast du einen Kugelschreiber?",
+      "acting": "amused, one small nod toward the boxes"
+    },
+    {
+      "id": "05",
+      "kind": "react",
+      "still": "k_schulz_starr",
+      "sec": 1.1
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_pakete",
+      "line": "[high-pitched, squeaky] Einen Kugelschreiber? Für die Bundeswehr?",
+      "acting": "voice cracks, lowers the flashlight slowly"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_tuer",
+      "line": "[cheerful, knowing] Erster Tag. Erstes Formular.",
+      "acting": "knowing smile, writes a signature in the air"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_packliste",
+      "sec": 1.7,
+      "zoom": "in",
+      "sub": "Wichtig: Ausweis, Impfpass, Bankkarte"
+    },
+    {
+      "id": "09",
+      "kind": "motion",
+      "still": "k_schulz_wuehlt",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The young man dives into the big box and throws bubble wrap and flashlights over his shoulder while searching frantically"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_lampen",
+      "line": "[deadpan] Lampe. Lampe. Lampe. Lampe. Lampe.",
+      "acting": "deadpan, looks at each flashlight in his arms one by one"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_tuer",
+      "line": "[bright, fast] Warte auf die Packliste deiner Einheit.",
+      "acting": "warm, calming hand gesture"
+    },
+    {
+      "id": "12",
+      "kind": "still",
+      "still": "k_stift",
+      "sec": 1.3,
+      "zoom": "crash",
+      "sub": "Eine kleine Lampe reicht. Plus Stift."
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_lampen",
+      "line": "[sheepish, cheerful] Braucht jemand vier Taschenlampen?",
+      "acting": "sheepish grin into the camera, lifts the flashlights slightly"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_tuer",
+      "line": "[cheerful, to camera] Packliste im Griff? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "008",
-  "original_titel": "Fünf Taschenlampen, null Kugelschreiber",
-  "kategorie": "A",
-  "format": "Sketch",
-  "ziel": "Wissen",
-  "logline": "Schulz präsentiert stolz seinen Großeinkauf für die Grundausbildung. Der Stabsunteroffizier fragt nur nach einem Kugelschreiber für das erste Formular, und Schulz findet fünf Taschenlampen.",
-  "wissenskern": "Die Packliste deiner Einheit zählt. Aufforderung zum Dienstantritt, Ausweis, Impfpass, Bankkarte und ein Stift sind wichtiger als jede Zusatzausrüstung.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "geprüft",
-  "fakten_hinweis": "Gedeckt durch die offizielle Packliste (eine kleine Taschenlampe, Unterlagen) und das Tipps-PDF (Stift, Notizblock). Details je Einheit verschieden.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Fünf Taschenlampen, drei Tarnstifte, ein Kompass. Und dann fragt einer nach einem Kugelschreiber.",
-  "aenderung": "Der Geldbetrag ist raus, die Pointe hängt jetzt an der echten Packliste und der Kugelschreiber startet als Running Gag der Serie."
- }
+  "endcard": {
+    "still": "k_zimmer_pakete",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "008",
+    "original_titel": "Fünf Taschenlampen, null Kugelschreiber",
+    "kategorie": "A",
+    "format": "Sketch",
+    "ziel": "Wissen",
+    "logline": "Schulz präsentiert stolz seinen Großeinkauf für die Grundausbildung. Der Stabsunteroffizier fragt nur nach einem Kugelschreiber für das erste Formular, und Schulz findet fünf Taschenlampen.",
+    "wissenskern": "Die Packliste deiner Einheit zählt. Aufforderung zum Dienstantritt, Ausweis, Impfpass, Bankkarte und ein Stift sind wichtiger als jede Zusatzausrüstung.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "geprüft",
+    "fakten_hinweis": "Gedeckt durch die offizielle Packliste (eine kleine Taschenlampe, Unterlagen) und das Tipps-PDF (Stift, Notizblock). Details je Einheit verschieden.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Fünf Taschenlampen, drei Tarnstifte, ein Kompass. Und dann fragt einer nach einem Kugelschreiber.",
+    "aenderung": "Der Geldbetrag ist raus, die Pointe hängt jetzt an der echten Packliste und der Kugelschreiber startet als Running Gag der Serie."
+  }
 }

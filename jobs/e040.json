@@ -1,223 +1,223 @@
 {
- "id": "e040",
- "title": "Vier, die sich zivil nie getroffen hätten",
- "hook": "Diese vier wären nie Freunde geworden",
- "hook_sec": 3.5,
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
-   "soldier": true,
-   "ref": "rekrut.png"
+  "id": "e040",
+  "title": "Vier, die sich zivil nie getroffen hätten",
+  "hook": "Diese vier wären nie Freunde geworden",
+  "hook_sec": 3.5,
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference image, nineteen, slim, nervous motivated face",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "gymtyp": {
+      "voice": "held",
+      "look": "German recruit around twenty one, very muscular, buzz cut, square jaw, shy eyes",
+      "soldier": true
+    },
+    "student": {
+      "voice": "skeptiker",
+      "look": "German recruit around twenty three, thin, round glasses, dark wavy hair, ironic half smile",
+      "soldier": true
+    },
+    "dorfkind": {
+      "voice": "mann_c",
+      "look": "German recruit around nineteen, sturdy, sandy hair, red cheeks, big open grin",
+      "soldier": true
+    }
   },
-  "gymtyp": {
-   "voice": "held",
-   "look": "German recruit around twenty one, very muscular, buzz cut, square jaw, shy eyes",
-   "soldier": true
+  "stills": {
+    "k_rekrut": {
+      "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on the edge of a bunk bed, shy little wave with one hand, nervous hopeful smile, mouth closed, barracks room, grey daylight",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_still": {
+      "prompt": "Wide shot of a German army barracks room with two bunk beds, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the very muscular recruit with a buzz cut in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the thin recruit with round glasses and dark wavy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the sturdy recruit with sandy hair and red cheeks in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps each sitting alone on a different bed and looking in different directions, awkward silence, unpacked bags on the floor, grey daylight",
+      "refs": [
+        "@rekrut",
+        "@gymtyp",
+        "@student",
+        "@dorfkind",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_gym": {
+      "prompt": "Medium close-up of the very muscular recruit with a buzz cut in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed holding a dumbbell in one hand, shy eyes looking slightly down, stiff posture, mouth closed, barracks room, grey daylight",
+      "refs": [
+        "@gymtyp",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_student": {
+      "prompt": "Medium close-up of the thin recruit with round glasses and dark wavy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed with a thick book on his knees, pushing up his glasses with one finger, ironic half smile, mouth closed, barracks room, grey daylight",
+      "refs": [
+        "@student",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_dorf": {
+      "prompt": "Medium close-up of the sturdy recruit with sandy hair and red cheeks in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed, proudly holding up a smartphone with its screen away from the camera, huge open grin, mouth closed, barracks room, grey daylight",
+      "refs": [
+        "@dorfkind",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vier": {
+      "prompt": "Wide shot of the same barracks room in warm evening light, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the very muscular recruit with a buzz cut in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the thin recruit with round glasses and dark wavy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the sturdy recruit with sandy hair and red cheeks in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps squeezed together on one lower bunk bed, one of them holding a smartphone in the middle, all four leaning in with big closed-lip grins, boots and rucksacks piled on the floor",
+      "refs": [
+        "@rekrut",
+        "@gymtyp",
+        "@student",
+        "@dorfkind",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_laechelt": {
+      "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, soft happy smile, eyes shining a little, shoulder to shoulder with comrades whose uniforms are visible at the edges, mouth closed, warm evening light",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "student": {
-   "voice": "skeptiker",
-   "look": "German recruit around twenty three, thin, round glasses, dark wavy hair, ironic half smile",
-   "soldier": true
-  },
-  "dorfkind": {
-   "voice": "mann_c",
-   "look": "German recruit around nineteen, sturdy, sandy hair, red cheeks, big open grin",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_rekrut": {
-   "prompt": "Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on the edge of a bunk bed, shy little wave with one hand, nervous hopeful smile, mouth closed, barracks room, grey daylight",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_still": {
-   "prompt": "Wide shot of a German army barracks room with two bunk beds, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the very muscular recruit with a buzz cut in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the thin recruit with round glasses and dark wavy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the sturdy recruit with sandy hair and red cheeks in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps each sitting alone on a different bed and looking in different directions, awkward silence, unpacked bags on the floor, grey daylight",
-   "refs": [
-    "@rekrut",
-    "@gymtyp",
-    "@student",
-    "@dorfkind",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_gym": {
-   "prompt": "Medium close-up of the very muscular recruit with a buzz cut in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed holding a dumbbell in one hand, shy eyes looking slightly down, stiff posture, mouth closed, barracks room, grey daylight",
-   "refs": [
-    "@gymtyp",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_student": {
-   "prompt": "Medium close-up of the thin recruit with round glasses and dark wavy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed with a thick book on his knees, pushing up his glasses with one finger, ironic half smile, mouth closed, barracks room, grey daylight",
-   "refs": [
-    "@student",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_dorf": {
-   "prompt": "Medium close-up of the sturdy recruit with sandy hair and red cheeks in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, sitting on a bunk bed, proudly holding up a smartphone with its screen away from the camera, huge open grin, mouth closed, barracks room, grey daylight",
-   "refs": [
-    "@dorfkind",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_vier": {
-   "prompt": "Wide shot of the same barracks room in warm evening light, the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the very muscular recruit with a buzz cut in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, the thin recruit with round glasses and dark wavy hair in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps and the sturdy recruit with sandy hair and red cheeks in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps squeezed together on one lower bunk bed, one of them holding a smartphone in the middle, all four leaning in with big closed-lip grins, boots and rucksacks piled on the floor",
-   "refs": [
-    "@rekrut",
-    "@gymtyp",
-    "@student",
-    "@dorfkind",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_laechelt": {
-   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, soft happy smile, eyes shining a little, shoulder to shoulder with comrades whose uniforms are visible at the edges, mouth closed, warm evening light",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[nervous, high-pitched] Hi. Ich bin Schulz. Ich zocke.",
-   "acting": "shy wave, nervous smile"
-  },
-  {
-   "id": "02",
-   "kind": "react",
-   "still": "k_still",
-   "sec": 1.2
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "gymtyp",
-   "still": "k_gym",
-   "line": "[deep, flat] Ich trainiere.",
-   "acting": "stiff, lifts the dumbbell a few centimetres"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "student",
-   "still": "k_student",
-   "line": "[dry, sarcastic] Vier Semester Philosophie. Lange Geschichte.",
-   "acting": "pushes up his glasses, ironic half smile"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "dorfkind",
-   "still": "k_dorf",
-   "line": "[cheerful, loud] Ich hab einen Traktor.",
-   "acting": "beaming, holds the phone up higher"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_still",
-   "sec": 1.3,
-   "zoom": "in",
-   "sub": "Tag 1: Stille"
-  },
-  {
-   "id": "07",
-   "kind": "motion",
-   "still": "k_still",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "Time passes quickly, light sweeps across the room from morning to evening, the four recruits shift closer together from bed to bed and bags disappear into the lockers"
-  },
-  {
-   "id": "08",
-   "kind": "still",
-   "still": "k_vier",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "3 Monate später"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "gymtyp",
-   "still": "k_gym",
-   "line": "[deep, giggling] Zeig nochmal. Den Traktor.",
-   "acting": "giggles shyly, leans sideways"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "student",
-   "still": "k_student",
-   "line": "[warm, amused] Schulz hat mir Zocken beigebracht.",
-   "acting": "amused, closes the book"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "dorfkind",
-   "still": "k_dorf",
-   "line": "[cheerful] Und er mir Philosophie. Bisschen.",
-   "acting": "grins, shows a tiny gap with two fingers"
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_rekrut_laechelt",
-   "sec": 1.0
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[soft, warm] Zivil hätten wir uns nie getroffen. Markier deine Stube.",
-   "acting": "soft smile, looks into the camera, small nod"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "dorfkind",
-   "still": "k_dorf",
-   "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_vier",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[nervous, high-pitched] Hi. Ich bin Schulz. Ich zocke.",
+      "acting": "shy wave, nervous smile"
+    },
+    {
+      "id": "02",
+      "kind": "react",
+      "still": "k_still",
+      "sec": 1.2
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "gymtyp",
+      "still": "k_gym",
+      "line": "[deep, flat] Ich trainiere.",
+      "acting": "stiff, lifts the dumbbell a few centimetres"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "student",
+      "still": "k_student",
+      "line": "[dry, sarcastic] Vier Semester Philosophie. Lange Geschichte.",
+      "acting": "pushes up his glasses, ironic half smile"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "dorfkind",
+      "still": "k_dorf",
+      "line": "[cheerful, loud] Ich hab einen Traktor.",
+      "acting": "beaming, holds the phone up higher"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_still",
+      "sec": 1.3,
+      "zoom": "in",
+      "sub": "Tag 1: Stille"
+    },
+    {
+      "id": "07",
+      "kind": "motion",
+      "still": "k_still",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "Time passes quickly, light sweeps across the room from morning to evening, the four recruits shift closer together from bed to bed and bags disappear into the lockers"
+    },
+    {
+      "id": "08",
+      "kind": "still",
+      "still": "k_vier",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "3 Monate später"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "gymtyp",
+      "still": "k_gym",
+      "line": "[deep, giggling] Zeig nochmal. Den Traktor.",
+      "acting": "giggles shyly, leans sideways"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "student",
+      "still": "k_student",
+      "line": "[warm, amused] Schulz hat mir Zocken beigebracht.",
+      "acting": "amused, closes the book"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "dorfkind",
+      "still": "k_dorf",
+      "line": "[cheerful] Und er mir Philosophie. Bisschen.",
+      "acting": "grins, shows a tiny gap with two fingers"
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_rekrut_laechelt",
+      "sec": 1.0
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[soft, warm] Zivil hätten wir uns nie getroffen. Markier deine Stube.",
+      "acting": "soft smile, looks into the camera, small nod"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "dorfkind",
+      "still": "k_dorf",
+      "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "040",
-  "original_titel": "Vier, die sich zivil nie getroffen hätten",
-  "kategorie": "C",
-  "format": "Emotionale Story",
-  "ziel": "Emotion",
-  "logline": "Gamer, Gym-Typ, Ex-Student und Dorfkind beziehen dieselbe Stube und haben sich am ersten Tag wenig zu sagen. Drei Monate später sitzen sie zu viert auf einem Bett und lachen über dasselbe Video.",
-  "wissenskern": "Perspektivwechsel: Die Stube macht aus vier Fremden Kameraden, die sich zivil nie begegnet wären.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Drei neue Rekruten als einmalige Figuren mit vorhandenen Stimmen (held, skeptiker, mann_c). Falls sie Stammbesetzung werden, eigene Stimmen und Referenzbilder anlegen.",
-  "neue_stimmen": [
-   "skeptiker"
-  ],
-  "caption": "Tag 1: vier Fremde, vier Betten. Drei Monate später: ein Bett, ein Handy. Markier deine Stube.",
-  "aenderung": "Jeder stellt sich mit genau einem Satz vor, der Traktor wird zum Running Gag und der Zeitsprung läuft über ein einziges Stubenbild."
- }
+  "endcard": {
+    "still": "k_vier",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "040",
+    "original_titel": "Vier, die sich zivil nie getroffen hätten",
+    "kategorie": "C",
+    "format": "Emotionale Story",
+    "ziel": "Emotion",
+    "logline": "Gamer, Gym-Typ, Ex-Student und Dorfkind beziehen dieselbe Stube und haben sich am ersten Tag wenig zu sagen. Drei Monate später sitzen sie zu viert auf einem Bett und lachen über dasselbe Video.",
+    "wissenskern": "Perspektivwechsel: Die Stube macht aus vier Fremden Kameraden, die sich zivil nie begegnet wären.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Drei neue Rekruten als einmalige Figuren mit vorhandenen Stimmen (held, skeptiker, mann_c). Falls sie Stammbesetzung werden, eigene Stimmen und Referenzbilder anlegen.",
+    "neue_stimmen": [
+      "skeptiker"
+    ],
+    "caption": "Tag 1: vier Fremde, vier Betten. Drei Monate später: ein Bett, ein Handy. Markier deine Stube.",
+    "aenderung": "Jeder stellt sich mit genau einem Satz vor, der Traktor wird zum Running Gag und der Zeitsprung läuft über ein einziges Stubenbild."
+  }
 }

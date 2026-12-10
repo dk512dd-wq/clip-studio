@@ -1,197 +1,197 @@
 {
- "id": "e024",
- "title": "Mach das später, Junge",
- "cast": {
-  "vater": {
-   "voice": "mann_a",
-   "look": "German man in his fifties, grey hair, polo shirt, skeptical look",
-   "soldier": false
+  "id": "e024",
+  "title": "Mach das später, Junge",
+  "cast": {
+    "vater": {
+      "voice": "mann_a",
+      "look": "German man in his fifties, grey hair, polo shirt, skeptical look",
+      "soldier": false
+    },
+    "schulz_zivil": {
+      "voice": "rekrut",
+      "look": "the same young man as the reference, in civilian clothes, grey hoodie",
+      "soldier": false,
+      "ref": "rekrut.png"
+    }
   },
-  "schulz_zivil": {
-   "voice": "rekrut",
-   "look": "the same young man as the reference, in civilian clothes, grey hoodie",
-   "soldier": false,
-   "ref": "rekrut.png"
-  }
- },
- "stills": {
-  "k_kueche": {
-   "prompt": "Wide shot of a small German family kitchen in the evening, the man in his fifties with grey hair and a polo shirt and the same young man as the reference in civilian clothes, grey hoodie sitting at a wooden kitchen table with two coffee cups and a notepad, warm lamp light above the table",
-   "refs": [
-    "@vater",
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_kueche": {
+      "prompt": "Wide shot of a small German family kitchen in the evening, the man in his fifties with grey hair and a polo shirt and the same young man as the reference in civilian clothes, grey hoodie sitting at a wooden kitchen table with two coffee cups and a notepad, warm lamp light above the table",
+      "refs": [
+        "@vater",
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater": {
+      "prompt": "Medium close-up of the man in his fifties with grey hair and a polo shirt, sitting at a kitchen table with a coffee cup, skeptical look, one hand raised in a calm stop gesture, mouth closed, warm lamp light",
+      "refs": [
+        "@vater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz": {
+      "prompt": "Medium close-up of the same young man as the reference in civilian clothes, grey hoodie, sitting at a kitchen table, leaning forward eagerly with a pen in his hand, bright motivated face, mouth closed, warm lamp light",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schulz_blick": {
+      "prompt": "Close-up of the same young man as the reference in civilian clothes, grey hoodie, slow dry sideways look into the camera, lips pressed together, mouth closed, kitchen in the background",
+      "refs": [
+        "@schulz_zivil",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater_denkt": {
+      "prompt": "Medium close-up of the man in his fifties with grey hair and a polo shirt, scratching the back of his head, puzzled honest frown, eyes looking down at the table, mouth closed, kitchen, warm lamp light",
+      "refs": [
+        "@vater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_block": {
+      "prompt": "Close-up from above of a notepad on a wooden kitchen table with several handwritten scribble lines and a round coffee stain, no readable text, two hands with pens at the edges, warm lamp light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater_weich": {
+      "prompt": "Medium close-up of the man in his fifties with grey hair and a polo shirt, leaning back in his kitchen chair, soft proud smile, holding a pen, mouth closed, warm lamp light",
+      "refs": [
+        "@vater",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_vater": {
-   "prompt": "Medium close-up of the man in his fifties with grey hair and a polo shirt, sitting at a kitchen table with a coffee cup, skeptical look, one hand raised in a calm stop gesture, mouth closed, warm lamp light",
-   "refs": [
-    "@vater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz": {
-   "prompt": "Medium close-up of the same young man as the reference in civilian clothes, grey hoodie, sitting at a kitchen table, leaning forward eagerly with a pen in his hand, bright motivated face, mouth closed, warm lamp light",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schulz_blick": {
-   "prompt": "Close-up of the same young man as the reference in civilian clothes, grey hoodie, slow dry sideways look into the camera, lips pressed together, mouth closed, kitchen in the background",
-   "refs": [
-    "@schulz_zivil",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_vater_denkt": {
-   "prompt": "Medium close-up of the man in his fifties with grey hair and a polo shirt, scratching the back of his head, puzzled honest frown, eyes looking down at the table, mouth closed, kitchen, warm lamp light",
-   "refs": [
-    "@vater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_block": {
-   "prompt": "Close-up from above of a notepad on a wooden kitchen table with several handwritten scribble lines and a round coffee stain, no readable text, two hands with pens at the edges, warm lamp light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_vater_weich": {
-   "prompt": "Medium close-up of the man in his fifties with grey hair and a polo shirt, leaning back in his kitchen chair, soft proud smile, holding a pen, mouth closed, warm lamp light",
-   "refs": [
-    "@vater",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "vater",
-   "still": "k_vater",
-   "line": "[grumbly, loud] Du bist neunzehn. Das hat Zeit.",
-   "acting": "grumbly, calm stop gesture with one hand"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[eager, high-pitched] Papa, ich will es nur verstehen.",
-   "acting": "eager, leans forward, taps the pen on the table"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "vater",
-   "still": "k_vater",
-   "line": "[skeptical] Verstehen kostet am Ende immer Geld.",
-   "acting": "skeptical, wags one finger"
-  },
-  {
-   "id": "04",
-   "kind": "react",
-   "still": "k_schulz_blick",
-   "sec": 1.0
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[fast, lively] Was heißt früh? Was heißt spät?",
-   "acting": "lively, lifts one hand then the other"
-  },
-  {
-   "id": "06",
-   "kind": "still",
-   "still": "k_block",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Frage 1: Was ändert sich mit dem Alter?"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "vater",
-   "still": "k_vater_denkt",
-   "line": "[grumbling, honest] Gute Frage. Weiß ich selbst nicht.",
-   "acting": "scratches his head, honest shrug"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[cheerful] Dann schreiben wir Fragen auf. Zusammen.",
-   "acting": "cheerful, slides the notepad to the middle"
-  },
-  {
-   "id": "09",
-   "kind": "motion",
-   "still": "k_kueche",
-   "sec": 4,
-   "use": 3.0,
-   "prompt": "The father pulls his chair closer, takes the pen out of his son's hand and starts writing on the notepad himself, the son watches and grins"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "vater",
-   "still": "k_vater",
-   "line": "[firm, warm] Unterschrieben wird erst ganz am Ende.",
-   "acting": "firm, taps the table once with his finger"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "vater",
-   "still": "k_vater_weich",
-   "line": "[soft, warm] Hätte ich mit neunzehn auch machen sollen.",
-   "acting": "soft smile, looks at the notepad, small nod"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "schulz_zivil",
-   "still": "k_schulz",
-   "line": "[cheeky, to camera] Zeig das deinen Eltern.",
-   "acting": "cheeky grin into the camera, points the pen at the viewer"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "vater",
-   "still": "k_vater_weich",
-   "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_kueche",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "vater",
+      "still": "k_vater",
+      "line": "[grumbly, loud] Du bist neunzehn. Das hat Zeit.",
+      "acting": "grumbly, calm stop gesture with one hand"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[eager, high-pitched] Papa, ich will es nur verstehen.",
+      "acting": "eager, leans forward, taps the pen on the table"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "vater",
+      "still": "k_vater",
+      "line": "[skeptical] Verstehen kostet am Ende immer Geld.",
+      "acting": "skeptical, wags one finger"
+    },
+    {
+      "id": "04",
+      "kind": "react",
+      "still": "k_schulz_blick",
+      "sec": 1.0
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[fast, lively] Was heißt früh? Was heißt spät?",
+      "acting": "lively, lifts one hand then the other"
+    },
+    {
+      "id": "06",
+      "kind": "still",
+      "still": "k_block",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Frage 1: Was ändert sich mit dem Alter?"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "vater",
+      "still": "k_vater_denkt",
+      "line": "[grumbling, honest] Gute Frage. Weiß ich selbst nicht.",
+      "acting": "scratches his head, honest shrug"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[cheerful] Dann schreiben wir Fragen auf. Zusammen.",
+      "acting": "cheerful, slides the notepad to the middle"
+    },
+    {
+      "id": "09",
+      "kind": "motion",
+      "still": "k_kueche",
+      "sec": 4,
+      "use": 3.0,
+      "prompt": "The father pulls his chair closer, takes the pen out of his son's hand and starts writing on the notepad himself, the son watches and grins"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "vater",
+      "still": "k_vater",
+      "line": "[firm, warm] Unterschrieben wird erst ganz am Ende.",
+      "acting": "firm, taps the table once with his finger"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "vater",
+      "still": "k_vater_weich",
+      "line": "[soft, warm] Hätte ich mit neunzehn auch machen sollen.",
+      "acting": "soft smile, looks at the notepad, small nod"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz",
+      "line": "[cheeky, to camera] Zeig das deinen Eltern.",
+      "acting": "cheeky grin into the camera, points the pen at the viewer"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "vater",
+      "still": "k_vater_weich",
+      "line": "[cheerful, to camera] Finde deins heraus. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "024",
-  "original_titel": "Mach das später, Junge",
-  "kategorie": "B",
-  "format": "Perspektivdialog",
-  "ziel": "Vertrauen",
-  "logline": "Der Vater rät am Küchentisch zum Abwarten, der Sohn will erst verstehen. Am Ende schreiben beide eine Fragenliste, und der Vater nimmt ihm den Stift ab.",
-  "wissenskern": "Früh oder spät ist die zweite Frage. Die erste heißt: verstehen, Fragen aufschreiben, und unterschrieben wird erst am Ende.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Zu Alter und Gesundheitsprüfung steht bewusst nur eine Frage im Bild, keine Aussage. Falls eine Aussage ergänzt wird: allgemein halten und von Daniel abnehmen lassen.",
-  "neue_stimmen": [],
-  "caption": "Papa sagt: Das hat Zeit. Sohn sagt: Ich will es nur verstehen. Beide haben recht.",
-  "aenderung": "Die Aussage zu Alter und Gesundheit ist zur offenen Frage auf dem Block geworden, und der Vater behält mit 'erst am Ende unterschreiben' seinen starken Punkt."
- }
+  "endcard": {
+    "still": "k_kueche",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "024",
+    "original_titel": "Mach das später, Junge",
+    "kategorie": "B",
+    "format": "Perspektivdialog",
+    "ziel": "Vertrauen",
+    "logline": "Der Vater rät am Küchentisch zum Abwarten, der Sohn will erst verstehen. Am Ende schreiben beide eine Fragenliste, und der Vater nimmt ihm den Stift ab.",
+    "wissenskern": "Früh oder spät ist die zweite Frage. Die erste heißt: verstehen, Fragen aufschreiben, und unterschrieben wird erst am Ende.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Zu Alter und Gesundheitsprüfung steht bewusst nur eine Frage im Bild, keine Aussage. Falls eine Aussage ergänzt wird: allgemein halten und von Daniel abnehmen lassen.",
+    "neue_stimmen": [],
+    "caption": "Papa sagt: Das hat Zeit. Sohn sagt: Ich will es nur verstehen. Beide haben recht.",
+    "aenderung": "Die Aussage zu Alter und Gesundheit ist zur offenen Frage auf dem Block geworden, und der Vater behält mit 'erst am Ende unterschreiben' seinen starken Punkt."
+  }
 }

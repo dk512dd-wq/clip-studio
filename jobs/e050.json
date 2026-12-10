@@ -1,222 +1,222 @@
 {
- "id": "e050",
- "title": "Versetzt",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
-   "soldier": true
+  "id": "e050",
+  "title": "Versetzt",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+      "soldier": true
+    },
+    "entspannter": {
+      "voice": "entspannter",
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+      "soldier": true
+    }
   },
-  "entspannter": {
-   "voice": "entspannter",
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_entsp_brief": {
-   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, holding an official letter in one hand, no readable text, grin a little too wide, eyes not quite smiling, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_entsp_brief": {
+      "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, holding an official letter in one hand, no readable text, grin a little too wide, eyes not quite smiling, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, sitting on a bunk bed with a pack of cookies, cheeky grin, pointing with a cookie, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stube": {
+      "prompt": "Wide shot of a barracks room, two soldiers in Flecktarn uniforms laughing together, one sitting on a bunk bed with a pack of cookies, the other packing a big olive duffel bag on the opposite bed, half empty locker, afternoon light",
+      "refs": [
+        "@rekrut",
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_parkplatz": {
+      "prompt": "Wide shot of a barracks parking lot in the evening, two soldiers in Flecktarn uniforms standing silently next to a small grey car without logos with an open trunk, a big olive duffel bag on the ground, low orange sun, long shadows",
+      "refs": [
+        "@rekrut",
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_abend": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, hands in his pockets, looking slightly down, swallowing, a brave small smile, mouth closed, on a barracks parking lot in the evening, low orange sun, long shadows, a small grey car without logos",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_umarmung": {
+      "prompt": "Medium shot of two soldiers in Flecktarn uniforms in a short rough hug next to a small grey car, one slapping the other on the back, faces half hidden, low orange evening sun",
+      "refs": [
+        "@rekrut",
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp_abend": {
+      "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, car key in his raised hand, warm honest smile, eyes a little shiny, mouth closed, on a barracks parking lot in the evening, low orange sun, long shadows, a small grey car without logos",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_auto_weg": {
+      "prompt": "Wide shot of a small grey car without logos driving away down a road outside a barracks gate at sunset, one soldier in Flecktarn uniform standing alone in the foreground seen from behind with one arm raised in a wave",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_rekrut": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, sitting on a bunk bed with a pack of cookies, cheeky grin, pointing with a cookie, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stube": {
-   "prompt": "Wide shot of a barracks room, two soldiers in Flecktarn uniforms laughing together, one sitting on a bunk bed with a pack of cookies, the other packing a big olive duffel bag on the opposite bed, half empty locker, afternoon light",
-   "refs": [
-    "@rekrut",
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_parkplatz": {
-   "prompt": "Wide shot of a barracks parking lot in the evening, two soldiers in Flecktarn uniforms standing silently next to a small grey car without logos with an open trunk, a big olive duffel bag on the ground, low orange sun, long shadows",
-   "refs": [
-    "@rekrut",
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_abend": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, hands in his pockets, looking slightly down, swallowing, a brave small smile, mouth closed, on a barracks parking lot in the evening, low orange sun, long shadows, a small grey car without logos",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_umarmung": {
-   "prompt": "Medium shot of two soldiers in Flecktarn uniforms in a short rough hug next to a small grey car, one slapping the other on the back, faces half hidden, low orange evening sun",
-   "refs": [
-    "@rekrut",
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp_abend": {
-   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, car key in his raised hand, warm honest smile, eyes a little shiny, mouth closed, on a barracks parking lot in the evening, low orange sun, long shadows, a small grey car without logos",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_auto_weg": {
-   "prompt": "Wide shot of a small grey car without logos driving away down a road outside a barracks gate at sunset, one soldier in Flecktarn uniform standing alone in the foreground seen from behind with one arm raised in a wave",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_brief",
-   "line": "[cheerful, a bit forced] Ich werde versetzt. Sechshundert Kilometer.",
-   "acting": "waves the letter, grins too wide"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[high-pitched, joking] Endlich. Dein Bett gehört mir.",
-   "acting": "cheeky, points at the other bed with a cookie"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_brief",
-   "line": "[laughs] Und meine Wecker-Probleme gleich mit.",
-   "acting": "laughs, shrugs"
-  },
-  {
-   "id": "04",
-   "kind": "react",
-   "still": "k_stube",
-   "sec": 1.2
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, fast] Und wer klaut jetzt meine Kekse?",
-   "acting": "holds the cookie pack protectively, grinning"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_brief",
-   "line": "[deadpan] Ich schick dir einen Nachfolger.",
-   "acting": "dry, lazy grin, folds the letter"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_parkplatz",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Abends am Auto"
-  },
-  {
-   "id": "08",
-   "kind": "motion",
-   "still": "k_parkplatz",
-   "sec": 3.5,
-   "use": 3.0,
-   "prompt": "One soldier lifts the duffel bag into the trunk and closes it slowly, then both stand next to the car in silence, looking at the ground, the wind moves their sleeves"
-  },
-  {
-   "id": "09",
-   "kind": "react",
-   "still": "k_rekrut_abend",
-   "sec": 1.2
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_abend",
-   "line": "[soft, warm, quiet] Meld dich, du Vogel.",
-   "acting": "quiet, looks up, small brave smile"
-  },
-  {
-   "id": "11",
-   "kind": "still",
-   "still": "k_umarmung",
-   "sec": 1.8,
-   "zoom": "in"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_abend",
-   "line": "[soft, warm] Jeden Sonntag. Versprochen.",
-   "acting": "warm, nods, lifts the car key in a small salute"
-  },
-  {
-   "id": "13",
-   "kind": "still",
-   "still": "k_auto_weg",
-   "sec": 1.5,
-   "zoom": "out",
-   "sub": "Kameraden bleiben. Auch auf Distanz."
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_abend",
-   "line": "[soft, dry] Seine Kekse hab ich ihm eingepackt.",
-   "acting": "small smile, looks down the road"
-  },
-  {
-   "id": "15",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp_abend",
-   "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_auto_weg",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_brief",
+      "line": "[cheerful, a bit forced] Ich werde versetzt. Sechshundert Kilometer.",
+      "acting": "waves the letter, grins too wide"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[high-pitched, joking] Endlich. Dein Bett gehört mir.",
+      "acting": "cheeky, points at the other bed with a cookie"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_brief",
+      "line": "[laughs] Und meine Wecker-Probleme gleich mit.",
+      "acting": "laughs, shrugs"
+    },
+    {
+      "id": "04",
+      "kind": "react",
+      "still": "k_stube",
+      "sec": 1.2
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, fast] Und wer klaut jetzt meine Kekse?",
+      "acting": "holds the cookie pack protectively, grinning"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_brief",
+      "line": "[deadpan] Ich schick dir einen Nachfolger.",
+      "acting": "dry, lazy grin, folds the letter"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_parkplatz",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Abends am Auto"
+    },
+    {
+      "id": "08",
+      "kind": "motion",
+      "still": "k_parkplatz",
+      "sec": 3.5,
+      "use": 3.0,
+      "prompt": "One soldier lifts the duffel bag into the trunk and closes it slowly, then both stand next to the car in silence, looking at the ground, the wind moves their sleeves"
+    },
+    {
+      "id": "09",
+      "kind": "react",
+      "still": "k_rekrut_abend",
+      "sec": 1.2
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_abend",
+      "line": "[soft, warm, quiet] Meld dich, du Vogel.",
+      "acting": "quiet, looks up, small brave smile"
+    },
+    {
+      "id": "11",
+      "kind": "still",
+      "still": "k_umarmung",
+      "sec": 1.8,
+      "zoom": "in"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_abend",
+      "line": "[soft, warm] Jeden Sonntag. Versprochen.",
+      "acting": "warm, nods, lifts the car key in a small salute"
+    },
+    {
+      "id": "13",
+      "kind": "still",
+      "still": "k_auto_weg",
+      "sec": 1.5,
+      "zoom": "out",
+      "sub": "Kameraden bleiben. Auch auf Distanz."
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_abend",
+      "line": "[soft, dry] Seine Kekse hab ich ihm eingepackt.",
+      "acting": "small smile, looks down the road"
+    },
+    {
+      "id": "15",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp_abend",
+      "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "050",
-  "original_titel": "Versetzt",
-  "kategorie": "C",
-  "format": "Emotionale Story",
-  "ziel": "Emotion",
-  "logline": "Zwei Kameraden erfahren, dass einer an einen anderen Standort kommt, und reißen den ganzen Tag Witze darüber. Abends am Auto wird es still, und aus den Sprüchen wird ein Versprechen.",
-  "wissenskern": "Perspektivwechsel: Hinter den Witzen steckt echte Kameradschaft, und die hält auch über Standorte hinweg.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "",
-  "neue_stimmen": [
-   "entspannter"
-  ],
-  "caption": "Den ganzen Tag Witze. Abends am Auto dann nur ein Satz.",
-  "aenderung": "Der Running Gag mit den Keksen trägt vom Witz bis zum warmen Schlusssatz, die Umarmung bleibt ein stummes Bild."
- }
+  "endcard": {
+    "still": "k_auto_weg",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "050",
+    "original_titel": "Versetzt",
+    "kategorie": "C",
+    "format": "Emotionale Story",
+    "ziel": "Emotion",
+    "logline": "Zwei Kameraden erfahren, dass einer an einen anderen Standort kommt, und reißen den ganzen Tag Witze darüber. Abends am Auto wird es still, und aus den Sprüchen wird ein Versprechen.",
+    "wissenskern": "Perspektivwechsel: Hinter den Witzen steckt echte Kameradschaft, und die hält auch über Standorte hinweg.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "",
+    "neue_stimmen": [
+      "entspannter"
+    ],
+    "caption": "Den ganzen Tag Witze. Abends am Auto dann nur ein Satz.",
+    "aenderung": "Der Running Gag mit den Keksen trägt vom Witz bis zum warmen Schlusssatz, die Umarmung bleibt ein stummes Bild."
+  }
 }

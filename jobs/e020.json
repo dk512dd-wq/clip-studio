@@ -1,225 +1,225 @@
 {
- "id": "e020",
- "title": "Auch der Hauptfeldwebel war mal Rekrut",
- "cast": {
-  "hfw": {
-   "voice": "hfw",
-   "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
-   "soldier": true,
-   "ref": "hfw.png"
+  "id": "e020",
+  "title": "Auch der Hauptfeldwebel war mal Rekrut",
+  "cast": {
+    "hfw": {
+      "voice": "hfw",
+      "look": "the stern German sergeant from the reference, around forty, Flecktarn uniform",
+      "soldier": true,
+      "ref": "hfw.png"
+    },
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "hfw_jung": {
+      "voice": "mann_c",
+      "look": "the same man as the reference but twenty years younger, about twenty, slim, clean shaven, wide nervous eyes, Flecktarn uniform without rank insignia",
+      "soldier": true,
+      "ref": "hfw.png"
+    }
   },
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
-   "soldier": true,
-   "ref": "rekrut.png"
+  "stills": {
+    "k_hfw_platz": {
+      "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, at the edge of an obstacle course on a barracks training ground on a grey morning, arms crossed, sharp strict look, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stolpern": {
+      "prompt": "Wide shot of a muddy obstacle course on a barracks training ground on a grey morning, the young recruit in Flecktarn uniform and helmet running toward a low wooden beam with flailing arms, the stern sergeant watching from the side",
+      "refs": [
+        "@rekrut",
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_boden": {
+      "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on his knees in the mud, helmet crooked, mud on his nose, embarrassed apologetic smile up toward the camera, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hfw_leer": {
+      "prompt": "Close-up of the stern sergeant in Flecktarn uniform, eyes drifting away into the far distance, face suddenly soft and lost in memory, wind moving his collar, mouth closed",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_damals_total": {
+      "prompt": "Flashback shot, slightly desaturated colours: the same muddy obstacle course twenty years earlier, older barracks buildings, a slim young recruit in Flecktarn uniform and helmet running toward the same low wooden beam with flailing arms",
+      "refs": [
+        "@hfw_jung",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_jung_stolpert": {
+      "prompt": "Flashback shot, slightly desaturated colours: the slim young recruit in Flecktarn uniform with a small German flag patch on the upper arm and no rank insignia on the shoulder straps, caught mid stumble over a low wooden beam, arms out, helmet sliding forward",
+      "refs": [
+        "@hfw_jung",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_jung_nah": {
+      "prompt": "Flashback close-up, slightly desaturated colours: the young recruit version of the sergeant in Flecktarn uniform with a small German flag patch on the upper arm and no rank insignia on the shoulder straps, on his knees in the mud, helmet slipped over one eye, mud on his nose, the same embarrassed look, mouth closed",
+      "refs": [
+        "@hfw_jung",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hand": {
+      "prompt": "Close-up of a strong hand in a Flecktarn sleeve reaching down toward a muddy smaller hand in a Flecktarn sleeve reaching up, muddy obstacle course blurred behind, grey morning light",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_steht": {
+      "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing again on the training ground, helmet straight, mud still on his nose, bright encouraged smile behind closed lips, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "hfw_jung": {
-   "voice": "mann_c",
-   "look": "the same man as the reference but twenty years younger, about twenty, slim, clean shaven, wide nervous eyes, Flecktarn uniform without rank insignia",
-   "soldier": true,
-   "ref": "hfw.png"
-  }
- },
- "stills": {
-  "k_hfw_platz": {
-   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Hauptfeldwebel: one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, at the edge of an obstacle course on a barracks training ground on a grey morning, arms crossed, sharp strict look, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stolpern": {
-   "prompt": "Wide shot of a muddy obstacle course on a barracks training ground on a grey morning, the young recruit in Flecktarn uniform and helmet running toward a low wooden beam with flailing arms, the stern sergeant watching from the side",
-   "refs": [
-    "@rekrut",
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_boden": {
-   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, on his knees in the mud, helmet crooked, mud on his nose, embarrassed apologetic smile up toward the camera, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hfw_leer": {
-   "prompt": "Close-up of the stern sergeant in Flecktarn uniform, eyes drifting away into the far distance, face suddenly soft and lost in memory, wind moving his collar, mouth closed",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_damals_total": {
-   "prompt": "Flashback shot, slightly desaturated colours: the same muddy obstacle course twenty years earlier, older barracks buildings, a slim young recruit in Flecktarn uniform and helmet running toward the same low wooden beam with flailing arms",
-   "refs": [
-    "@hfw_jung",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_jung_stolpert": {
-   "prompt": "Flashback shot, slightly desaturated colours: the slim young recruit in Flecktarn uniform with a small German flag patch on the upper arm and no rank insignia on the shoulder straps, caught mid stumble over a low wooden beam, arms out, helmet sliding forward",
-   "refs": [
-    "@hfw_jung",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_jung_nah": {
-   "prompt": "Flashback close-up, slightly desaturated colours: the young recruit version of the sergeant in Flecktarn uniform with a small German flag patch on the upper arm and no rank insignia on the shoulder straps, on his knees in the mud, helmet slipped over one eye, mud on his nose, the same embarrassed look, mouth closed",
-   "refs": [
-    "@hfw_jung",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hand": {
-   "prompt": "Close-up of a strong hand in a Flecktarn sleeve reaching down toward a muddy smaller hand in a Flecktarn sleeve reaching up, muddy obstacle course blurred behind, grey morning light",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_steht": {
-   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing again on the training ground, helmet straight, mud still on his nose, bright encouraged smile behind closed lips, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_platz",
-   "line": "[shouting] Schulz. Füße heben. Beide.",
-   "acting": "loud, points down at the beam"
-  },
-  {
-   "id": "02",
-   "kind": "motion",
-   "still": "k_stolpern",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The recruit runs at the low beam, catches his boot on it, stumbles with windmilling arms and lands on his knees in the mud with a splash"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_boden",
-   "line": "[high-pitched, embarrassed] Der Boden kam sehr plötzlich, Herr Hauptfeldwebel.",
-   "acting": "embarrassed, pushes his helmet up with one muddy finger"
-  },
-  {
-   "id": "04",
-   "kind": "react",
-   "still": "k_hfw_leer",
-   "sec": 1.2
-  },
-  {
-   "id": "05",
-   "kind": "still",
-   "still": "k_damals_total",
-   "sec": 1.5,
-   "zoom": "crash",
-   "sub": "Zwanzig Jahre früher"
-  },
-  {
-   "id": "06",
-   "kind": "motion",
-   "still": "k_jung_stolpert",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The young recruit catches his boot on the beam in exactly the same way, stumbles with windmilling arms and drops to his knees in the mud, his helmet slides over his eyes"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_boden",
-   "line": "[nervous] Herr Hauptfeldwebel? Alles in Ordnung?",
-   "acting": "nervous, waves one muddy hand carefully"
-  },
-  {
-   "id": "08",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_platz",
-   "line": "[deep, calm, dry] Ich kenne den Boden, Schulz.",
-   "acting": "dry, eyes come back from far away"
-  },
-  {
-   "id": "09",
-   "kind": "still",
-   "still": "k_jung_nah",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Rekrut. Später Hauptfeldwebel."
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_boden",
-   "line": "[surprised, bright] Sie sind auch mal gestolpert?",
-   "acting": "eyes light up, leans forward"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_platz",
-   "line": "[deep, calm, dry] Gerücht. Aufstehen. Weitermachen.",
-   "acting": "dry, face strict again, one short nod"
-  },
-  {
-   "id": "12",
-   "kind": "still",
-   "still": "k_hand",
-   "sec": 1.4,
-   "zoom": "in"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_steht",
-   "line": "[cheerful, to camera] Jeder fängt als Rekrut an.",
-   "acting": "encouraged, wipes the mud from his nose, grins into the camera"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw_platz",
-   "line": "[deep, calm, dry, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_hand",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_platz",
+      "line": "[shouting] Schulz. Füße heben. Beide.",
+      "acting": "loud, points down at the beam"
+    },
+    {
+      "id": "02",
+      "kind": "motion",
+      "still": "k_stolpern",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The recruit runs at the low beam, catches his boot on it, stumbles with windmilling arms and lands on his knees in the mud with a splash"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_boden",
+      "line": "[high-pitched, embarrassed] Der Boden kam sehr plötzlich, Herr Hauptfeldwebel.",
+      "acting": "embarrassed, pushes his helmet up with one muddy finger"
+    },
+    {
+      "id": "04",
+      "kind": "react",
+      "still": "k_hfw_leer",
+      "sec": 1.2
+    },
+    {
+      "id": "05",
+      "kind": "still",
+      "still": "k_damals_total",
+      "sec": 1.5,
+      "zoom": "crash",
+      "sub": "Zwanzig Jahre früher"
+    },
+    {
+      "id": "06",
+      "kind": "motion",
+      "still": "k_jung_stolpert",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The young recruit catches his boot on the beam in exactly the same way, stumbles with windmilling arms and drops to his knees in the mud, his helmet slides over his eyes"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_boden",
+      "line": "[nervous] Herr Hauptfeldwebel? Alles in Ordnung?",
+      "acting": "nervous, waves one muddy hand carefully"
+    },
+    {
+      "id": "08",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_platz",
+      "line": "[deep, calm, dry] Ich kenne den Boden, Schulz.",
+      "acting": "dry, eyes come back from far away"
+    },
+    {
+      "id": "09",
+      "kind": "still",
+      "still": "k_jung_nah",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Rekrut. Später Hauptfeldwebel."
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_boden",
+      "line": "[surprised, bright] Sie sind auch mal gestolpert?",
+      "acting": "eyes light up, leans forward"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_platz",
+      "line": "[deep, calm, dry] Gerücht. Aufstehen. Weitermachen.",
+      "acting": "dry, face strict again, one short nod"
+    },
+    {
+      "id": "12",
+      "kind": "still",
+      "still": "k_hand",
+      "sec": 1.4,
+      "zoom": "in"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_steht",
+      "line": "[cheerful, to camera] Jeder fängt als Rekrut an.",
+      "acting": "encouraged, wipes the mud from his nose, grins into the camera"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_platz",
+      "line": "[deep, calm, dry, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "020",
-  "original_titel": "Auch der Hauptfeldwebel war mal Rekrut",
-  "kategorie": "A",
-  "format": "Zeitraffer",
-  "ziel": "Emotion",
-  "logline": "Schulz stolpert über den Balken und der Blick des Hauptfeldwebels geht ins Leere. In der Rückblende stolpert er selbst vor zwanzig Jahren genauso, und in der Gegenwart sagt er nur: Aufstehen. Weitermachen.",
-  "wissenskern": "Perspektivwechsel: Jeder Ausbilder hat selbst als Rekrut angefangen und ist selbst gestolpert. Aufstehen und weitermachen gehört dazu.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Bildprüfung vor dem Dreh: Der junge Hauptfeldwebel trägt Flecktarn mit Schulterklappen ohne Abzeichen, die Rückblende ist nur leicht entsättigt. Die Figur hfw_jung bleibt stumm, die eingetragene Stimme wird nie genutzt.",
-  "neue_stimmen": [],
-  "caption": "Er stolpert über den Balken. Der Hauptfeldwebel kennt den Boden. Seit zwanzig Jahren.",
-  "aenderung": "Die Rückblende wiederholt das Stolpern als fast gleiches Bewegungsbild, der Hauptfeldwebel streitet trocken alles ab und reicht dann wortlos die Hand."
- }
+  "endcard": {
+    "still": "k_hand",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "020",
+    "original_titel": "Auch der Hauptfeldwebel war mal Rekrut",
+    "kategorie": "A",
+    "format": "Zeitraffer",
+    "ziel": "Emotion",
+    "logline": "Schulz stolpert über den Balken und der Blick des Hauptfeldwebels geht ins Leere. In der Rückblende stolpert er selbst vor zwanzig Jahren genauso, und in der Gegenwart sagt er nur: Aufstehen. Weitermachen.",
+    "wissenskern": "Perspektivwechsel: Jeder Ausbilder hat selbst als Rekrut angefangen und ist selbst gestolpert. Aufstehen und weitermachen gehört dazu.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Bildprüfung vor dem Dreh: Der junge Hauptfeldwebel trägt Flecktarn mit Schulterklappen ohne Abzeichen, die Rückblende ist nur leicht entsättigt. Die Figur hfw_jung bleibt stumm, die eingetragene Stimme wird nie genutzt.",
+    "neue_stimmen": [],
+    "caption": "Er stolpert über den Balken. Der Hauptfeldwebel kennt den Boden. Seit zwanzig Jahren.",
+    "aenderung": "Die Rückblende wiederholt das Stolpern als fast gleiches Bewegungsbild, der Hauptfeldwebel streitet trocken alles ab und reicht dann wortlos die Hand."
+  }
 }

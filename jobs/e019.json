@@ -1,207 +1,207 @@
 {
- "id": "e019",
- "title": "Tag vier. Ich will nach Hause",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
-   "soldier": true,
-   "ref": "rekrut.png"
+  "id": "e019",
+  "title": "Tag vier. Ich will nach Hause",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "look": "the young German recruit from the reference, nineteen, slim, eager nervous face, Flecktarn uniform without rank insignia",
+      "soldier": true,
+      "ref": "rekrut.png"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
+      "soldier": true
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_rekrut_bettkante": {
-   "prompt": "Medium close-up of the young recruit in an olive green army t-shirt sitting on the edge of a lower bunk in a dark barracks room at night, shoulders slumped, tired red eyes looking into the camera, a small lamp glowing behind him, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_rekrut_bettkante": {
+      "prompt": "Medium close-up of the young recruit in an olive green army t-shirt sitting on the edge of a lower bunk in a dark barracks room at night, shoulders slumped, tired red eyes looking into the camera, a small lamp glowing behind him, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stube_nacht": {
+      "prompt": "Wide shot of a dark barracks room at night with metal bunk beds and lockers, several recruits asleep under grey blankets, one small figure in an olive green t-shirt sitting awake on a bunk edge with a phone glowing in his hand, moonlight through the window",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_tuer_nacht": {
+      "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, standing in the door of a dark barracks room at night, warm corridor light behind him, gentle attentive look, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stube_zwei": {
+      "prompt": "Wide shot of the dark barracks room at night, the young recruit in an olive green t-shirt on the bunk edge, the soldier in Flecktarn uniform sitting on a wooden stool opposite him at eye level, a single warm lamp between them, sleeping recruits in the background",
+      "refs": [
+        "@rekrut",
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf_hocker": {
+      "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a stool in a dark barracks room, elbows on his knees, hands folded, warm patient look in the lamp light, head to chest, facing the camera, mouth closed",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_denkt_nacht": {
+      "prompt": "Close-up of the young recruit in an olive green t-shirt in warm lamp light, eyes lowered, thinking honestly, lips pressed together, one slow breath, mouth closed",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_fenster_nacht": {
+      "prompt": "Wide shot through a barracks room window at night onto a quiet parade ground with a single street lamp, the faint reflection of two seated figures in the glass, stars above the roofs",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_stube_nacht": {
-   "prompt": "Wide shot of a dark barracks room at night with metal bunk beds and lockers, several recruits asleep under grey blankets, one small figure in an olive green t-shirt sitting awake on a bunk edge with a phone glowing in his hand, moonlight through the window",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_tuer_nacht": {
-   "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, standing in the door of a dark barracks room at night, warm corridor light behind him, gentle attentive look, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stube_zwei": {
-   "prompt": "Wide shot of the dark barracks room at night, the young recruit in an olive green t-shirt on the bunk edge, the soldier in Flecktarn uniform sitting on a wooden stool opposite him at eye level, a single warm lamp between them, sleeping recruits in the background",
-   "refs": [
-    "@rekrut",
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf_hocker": {
-   "prompt": "Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a small German flag patch on the upper arm, rank insignia Stabsunteroffizier: closed braid border on both shoulder straps, sitting on a stool in a dark barracks room, elbows on his knees, hands folded, warm patient look in the lamp light, head to chest, facing the camera, mouth closed",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_denkt_nacht": {
-   "prompt": "Close-up of the young recruit in an olive green t-shirt in warm lamp light, eyes lowered, thinking honestly, lips pressed together, one slow breath, mouth closed",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_fenster_nacht": {
-   "prompt": "Wide shot through a barracks room window at night onto a quiet parade ground with a single street lamp, the faint reflection of two seated figures in the glass, stars above the roofs",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bettkante",
-   "line": "[dramatic whisper, shaky] Tag vier. Ich will nach Hause.",
-   "acting": "whispers, rubs one eye with the back of his hand"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_stube_nacht",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "22:40 Uhr. Alle anderen schlafen."
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_tuer_nacht",
-   "line": "[soft, warm] Schulz. Sie sind ja noch wach.",
-   "acting": "soft, steps half a step into the room"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bettkante",
-   "line": "[high-pitched, shaky] Ich glaub, ich kündige morgen.",
-   "acting": "shaky, stares at his hands"
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_stube_zwei",
-   "sec": 4,
-   "use": 2.8,
-   "prompt": "The soldier quietly pulls a wooden stool over, sits down opposite the recruit at eye level and waits, the recruit slowly looks up"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_hocker",
-   "line": "[soft, warm] Eine Frage. Ist es der Tag?",
-   "acting": "calm, holds up one finger"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_hocker",
-   "line": "[soft, warm] Oder ist es der Beruf?",
-   "acting": "holds up a second finger, waits"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_rekrut_denkt_nacht",
-   "sec": 1.2
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_hocker",
-   "line": "[soft, warm, lively] Beide Antworten sind in Ordnung.",
-   "acting": "opens both hands, small reassuring nod"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bettkante",
-   "line": "[quiet, honest] Heute war es der Tag, glaub ich.",
-   "acting": "honest, tiny crooked smile, shoulders rise a little"
-  },
-  {
-   "id": "11",
-   "kind": "still",
-   "still": "k_fenster_nacht",
-   "sec": 1.5,
-   "zoom": "out",
-   "sub": "Reden hilft. Vertrauensperson fragen."
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_hocker",
-   "line": "[warm, gentle] Schlafen Sie drüber. Morgen entscheiden Sie.",
-   "acting": "gentle, stands up slowly, hand briefly raised"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_bettkante",
-   "line": "[soft, small smile] Ja. Morgen. Danke, Herr Stabsunteroffizier.",
-   "acting": "small tired smile, nods"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf_hocker",
-   "line": "[cheerful, to camera] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_fenster_nacht",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bettkante",
+      "line": "[dramatic whisper, shaky] Tag vier. Ich will nach Hause.",
+      "acting": "whispers, rubs one eye with the back of his hand"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_stube_nacht",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "22:40 Uhr. Alle anderen schlafen."
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_tuer_nacht",
+      "line": "[soft, warm] Schulz. Sie sind ja noch wach.",
+      "acting": "soft, steps half a step into the room"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bettkante",
+      "line": "[high-pitched, shaky] Ich glaub, ich kündige morgen.",
+      "acting": "shaky, stares at his hands"
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_stube_zwei",
+      "sec": 4,
+      "use": 2.8,
+      "prompt": "The soldier quietly pulls a wooden stool over, sits down opposite the recruit at eye level and waits, the recruit slowly looks up"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_hocker",
+      "line": "[soft, warm] Eine Frage. Ist es der Tag?",
+      "acting": "calm, holds up one finger"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_hocker",
+      "line": "[soft, warm] Oder ist es der Beruf?",
+      "acting": "holds up a second finger, waits"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_rekrut_denkt_nacht",
+      "sec": 1.2
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_hocker",
+      "line": "[soft, warm, lively] Beide Antworten sind in Ordnung.",
+      "acting": "opens both hands, small reassuring nod"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bettkante",
+      "line": "[quiet, honest] Heute war es der Tag, glaub ich.",
+      "acting": "honest, tiny crooked smile, shoulders rise a little"
+    },
+    {
+      "id": "11",
+      "kind": "still",
+      "still": "k_fenster_nacht",
+      "sec": 1.5,
+      "zoom": "out",
+      "sub": "Reden hilft. Vertrauensperson fragen."
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_hocker",
+      "line": "[warm, gentle] Schlafen Sie drüber. Morgen entscheiden Sie.",
+      "acting": "gentle, stands up slowly, hand briefly raised"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_bettkante",
+      "line": "[soft, small smile] Ja. Morgen. Danke, Herr Stabsunteroffizier.",
+      "acting": "small tired smile, nods"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_hocker",
+      "line": "[cheerful, to camera] Bereit für die Grundausbildung? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "019",
-  "original_titel": "Ich will hinschmeißen",
-  "kategorie": "A",
-  "format": "Emotionale Story",
-  "ziel": "Emotion",
-  "logline": "Am vierten Abend sitzt Schulz auf der Bettkante und will kündigen. Der Stabsunteroffizier setzt sich dazu, stellt zwei Fragen und sagt, dass beide Antworten in Ordnung sind.",
-  "wissenskern": "Frag dich: Ist es der Tag oder der Beruf? Beide Antworten sind in Ordnung, und reden hilft, bevor du entscheidest.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Das Video nennt bewusst keine Regeln zu Probezeit und Widerruf. Vor dem Dreh prüfen, welche Ansprechstellen genannt werden dürfen (Vertrauensperson, Vorgesetzte, Truppenpsychologie, Militärseelsorge) und ob die Anrede im Zwiegespräch so passt.",
-  "neue_stimmen": [
-   "erfahrener"
-  ],
-  "caption": "Tag vier, 22:40 Uhr. Ist es der Tag oder der Beruf?",
-  "aenderung": "Das Ende bleibt offen, er entscheidet selbst am nächsten Morgen, und der Hinweis auf die Vertrauensperson läuft als ruhige Einblendung."
- }
+  "endcard": {
+    "still": "k_fenster_nacht",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "019",
+    "original_titel": "Ich will hinschmeißen",
+    "kategorie": "A",
+    "format": "Emotionale Story",
+    "ziel": "Emotion",
+    "logline": "Am vierten Abend sitzt Schulz auf der Bettkante und will kündigen. Der Stabsunteroffizier setzt sich dazu, stellt zwei Fragen und sagt, dass beide Antworten in Ordnung sind.",
+    "wissenskern": "Frag dich: Ist es der Tag oder der Beruf? Beide Antworten sind in Ordnung, und reden hilft, bevor du entscheidest.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Das Video nennt bewusst keine Regeln zu Probezeit und Widerruf. Vor dem Dreh prüfen, welche Ansprechstellen genannt werden dürfen (Vertrauensperson, Vorgesetzte, Truppenpsychologie, Militärseelsorge) und ob die Anrede im Zwiegespräch so passt.",
+    "neue_stimmen": [
+      "erfahrener"
+    ],
+    "caption": "Tag vier, 22:40 Uhr. Ist es der Tag oder der Beruf?",
+    "aenderung": "Das Ende bleibt offen, er entscheidet selbst am nächsten Morgen, und der Hinweis auf die Vertrauensperson läuft als ruhige Einblendung."
+  }
 }

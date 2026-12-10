@@ -1,237 +1,237 @@
 {
- "id": "e044",
- "title": "Freiwillige vor",
- "cast": {
-  "oberleutnant": {
-   "voice": "mann_b",
-   "look": "German officer around thirty, short blond hair, energetic smile, Flecktarn uniform, rank Oberleutnant",
-   "soldier": true
+  "id": "e044",
+  "title": "Freiwillige vor",
+  "cast": {
+    "oberleutnant": {
+      "voice": "mann_b",
+      "look": "German officer around thirty, short blond hair, energetic smile, Flecktarn uniform, rank Oberleutnant",
+      "soldier": true
+    },
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+      "soldier": true
+    },
+    "entspannter": {
+      "voice": "entspannter",
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
+      "soldier": true
+    },
+    "skeptiker": {
+      "voice": "skeptiker",
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+      "soldier": true
+    }
   },
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
-   "soldier": true
+  "stills": {
+    "k_olt": {
+      "prompt": "Medium close-up from head to chest of a German officer around thirty with short blond hair and an energetic smile in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberleutnant: two silver stars on both shoulder straps, face toward the camera, hands clapped together in front of his chest, bright expectant look, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@oberleutnant",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_stiefel_reihe": {
+      "prompt": "Wide shot of a row of soldiers in Flecktarn uniforms standing in formation on a parade ground, every single one staring straight down at his own boots with great interest, seen from the front, morning light",
+      "refs": [
+        "@rekrut",
+        "@entspannter",
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp": {
+      "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, head tilted down, eyes glancing sideways, frozen stiff like a statue, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, nervous honest look, shoulders up, biting his lower lip, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_hand": {
+      "prompt": "Medium shot of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing in a row of soldiers who all look at the ground, his right hand halfway raised and trembling, unsure smile, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_blicke": {
+      "prompt": "Medium shot of two soldiers in Flecktarn uniforms, one with longer dark hair and one with a shaved head, both slowly turning their heads to the side with flat deadpan stares at someone off screen, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@entspannter",
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skeptiker": {
+      "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, face toward the camera, arms crossed, flat sarcastic stare, one eyebrow high, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_gruppe_traegt": {
+      "prompt": "Wide shot of a barracks stairwell, three soldiers in Flecktarn uniforms each carrying a tall stack of chairs up the stairs, sweating, the young recruit in front, daylight from a window",
+      "refs": [
+        "@rekrut",
+        "@entspannter",
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_stuhl": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, carrying a stack of two chairs on his shoulder, sweaty forehead, proud glowing smile, mouth closed, in a barracks stairwell, daylight from a window",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "entspannter": {
-   "voice": "entspannter",
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn uniform, rank Obergefreiter",
-   "soldier": true
-  },
-  "skeptiker": {
-   "voice": "skeptiker",
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_olt": {
-   "prompt": "Medium close-up from head to chest of a German officer around thirty with short blond hair and an energetic smile in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberleutnant: two silver stars on both shoulder straps, face toward the camera, hands clapped together in front of his chest, bright expectant look, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@oberleutnant",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_stiefel_reihe": {
-   "prompt": "Wide shot of a row of soldiers in Flecktarn uniforms standing in formation on a parade ground, every single one staring straight down at his own boots with great interest, seen from the front, morning light",
-   "refs": [
-    "@rekrut",
-    "@entspannter",
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp": {
-   "prompt": "Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a sleepy relaxed grin in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Obergefreiter: two diagonal stripes on both shoulder straps, face toward the camera, head tilted down, eyes glancing sideways, frozen stiff like a statue, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, nervous honest look, shoulders up, biting his lower lip, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_hand": {
-   "prompt": "Medium shot of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps standing in a row of soldiers who all look at the ground, his right hand halfway raised and trembling, unsure smile, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_blicke": {
-   "prompt": "Medium shot of two soldiers in Flecktarn uniforms, one with longer dark hair and one with a shaved head, both slowly turning their heads to the side with flat deadpan stares at someone off screen, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@entspannter",
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skeptiker": {
-   "prompt": "Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, face toward the camera, arms crossed, flat sarcastic stare, one eyebrow high, mouth closed, on a German army barracks parade ground in the early morning, pale sky, barracks buildings behind",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_gruppe_traegt": {
-   "prompt": "Wide shot of a barracks stairwell, three soldiers in Flecktarn uniforms each carrying a tall stack of chairs up the stairs, sweating, the young recruit in front, daylight from a window",
-   "refs": [
-    "@rekrut",
-    "@entspannter",
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_stuhl": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, carrying a stack of two chairs on his shoulder, sweaty forehead, proud glowing smile, mouth closed, in a barracks stairwell, daylight from a window",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "oberleutnant",
-   "still": "k_olt",
-   "line": "[cheerful, commanding] Ich brauche einen Freiwilligen.",
-   "acting": "claps his hands once, looks along the row"
-  },
-  {
-   "id": "02",
-   "kind": "still",
-   "still": "k_stiefel_reihe",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Alle prüfen plötzlich ihre Stiefel"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp",
-   "line": "[dramatic whisper] Still halten. Er sieht nur Bewegung.",
-   "acting": "whispers from the corner of his mouth, stays frozen"
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[high-pitched, nervous] Aber einer muss doch.",
-   "acting": "nervous, glances left and right"
-  },
-  {
-   "id": "05",
-   "kind": "motion",
-   "still": "k_hand",
-   "sec": 3.5,
-   "use": 2.8,
-   "prompt": "The recruit slowly raises his trembling hand all the way up while the soldiers next to him keep staring at the ground, one of them slowly closes his eyes"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "oberleutnant",
-   "still": "k_olt",
-   "line": "[excited] Sehr gut, Schulz. Vorbildlich.",
-   "acting": "beams, points at the recruit"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "oberleutnant",
-   "still": "k_olt",
-   "line": "[cheerful, fast] Die ganze Gruppe Schulz kommt mit.",
-   "acting": "sweeping arm gesture over the whole row"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_blicke",
-   "sec": 1.1
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skeptiker",
-   "line": "[deadpan, sarcastic] Danke, Schulz. Wirklich.",
-   "acting": "flat stare, slow single nod"
-  },
-  {
-   "id": "10",
-   "kind": "still",
-   "still": "k_gruppe_traegt",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "Auftrag: 40 Stühle. Dritter Stock."
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_stuhl",
-   "line": "[cheerful, out of breath] Wer sich meldet, lernt mehr.",
-   "acting": "panting, proud, lifts the chairs a bit higher"
-  },
-  {
-   "id": "12",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp",
-   "line": "[deadpan] Wer sich meldet, trägt mehr.",
-   "acting": "dry, eyes half closed, tiny shrug"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_stuhl",
-   "line": "[excited] Meldest du dich oder schaust du weg?",
-   "acting": "looks into the camera, raises his eyebrows"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp",
-   "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_stiefel_reihe",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "oberleutnant",
+      "still": "k_olt",
+      "line": "[cheerful, commanding] Ich brauche einen Freiwilligen.",
+      "acting": "claps his hands once, looks along the row"
+    },
+    {
+      "id": "02",
+      "kind": "still",
+      "still": "k_stiefel_reihe",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Alle prüfen plötzlich ihre Stiefel"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp",
+      "line": "[dramatic whisper] Still halten. Er sieht nur Bewegung.",
+      "acting": "whispers from the corner of his mouth, stays frozen"
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[high-pitched, nervous] Aber einer muss doch.",
+      "acting": "nervous, glances left and right"
+    },
+    {
+      "id": "05",
+      "kind": "motion",
+      "still": "k_hand",
+      "sec": 3.5,
+      "use": 2.8,
+      "prompt": "The recruit slowly raises his trembling hand all the way up while the soldiers next to him keep staring at the ground, one of them slowly closes his eyes"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "oberleutnant",
+      "still": "k_olt",
+      "line": "[excited] Sehr gut, Schulz. Vorbildlich.",
+      "acting": "beams, points at the recruit"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "oberleutnant",
+      "still": "k_olt",
+      "line": "[cheerful, fast] Die ganze Gruppe Schulz kommt mit.",
+      "acting": "sweeping arm gesture over the whole row"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_blicke",
+      "sec": 1.1
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skeptiker",
+      "line": "[deadpan, sarcastic] Danke, Schulz. Wirklich.",
+      "acting": "flat stare, slow single nod"
+    },
+    {
+      "id": "10",
+      "kind": "still",
+      "still": "k_gruppe_traegt",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "Auftrag: 40 Stühle. Dritter Stock."
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_stuhl",
+      "line": "[cheerful, out of breath] Wer sich meldet, lernt mehr.",
+      "acting": "panting, proud, lifts the chairs a bit higher"
+    },
+    {
+      "id": "12",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp",
+      "line": "[deadpan] Wer sich meldet, trägt mehr.",
+      "acting": "dry, eyes half closed, tiny shrug"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_stuhl",
+      "line": "[excited] Meldest du dich oder schaust du weg?",
+      "acting": "looks into the camera, raises his eyebrows"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp",
+      "line": "[cheerful, to camera] Wie bereit bist du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "044",
-  "original_titel": "Freiwillige vor",
-  "kategorie": "C",
-  "format": "Sketch",
-  "ziel": "Unterhaltung",
-  "logline": "Der Zugführer sucht einen Freiwilligen und alle studieren ihre Stiefel. Schulz hebt die Hand, und der Oberleutnant nimmt gleich seine ganze Gruppe mit.",
-  "wissenskern": "Perspektivwechsel: Wer sich meldet, lernt mehr und trägt mehr. Beide Sichtweisen haben einen Punkt.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Dienstgradabzeichen Oberleutnant (zwei silberne Sterne) im fertigen Bild prüfen.",
-  "neue_stimmen": [
-   "skeptiker",
-   "entspannter"
-  ],
-  "caption": "Einer meldet sich, alle tragen. Meldest du dich oder schaust du auf deine Stiefel?",
-  "aenderung": "Der Auftrag wird konkret gezeigt und endet als Unentschieden zwischen Schulz und dem Entspannten."
- }
+  "endcard": {
+    "still": "k_stiefel_reihe",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "044",
+    "original_titel": "Freiwillige vor",
+    "kategorie": "C",
+    "format": "Sketch",
+    "ziel": "Unterhaltung",
+    "logline": "Der Zugführer sucht einen Freiwilligen und alle studieren ihre Stiefel. Schulz hebt die Hand, und der Oberleutnant nimmt gleich seine ganze Gruppe mit.",
+    "wissenskern": "Perspektivwechsel: Wer sich meldet, lernt mehr und trägt mehr. Beide Sichtweisen haben einen Punkt.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Dienstgradabzeichen Oberleutnant (zwei silberne Sterne) im fertigen Bild prüfen.",
+    "neue_stimmen": [
+      "skeptiker",
+      "entspannter"
+    ],
+    "caption": "Einer meldet sich, alle tragen. Meldest du dich oder schaust du auf deine Stiefel?",
+    "aenderung": "Der Auftrag wird konkret gezeigt und endet als Unentschieden zwischen Schulz und dem Entspannten."
+  }
 }

@@ -1,206 +1,206 @@
 {
- "id": "e093",
- "title": "Und was habt ihr davon?",
- "cast": {
-  "skeptiker": {
-   "voice": "skeptiker",
-   "soldier": true,
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps"
+  "id": "e093",
+  "title": "Und was habt ihr davon?",
+  "cast": {
+    "skeptiker": {
+      "voice": "skeptiker",
+      "soldier": true,
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps"
+    },
+    "berater": {
+      "voice": "berater",
+      "soldier": false,
+      "look": "German man around thirty in a navy polo shirt without any logo, short hair, open friendly face, former soldier now in civilian clothes, sitting at a laptop"
+    }
   },
-  "berater": {
-   "voice": "berater",
-   "soldier": false,
-   "look": "German man around thirty in a navy polo shirt without any logo, short hair, open friendly face, former soldier now in civilian clothes, sitting at a laptop"
-  }
- },
- "stills": {
-  "k_skeptiker": {
-   "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, sitting at a small table on a café terrace, arms crossed, one eyebrow raised, sunny afternoon, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
+  "stills": {
+    "k_skeptiker": {
+      "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, sitting at a small table on a café terrace, arms crossed, one eyebrow raised, sunny afternoon, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_berater": {
+      "prompt": "The man around thirty in a navy polo shirt sitting at a small café terrace table behind an open laptop, open hands, friendly direct look, the laptop screen faces away from the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_cafe": {
+      "prompt": "Wide shot of a sunny café terrace, a soldier in Flecktarn uniform with crossed arms and a man in a navy polo shirt sitting opposite each other at a small table with two coffee cups and a laptop, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps, no readable text",
+      "refs": [
+        "@skeptiker",
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_berater_trocken": {
+      "prompt": "The man around thirty in a navy polo shirt leaning back in a café chair, coffee cup in one hand, calm dry honest look, sunny terrace, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
+      "refs": [
+        "@berater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_handy_app": {
+      "prompt": "Close-up of a smartphone lying on a café table next to a coffee cup, the screen shows an abstract app layout with round icons, a progress ring and a checklist shape, no readable text, no logos",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skeptiker_denkt": {
+      "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, at a café table, hand on his chin, eyes narrowed, thinking hard, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skeptiker_handy": {
+      "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, at a café table, holding a smartphone in one hand, reluctant half smile, the screen is turned away from the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "k_berater": {
-   "prompt": "The man around thirty in a navy polo shirt sitting at a small café terrace table behind an open laptop, open hands, friendly direct look, the laptop screen faces away from the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_cafe": {
-   "prompt": "Wide shot of a sunny café terrace, a soldier in Flecktarn uniform with crossed arms and a man in a navy polo shirt sitting opposite each other at a small table with two coffee cups and a laptop, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the soldier with the shaved head is an Oberstabsgefreiter with five black diagonal stripes on both shoulder straps, no readable text",
-   "refs": [
-    "@skeptiker",
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_berater_trocken": {
-   "prompt": "The man around thirty in a navy polo shirt leaning back in a café chair, coffee cup in one hand, calm dry honest look, sunny terrace, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture",
-   "refs": [
-    "@berater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_handy_app": {
-   "prompt": "Close-up of a smartphone lying on a café table next to a coffee cup, the screen shows an abstract app layout with round icons, a progress ring and a checklist shape, no readable text, no logos",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skeptiker_denkt": {
-   "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, at a café table, hand on his chin, eyes narrowed, thinking hard, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skeptiker_handy": {
-   "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, at a café table, holding a smartphone in one hand, reluctant half smile, the screen is turned away from the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skeptiker",
-   "line": "[sarcastic] Kostenlos. Klar. Wo ist der Haken?",
-   "acting": "arms crossed, tilts his head, sarcastic"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_berater",
-   "line": "[cheerful, fast] Gute Frage. Die stellen viel zu wenige.",
-   "acting": "opens his hands, nods approvingly"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skeptiker",
-   "line": "[suspicious] Womit verdient ihr euer Geld?",
-   "acting": "leans forward, taps the table once"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_cafe",
-   "sec": 1.2,
-   "zoom": "in"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_berater_trocken",
-   "line": "[calm, direct] Mit Versicherungsvermittlung.",
-   "acting": "holds eye contact, calm, one small nod"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_berater_trocken",
-   "line": "[warm, dry] Wenn du eine willst.",
-   "acting": "small shrug, sips his coffee"
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_handy_app",
-   "sec": 1.6,
-   "zoom": "in",
-   "sub": "App, Community, Selbstcheck: gratis"
-  },
-  {
-   "id": "08",
-   "kind": "react",
-   "still": "k_skeptiker_denkt",
-   "sec": 1.1
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skeptiker_denkt",
-   "line": "[deadpan] Und wenn ich gar nichts will?",
-   "acting": "narrows his eyes, hand on his chin"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_berater_trocken",
-   "line": "[cheerful, dry] Dann nimm die App. Grüß deine Kameraden.",
-   "acting": "relaxed grin, lifts the cup like a toast"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skeptiker_handy",
-   "line": "[grudging, amused] Ehrliche Antwort. Das ist mal was Neues.",
-   "acting": "reluctant smile, weighs the phone in his hand"
-  },
-  {
-   "id": "12",
-   "kind": "motion",
-   "still": "k_cafe",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The soldier uncrosses his arms and picks up his phone, the man in the polo shirt closes his laptop and sips his coffee"
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "berater",
-   "still": "k_berater",
-   "line": "[cheerful, bright] Fragt uns alles. Ab in die Kommentare.",
-   "acting": "looks into the camera, inviting gesture"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skeptiker_handy",
-   "line": "[cheerful, to camera] Starte gut informiert. Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_cafe",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skeptiker",
+      "line": "[sarcastic] Kostenlos. Klar. Wo ist der Haken?",
+      "acting": "arms crossed, tilts his head, sarcastic"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_berater",
+      "line": "[cheerful, fast] Gute Frage. Die stellen viel zu wenige.",
+      "acting": "opens his hands, nods approvingly"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skeptiker",
+      "line": "[suspicious] Womit verdient ihr euer Geld?",
+      "acting": "leans forward, taps the table once"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_cafe",
+      "sec": 1.2,
+      "zoom": "in"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_berater_trocken",
+      "line": "[calm, direct] Mit Versicherungsvermittlung.",
+      "acting": "holds eye contact, calm, one small nod"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_berater_trocken",
+      "line": "[warm, dry] Wenn du eine willst.",
+      "acting": "small shrug, sips his coffee"
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_handy_app",
+      "sec": 1.6,
+      "zoom": "in",
+      "sub": "App, Community, Selbstcheck: gratis"
+    },
+    {
+      "id": "08",
+      "kind": "react",
+      "still": "k_skeptiker_denkt",
+      "sec": 1.1
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skeptiker_denkt",
+      "line": "[deadpan] Und wenn ich gar nichts will?",
+      "acting": "narrows his eyes, hand on his chin"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_berater_trocken",
+      "line": "[cheerful, dry] Dann nimm die App. Grüß deine Kameraden.",
+      "acting": "relaxed grin, lifts the cup like a toast"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skeptiker_handy",
+      "line": "[grudging, amused] Ehrliche Antwort. Das ist mal was Neues.",
+      "acting": "reluctant smile, weighs the phone in his hand"
+    },
+    {
+      "id": "12",
+      "kind": "motion",
+      "still": "k_cafe",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The soldier uncrosses his arms and picks up his phone, the man in the polo shirt closes his laptop and sips his coffee"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "berater",
+      "still": "k_berater",
+      "line": "[cheerful, bright] Fragt uns alles. Ab in die Kommentare.",
+      "acting": "looks into the camera, inviting gesture"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skeptiker_handy",
+      "line": "[cheerful, to camera] Starte gut informiert. Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "093",
-  "original_titel": "\"Und was habt ihr davon?\"",
-  "kategorie": "H",
-  "format": "Perspektivdialog",
-  "ziel": "Vertrauen",
-  "logline": "Ein skeptischer Oberstabsgefreiter fragt direkt, womit Stubenbuddy Geld verdient. Die Antwort kommt ohne Umweg: mit Versicherungsvermittlung, wenn du eine willst.",
-  "wissenskern": "Stubenbuddy verdient an Versicherungsvermittlung, wenn du eine willst. App, Community und Selbstcheck nutzt du frei.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "offen",
-  "fakten_hinweis": "Intern von Daniel bestätigen lassen: App, Community und Selbstcheck sind ohne Abschluss nutzbar, und wie der Verifizierungsanruf abläuft. Werbekennzeichnung prüfen.",
-  "neue_stimmen": [
-   "skeptiker",
-   "berater"
-  ],
-  "caption": "Womit wir Geld verdienen? Mit Versicherungsvermittlung, wenn du eine willst. Frag uns alles.",
-  "aenderung": "Aus Sicht von Stubenbuddy erzählt, der Skeptiker stellt die Fragen der Kommentarspalte, und die Antwort bleibt kurz und trocken."
- }
+  "endcard": {
+    "still": "k_cafe",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "093",
+    "original_titel": "\"Und was habt ihr davon?\"",
+    "kategorie": "H",
+    "format": "Perspektivdialog",
+    "ziel": "Vertrauen",
+    "logline": "Ein skeptischer Oberstabsgefreiter fragt direkt, womit Stubenbuddy Geld verdient. Die Antwort kommt ohne Umweg: mit Versicherungsvermittlung, wenn du eine willst.",
+    "wissenskern": "Stubenbuddy verdient an Versicherungsvermittlung, wenn du eine willst. App, Community und Selbstcheck nutzt du frei.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "offen",
+    "fakten_hinweis": "Intern von Daniel bestätigen lassen: App, Community und Selbstcheck sind ohne Abschluss nutzbar, und wie der Verifizierungsanruf abläuft. Werbekennzeichnung prüfen.",
+    "neue_stimmen": [
+      "skeptiker",
+      "berater"
+    ],
+    "caption": "Womit wir Geld verdienen? Mit Versicherungsvermittlung, wenn du eine willst. Frag uns alles.",
+    "aenderung": "Aus Sicht von Stubenbuddy erzählt, der Skeptiker stellt die Fragen der Kommentarspalte, und die Antwort bleibt kurz und trocken."
+  }
 }

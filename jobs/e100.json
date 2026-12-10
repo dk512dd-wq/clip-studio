@@ -1,258 +1,258 @@
 {
- "id": "e100",
- "title": "Jeder Soldat hat seine eigene Mission",
- "hook": "Gleiche Uniform. Sechs Missionen.",
- "hook_sec": 3.5,
- "cast": {
-  "hfw": {
-   "voice": "hfw",
-   "ref": "hfw.png",
-   "soldier": true,
-   "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+  "id": "e100",
+  "title": "Jeder Soldat hat seine eigene Mission",
+  "hook": "Gleiche Uniform. Sechs Missionen.",
+  "hook_sec": 3.5,
+  "cast": {
+    "hfw": {
+      "voice": "hfw",
+      "ref": "hfw.png",
+      "soldier": true,
+      "look": "stern German sergeant around forty, Hauptfeldwebel, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps"
+    },
+    "familienvater": {
+      "voice": "familienvater",
+      "soldier": true,
+      "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps"
+    },
+    "erfahrener": {
+      "voice": "erfahrener",
+      "soldier": true,
+      "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps"
+    },
+    "skeptiker": {
+      "voice": "skeptiker",
+      "soldier": true,
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps"
+    },
+    "entspannter": {
+      "voice": "entspannter",
+      "soldier": true,
+      "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two black diagonal stripes on both shoulder straps"
+    },
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "soldier": true,
+      "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
+    },
+    "kameradin": {
+      "voice": "frau_c",
+      "soldier": true,
+      "look": "German female soldier around twenty, brown hair in a braided bun, bright adventurous grin, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one black diagonal stripe on both shoulder straps"
+    }
   },
-  "familienvater": {
-   "voice": "familienvater",
-   "soldier": true,
-   "look": "German soldier in his mid thirties, short dark beard, kind tired eyes, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps"
+  "stills": {
+    "k_hfw": {
+      "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing at attention on a barracks parade ground in morning light, hands behind his back, strict searching look into the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@hfw",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_vater": {
+      "prompt": "The soldier with a short dark beard in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps, standing at attention on a barracks parade ground in morning light, one hand flat on his chest pocket, warm proud eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@familienvater",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_kameradin": {
+      "prompt": "A German female soldier around twenty with a brown braided bun in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one black diagonal stripe on both shoulder straps, standing at attention on a barracks parade ground in morning light, bright adventurous grin, eyes sparkling, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@kameradin",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_antreten": {
+      "prompt": "Wide shot of a barracks parade ground in morning light, six soldiers in Flecktarn uniform lined up in a row at attention, a stern sergeant facing them, long shadows, barracks buildings behind, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the six soldiers in the row from left to right: an Oberfeldwebel with two chevrons pointing up inside a closed braid border, a Gefreiter with one black diagonal stripe, a Stabsunteroffizier with a closed braid border, an Oberstabsgefreiter with five black diagonal stripes, an Obergefreiter with two black diagonal stripes and a young recruit without rank insignia, all on both shoulder straps, the stern sergeant is a Hauptfeldwebel with one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, no readable text",
+      "refs": [
+        "@hfw",
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_erf": {
+      "prompt": "The soldier with short brown hair and light stubble in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps, standing at attention on a barracks parade ground in morning light, confident friendly smile, chin slightly raised, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@erfahrener",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skep": {
+      "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, standing at attention on a barracks parade ground in morning light, one eyebrow raised, dry matter-of-fact look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_entsp": {
+      "prompt": "The soldier with longer dark hair in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two black diagonal stripes on both shoulder straps, standing at attention on a barracks parade ground in morning light, sleepy relaxed grin, head slightly tilted, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@entspannter",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_reihe": {
+      "prompt": "Side view along a row of six soldiers in Flecktarn uniform at attention on a parade ground, the smallest and youngest one at the far end glancing nervously to the side, morning light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, each with real German rank insignia in black on both shoulder straps (diagonal stripes for enlisted ranks, closed braid border for sergeants), the youngest one at the far end without rank insignia, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing at attention on a barracks parade ground in morning light, shoulders slightly raised, honest unsure face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_laechelt": {
+      "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing at attention on a barracks parade ground in morning light, shoulders relaxed, small relieved proud smile, eyes forward, no readable text",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "erfahrener": {
-   "voice": "erfahrener",
-   "soldier": true,
-   "look": "German soldier in his late twenties, short brown hair, light stubble, friendly knowing smile, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps"
-  },
-  "skeptiker": {
-   "voice": "skeptiker",
-   "soldier": true,
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps"
-  },
-  "entspannter": {
-   "voice": "entspannter",
-   "soldier": true,
-   "look": "German soldier around twenty one, longer dark hair under regulation length, sleepy relaxed grin, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two black diagonal stripes on both shoulder straps"
-  },
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "soldier": true,
-   "look": "the young recruit from the reference, nineteen, slim, short brown hair, nervous motivated face, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps"
-  },
-  "kameradin": {
-   "voice": "frau_c",
-   "soldier": true,
-   "look": "German female soldier around twenty, brown hair in a braided bun, bright adventurous grin, Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one black diagonal stripe on both shoulder straps"
-  }
- },
- "stills": {
-  "k_hfw": {
-   "prompt": "The stern sergeant in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, standing at attention on a barracks parade ground in morning light, hands behind his back, strict searching look into the camera, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@hfw",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_vater": {
-   "prompt": "The soldier with a short dark beard in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two chevrons pointing up inside a closed braid border on both shoulder straps, standing at attention on a barracks parade ground in morning light, one hand flat on his chest pocket, warm proud eyes, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@familienvater",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_kameradin": {
-   "prompt": "A German female soldier around twenty with a brown braided bun in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, one black diagonal stripe on both shoulder straps, standing at attention on a barracks parade ground in morning light, bright adventurous grin, eyes sparkling, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@kameradin",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_antreten": {
-   "prompt": "Wide shot of a barracks parade ground in morning light, six soldiers in Flecktarn uniform lined up in a row at attention, a stern sergeant facing them, long shadows, barracks buildings behind, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, the six soldiers in the row from left to right: an Oberfeldwebel with two chevrons pointing up inside a closed braid border, a Gefreiter with one black diagonal stripe, a Stabsunteroffizier with a closed braid border, an Oberstabsgefreiter with five black diagonal stripes, an Obergefreiter with two black diagonal stripes and a young recruit without rank insignia, all on both shoulder straps, the stern sergeant is a Hauptfeldwebel with one double-lined head chevron pointing up inside a closed braid border on both shoulder straps, no readable text",
-   "refs": [
-    "@hfw",
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_erf": {
-   "prompt": "The soldier with short brown hair and light stubble in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, closed braid border on both shoulder straps, standing at attention on a barracks parade ground in morning light, confident friendly smile, chin slightly raised, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@erfahrener",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skep": {
-   "prompt": "The soldier with a shaved head in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, five black diagonal stripes on both shoulder straps, standing at attention on a barracks parade ground in morning light, one eyebrow raised, dry matter-of-fact look, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_entsp": {
-   "prompt": "The soldier with longer dark hair in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, two black diagonal stripes on both shoulder straps, standing at attention on a barracks parade ground in morning light, sleepy relaxed grin, head slightly tilted, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@entspannter",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_reihe": {
-   "prompt": "Side view along a row of six soldiers in Flecktarn uniform at attention on a parade ground, the smallest and youngest one at the far end glancing nervously to the side, morning light, every soldier wears Flecktarn camouflage uniform with a small German flag patch on the upper arm, each with real German rank insignia in black on both shoulder straps (diagonal stripes for enlisted ranks, closed braid border for sergeants), the youngest one at the far end without rank insignia, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut": {
-   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing at attention on a barracks parade ground in morning light, shoulders slightly raised, honest unsure face, medium close-up from head to chest, face toward the camera, mouth closed, only one person in the picture, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_laechelt": {
-   "prompt": "The young recruit in Flecktarn camouflage field uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, standing at attention on a barracks parade ground in morning light, shoulders relaxed, small relieved proud smile, eyes forward, no readable text",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[stern, commanding] Warum sind Sie hier? Einzeln.",
-   "acting": "scans the row from left to right"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "familienvater",
-   "still": "k_vater",
-   "line": "[warm, bright] Für meine zwei Kinder zu Hause.",
-   "acting": "hand on his chest pocket, warm nod"
-  },
-  {
-   "id": "03",
-   "kind": "talk",
-   "who": "kameradin",
-   "still": "k_kameradin",
-   "line": "[excited, fast] Abenteuer. Ich wollte raus aus dem Dorf.",
-   "acting": "eyes sparkle, quick grin"
-  },
-  {
-   "id": "04",
-   "kind": "still",
-   "still": "k_antreten",
-   "sec": 1.4,
-   "zoom": "in",
-   "sub": "Sechs Soldaten. Sechs Gründe."
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "erfahrener",
-   "still": "k_erf",
-   "line": "[cheerful, fast] Karriere. Ich will Feldwebel werden.",
-   "acting": "chin up, confident smile"
-  },
-  {
-   "id": "06",
-   "kind": "talk",
-   "who": "skeptiker",
-   "still": "k_skep",
-   "line": "[deadpan] Sicherheit. Fester Job, festes Dach.",
-   "acting": "barely moves, one eyebrow up"
-  },
-  {
-   "id": "07",
-   "kind": "talk",
-   "who": "entspannter",
-   "still": "k_entsp",
-   "line": "[relaxed, sleepy, cheerful] Die Jungs. Kameradschaft halt.",
-   "acting": "lazy grin, tiny shrug"
-  },
-  {
-   "id": "08",
-   "kind": "motion",
-   "still": "k_reihe",
-   "sec": 4,
-   "use": 2.6,
-   "prompt": "The camera glides along the row of soldiers toward the smallest recruit at the end, who swallows nervously"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[high-pitched, nervous] Ich? Weiß ich ehrlich noch nicht.",
-   "acting": "shoulders up, honest helpless look"
-  },
-  {
-   "id": "10",
-   "kind": "react",
-   "still": "k_hfw",
-   "sec": 1.1
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[deep, calm, dry] Auch das ist eine Mission, Schulz.",
-   "acting": "slow nod, the strict face softens slightly"
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_rekrut_laechelt",
-   "sec": 1.0
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "hfw",
-   "still": "k_hfw",
-   "line": "[stern, commanding] Und Ihre? Ab in die Kommentare.",
-   "acting": "turns his eyes to the camera, points forward"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful, to camera] Wo stehst du? Mach den Check. Link in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_antreten",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[stern, commanding] Warum sind Sie hier? Einzeln.",
+      "acting": "scans the row from left to right"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "familienvater",
+      "still": "k_vater",
+      "line": "[warm, bright] Für meine zwei Kinder zu Hause.",
+      "acting": "hand on his chest pocket, warm nod"
+    },
+    {
+      "id": "03",
+      "kind": "talk",
+      "who": "kameradin",
+      "still": "k_kameradin",
+      "line": "[excited, fast] Abenteuer. Ich wollte raus aus dem Dorf.",
+      "acting": "eyes sparkle, quick grin"
+    },
+    {
+      "id": "04",
+      "kind": "still",
+      "still": "k_antreten",
+      "sec": 1.4,
+      "zoom": "in",
+      "sub": "Sechs Soldaten. Sechs Gründe."
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[cheerful, fast] Karriere. Ich will Feldwebel werden.",
+      "acting": "chin up, confident smile"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[deadpan] Sicherheit. Fester Job, festes Dach.",
+      "acting": "barely moves, one eyebrow up"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_entsp",
+      "line": "[relaxed, sleepy, cheerful] Die Jungs. Kameradschaft halt.",
+      "acting": "lazy grin, tiny shrug"
+    },
+    {
+      "id": "08",
+      "kind": "motion",
+      "still": "k_reihe",
+      "sec": 4,
+      "use": 2.6,
+      "prompt": "The camera glides along the row of soldiers toward the smallest recruit at the end, who swallows nervously"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[high-pitched, nervous] Ich? Weiß ich ehrlich noch nicht.",
+      "acting": "shoulders up, honest helpless look"
+    },
+    {
+      "id": "10",
+      "kind": "react",
+      "still": "k_hfw",
+      "sec": 1.1
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[deep, calm, dry] Auch das ist eine Mission, Schulz.",
+      "acting": "slow nod, the strict face softens slightly"
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_rekrut_laechelt",
+      "sec": 1.0
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[stern, commanding] Und Ihre? Ab in die Kommentare.",
+      "acting": "turns his eyes to the camera, points forward"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful, to camera] Wo stehst du? Mach den Check. Link in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "100",
-  "original_titel": "Jeder Soldat hat seine eigene Mission",
-  "kategorie": "I",
-  "format": "Mission",
-  "ziel": "Emotion",
-  "logline": "Auf dem Antreteplatz fragt der Hauptfeldwebel sechs Soldaten einzeln, warum sie hier sind: Familie, Abenteuer, Karriere, Sicherheit, Kameradschaft. Schulz weiß es noch nicht, und auch das zählt.",
-  "wissenskern": "Perspektivwechsel: Gleiche Uniform, sechs Gründe. Auch die ehrliche Antwort, es noch herauszufinden, ist eine Mission.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Abzeichen in allen sieben Nahbildern gegen Abschnitt 4 der Bibel prüfen.",
-  "neue_stimmen": [
-   "familienvater",
-   "erfahrener",
-   "skeptiker",
-   "entspannter"
-  ],
-  "caption": "Gleiche Uniform, sechs Missionen. Was ist deine?",
-  "aenderung": "Auf zehn Bilder verdichtet, jede Figur hat genau einen Satz, und der Hauptfeldwebel rahmt die Runde mit Frage und Schlusswort."
- }
+  "endcard": {
+    "still": "k_antreten",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "100",
+    "original_titel": "Jeder Soldat hat seine eigene Mission",
+    "kategorie": "I",
+    "format": "Mission",
+    "ziel": "Emotion",
+    "logline": "Auf dem Antreteplatz fragt der Hauptfeldwebel sechs Soldaten einzeln, warum sie hier sind: Familie, Abenteuer, Karriere, Sicherheit, Kameradschaft. Schulz weiß es noch nicht, und auch das zählt.",
+    "wissenskern": "Perspektivwechsel: Gleiche Uniform, sechs Gründe. Auch die ehrliche Antwort, es noch herauszufinden, ist eine Mission.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Abzeichen in allen sieben Nahbildern gegen Abschnitt 4 der Bibel prüfen.",
+    "neue_stimmen": [
+      "familienvater",
+      "erfahrener",
+      "skeptiker",
+      "entspannter"
+    ],
+    "caption": "Gleiche Uniform, sechs Missionen. Was ist deine?",
+    "aenderung": "Auf zehn Bilder verdichtet, jede Figur hat genau einen Satz, und der Hauptfeldwebel rahmt die Runde mit Frage und Schlusswort."
+  }
 }

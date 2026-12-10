@@ -1,219 +1,219 @@
 {
- "id": "e049",
- "title": "Der Händler der Stube",
- "cast": {
-  "rekrut": {
-   "voice": "rekrut",
-   "ref": "rekrut.png",
-   "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
-   "soldier": true
+  "id": "e049",
+  "title": "Der Händler der Stube",
+  "cast": {
+    "rekrut": {
+      "voice": "rekrut",
+      "ref": "rekrut.png",
+      "look": "the same young man as the reference, nineteen, Flecktarn uniform without rank insignia",
+      "soldier": true
+    },
+    "skeptiker": {
+      "voice": "skeptiker",
+      "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
+      "soldier": true
+    },
+    "haendler": {
+      "voice": "erfahrener",
+      "look": "German recruit around twenty, round glasses, neat side parting, careful prepared look, Flecktarn uniform without rank insignia",
+      "soldier": true
+    }
   },
-  "skeptiker": {
-   "voice": "skeptiker",
-   "look": "German soldier in his mid twenties, shaved head, raised eyebrow, arms crossed, Flecktarn uniform, rank Oberstabsgefreiter",
-   "soldier": true
+  "stills": {
+    "k_rekrut_knopf": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding a loose uniform button between two fingers, panicked wide eyes, an open flap on his jacket, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_haendler": {
+      "prompt": "Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat side parting in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, one hand inside a bulging olive shoulder bag, calm knowing half smile, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@haendler",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_tasche": {
+      "prompt": "Close-up from above of an open olive shoulder bag neatly packed with plasters, a charging cable, a tin of shoe polish, a small sewing kit and spare buttons in little compartments, no readable text",
+      "refs": [
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut_denkt": {
+      "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, staring down at the button in his palm, thoughtful frown, lips pressed together, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_schlange": {
+      "prompt": "Wide shot of a barracks room where six soldiers in Flecktarn uniforms stand in a patient queue leading to one bunk bed, a recruit with round glasses sits there behind an open locker like a shopkeeper, daylight from the window",
+      "refs": [
+        "@haendler",
+        "@rekrut",
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_skeptiker": {
+      "prompt": "Close-up of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, arms crossed, waiting in a queue, checking an imaginary wristwatch with an impatient sarcastic look, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@skeptiker",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_haendler_theke": {
+      "prompt": "Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat side parting in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, standing behind an open locker door like a shop counter, both arms spread in a grand welcoming gesture, twinkling eyes, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@haendler",
+        "ref:style_totale.png"
+      ]
+    },
+    "k_rekrut": {
+      "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding out an open palm, hopeful bright smile, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
+      "refs": [
+        "@rekrut",
+        "ref:style_totale.png"
+      ]
+    }
   },
-  "haendler": {
-   "voice": "erfahrener",
-   "look": "German recruit around twenty, round glasses, neat side parting, careful prepared look, Flecktarn uniform without rank insignia",
-   "soldier": true
-  }
- },
- "stills": {
-  "k_rekrut_knopf": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding a loose uniform button between two fingers, panicked wide eyes, an open flap on his jacket, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_haendler": {
-   "prompt": "Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat side parting in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, one hand inside a bulging olive shoulder bag, calm knowing half smile, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@haendler",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_tasche": {
-   "prompt": "Close-up from above of an open olive shoulder bag neatly packed with plasters, a charging cable, a tin of shoe polish, a small sewing kit and spare buttons in little compartments, no readable text",
-   "refs": [
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut_denkt": {
-   "prompt": "Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, staring down at the button in his palm, thoughtful frown, lips pressed together, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_schlange": {
-   "prompt": "Wide shot of a barracks room where six soldiers in Flecktarn uniforms stand in a patient queue leading to one bunk bed, a recruit with round glasses sits there behind an open locker like a shopkeeper, daylight from the window",
-   "refs": [
-    "@haendler",
-    "@rekrut",
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_skeptiker": {
-   "prompt": "Close-up of a German soldier in his mid twenties with a shaved head and a raised eyebrow in Flecktarn camouflage uniform with a small German flag patch on the upper arm, rank insignia Oberstabsgefreiter: five diagonal stripes on both shoulder straps, arms crossed, waiting in a queue, checking an imaginary wristwatch with an impatient sarcastic look, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@skeptiker",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_haendler_theke": {
-   "prompt": "Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat side parting in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, standing behind an open locker door like a shop counter, both arms spread in a grand welcoming gesture, twinkling eyes, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@haendler",
-    "ref:style_totale.png"
-   ]
-  },
-  "k_rekrut": {
-   "prompt": "Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform with a small German flag patch on the upper arm, no rank insignia on the shoulder straps, face toward the camera, holding out an open palm, hopeful bright smile, mouth closed, in a German army barracks room with metal bunk beds and grey lockers, daylight from the window",
-   "refs": [
-    "@rekrut",
-    "ref:style_totale.png"
-   ]
-  }
- },
- "shots": [
-  {
-   "id": "01",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_knopf",
-   "line": "[high-pitched, panicking] Mein Knopf ist ab. Gleich Antreten.",
-   "acting": "panics, holds the button up, looks around"
-  },
-  {
-   "id": "02",
-   "kind": "talk",
-   "who": "haendler",
-   "still": "k_haendler",
-   "line": "[smug, calm] Welche Größe?",
-   "acting": "calm, rummages in the bag without looking"
-  },
-  {
-   "id": "03",
-   "kind": "still",
-   "still": "k_tasche",
-   "sec": 1.5,
-   "zoom": "in",
-   "sub": "Pflaster. Ladekabel. Nähzeug. Knöpfe."
-  },
-  {
-   "id": "04",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut_knopf",
-   "line": "[gasps] Wieso hast du Ersatzknöpfe dabei?",
-   "acting": "stunned, leans forward"
-  },
-  {
-   "id": "05",
-   "kind": "talk",
-   "who": "haendler",
-   "still": "k_haendler",
-   "line": "[deadpan] Kleinkram rettet den Tag. Merk dir das.",
-   "acting": "dry, raises his eyebrows over the glasses"
-  },
-  {
-   "id": "06",
-   "kind": "react",
-   "still": "k_rekrut_denkt",
-   "sec": 1.0
-  },
-  {
-   "id": "07",
-   "kind": "still",
-   "still": "k_schlange",
-   "sec": 1.2,
-   "zoom": "in",
-   "sub": "Ende der Grundausbildung"
-  },
-  {
-   "id": "08",
-   "kind": "motion",
-   "still": "k_schlange",
-   "sec": 3.5,
-   "use": 2.8,
-   "prompt": "The queue shuffles forward one step, the recruit with glasses hands a small item over the locker door to the first soldier, who walks off happy, the next one steps up"
-  },
-  {
-   "id": "09",
-   "kind": "talk",
-   "who": "haendler",
-   "still": "k_haendler_theke",
-   "line": "[cheerful, theatrical] Was darf es sein, Reisender?",
-   "acting": "spreads his arms like a merchant, slight bow"
-  },
-  {
-   "id": "10",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[excited, fast] Einmal Blasenpflaster. Und Nähzeug.",
-   "acting": "holds out his palm, eager"
-  },
-  {
-   "id": "11",
-   "kind": "talk",
-   "who": "haendler",
-   "still": "k_haendler_theke",
-   "line": "[smug, warm] Geht aufs Haus. Nächstes Mal packst du selbst.",
-   "acting": "hands something over, friendly wink"
-  },
-  {
-   "id": "12",
-   "kind": "react",
-   "still": "k_skeptiker",
-   "sec": 1.1
-  },
-  {
-   "id": "13",
-   "kind": "talk",
-   "who": "rekrut",
-   "still": "k_rekrut",
-   "line": "[cheerful] Wer ist euer Händler? Markiert ihn.",
-   "acting": "grins into the camera, thumb pointing behind him"
-  },
-  {
-   "id": "14",
-   "kind": "talk",
-   "who": "haendler",
-   "still": "k_haendler_theke",
-   "line": "[cheerful, to camera] Bereit für den Alltag beim Bund? Check in der Bio.",
-   "acting": "turns to the camera, inviting nod"
-  }
- ],
- "endcard": {
-  "still": "k_schlange",
-  "lines": [
-   "MACH DEN",
-   "CHECK"
+  "shots": [
+    {
+      "id": "01",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_knopf",
+      "line": "[high-pitched, panicking] Mein Knopf ist ab. Gleich Antreten.",
+      "acting": "panics, holds the button up, looks around"
+    },
+    {
+      "id": "02",
+      "kind": "talk",
+      "who": "haendler",
+      "still": "k_haendler",
+      "line": "[smug, calm] Welche Größe?",
+      "acting": "calm, rummages in the bag without looking"
+    },
+    {
+      "id": "03",
+      "kind": "still",
+      "still": "k_tasche",
+      "sec": 1.5,
+      "zoom": "in",
+      "sub": "Pflaster. Ladekabel. Nähzeug. Knöpfe."
+    },
+    {
+      "id": "04",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_knopf",
+      "line": "[gasps] Wieso hast du Ersatzknöpfe dabei?",
+      "acting": "stunned, leans forward"
+    },
+    {
+      "id": "05",
+      "kind": "talk",
+      "who": "haendler",
+      "still": "k_haendler",
+      "line": "[deadpan] Kleinkram rettet den Tag. Merk dir das.",
+      "acting": "dry, raises his eyebrows over the glasses"
+    },
+    {
+      "id": "06",
+      "kind": "react",
+      "still": "k_rekrut_denkt",
+      "sec": 1.0
+    },
+    {
+      "id": "07",
+      "kind": "still",
+      "still": "k_schlange",
+      "sec": 1.2,
+      "zoom": "in",
+      "sub": "Ende der Grundausbildung"
+    },
+    {
+      "id": "08",
+      "kind": "motion",
+      "still": "k_schlange",
+      "sec": 3.5,
+      "use": 2.8,
+      "prompt": "The queue shuffles forward one step, the recruit with glasses hands a small item over the locker door to the first soldier, who walks off happy, the next one steps up"
+    },
+    {
+      "id": "09",
+      "kind": "talk",
+      "who": "haendler",
+      "still": "k_haendler_theke",
+      "line": "[cheerful, theatrical] Was darf es sein, Reisender?",
+      "acting": "spreads his arms like a merchant, slight bow"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[excited, fast] Einmal Blasenpflaster. Und Nähzeug.",
+      "acting": "holds out his palm, eager"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "haendler",
+      "still": "k_haendler_theke",
+      "line": "[smug, warm] Geht aufs Haus. Nächstes Mal packst du selbst.",
+      "acting": "hands something over, friendly wink"
+    },
+    {
+      "id": "12",
+      "kind": "react",
+      "still": "k_skeptiker",
+      "sec": 1.1
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[cheerful] Wer ist euer Händler? Markiert ihn.",
+      "acting": "grins into the camera, thumb pointing behind him"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "haendler",
+      "still": "k_haendler_theke",
+      "line": "[cheerful, to camera] Bereit für den Alltag beim Bund? Check in der Bio.",
+      "acting": "turns to the camera, inviting nod"
+    }
   ],
-  "outro": [
-   "STUBENBUDDY"
-  ]
- },
- "meta": {
-  "idee": "049",
-  "original_titel": "Der Händler der Stube",
-  "kategorie": "C",
-  "format": "Sketch",
-  "ziel": "Vorbereitung",
-  "logline": "Ein Kamerad zieht vom Pflaster bis zum Ersatzknopf alles aus seiner Tasche. Am Ende der Grundausbildung steht die Stube bei ihm Schlange wie bei einem Händler im Spiel.",
-  "wissenskern": "Kleinkram rettet den Tag: Pflaster, Nähzeug, Ladekabel. Die Packliste deiner Einheit zählt.",
-  "cta": "Check, Link in der Bio",
-  "fakten_status": "keine Fakten",
-  "fakten_hinweis": "Die genannten Gegenstände sind Alltagstipps. Maßgeblich bleibt die Packliste der eigenen Einheit.",
-  "neue_stimmen": [
-   "erfahrener",
-   "skeptiker"
-  ],
-  "caption": "Jede Stube hat einen, der alles dabeihat. Markier euren Händler.",
-  "aenderung": "Der Händler gibt einen klaren Packtipp mit, der Spielbezug läuft allein über den Spruch."
- }
+  "endcard": {
+    "still": "k_schlange",
+    "lines": [
+      "MACH DEN CHECK",
+      "LINK IN DER BIO"
+    ],
+    "outro": [
+      "STUBENBUDDY"
+    ]
+  },
+  "meta": {
+    "idee": "049",
+    "original_titel": "Der Händler der Stube",
+    "kategorie": "C",
+    "format": "Sketch",
+    "ziel": "Vorbereitung",
+    "logline": "Ein Kamerad zieht vom Pflaster bis zum Ersatzknopf alles aus seiner Tasche. Am Ende der Grundausbildung steht die Stube bei ihm Schlange wie bei einem Händler im Spiel.",
+    "wissenskern": "Kleinkram rettet den Tag: Pflaster, Nähzeug, Ladekabel. Die Packliste deiner Einheit zählt.",
+    "cta": "Check, Link in der Bio",
+    "fakten_status": "keine Fakten",
+    "fakten_hinweis": "Die genannten Gegenstände sind Alltagstipps. Maßgeblich bleibt die Packliste der eigenen Einheit.",
+    "neue_stimmen": [
+      "erfahrener",
+      "skeptiker"
+    ],
+    "caption": "Jede Stube hat einen, der alles dabeihat. Markier euren Händler.",
+    "aenderung": "Der Händler gibt einen klaren Packtipp mit, der Spielbezug läuft allein über den Spruch."
+  }
 }
