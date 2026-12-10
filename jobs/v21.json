@@ -1,0 +1,180 @@
+{
+ "id": "v21",
+ "title": "KZH bis DZE",
+ "hook": "POV: Dein Kamerad kommt vom San zurück",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused sleepy face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_stube": {
+   "prompt": "German barracks room with bunk beds and metal lockers, the young recruit in Flecktarn uniform lies in his bed under a blanket looking very ill, a second recruit with messy dark hair sits on the opposite bed, warm evening light, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the recruit with messy dark hair in Flecktarn uniform sitting on a bunk bed in a barracks room, curious confused look, alone in the picture, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_bett": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform lying in a bunk bed under a green blanket, pale face, scarf around his neck, dramatic suffering look, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_zettel": {
+   "prompt": "Close-up of a hand holding a small white military sick note slip with a stamp, barracks room background, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the recruit with messy dark hair in Flecktarn uniform, eyes wide open, jaw dropped in disbelief",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_tuer": {
+   "prompt": "The stern sergeant in Flecktarn uniform stands in the open door of a barracks room holding a small white sick note slip, dry look, medium shot",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room doorway holding a small white slip of paper, dry unimpressed look, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_shock": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform in bed with a scarf, sitting up in shock, eyes wide, mouth open",
+   "refs": [
+    "@rekrut"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in bed with a scarf, looking into the camera with a defeated tired smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_stube",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[curious] Und? Was hat der San gesagt?",
+   "acting": "curious, leaning forward"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bett",
+   "line": "[weak, dramatic] Halsschmerzen. Ganz schlimm.",
+   "acting": "suffering, coughing"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_zettel",
+   "sec": 1.0,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_bett",
+   "line": "[proud, whispering] KZH bis DZE.",
+   "acting": "proud smirk"
+  },
+  {
+   "id": "06",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[confused] Und wer macht jetzt dein Revier? Wie machen wir's?",
+   "acting": "confused, scratching his head"
+  },
+  {
+   "id": "08",
+   "kind": "motion",
+   "still": "k_tuer",
+   "sec": 4,
+   "use": 2.5,
+   "prompt": "The sergeant pushes the door open and steps into the room holding up a small sick note slip"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Da steht KZH bis DI. Dienstag.",
+   "acting": "dry, holds up the slip"
+  },
+  {
+   "id": "10",
+   "kind": "react",
+   "still": "k_rekrut_shock",
+   "sec": 1.2
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[hoarse, defeated] Dann halt bis Dienstag. Folgt für mehr.",
+   "acting": "defeated smile"
+  }
+ ],
+ "endcard": {
+  "still": "k_rekrut_cta",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
+}
