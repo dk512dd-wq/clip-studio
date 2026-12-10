@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.67,69,480x832,4,109,ok,"quelle=2026-12-10-10h46m40s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+02,talk,infinitetalk,2.45,65,480x832,4,37,ok,quelle=2026-12-10-10h47m18s_seed42_the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shir.mp4
+04,talk,infinitetalk,2.99,77,480x832,4,45,ok,"quelle=2026-12-10-10h48m03s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+05,talk,infinitetalk,1.38,37,480x832,4,21,ok,quelle=2026-12-10-10h48m26s_seed42_the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shir.mp4
+07,talk,infinitetalk,3.35,85,480x832,4,57,ok,"quelle=2026-12-10-10h49m23s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+08,talk,infinitetalk,3.97,101,480x832,4,63,ok,quelle=2026-12-10-10h50m27s_seed42_the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shir.mp4
+11,talk,infinitetalk,3.07,81,480x832,4,48,ok,"quelle=2026-12-10-10h51m15s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+12,talk,infinitetalk,1.75,45,480x832,4,24,ok,"quelle=2026-12-10-10h51m41s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+13,talk,infinitetalk,4.15,105,480x832,4,65,ok,quelle=2026-12-10-10h52m46s_seed42_the friendly man around thirty with short dark blond hair and an open face in a plain navy polo shir.mp4
+09,motion,i2v,4.00,65,480x832,4,56,ok,"quelle=2026-12-10-10h53m55s_seed42_The advisor shakes the young man's hand, waves friendly and walks out of the cafe, the young man sta.mp4"
