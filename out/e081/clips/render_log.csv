@@ -1,0 +1,9 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.19,57,480x832,4,54,ok,"quelle=2026-12-10-11h23m06s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+02,talk,infinitetalk,3.14,81,480x832,4,47,ok,"quelle=2026-12-10-11h23m54s_seed42_the German mother around fifty with dark curly hair in a red cardigan, dish towel over her shoulder,.mp4"
+04,talk,infinitetalk,1.70,45,480x832,4,24,ok,"quelle=2026-12-10-11h24m19s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+07,talk,infinitetalk,2.71,69,480x832,4,39,ok,"quelle=2026-12-10-11h24m58s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+09,talk,infinitetalk,3.70,97,480x832,4,60,ok,"quelle=2026-12-10-11h26m00s_seed42_the German mother around fifty with dark curly hair in a red cardigan, eyes shiny with tears, brave.mp4"
+10,talk,infinitetalk,2.52,65,480x832,4,36,ok,"quelle=2026-12-10-11h26m37s_seed42_the same young man as in the reference (nineteen, slim, short light brown hair with shaved sides, cl.mp4"
+11,talk,infinitetalk,2.82,73,480x832,4,41,ok,"quelle=2026-12-10-11h27m19s_seed42_the German mother around fifty with dark curly hair in a red cardigan, eyes shiny with tears, brave.mp4"
+05,motion,i2v,4.00,65,480x832,4,54,ok,"quelle=2026-12-10-11h28m23s_seed42_The mother's smile slowly fades, she looks down at the letter on the table and breathes out, her han.mp4"
