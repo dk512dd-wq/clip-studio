@@ -80,7 +80,7 @@
       "kind": "talk",
       "who": "max",
       "still": "k_max_handy",
-      "line": "[quiet, stunned] Okay. Dann mach's gut.",
+      "line": "[quiet, stunned] Okay. Verstanden. Dann mach's gut.",
       "acting": "phone at his ear, stares into nothing, barely moves"
     },
     {
@@ -89,7 +89,7 @@
       "still": "k_flur_telefon",
       "sec": 1.5,
       "zoom": "out",
-      "sub": "Mittwoch. 19:40 Uhr."
+      "sub": "Nach Dienstschluss. Ein Anruf."
     },
     {
       "id": "03",
@@ -104,7 +104,7 @@
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erfahrener",
-      "line": "[cheerful, teasing, fast] Na, Romeo? Schöne Grüße bekommen?",
+      "line": "[cheerful, teasing, fast] Na, Romeo? Schöne Grüße von ihr?",
       "acting": "grins, points with the boot brush"
     },
     {
@@ -164,7 +164,7 @@
       "kind": "talk",
       "who": "max",
       "still": "k_max_bett",
-      "line": "[deep, quiet, tiny smile] Der Kaffee ist furchtbar. Danke.",
+      "line": "[deep, quiet, tiny smile] Der Kaffee ist furchtbar. Danke, Kamerad.",
       "acting": "holds the mug, corner of his mouth lifts"
     }
   ],
@@ -184,7 +184,7 @@
     "kategorie": "G",
     "format": "Emotionale Story",
     "ziel": "Emotion",
-    "logline": "Ein Soldat kommt nach einem Telefonat wortlos auf die Stube. Sein Kamerad setzt zu einem Spruch an, lässt ihn fallen, stellt Kaffee hin und bleibt einfach da.",
+    "logline": "Nach Dienstschluss kommt ein Soldat wortlos vom Telefon zurück auf die Stube. Sein Kamerad setzt zu einem Spruch an, lässt ihn fallen, stellt Kaffee hin und bleibt einfach da.",
     "wissenskern": "Perspektivwechsel: Kameradschaft heißt manchmal Kaffee hinstellen und still daneben sitzen.",
     "cta": "Check, Link in der Bio (nur Endcard)",
     "fakten_status": "keine Fakten",
@@ -192,10 +192,10 @@
     "neue_stimmen": [
       "erfahrener"
     ],
-    "caption": "Manchmal reicht ein Kaffee und jemand, der bleibt.",
-    "aenderung": "Fast ohne Dialog erzählt, die Geste mit dem Kaffee ist die Pointe, und der Schlusssatz bringt ein kleines Lächeln zurück.",
+    "caption": "Er kommt still vom Telefon zurück. Manchmal reicht ein Kaffee und ein Kamerad, der bleibt.",
+    "aenderung": "Die Einblendung nennt jetzt die Lage (nach Dienstschluss, ein Anruf) statt einer Uhrzeit, und der Spruch des Kameraden verrät sofort, wer am Telefon war. Emotionale Story, deshalb weiter ohne gesprochenen Aufruf.",
     "pov": "POV: Dein Kamerad kommt still vom Telefon zurück",
     "hook_alt": "Sie hat Schluss gemacht. Am Telefon.",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

@@ -88,7 +88,7 @@
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_park",
-      "line": "[excited, out of breath] Tag eins von neunzig. Laufen.",
+      "line": "[excited, out of breath] Neunzig Tage bis zur AGA. Ich laufe.",
       "acting": "panting, pumps his fist once"
     },
     {
@@ -96,7 +96,7 @@
       "kind": "talk",
       "who": "kumpel",
       "still": "k_kumpel_zock",
-      "line": "[sleepy, cheerful] Tag eins von neunzig. Ranked.",
+      "line": "[sleepy, cheerful] Neunzig Tage bis zur AGA. Ich zocke.",
       "acting": "lifts the can slightly, sleepy grin"
     },
     {
@@ -120,7 +120,7 @@
       "kind": "talk",
       "who": "kumpel",
       "still": "k_kumpel_zock",
-      "line": "[smug] Der läuft. Ich kenn schon die Stube.",
+      "line": "[smug] Der läuft. Ich kenn schon meine Stube.",
       "acting": "smug, taps his headset with one finger"
     },
     {
@@ -129,7 +129,7 @@
       "still": "k_handy",
       "sec": 1.6,
       "zoom": "in",
-      "sub": "Gleicher Standort. Gleiches Startdatum."
+      "sub": "Chat: gleicher Standort, gleicher Start"
     },
     {
       "id": "07",
@@ -137,14 +137,14 @@
       "still": "k_tor",
       "sec": 1.3,
       "zoom": "crash",
-      "sub": "Tag 90"
+      "sub": "Tag 90: Dienstantritt"
     },
     {
       "id": "08",
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_tor",
-      "line": "[high-pitched, nervous] Ich hab Puste. Und kenn niemanden.",
+      "line": "[high-pitched, nervous] Ich hab Puste. Und kenne hier niemanden.",
       "acting": "nervous, eyes dart left and right"
     },
     {
@@ -152,7 +152,7 @@
       "kind": "talk",
       "who": "kumpel",
       "still": "k_kumpel_tor",
-      "line": "[wheezing, nervous laugh] Ich kenn alle. Und keuche vom Parkplatz.",
+      "line": "[wheezing, nervous laugh] Ich kenn alle. Und keuche seit dem Parkplatz.",
       "acting": "out of breath, holds his side, crooked smile"
     },
     {
@@ -164,33 +164,33 @@
     {
       "id": "11",
       "kind": "talk",
-      "who": "schulz_zivil",
-      "still": "k_schulz_tor",
-      "line": "[cheerful, relieved] Deal. Ich zieh dich beim Laufen.",
-      "acting": "relieved, nods quickly, points forward"
+      "who": "kumpel",
+      "still": "k_kumpel_tor",
+      "line": "[nervous, high-pitched] Wie machen wir's?",
+      "acting": "helpless shrug, glances sideways at his friend"
     },
     {
       "id": "12",
       "kind": "talk",
-      "who": "kumpel",
-      "still": "k_kumpel_tor",
-      "line": "[warm, grinning] Und ich stell dich allen vor.",
-      "acting": "warm grin, thumb pointing toward the gate"
+      "who": "schulz_zivil",
+      "still": "k_schulz_tor",
+      "line": "[cheerful, relieved] Ich zieh dich beim Laufen. Du stellst mich vor.",
+      "acting": "relieved, nods quickly, points forward and then at him"
     },
     {
       "id": "13",
       "kind": "talk",
       "who": "kumpel",
       "still": "k_kumpel_tor",
-      "line": "[cheerful, to camera] Und du? Läufer oder Zocker?",
-      "acting": "looks into the camera, tilts his head"
+      "line": "[warm, grinning, to camera] Deal. Und du? Läufer oder Zocker?",
+      "acting": "warm grin, looks into the camera, tilts his head"
     },
     {
       "id": "14",
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_tor",
-      "line": "[cheerful, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+      "line": "[cheerful, to camera] Fit für die AGA? Mach den Check. Link in der Bio.",
       "acting": "turns to the camera, inviting nod"
     }
   ],
@@ -210,16 +210,16 @@
     "kategorie": "A",
     "format": "Wechselschnitt",
     "ziel": "Vorbereitung",
-    "logline": "Im harten Wechselschnitt läuft Schulz morgens seine Runde, sein Kumpel zockt bis nachts und lernt dabei seine künftige Stube im Chat kennen. Am Tor stehen beide gleich nervös und merken, dass jeder dem anderen etwas voraus hat.",
+    "logline": "Neunzig Tage vor der AGA läuft Schulz jeden Morgen, sein Kumpel zockt und lernt im Chat schon seine Stube kennen. Am Tag des Dienstantritts stehen beide am Kasernentor und merken, dass jeder dem anderen etwas voraus hat.",
     "wissenskern": "Vorbereitung hat mehrere Seiten: Ausdauer hilft, und Kameraden schon vorher zu kennen hilft auch. Am besten ergänzt ihr euch.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "geprüft",
     "fakten_hinweis": "Die Chat-Szene zeigt die Community-Funktion der App (gleicher Standort, gleiches Startdatum). Vor dem Dreh prüfen, ob die Funktion live ist.",
     "neue_stimmen": [],
-    "caption": "90 Tage bis Dienstantritt. Einer läuft, einer zockt. Am Tor sind beide gleich nervös.",
-    "aenderung": "Split-Screen wurde zum Wechselschnitt, der Zocker bekommt mit dem Gruppenchat eine echte Stärke und das Ende ist ein Deal zwischen beiden.",
+    "caption": "90 Tage bis zur AGA. Einer läuft, einer zockt. Am Kasernentor brauchen sie sich gegenseitig.",
+    "aenderung": "Beide sagen im ersten Satz, wofür sie die neunzig Tage zählen (AGA). Tag 90 heißt jetzt Dienstantritt, und der Deal am Tor startet mit \"Wie machen wir's?\".",
     "pov": "POV: Du trainierst für die AGA, dein Kumpel zockt",
     "hook_alt": "Laufen oder zocken bis Dienstantritt?",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

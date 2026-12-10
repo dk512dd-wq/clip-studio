@@ -70,7 +70,7 @@
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep",
-      "line": "[furious, loud] Die haben einfach nicht gezahlt.",
+      "line": "[furious, loud] Meine Versicherung zahlt nicht. Abgelehnt.",
       "acting": "furious, shakes both fists"
     },
     {
@@ -86,7 +86,7 @@
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep",
-      "line": "[indignant, high-pitched] Begründung? Ich war wütend. Reicht doch.",
+      "line": "[indignant, high-pitched] Begründung? Ich war wütend. Das reicht.",
       "acting": "indignant, throws his hands up"
     },
     {
@@ -108,7 +108,7 @@
       "kind": "talk",
       "who": "familienvater",
       "still": "k_fam_brief",
-      "line": "[lively, reading] Ah. Hier steht ein Punkt im Vertrag.",
+      "line": "[lively, reading] Ah. Hier steht ein Punkt aus dem Vertrag.",
       "acting": "follows a line with his finger, nods"
     },
     {
@@ -164,7 +164,7 @@
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep_baff",
-      "line": "[deadpan, to camera] Für den Ernstfall speichern.",
+      "line": "[deadpan, to camera] Erst lesen. Dann wütend. Speichern.",
       "acting": "deadpan into the camera, holds the letter up"
     },
     {
@@ -192,7 +192,7 @@
     "kategorie": "B",
     "format": "Wissensvideo",
     "ziel": "Wissen",
-    "logline": "Der Skeptiker ist wütend, weil sein Schaden abgelehnt wurde. Der Familienvater liest mit ihm die Begründung und nennt zwei Wege: prüfen lassen und Beschwerde einlegen.",
+    "logline": "Der Skeptiker tobt im Aufenthaltsraum, weil seine Versicherung den Schaden abgelehnt hat. Der Oberfeldwebel liest mit ihm die Begründung und nennt zwei Wege: prüfen lassen und Beschwerde einlegen.",
     "wissenskern": "Nach einer Ablehnung: erst die Begründung lesen, dann prüfen lassen und bei Bedarf Beschwerde einlegen. Wütend sein geht danach immer noch.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "offen",
@@ -201,11 +201,11 @@
       "skeptiker",
       "familienvater"
     ],
-    "caption": "Abgelehnt und wütend? Verständlich. Diese zwei Wege gibt es danach.",
-    "aenderung": "Der Familienvater übernimmt die ruhige Rolle im Aufenthaltsraum, und es bleibt ausdrücklich offen, ob die Ablehnung richtig war ('Kann sein').",
+    "caption": "Abgelehnt und wütend? Verständlich. Erst die Begründung lesen, dann gibt es zwei Wege.",
+    "aenderung": "Der erste Satz sagt jetzt, wer hier abgelehnt hat (meine Versicherung zahlt, Antwort: abgelehnt). Der Schlusssatz fasst die Reihenfolge in drei Wörtern zusammen.",
     "pov": "POV: Deine Versicherung zahlt nicht",
     "hook_alt": null,
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   },
   "hook": "POV: Deine Versicherung zahlt nicht",
   "hook_sec": 5.0

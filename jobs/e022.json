@@ -83,7 +83,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut",
-      "line": "[cheerful, fast] Versicherungen? Macht alles mein Onkel.",
+      "line": "[cheerful, fast] Meine Versicherungen? Regelt alles mein Onkel.",
       "acting": "carefree, points at himself with his thumb"
     },
     {
@@ -99,7 +99,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut",
-      "line": "[proud, high-pitched] Keine Ahnung. Onkel Uwe weiß das.",
+      "line": "[proud, high-pitched] Keine Ahnung, Herr Stabsunteroffizier. Onkel Uwe weiß das.",
       "acting": "proud, shrugs happily"
     },
     {
@@ -142,6 +142,22 @@
     },
     {
       "id": "09",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut",
+      "line": "[nervous, high-pitched] Drei Fragen. Wie machen wir's?",
+      "acting": "grin slips, looks at his hands, helpless shrug"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[dry, cheerful] Anrufen, Schulz. Jetzt.",
+      "acting": "dry, points at the phone with his mug"
+    },
+    {
+      "id": "11",
       "kind": "motion",
       "still": "k_rekrut_handy",
       "sec": 4,
@@ -149,7 +165,7 @@
       "prompt": "He bounces nervously on the step, presses the phone to his ear and glances at the notepad in his hand"
     },
     {
-      "id": "10",
+      "id": "12",
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_handy",
@@ -157,7 +173,7 @@
       "acting": "nervous, reads from the notepad, phone at his ear"
     },
     {
-      "id": "11",
+      "id": "13",
       "kind": "talk",
       "who": "onkel",
       "still": "k_onkel",
@@ -165,13 +181,13 @@
       "acting": "surprised, then nods impressed, phone at his ear"
     },
     {
-      "id": "12",
+      "id": "14",
       "kind": "react",
       "still": "k_rekrut_daumen",
       "sec": 1.0
     },
     {
-      "id": "13",
+      "id": "15",
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf",
@@ -179,7 +195,7 @@
       "acting": "dry smile, raises his mug to the camera"
     },
     {
-      "id": "14",
+      "id": "16",
       "kind": "talk",
       "who": "onkel",
       "still": "k_onkel",
@@ -203,7 +219,7 @@
     "kategorie": "B",
     "format": "Perspektivdialog",
     "ziel": "Wissen",
-    "logline": "Schulz überlässt alles seinem Onkel, und das darf er auch. Der Erfahrene gibt ihm drei Fragen mit, und der Onkel antwortet am Telefon: Gute Fragen, ich schau nach.",
+    "logline": "Schulz sagt stolz, dass sein Onkel alle Versicherungen regelt, und weiß selbst gar nichts darüber. Der Stabsunteroffizier gibt ihm drei Fragen mit, Schulz ruft sofort an, und der Onkel schaut nach.",
     "wissenskern": "Vertrauen ist gut, drei Fragen machen es besser: Gilt das für Soldaten? Wie lange läuft das? Was ist mit Einsatz?",
     "cta": "Check, Link in der Bio",
     "fakten_status": "offen",
@@ -212,10 +228,10 @@
       "erfahrener"
     ],
     "caption": "Dein Onkel regelt das? Stark. Gib ihm diese drei Fragen mit.",
-    "aenderung": "Ort auf die Treppe vor dem Block verlegt, die drei Fragen laufen als speicherbare Einblendungen und der Onkel bleibt sympathisch und kompetent.",
+    "aenderung": "Der erste Satz sagt jetzt klar, worum es geht (meine Versicherungen, mein Onkel). Schulz meldet korrekt mit Herr Stabsunteroffizier, fragt \"Wie machen wir's?\" und bekommt den Auftrag: anrufen.",
     "pov": "POV: Dein Onkel regelt deine Versicherungen",
     "hook_alt": null,
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   },
   "hook": "POV: Dein Onkel regelt deine Versicherungen",
   "hook_sec": 5.0

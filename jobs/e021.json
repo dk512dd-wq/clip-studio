@@ -69,7 +69,7 @@
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep",
-      "line": "[smug, loud] Versicherungen? Alles Scam, Bro.",
+      "line": "[smug, loud] Versicherungen sind alle Scam, Kamerad.",
       "acting": "smug, leans back, waves one hand dismissively"
     },
     {
@@ -77,7 +77,7 @@
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf",
-      "line": "[cheerful, fast] Starke These. Woher?",
+      "line": "[cheerful, fast] Starke Meldung. Woher hast du das?",
       "acting": "amused, points the brush at him"
     },
     {
@@ -94,7 +94,7 @@
       "still": "k_brief",
       "sec": 1.4,
       "zoom": "in",
-      "sub": "Papa damals: abgelehnt"
+      "sub": "Sein Vater: abgelehnt"
     },
     {
       "id": "05",
@@ -118,7 +118,7 @@
       "still": "k_garten",
       "sec": 1.5,
       "zoom": "in",
-      "sub": "Papa damals: jahrelang Hilfe"
+      "sub": "Anderer Vater: jahrelang Hilfe"
     },
     {
       "id": "08",
@@ -139,7 +139,7 @@
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf",
-      "line": "[dry, smug] Nee. Lesesache.",
+      "line": "[dry, smug] Lesesache. Was steht in deinem Vertrag?",
       "acting": "dry grin, taps his temple with the brush"
     },
     {
@@ -147,8 +147,8 @@
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep",
-      "line": "[grumbling] Ich hasse Kleingedrucktes.",
-      "acting": "grumbles, rolls his eyes"
+      "line": "[grumbling] Mein Ordner liegt seit der AGA im Spind.",
+      "acting": "grumbles, rolls his eyes, nods toward the locker"
     },
     {
       "id": "12",
@@ -163,7 +163,7 @@
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep",
-      "line": "[deadpan, to camera] Lies, was drinsteht. Wie siehst du das?",
+      "line": "[deadpan, to camera] Ich lese jetzt. Wegtreten.",
       "acting": "looks straight into the camera, one eyebrow up"
     },
     {
@@ -191,7 +191,7 @@
     "kategorie": "B",
     "format": "Perspektivdialog",
     "ziel": "Vertrauen",
-    "logline": "Der Skeptiker hält alle Versicherungen für Scam, weil bei seinem Vater abgelehnt wurde. Der Erfahrene erzählt die Gegengeschichte seines Vaters, und beide landen beim selben Satz: Lies, was drinsteht.",
+    "logline": "Beim Stiefelputzen auf der Stube erklärt der Skeptiker alle Versicherungen zum Scam, weil bei seinem Vater abgelehnt wurde. Der Stabsunteroffizier erzählt die Gegengeschichte und fragt, was im eigenen Vertrag steht. Der Ordner liegt seit der AGA im Spind.",
     "wissenskern": "Zwei echte Erfahrungen, zwei Ergebnisse. Entscheidend ist, was im Vertrag steht: Lesesache statt Glückssache.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "keine Fakten",
@@ -200,11 +200,11 @@
       "erfahrener",
       "skeptiker"
     ],
-    "caption": "Scam oder Rettung? Zwei Väter, zwei Geschichten. Wie siehst du das?",
-    "aenderung": "Die Wende sitzt jetzt in zwei Wörtern (Glückssache gegen Lesesache), und der Skeptiker holt am Ende selbst seinen Ordner.",
+    "caption": "Scam oder Rettung? Zwei Väter, zwei Geschichten. Und ein Ordner, der seit der AGA im Spind liegt.",
+    "aenderung": "Der erste Satz ist die volle These. Die Wende endet jetzt in einer konkreten Frage (Was steht in deinem Vertrag?) und einem Bild, das jeder kennt: der ungelesene Ordner im Spind.",
     "pov": "POV: Dein Kamerad sagt, alle Versicherungen sind Scam",
     "hook_alt": null,
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   },
   "hook": "POV: Dein Kamerad sagt, alle Versicherungen sind Scam",
   "hook_sec": 5.0

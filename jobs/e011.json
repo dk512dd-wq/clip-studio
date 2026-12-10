@@ -93,21 +93,23 @@
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_sofa",
-      "line": "[sleepy, cheerful] Dreißig Tage. Ich hab noch Zeit.",
+      "line": "[sleepy, cheerful] Dreißig Tage bis Dienstantritt. Ich hab Zeit.",
       "acting": "sleepy, waves it off without lifting his head"
     },
     {
       "id": "02",
-      "kind": "react",
+      "kind": "still",
       "still": "k_hfw_sessel",
-      "sec": 1.1
+      "sec": 1.3,
+      "zoom": "crash",
+      "sub": "Kopfkino: sein künftiger Ausbilder"
     },
     {
       "id": "03",
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_sofa",
-      "line": "[high-pitched, panicking] Warum sitzen Sie in meinem Wohnzimmer?",
+      "line": "[high-pitched, panicking] Herr Hauptfeldwebel? In meinem Wohnzimmer?",
       "acting": "jolts, lifts his head, eyes huge"
     },
     {
@@ -115,7 +117,7 @@
       "kind": "talk",
       "who": "hfw",
       "still": "k_hfw_sessel_nah",
-      "line": "[deep, calm, dry] Kopfkino, Schulz. Fünf Aufgaben.",
+      "line": "[deep, calm, dry] Kopfkino, Schulz. Fünf Aufträge.",
       "acting": "calm, lifts the tiny cup slightly"
     },
     {
@@ -124,7 +126,7 @@
       "still": "k_schuhe",
       "sec": 1.3,
       "zoom": "in",
-      "sub": "Mission 1: Dreimal pro Woche laufen"
+      "sub": "Auftrag 1: Dreimal pro Woche laufen"
     },
     {
       "id": "06",
@@ -132,14 +134,14 @@
       "still": "k_mappe",
       "sec": 1.3,
       "zoom": "in",
-      "sub": "Mission 2: Unterlagen in eine Mappe"
+      "sub": "Auftrag 2: Unterlagen in eine Mappe"
     },
     {
       "id": "07",
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_sitzt",
-      "line": "[nervous, fast] Okay. Laufen. Mappe. Und dann?",
+      "line": "[nervous, fast] Jawohl. Laufen. Mappe. Und dann?",
       "acting": "counts two fingers, looks up expectantly"
     },
     {
@@ -156,7 +158,7 @@
       "still": "k_karten",
       "sec": 1.4,
       "zoom": "in",
-      "sub": "Mission 4: Dienstgrade, NATO-Alphabet"
+      "sub": "Auftrag 4: Dienstgrade, NATO-Alphabet"
     },
     {
       "id": "10",
@@ -174,6 +176,22 @@
     },
     {
       "id": "12",
+      "kind": "talk",
+      "who": "schulz_zivil",
+      "still": "k_schulz_sitzt",
+      "line": "[high-pitched, overwhelmed] Fünf Aufträge. Wie machen wir's?",
+      "acting": "stares at his five spread fingers, helpless"
+    },
+    {
+      "id": "13",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw_sessel_nah",
+      "line": "[deep, calm, dry] Der Reihe nach, Schulz. Laufschuhe an.",
+      "acting": "dry, nods once toward the hallway"
+    },
+    {
+      "id": "14",
       "kind": "motion",
       "still": "k_wohnzimmer",
       "sec": 4,
@@ -181,19 +199,19 @@
       "prompt": "The young man looks at the suddenly empty armchair, shakes his head, then runs out of the room toward the hallway"
     },
     {
-      "id": "13",
+      "id": "15",
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_schuhe",
-      "line": "[excited, bright, to camera] Was fehlt dir noch?",
+      "line": "[excited, bright, to camera] Auftrag eins läuft. Was fehlt dir noch?",
       "acting": "energetic, swings the running shoes, looks into the camera"
     },
     {
-      "id": "14",
+      "id": "16",
       "kind": "talk",
       "who": "hfw",
       "still": "k_hfw_sessel_nah",
-      "line": "[deep, calm, dry, to camera] Teste deine Vorbereitung. Mach den Check. Link in der Bio.",
+      "line": "[deep, calm, dry, to camera] Bereit für den Dienstantritt? Mach den Check. Link in der Bio.",
       "acting": "turns to the camera, inviting nod"
     }
   ],
@@ -213,16 +231,16 @@
     "kategorie": "A",
     "format": "Mission",
     "ziel": "Selbstcheck",
-    "logline": "Schulz liegt auf dem Sofa und hat noch dreißig Tage Zeit. Da sitzt plötzlich der Hauptfeldwebel als Kopfkino im Oma-Sessel und gibt ihm fünf Aufgaben.",
+    "logline": "Schulz liegt auf dem Sofa und hat noch dreißig Tage bis zum Dienstantritt. Im Kopfkino sitzt sein künftiger Hauptfeldwebel im Oma-Sessel und gibt ihm fünf Aufträge, einen nach dem anderen.",
     "wissenskern": "Dreißig Tage reichen für fünf machbare Aufgaben: laufen, Unterlagen sammeln, Packliste der Einheit lesen, Dienstgrade und NATO-Alphabet üben, Privates regeln.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "offen",
     "fakten_hinweis": "Die fünf Aufgaben sind als eigene Tipps formuliert. Vor dem Dreh mit den echten Kategorien des Selbstchecks abgleichen. Laufen, Dienstgrade, NATO-Alphabet und Packliste sind durch offizielle Empfehlungen gedeckt.",
     "neue_stimmen": [],
-    "caption": "Noch 30 Tage. Fünf Aufgaben. Und ein Hauptfeldwebel im Oma-Sessel.",
-    "aenderung": "Die Erzählerstimme aus dem Off ist ersetzt: Der Hauptfeldwebel sitzt sichtbar als Kopfkino im Wohnzimmer und drei Missionen laufen als Einblendung.",
+    "caption": "Noch 30 Tage bis Dienstantritt. Fünf Aufträge. Und ein Hauptfeldwebel im Oma-Sessel.",
+    "aenderung": "Der erste Satz nennt den Dienstantritt, eine Einblendung erklärt den Hauptfeldwebel sofort als Kopfkino, und aus Missionen wurden Aufträge. Schulz fragt \"Wie machen wir's?\" und bekommt die Antwort: der Reihe nach.",
     "pov": "POV: Noch 30 Tage bis Dienstantritt",
     "hook_alt": "Noch 30 Tage. Bist du bereit?",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

@@ -79,7 +79,7 @@
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_stuhl",
-      "line": "[excited] Ich nehm die längste Zeit.",
+      "line": "[excited] Verpflichten? Ich nehm die längste Zeit.",
       "acting": "leans forward, thumbs hammering an invisible controller"
     },
     {
@@ -95,7 +95,7 @@
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_stuhl",
-      "line": "[smug] Doch. Die längste gibt die meisten Punkte.",
+      "line": "[smug] Doch, Herr Hauptmann. Die längste gibt die meisten Punkte.",
       "acting": "nods like an expert"
     },
     {
@@ -201,16 +201,16 @@
     "kategorie": "F",
     "format": "Sketch",
     "ziel": "Vorbereitung",
-    "logline": "Schulz behandelt die Verpflichtungszeit wie einen Schwierigkeitsgrad und will die längste, wegen der Punkte. Der Karriereberater stellt drei Fragen zu Freundin, Wohnort und Plan danach, und Schulz setzt lieber einen Speicherpunkt.",
+    "logline": "Schulz sitzt beim Karriereberater und will sich für die längste Zeit verpflichten, wegen der Punkte. Der Hauptmann stellt drei Fragen zu Freundin, Wohnort und Plan danach, und Schulz setzt lieber einen Speicherpunkt.",
     "wissenskern": "Die Verpflichtungszeit ist eine Lebensentscheidung und kein Schwierigkeitsgrad. Sie muss zu deinem Leben passen, und drüber schlafen ist erlaubt.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "offen",
     "fakten_hinweis": "Mögliche Verpflichtungszeiten je Laufbahn, Probezeit und Widerruf sind hier bewusst ohne Zahlen. Vor dem Dreh prüfen, ob kurz, mittel, lang als Vereinfachung trägt. Abzeichen Hauptmann (drei silberne Sterne) im Bild prüfen. Der Offizier stellt nur Fragen und gibt keine Empfehlung.",
     "neue_stimmen": [],
-    "caption": "Die längste Zeit gibt keine Extrapunkte. Speichern und drüber schlafen ist erlaubt.",
-    "aenderung": "Der Berater fragt nur und empfiehlt nichts, das Auswahlmenü läuft als Einblendung und der Speicherpunkt ist die Pointe.",
+    "caption": "Wie lange verpflichten? Die längste Zeit gibt keine Extrapunkte. Speichern und drüber schlafen ist erlaubt.",
+    "aenderung": "Das Wort Verpflichten steht jetzt im ersten Satz, damit sofort klar ist, welche Zeit gemeint ist. Schulz spricht den Offizier korrekt mit Herr Hauptmann an.",
     "pov": "POV: Wie lange verpflichten?",
     "hook_alt": "Wähle deine Verpflichtungszeit",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

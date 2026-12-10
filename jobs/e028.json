@@ -80,7 +80,7 @@
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep",
-      "line": "[smug] Meine kostet die Hälfte, Bro.",
+      "line": "[smug] Mein Beitrag: die Hälfte. Du wurdest abgezogen.",
       "acting": "smug, waves his phone like a trophy"
     },
     {
@@ -88,7 +88,7 @@
       "kind": "talk",
       "who": "entspannter",
       "still": "k_ent",
-      "line": "[relaxed, grinning] Dafür klingt meine teurer. Premium.",
+      "line": "[relaxed, grinning] Dafür klingt meine Versicherung nach Premium.",
       "acting": "relaxed, taps the phone on his chest"
     },
     {
@@ -104,7 +104,7 @@
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf",
-      "line": "[cheerful, fast] Und was steht jeweils drin?",
+      "line": "[cheerful, fast] Und was steht bei euch jeweils drin?",
       "acting": "cheerful, tilts his head"
     },
     {
@@ -135,18 +135,34 @@
       "still": "k_handys",
       "sec": 1.6,
       "zoom": "in",
-      "sub": "Preis: verglichen. Inhalt: unbekannt."
+      "sub": "Beitrag: verglichen. Leistung: offen."
     },
     {
       "id": "09",
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf",
-      "line": "[warm, fast] Erst Inhalt. Dann Preis. Dann angeben.",
-      "acting": "counts three steps with his free hand"
+      "line": "[warm, fast] Wer mehr zahlt, hat vielleicht mehr drin.",
+      "acting": "weighs the jerrycan and his free hand like a scale"
     },
     {
       "id": "10",
+      "kind": "talk",
+      "who": "skeptiker",
+      "still": "k_skep",
+      "line": "[grumbling] Oder er wurde abgezogen.",
+      "acting": "grumbles, points his phone at his comrade"
+    },
+    {
+      "id": "11",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[cheerful, dry] Nachschauen. Beide. Jetzt.",
+      "acting": "points at both phones one after the other"
+    },
+    {
+      "id": "12",
       "kind": "motion",
       "still": "k_lesen",
       "sec": 4,
@@ -154,31 +170,31 @@
       "prompt": "Both soldiers scroll slowly on their smartphones, squint, lean closer to the screens and raise their eyebrows at the same time"
     },
     {
-      "id": "11",
+      "id": "13",
       "kind": "talk",
       "who": "skeptiker",
       "still": "k_skep",
-      "line": "[grudging] Meine kann weniger. Passt mir trotzdem.",
-      "acting": "grudging, small shrug"
-    },
-    {
-      "id": "12",
-      "kind": "talk",
-      "who": "entspannter",
-      "still": "k_ent",
-      "line": "[surprised, slow] Meine kann mehr. Brauch ich das?",
-      "acting": "surprised, scratches his head with the phone"
-    },
-    {
-      "id": "13",
-      "kind": "talk",
-      "who": "erfahrener",
-      "still": "k_erf",
-      "line": "[lively, to camera] Preis oder Leistung. Worauf schaust du?",
-      "acting": "looks into the camera, lifts the jerrycan slightly like a scale"
+      "line": "[grudging] Bei mir steht weniger drin. Deshalb der halbe Beitrag.",
+      "acting": "grudging, small shrug, lowers the phone"
     },
     {
       "id": "14",
+      "kind": "talk",
+      "who": "entspannter",
+      "still": "k_ent",
+      "line": "[surprised, slow] Bei mir steht mehr drin. Deshalb zahl ich mehr.",
+      "acting": "surprised, scratches his head with the phone"
+    },
+    {
+      "id": "15",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf",
+      "line": "[warm, to camera] Jeder zahlt für das, was drinsteht.",
+      "acting": "looks into the camera, lifts the jerrycan slightly like a scale"
+    },
+    {
+      "id": "16",
       "kind": "talk",
       "who": "entspannter",
       "still": "k_ent",
@@ -202,8 +218,8 @@
     "kategorie": "B",
     "format": "Perspektivdialog",
     "ziel": "Wissen",
-    "logline": "Zwei Soldaten geben mit ihren Monatsbeiträgen an, einer zahlt die Hälfte, einer hat Premium. Der Erfahrene fragt, was jeweils drinsteht, und beide lesen zum ersten Mal ihre Unterlagen.",
-    "wissenskern": "Erst Inhalt, dann Preis. Günstig kann passen, teuer kann passen, das zeigt erst der Blick in den Vertrag.",
+    "logline": "Zwei Kameraden vergleichen ihre Beiträge. Der eine zahlt die Hälfte und meint, der andere wurde abgezogen. Der Stabsunteroffizier lässt beide nachschauen: Im teureren Vertrag steht mehr drin, im günstigeren weniger.",
+    "wissenskern": "Erst Leistung, dann Beitrag. Wer mehr zahlt, hat vielleicht mehr Leistungen im Vertrag, wer weniger zahlt, vielleicht weniger. Das zeigt der Blick in die eigenen Unterlagen.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "keine Fakten",
     "fakten_hinweis": "Ohne Beträge und ohne Produktnamen. Offenes Ende, kein Vertrag gewinnt.",
@@ -212,10 +228,10 @@
       "skeptiker",
       "entspannter"
     ],
-    "caption": "Seiner kostet die Hälfte. Seiner klingt nach Premium. Und was steht drin?",
-    "aenderung": "Vom Tisch in den Technikbereich verlegt, und beide Verträge dürfen am Ende passen: weniger Leistung reicht dem einen, der andere fragt sich, ob er mehr braucht.",
+    "caption": "Einer zahlt die Hälfte, einer das Doppelte. Dann schauen beide nach, was drinsteht.",
+    "aenderung": "Neue Pointe: Der höhere Beitrag ist kein Zeichen für Abzocke. Beide schauen nach, im teureren Vertrag steht mehr drin, im günstigeren weniger. Der erste Satz nennt den Beitrag beim Namen.",
     "pov": "POV: Zwei Kameraden vergleichen ihre Beiträge",
     "hook_alt": "Billiger ist besser. Oder?",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

@@ -71,15 +71,15 @@
       "kind": "talk",
       "who": "entspannter",
       "still": "k_ent",
-      "line": "[relaxed, cheerful] Ich mach nur sieben Monate Bund.",
-      "acting": "relaxed, hands behind his head"
+      "line": "[relaxed, amused] Sieben Monate Dienst. Vertrag über vierzig Jahre?",
+      "acting": "relaxed, hands behind his head, one eyebrow up"
     },
     {
       "id": "02",
       "kind": "talk",
       "who": "berater",
       "still": "k_ber",
-      "line": "[friendly, fast] Schön. Und danach?",
+      "line": "[friendly, fast] Genau. Was haben Sie danach vor?",
       "acting": "friendly, leans in with interest"
     },
     {
@@ -87,7 +87,7 @@
       "kind": "talk",
       "who": "entspannter",
       "still": "k_ent",
-      "line": "[dreamy] Rucksack. Asien. Hängematte.",
+      "line": "[dreamy] Nach Dienstzeitende? Rucksack. Asien. Hängematte.",
       "acting": "dreamy, looks into the distance"
     },
     {
@@ -100,14 +100,6 @@
     },
     {
       "id": "05",
-      "kind": "talk",
-      "who": "berater",
-      "still": "k_ber",
-      "line": "[friendly] Ich hätte hier etwas mit vierzig Jahren Laufzeit.",
-      "acting": "friendly, taps the folder lightly"
-    },
-    {
-      "id": "06",
       "kind": "motion",
       "still": "k_raum",
       "sec": 4,
@@ -115,7 +107,7 @@
       "prompt": "The soldier counts on his fingers, runs out of fingers, starts again and looks up at the ceiling, the advisor waits patiently"
     },
     {
-      "id": "07",
+      "id": "06",
       "kind": "talk",
       "who": "entspannter",
       "still": "k_ent_rechnet",
@@ -123,37 +115,37 @@
       "acting": "slowly lowers his hands, surprised by his own result"
     },
     {
-      "id": "08",
+      "id": "07",
       "kind": "talk",
       "who": "entspannter",
       "still": "k_ent",
-      "line": "[friendly, relaxed] Passt gerade nicht zu meinem Plan.",
+      "line": "[friendly, relaxed] Mein Plan reicht gerade bis zur Hängematte.",
       "acting": "friendly, open palms"
     },
     {
-      "id": "09",
+      "id": "08",
       "kind": "react",
       "still": "k_ber_nickt",
       "sec": 1.0
     },
     {
-      "id": "10",
+      "id": "09",
       "kind": "talk",
       "who": "berater",
       "still": "k_ber",
-      "line": "[warm] Verstehe. Dann passt es heute nicht.",
+      "line": "[warm] Verstanden. Dann bleibt die Mappe heute zu.",
       "acting": "warm, nods, pulls the folder toward himself"
     },
     {
-      "id": "11",
+      "id": "10",
       "kind": "still",
       "still": "k_mappe",
       "sec": 1.5,
       "zoom": "in",
-      "sub": "Ein Nein ist ein gutes Ergebnis"
+      "sub": "Ein klares Nein ist ein gutes Ergebnis"
     },
     {
-      "id": "12",
+      "id": "11",
       "kind": "talk",
       "who": "berater",
       "still": "k_ber",
@@ -161,15 +153,15 @@
       "acting": "cheerful, small wave"
     },
     {
-      "id": "13",
+      "id": "12",
       "kind": "talk",
       "who": "entspannter",
       "still": "k_ent",
-      "line": "[grinning] Ich schick eine Postkarte.",
+      "line": "[grinning] Jawohl. Ich schick eine Postkarte.",
       "acting": "grins, lazy two finger salute"
     },
     {
-      "id": "14",
+      "id": "13",
       "kind": "talk",
       "who": "berater",
       "still": "k_ber",
@@ -193,7 +185,7 @@
     "kategorie": "B",
     "format": "Sketch",
     "ziel": "Vertrauen",
-    "logline": "Der Entspannte bleibt sieben Monate und will danach reisen. Als ein Vertrag über vierzig Jahre auf dem Tisch liegt, rechnet er laut nach, sagt freundlich ab, und der Berater klappt die Mappe zu.",
+    "logline": "Der Entspannte macht sieben Monate Wehrdienst und sitzt vor einem Vertrag über vierzig Jahre. Er rechnet laut nach, sagt freundlich ab, und der Berater lässt die Mappe zu.",
     "wissenskern": "Ein Vertrag muss zum eigenen Plan passen. Passt er gerade nicht, ist ein freundliches Nein ein gutes Ergebnis.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "keine Fakten",
@@ -202,10 +194,10 @@
       "entspannter",
       "berater"
     ],
-    "caption": "Sieben Monate Bund, dann Hängematte. Und ein Vertrag über vierzig Jahre.",
-    "aenderung": "Der Berater hat jetzt die feste Berater-Stimme, fragt zuerst nach dem Plan und nimmt das Nein sofort an. Die Postkarte ersetzt den Aufruf.",
+    "caption": "Sieben Monate Wehrdienst, dann Hängematte. Und ein Vertrag über vierzig Jahre.",
+    "aenderung": "Der Gegensatz aus der POV-Zeile steht jetzt im ersten Satz: sieben Monate Dienst, vierzig Jahre Laufzeit. Der langsame Einstieg über die Reisepläne ist gestrafft.",
     "pov": "POV: Sieben Monate FWDL und ein Vertrag über 40 Jahre",
     "hook_alt": "Sieben Monate Bund. Vierzig Jahre Vertrag?",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

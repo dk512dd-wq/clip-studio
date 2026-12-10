@@ -84,7 +84,7 @@
       "kind": "talk",
       "who": "kumpel",
       "still": "k_kumpel_tor",
-      "line": "[relaxed, curious] Stark. Und als was?",
+      "line": "[relaxed, curious] Stark. Als was?",
       "acting": "tilts his head, open hand"
     },
     {
@@ -152,7 +152,7 @@
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_staunt",
-      "line": "[gasps] Das gibt es alles? Beim Bund?",
+      "line": "[gasps] Das gibt es alles beim Bund?",
       "acting": "the ball drops, he does not notice"
     },
     {
@@ -160,7 +160,7 @@
       "kind": "talk",
       "who": "kumpel",
       "still": "k_kumpel_tor",
-      "line": "[smug] Mein Cousin kocht da. Für vierhundert Leute.",
+      "line": "[smug] Mein Cousin kocht da. Truppenküche. Vierhundert Mann.",
       "acting": "smug nod, arms crossed"
     },
     {
@@ -168,7 +168,7 @@
       "kind": "talk",
       "who": "schulz_zivil",
       "still": "k_schulz_ball",
-      "line": "[determined, cheerful] Soldat halt reicht nicht mehr. Und ihr? Welche Verwendung?",
+      "line": "[determined, cheerful] Soldat halt war zu kurz gedacht. Welche Verwendung wollt ihr?",
       "acting": "picks up the ball, determined nod, points at the camera"
     },
     {
@@ -196,16 +196,16 @@
     "kategorie": "F",
     "format": "Perspektivdialog",
     "ziel": "Wissen",
-    "logline": "Schulz verkündet auf dem Bolzplatz stolz, dass er zum Bund geht. Auf die Frage als was antwortet er Soldat halt, und sein Kumpel zählt in schnellen Bildern auf, was es dort alles gibt.",
+    "logline": "Schulz verkündet auf dem Bolzplatz stolz, dass er zum Bund geht. Auf die Frage als was antwortet er Soldat halt, und sein Kumpel zählt in schnellen Bildern auf, was es dort alles gibt, bis zur Truppenküche.",
     "wissenskern": "Soldat ist kein einzelner Beruf. Bei der Bundeswehr gibt es viele Verwendungen, vom Sanitätsdienst über IT und Logistik bis zur Technik.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "offen",
     "fakten_hinweis": "Bezeichnungen der Verwendungen und Laufbahnen vor dem Dreh korrekt benennen (Sanitätsdienst, IT, Logistik, Instandsetzung, Verpflegung). Uniform, Rotkreuz-Armbinde und Abzeichen in den vier Montagebildern prüfen.",
     "neue_stimmen": [],
-    "caption": "Soldat halt reicht als Plan nur kurz. In welche Verwendung willst du?",
-    "aenderung": "Das Karriere-Menü ist durch vier schnelle stumme Bilder ersetzt, davon eines bewegt, der Koch kommt als trockene Zeile.",
+    "caption": "Ich geh zum Bund. Als was? Soldat halt. In welche Verwendung willst du?",
+    "aenderung": "Die ersten beiden Sätze sind jetzt wortgleich mit der POV-Zeile. Der Cousin kocht in der Truppenküche, und der Schlusssatz ist kürzer.",
     "pov": "POV: \"Ich geh zum Bund.\" \"Als was?\"",
     "hook_alt": "Zum Bund. Aber als was?",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

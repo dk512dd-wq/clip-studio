@@ -70,10 +70,10 @@
     {
       "id": "01",
       "kind": "talk",
-      "who": "rekrut",
-      "still": "k_rekrut_poster",
-      "line": "[excited] Mein Drache hängt. Und bei dir?",
-      "acting": "smooths the poster, turns his head proudly"
+      "who": "stubenkamerad",
+      "still": "k_vater",
+      "line": "[soft, warm] Das ist Mila. Zwei Jahre. Meine Tochter.",
+      "acting": "soft smile, taps the locker door gently"
     },
     {
       "id": "02",
@@ -87,7 +87,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_denkt",
-      "line": "[gasps] Warte. Du hast ein Kind?",
+      "line": "[gasps] Du bist Vater? Und machst die AGA?",
       "acting": "eyes wide, leans forward"
     },
     {
@@ -95,25 +95,19 @@
       "kind": "talk",
       "who": "stubenkamerad",
       "still": "k_vater",
-      "line": "[soft, warm] Mila. Zwei Jahre. Chefin zu Hause.",
-      "acting": "soft smile, taps the locker door gently"
+      "line": "[warm, dry] Jawohl. Zu Hause ist sie die Chefin.",
+      "acting": "dry little nod, proud smile"
     },
     {
       "id": "05",
-      "kind": "react",
-      "still": "k_spind_foto",
-      "sec": 0.9
-    },
-    {
-      "id": "06",
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_poster",
-      "line": "[curious, high-pitched] Läuft bei dir dann was anders?",
-      "acting": "curious, lets go of the poster"
+      "line": "[curious, high-pitched] Bei mir hängt ein Drache. Läuft bei dir was anders?",
+      "acting": "smooths the dragon poster, turns his head, curious"
     },
     {
-      "id": "07",
+      "id": "06",
       "kind": "talk",
       "who": "stubenkamerad",
       "still": "k_vater",
@@ -121,7 +115,7 @@
       "acting": "calm, counts on two fingers"
     },
     {
-      "id": "08",
+      "id": "07",
       "kind": "still",
       "still": "k_mappe",
       "sec": 1.7,
@@ -129,21 +123,21 @@
       "sub": "Mit Kind: Zuschläge prüfen, beantragen"
     },
     {
-      "id": "09",
+      "id": "08",
       "kind": "react",
       "still": "k_rekrut_denkt",
       "sec": 1.0
     },
     {
-      "id": "10",
+      "id": "09",
       "kind": "talk",
       "who": "stubenkamerad",
       "still": "k_vater",
-      "line": "[soft, warm] Und neunzehn Uhr. Da ruf ich an.",
+      "line": "[soft, warm] Und um neunzehn Uhr ruf ich zu Hause an.",
       "acting": "glances at his wrist watch, small smile"
     },
     {
-      "id": "11",
+      "id": "10",
       "kind": "motion",
       "still": "k_vater_handy",
       "sec": 4,
@@ -151,15 +145,15 @@
       "prompt": "He sits on the bunk, the phone at his ear, he listens, his face lights up and he laughs silently, nodding"
     },
     {
-      "id": "12",
+      "id": "11",
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_denkt",
-      "line": "[soft] Okay. Mein Drache wirkt gerade sehr klein.",
+      "line": "[soft] Mein Drache wirkt gerade sehr klein.",
       "acting": "looks at his poster roll, humble little smile"
     },
     {
-      "id": "13",
+      "id": "12",
       "kind": "talk",
       "who": "stubenkamerad",
       "still": "k_vater",
@@ -167,7 +161,7 @@
       "acting": "warm laugh, nods toward the other locker"
     },
     {
-      "id": "14",
+      "id": "13",
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_denkt",
@@ -191,7 +185,7 @@
     "kategorie": "E",
     "format": "Emotionale Story",
     "ziel": "Emotion",
-    "logline": "Schulz hängt einen Drachen in den Spind, sein älterer Stubenkamerad ein Kinderfoto. Auf die Frage, was bei ihm anders läuft, kommen Papierkram, Nachweise und ein Anruf um neunzehn Uhr.",
+    "logline": "Beim Spindeinräumen zeigt ein Rekrut das Foto seiner Tochter. Schulz staunt, dass ein Vater die AGA macht, und erfährt, was anders läuft: mehr Papier, Nachweise und ein Anruf um neunzehn Uhr.",
     "wissenskern": "Gleiche Stube, anderes Leben: Wer mit Kind zum Bund geht, bringt Nachweise mit, lässt Zuschläge prüfen und plant feste Zeiten für zu Hause.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "offen",
@@ -199,10 +193,10 @@
     "neue_stimmen": [
       "familienvater"
     ],
-    "caption": "Gleiche Stube. Einer hängt ein Poster auf, einer ein Foto.",
-    "aenderung": "Spind als Bildkontrast, Abendanruf als stummer Bewegtmoment und ein warmer Schluss über den Drachen.",
+    "caption": "Gleiche Stube. Einer hängt einen Drachen in den Spind, einer ein Foto seiner Tochter.",
+    "aenderung": "Das Video startet jetzt beim Vater und dem Foto im Spind statt beim Drachenposter. Schulz spricht die POV-Lage im zweiten Satz aus: Vater und AGA.",
     "pov": "POV: Als Vater in die Grundausbildung",
     "hook_alt": "Gleiche Stube. Anderes Leben.",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

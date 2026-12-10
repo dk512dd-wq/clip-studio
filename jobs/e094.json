@@ -82,7 +82,7 @@
       "kind": "talk",
       "who": "hfw",
       "still": "k_hfw_flur",
-      "line": "[deep, calm, dry] Meine Meinung, Schulz: brauchen Sie nicht.",
+      "line": "[deep, calm, dry] Meine Meinung, Schulz: Versicherungen können Sie sich sparen.",
       "acting": "waves it off with one hand, dry"
     },
     {
@@ -90,7 +90,7 @@
       "kind": "talk",
       "who": "oberfeld",
       "still": "k_ofw_automat",
-      "line": "[fast, urgent] Kümmer dich sofort. Um alles. Heute noch.",
+      "line": "[fast, urgent] Meine Meinung, Schulz: alles absichern. Heute noch.",
       "acting": "stabs the air with his finger, coffee nearly spills"
     },
     {
@@ -106,7 +106,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_stube",
-      "line": "[high-pitched, confused] Nichts oder alles. Was denn jetzt?",
+      "line": "[high-pitched, confused] Nichts oder alles. Wie machen wir's?",
       "acting": "looks from one notebook column to the other, helpless"
     },
     {
@@ -136,7 +136,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_stube",
-      "line": "[quiet, surprised] Nee. Keiner.",
+      "line": "[quiet, surprised] Nein, Herr Stabsunteroffizier. Keiner.",
       "acting": "slowly shakes his head, lowers the pencil"
     },
     {
@@ -196,7 +196,7 @@
     "kategorie": "H",
     "format": "Perspektivdialog",
     "ziel": "Wissen",
-    "logline": "Schulz bekommt von einem erfahrenen Soldaten den Rat, nichts zu brauchen, und vom nächsten den Rat, sich sofort um alles zu kümmern. Der Dritte fragt zurück, ob einer von beiden nach seiner Situation gefragt hat.",
+    "logline": "Schulz bekommt an einem Tag zwei Ratschläge zu Versicherungen: Der Hauptfeldwebel meint, er kann sie sich sparen, der Oberfeldwebel meint, er soll sofort alles absichern. Der Stabsunteroffizier fragt, ob einer von beiden nach seiner Situation gefragt hat.",
     "wissenskern": "Guter Rat beginnt mit Fragen zu deiner Situation. Gesetzlich Pflicht ist nur die Pflegepflichtversicherung, alles andere ist deine Entscheidung.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "geprüft",
@@ -204,11 +204,11 @@
     "neue_stimmen": [
       "erfahrener"
     ],
-    "caption": "Zwei Dienstgrade, zwei Meinungen. Guter Rat fragt zuerst nach dir. Wie siehst du das?",
-    "aenderung": "Beide Extreme kommen als private Meinung vor, die Rückfrage sitzt in der Mitte, und der Erfahrene schließt seinen eigenen Rat ausdrücklich mit ein.",
+    "caption": "Zwei Dienstgrade, zwei Ratschläge. Guter Rat fragt zuerst nach dir. Wie siehst du das?",
+    "aenderung": "Im ersten Satz fällt jetzt das Wort Versicherungen, damit klar ist, worum die Ratschläge gehen. Beide Ratschläge sind gleich gebaut (Meine Meinung, Schulz), und Schulz fragt \"Wie machen wir's?\".",
     "pov": "POV: Zwei Dienstgrade, zwei Ratschläge",
     "hook_alt": null,
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   },
   "hook": "POV: Zwei Dienstgrade, zwei Ratschläge",
   "hook_sec": 5.0

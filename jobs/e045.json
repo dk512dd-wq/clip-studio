@@ -98,26 +98,24 @@
     {
       "id": "01",
       "kind": "talk",
-      "who": "alter_ausbilder",
-      "still": "k_alt",
-      "line": "[shouting] Hier ist nicht Wünsch dir was.",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[shouting] Früher Dienstschluss? Hier ist nicht Wünsch dir was.",
       "acting": "booming, jabs his finger forward"
     },
     {
       "id": "02",
-      "kind": "talk",
-      "who": "hfw_jung",
-      "still": "k_jung",
-      "line": "[mocking whisper, high-pitched] Hier ist nicht Wünsch dir was. Peinlich.",
-      "acting": "mimics him secretly, rolls his eyes"
+      "kind": "react",
+      "still": "k_hfw_stockt",
+      "sec": 1.2
     },
     {
       "id": "03",
       "kind": "talk",
-      "who": "hfw_jung",
-      "still": "k_jung",
-      "line": "[smug whisper] So rede ich niemals. Niemals.",
-      "acting": "shakes his head, very sure of himself"
+      "who": "hfw",
+      "still": "k_hfw_stockt",
+      "line": "[deep, calm, dry] Moment. Genau so klang mein Ausbilder.",
+      "acting": "freezes, lowers the finger slowly, stares into the distance"
     },
     {
       "id": "04",
@@ -125,10 +123,34 @@
       "still": "k_platz_alt",
       "sec": 1.4,
       "zoom": "in",
-      "sub": "2006. Er ist 19."
+      "sub": "2006. Er ist selbst Rekrut."
     },
     {
       "id": "05",
+      "kind": "talk",
+      "who": "alter_ausbilder",
+      "still": "k_alt",
+      "line": "[shouting] Hier ist nicht Wünsch dir was.",
+      "acting": "booming, jabs his finger forward"
+    },
+    {
+      "id": "06",
+      "kind": "talk",
+      "who": "hfw_jung",
+      "still": "k_jung",
+      "line": "[mocking whisper, high-pitched] Hier ist nicht Wünsch dir was. Peinlich.",
+      "acting": "mimics him secretly, rolls his eyes"
+    },
+    {
+      "id": "07",
+      "kind": "talk",
+      "who": "hfw_jung",
+      "still": "k_jung",
+      "line": "[smug whisper] So rede ich niemals. Niemals.",
+      "acting": "shakes his head, very sure of himself"
+    },
+    {
+      "id": "08",
       "kind": "motion",
       "still": "k_platz",
       "sec": 3.5,
@@ -136,45 +158,15 @@
       "prompt": "Time lapse: clouds race across the sky, shadows of the flagpole spin over the parade ground, light changes from summer to winter and back several times"
     },
     {
-      "id": "06",
+      "id": "09",
       "kind": "still",
       "still": "k_hfw_platz",
       "sec": 1.2,
       "zoom": "crash",
-      "sub": "20 Jahre später"
-    },
-    {
-      "id": "07",
-      "kind": "talk",
-      "who": "rekrut",
-      "still": "k_rekrut",
-      "line": "[high-pitched, hopeful] Herr Hauptfeldwebel, heute früher Schluss? Bitte.",
-      "acting": "begging smile, hands pressed together"
-    },
-    {
-      "id": "08",
-      "kind": "talk",
-      "who": "hfw",
-      "still": "k_hfw",
-      "line": "[shouting] Schulz. Hier ist nicht Wünsch dir was.",
-      "acting": "booming, jabs his finger forward exactly like the old sergeant"
-    },
-    {
-      "id": "09",
-      "kind": "react",
-      "still": "k_hfw_stockt",
-      "sec": 1.2
+      "sub": "Heute. Gleicher Platz. Gleicher Satz."
     },
     {
       "id": "10",
-      "kind": "talk",
-      "who": "hfw",
-      "still": "k_hfw_stockt",
-      "line": "[deep, calm, dry] Moment. Der Satz gehört gar nicht mir.",
-      "acting": "freezes, lowers the finger slowly, stares into the distance"
-    },
-    {
-      "id": "11",
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut",
@@ -182,13 +174,13 @@
       "acting": "mimics him secretly to the side, rolls his eyes"
     },
     {
-      "id": "12",
+      "id": "11",
       "kind": "react",
       "still": "k_hfw_schmunzelt",
       "sec": 1.0
     },
     {
-      "id": "13",
+      "id": "12",
       "kind": "talk",
       "who": "hfw",
       "still": "k_hfw",
@@ -196,11 +188,19 @@
       "acting": "dry, lowers his finger, the smallest smile"
     },
     {
-      "id": "14",
+      "id": "13",
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut",
-      "line": "[cheerful, to camera] Bereit für den Alltag beim Bund? Check in der Bio.",
+      "line": "[high-pitched, fast] Jawohl, Herr Hauptfeldwebel.",
+      "acting": "snaps upright, eyes wide, caught"
+    },
+    {
+      "id": "14",
+      "kind": "talk",
+      "who": "hfw",
+      "still": "k_hfw",
+      "line": "[deep, calm, dry, to camera] Bereit für den Bund? Mach den Check. Link in der Bio.",
       "acting": "turns to the camera, inviting nod"
     }
   ],
@@ -220,16 +220,16 @@
     "kategorie": "C",
     "format": "Zeitraffer",
     "ziel": "Unterhaltung",
-    "logline": "Mit 19 äfft er heimlich den Lieblingsspruch seines Ausbilders nach. Zwanzig Jahre später steht er selbst als Hauptfeldwebel vor Rekruten, sagt exakt denselben Satz und stockt.",
+    "logline": "Der Hauptfeldwebel schmettert vor Schulz den Spruch Hier ist nicht Wünsch dir was und stockt: Genau so klang sein eigener Ausbilder. Rückblende nach 2006, wo er als Rekrut den Satz peinlich fand. Heute äfft Schulz ihn genauso nach.",
     "wissenskern": "Perspektivwechsel: Dein Ausbilder war auch mal Rekrut. Was dich heute nervt, sagst du später vielleicht selbst.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "keine Fakten",
     "fakten_hinweis": "Junge Version des Hauptfeldwebels teilt sich das Figurenbild mit Idee 020, zusammen produzieren.",
     "neue_stimmen": [],
-    "caption": "Mit 19 fand er den Spruch peinlich. Zwanzig Jahre später gehört er ihm.",
-    "aenderung": "Schulz äfft den Hauptfeldwebel am Ende genauso nach, so schließt sich der Kreis und die Pointe sitzt im letzten Satz.",
+    "caption": "Mit 19 fand er den Spruch peinlich. Zwanzig Jahre später sagt er ihn selbst beim Antreten.",
+    "aenderung": "Die Reihenfolge ist gedreht: Das Video startet im Heute mit dem Spruch und dem Moment der Erkenntnis, die Rückblende nach 2006 erklärt ihn danach. Am Ende meldet Schulz mit Jawohl, Herr Hauptfeldwebel.",
     "pov": "POV: Du klingst plötzlich wie dein Ausbilder",
     "hook_alt": "Mit 19 hat er das gehasst",
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   }
 }

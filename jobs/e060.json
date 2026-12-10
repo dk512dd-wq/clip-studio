@@ -71,7 +71,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_handy",
-      "line": "[excited, loud] Mit 19 die erste Immobilie.",
+      "line": "[excited, loud] Mit neunzehn die erste Immobilie. Sagt TikTok.",
       "acting": "electrified, shakes the phone next to his face"
     },
     {
@@ -79,7 +79,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_handy",
-      "line": "[cheerful, fast] Das Video sagt, dann bin ich frei.",
+      "line": "[cheerful, fast] Dann bin ich frei. Ich kauf nach Dienstschluss.",
       "acting": "nods fast, points at the phone"
     },
     {
@@ -87,33 +87,25 @@
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf_hantel",
-      "line": "[warm, calm] Spannend. Darf ich vier Fragen stellen?",
-      "acting": "calm, sets the dumbbell down slowly"
+      "line": "[warm, calm] Stark. Hast du Rücklagen, wenn was kaputtgeht?",
+      "acting": "calm, sets the dumbbell down slowly, open hand"
     },
     {
       "id": "04",
-      "kind": "still",
-      "still": "k_kraftraum",
-      "sec": 1.2,
-      "zoom": "in",
-      "sub": "Vier ruhige Fragen"
-    },
-    {
-      "id": "05",
-      "kind": "talk",
-      "who": "erfahrener",
-      "still": "k_erf_hantel",
-      "line": "[warm] Hast du Rücklagen, wenn mal was kaputtgeht?",
-      "acting": "open hand, honest question"
-    },
-    {
-      "id": "06",
       "kind": "react",
       "still": "k_sparschwein",
       "sec": 1.0
     },
     {
-      "id": "07",
+      "id": "05",
+      "kind": "talk",
+      "who": "rekrut",
+      "still": "k_rekrut_denkt",
+      "line": "[tiny voice] Im Spind steht ein Sparschwein.",
+      "acting": "small voice, lowers the phone, honest look"
+    },
+    {
+      "id": "06",
       "kind": "still",
       "still": "k_erf_finger",
       "sec": 1.7,
@@ -121,7 +113,7 @@
       "sub": "Eigenkapital? Standort? Plan danach?"
     },
     {
-      "id": "08",
+      "id": "07",
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf_hantel",
@@ -129,18 +121,26 @@
       "acting": "tilts his head, patient"
     },
     {
-      "id": "09",
+      "id": "08",
       "kind": "react",
       "still": "k_rekrut_denkt",
       "sec": 1.1
     },
     {
-      "id": "10",
+      "id": "09",
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_denkt",
-      "line": "[slow, thoughtful] Weiß ich noch gar nicht.",
-      "acting": "thinks, shakes his head slightly, honest"
+      "line": "[slow, thoughtful] Gute Frage. Wie machen wir's?",
+      "acting": "thinks, scratches his head, honest"
+    },
+    {
+      "id": "10",
+      "kind": "talk",
+      "who": "erfahrener",
+      "still": "k_erf_hantel",
+      "line": "[warm, dry] Deine Entscheidung, Schulz. Schlaf eine Nacht drüber.",
+      "acting": "picks the dumbbell up again, calm nod"
     },
     {
       "id": "11",
@@ -155,7 +155,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_bank",
-      "line": "[cheerful, calm] Vielleicht fange ich beim Notgroschen an.",
+      "line": "[cheerful, calm] Ich fang beim Notgroschen an.",
       "acting": "small clear smile, nods to himself"
     },
     {
@@ -163,8 +163,8 @@
       "kind": "talk",
       "who": "erfahrener",
       "still": "k_erf_hantel",
-      "line": "[warm, dry] Deine Entscheidung. Wie seht ihr das?",
-      "acting": "picks the dumbbell up again, glances into the camera"
+      "line": "[warm, to camera] Erst Notgroschen oder erst Immobilie? Wie seht ihr das?",
+      "acting": "glances into the camera, weighs the dumbbell in one hand"
     },
     {
       "id": "14",
@@ -191,7 +191,7 @@
     "kategorie": "D",
     "format": "Perspektivdialog",
     "ziel": "Vertrauen",
-    "logline": "Schulz will sofort eine Immobilie kaufen, weil ein Video ihm Freiheit versprochen hat. Der Stabsunteroffizier stellt vier ruhige Fragen, und Schulz findet seine Antwort selbst.",
+    "logline": "Schulz will nach Dienstschluss eine Immobilie kaufen, weil TikTok ihm mit neunzehn Freiheit verspricht. Der Stabsunteroffizier fragt im Kraftraum nach Rücklagen, und im Spind steht nur ein Sparschwein. Schulz entscheidet selbst, wo er anfängt.",
     "wissenskern": "Perspektivwechsel: Vier Fragen sortieren jede große Geldentscheidung. Rücklagen, Eigenkapital, Standort, Plan nach der Dienstzeit.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "keine Fakten",
@@ -199,11 +199,11 @@
     "neue_stimmen": [
       "erfahrener"
     ],
-    "caption": "Mit 19 die erste Immobilie? Vier ruhige Fragen. Wie siehst du das?",
-    "aenderung": "Der Kraftraum ersetzt die Stube, das Video stellt nur Fragen und Schulz entscheidet am Ende selbst.",
+    "caption": "Mit 19 die erste Immobilie, sagt TikTok. Im Spind steht ein Sparschwein. Wie seht ihr das?",
+    "aenderung": "Die Ankündigung der vier Fragen ist gestrichen, die erste Frage kommt sofort. Das Sparschwein im Spind ist jetzt der Witz in der Mitte, und Schulz fragt \"Wie machen wir's?\".",
     "pov": "POV: Mit 19 die erste Immobilie, sagt TikTok",
     "hook_alt": null,
-    "status_idee": "umschreiben"
+    "status_idee": "freigegeben"
   },
   "hook": "POV: Mit 19 die erste Immobilie, sagt TikTok",
   "hook_sec": 5.0
