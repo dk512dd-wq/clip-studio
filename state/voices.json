@@ -90,6 +90,7 @@
  "berater": {
   "description": "German speaking man around thirty, friendly upbeat advisor voice, clear, bright and high pitched, exaggerated anime dub style, enthusiastic but calm, very lively",
   "stability": 0.5,
-  "fallback": "mann_c"
+  "fallback": "mann_c",
+  "voice_id": "sCZSRq2ds36mgFnbXcEz"
  }
 }
