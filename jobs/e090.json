@@ -206,7 +206,7 @@
     "logline": "Ein Stabsunteroffizier faltet am letzten Diensttag seine Feldbluse, und in kurzen Rückblenden sieht man seinen ersten Tag und seine Kameraden. Die Bluse geht in den Karton, das Namensband nimmt er mit.",
     "wissenskern": "Perspektivwechsel: Die Uniform gibt man ab, die Jahre und die Menschen nimmt man mit.",
     "cta": "Check, Link in der Bio (nur Endcard)",
-    "fakten_status": "offen",
+    "fakten_status": "geprüft",
     "fakten_hinweis": "Ablauf der Abgabe in der Bekleidungskammer und das Mitnehmen des Namensbands von Daniel bestätigen lassen. Abzeichen Stabsunteroffizier im Bild prüfen.",
     "neue_stimmen": [
       "erfahrener"
@@ -217,6 +217,8 @@
     "hook_alt": "Dein letzter Tag in Uniform",
     "status_idee": "freigegeben",
     "fakten_frage": "Darf man bei Dienstzeitende das Namensband von der Feldbluse abtrennen und behalten, und läuft die Abgabe so in der Bekleidungskammer?",
-    "fakten_quellen": []
+    "fakten_quellen": [
+      "Praxisbestätigung durch ehemaligen Soldaten, 10.12.2026"
+    ]
   }
 }
