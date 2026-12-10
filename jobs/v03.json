@@ -1,34 +1,187 @@
 {
- "id": "v03", "title": "Spindkontrolle", "hook": "POV: Dein Spind ist zu perfekt", "hook_sec": 3.5,
+ "id": "v03",
+ "title": "Spindkontrolle",
+ "hook": "POV: Dein Spind ist zu perfekt",
+ "hook_sec": 3.5,
  "cast": {
-  "hfw": {"voice": "hfw", "ref": "hfw.png", "soldier": true},
-  "rekrut": {"voice": "rekrut", "ref": "rekrut.png", "soldier": true}
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  },
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  }
  },
  "stills": {
-  "k_flur": {"prompt": "Long German barracks corridor with linoleum floor and doors on both sides, a stern sergeant in Flecktarn uniform walks toward the camera, full body, morning light", "refs": ["@hfw", "ref:style_totale.png"]},
-  "k_hfw_tuer": {"prompt": "Medium shot of the stern sergeant in Flecktarn uniform standing in the open door of a barracks room, shouting, one hand on the door frame", "refs": ["@hfw", "ref:style_totale.png"]},
-  "k_rekrut_kaffee": {"prompt": "Medium shot of the young recruit in Flecktarn uniform standing relaxed next to his open metal locker in a barracks room, holding a coffee mug, calm friendly smile", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_spind": {"prompt": "Close-up of a perfectly organized open military metal locker, uniforms folded with razor sharp edges, boots polished, everything aligned perfectly, barracks room", "refs": ["ref:style_totale.png"]},
-  "k_hfw_nah": {"prompt": "Medium close-up of the stern sergeant in Flecktarn uniform inspecting a locker, suspicious squinting eyes, holding up a folded sock", "refs": ["@hfw", "ref:style_totale.png"]},
-  "k_rekrut_nah": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks room, calm dry expression, sipping coffee", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_hfw_rot": {"prompt": "Close-up of the stern sergeant in Flecktarn uniform with a bright red furious face, veins on his forehead, about to explode", "refs": ["@hfw"]},
-  "k_hfw_laut": {"prompt": "Medium close-up of the stern sergeant in Flecktarn uniform shouting with wide open mouth in a barracks room", "refs": ["ref:hfw_laut.png"]},
-  "k_rekrut_cta": {"prompt": "Medium close-up of the young recruit in Flecktarn uniform next to his perfect locker looking directly into the camera with a dry confident smirk, coffee mug in hand", "refs": ["@rekrut", "ref:style_totale.png"]},
-  "k_hfw_sitzt": {"prompt": "The stern sergeant in Flecktarn uniform sits on a barracks bed taking notes in a small notebook while the young recruit stands and explains his locker, both in Flecktarn, medium wide shot", "refs": ["@hfw", "@rekrut", "ref:style_totale.png"]}
+  "k_flur": {
+   "prompt": "Long German barracks corridor with linoleum floor and doors on both sides, a stern sergeant in Flecktarn uniform walks toward the camera, full body, morning light",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_tuer": {
+   "prompt": "Medium shot of the stern sergeant in Flecktarn uniform standing in the open door of a barracks room, shouting, one hand on the door frame",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_kaffee": {
+   "prompt": "Medium shot of the young recruit in Flecktarn uniform standing relaxed next to his open metal locker in a barracks room, holding a coffee mug, calm friendly smile",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_spind": {
+   "prompt": "Close-up of a perfectly organized open military metal locker, uniforms folded with razor sharp edges, boots polished, everything aligned perfectly, barracks room",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_nah": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform inspecting a locker, suspicious squinting eyes, holding up a folded sock",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_nah": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a barracks room, calm dry expression, sipping coffee",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_rot": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with a bright red furious face, veins on his forehead, about to explode",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform next to his perfect locker looking directly into the camera with a dry confident smirk, coffee mug in hand",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_sitzt": {
+   "prompt": "The stern sergeant in Flecktarn uniform sits on a barracks bed taking notes in a small notebook while the young recruit stands and explains his locker, both in Flecktarn, medium wide shot",
+   "refs": [
+    "@hfw",
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
  },
  "shots": [
-  {"id": "01", "kind": "motion", "still": "k_flur", "sec": 4, "use": 3.0, "prompt": "The stern sergeant marches quickly down the corridor toward the camera with an angry face"},
-  {"id": "02", "kind": "talk", "who": "hfw", "still": "k_hfw_tuer", "line": "[shouting, commanding] Spindkontrolle. Alle Spinde auf.", "acting": "shouting, commanding"},
-  {"id": "03", "kind": "talk", "who": "rekrut", "still": "k_rekrut_kaffee", "line": "[relaxed, friendly] Guten Morgen, Herr Hauptfeldwebel. Kaffee?", "acting": "relaxed, raises his coffee mug"},
-  {"id": "04", "kind": "still", "still": "k_spind", "sec": 1.5, "zoom": "in"},
-  {"id": "05", "kind": "talk", "who": "hfw", "still": "k_hfw_nah", "line": "[suspicious] Wer hat Ihnen das gezeigt?", "acting": "suspicious, squinting"},
-  {"id": "06", "kind": "talk", "who": "rekrut", "still": "k_rekrut_nah", "line": "[dry] YouTube.", "acting": "dry, sips coffee"},
-  {"id": "07", "kind": "talk", "who": "hfw", "still": "k_hfw_nah", "line": "[outraged] Die Socken sind ja gebügelt.", "acting": "outraged, holds up a sock"},
-  {"id": "08", "kind": "talk", "who": "rekrut", "still": "k_rekrut_nah", "line": "[calm] Die Unterhosen auch.", "acting": "calm, tiny smile"},
-  {"id": "09", "kind": "react", "still": "k_hfw_rot", "sec": 1.2},
-  {"id": "10", "kind": "talk", "who": "hfw", "still": "k_hfw_laut", "line": "[shouting] Wie machen Sie das?", "acting": "shouting with wide open mouth"},
-  {"id": "11", "kind": "talk", "who": "rekrut", "still": "k_rekrut_cta", "line": "[dry, confident] Ich bin einfach so. Folgt für mehr.", "acting": "dry smirk to the camera"},
-  {"id": "12", "kind": "motion", "still": "k_hfw_sitzt", "sec": 4, "use": 3.2, "prompt": "The sergeant on the bed nods and writes eagerly in his notebook while the recruit points at the locker and explains"}
+  {
+   "id": "01",
+   "kind": "motion",
+   "still": "k_flur",
+   "sec": 4,
+   "use": 3.0,
+   "prompt": "The stern sergeant marches quickly down the corridor toward the camera with an angry face"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_tuer",
+   "line": "[shouting, commanding] Spindkontrolle. Alle Spinde auf.",
+   "acting": "shouting, commanding"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_kaffee",
+   "line": "[relaxed, friendly] Guten Morgen, Herr Hauptfeldwebel. Kaffee?",
+   "acting": "relaxed, raises his coffee mug"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_spind",
+   "sec": 1.5,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[suspicious] Wer hat Ihnen das gezeigt?",
+   "acting": "suspicious, squinting"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_nah",
+   "line": "[dry] YouTube.",
+   "acting": "dry, sips coffee"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[outraged] Die Socken sind ja gebügelt.",
+   "acting": "outraged, holds up a sock"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_nah",
+   "line": "[calm] Die Unterhosen auch.",
+   "acting": "calm, tiny smile"
+  },
+  {
+   "id": "09",
+   "kind": "react",
+   "still": "k_hfw_rot",
+   "sec": 1.2
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_nah",
+   "line": "[shouting] Wie machen Sie das?",
+   "acting": "shouting with wide open mouth"
+  },
+  {
+   "id": "11",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[dry, confident] Ich bin einfach so. Folgt für mehr.",
+   "acting": "dry smirk to the camera"
+  },
+  {
+   "id": "12",
+   "kind": "motion",
+   "still": "k_hfw_sitzt",
+   "sec": 4,
+   "use": 3.2,
+   "prompt": "The sergeant on the bed nods and writes eagerly in his notebook while the recruit points at the locker and explains"
+  }
  ],
- "endcard": {"still": "k_hfw_sitzt", "lines": ["FOLG FÜR", "TEIL 2"], "outro": ["STUBENBUDDY"]}
+ "endcard": {
+  "still": "k_hfw_sitzt",
+  "lines": [
+   "FOLG FÜR",
+   "TEIL 2"
+  ],
+  "outro": [
+   "STUBENBUDDY"
+  ]
+ }
 }

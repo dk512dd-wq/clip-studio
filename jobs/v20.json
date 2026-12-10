@@ -74,6 +74,13 @@
     "@held",
     "ref:style_totale.png"
    ]
+  },
+  "k_held_hof": {
+   "prompt": "Medium close-up of the quiet young man in a plain grey t-shirt in a sunny German school yard, brick school building behind him, calm modest face, mouth closed, looking into the camera, he is alone in the picture",
+   "refs": [
+    "@held",
+    "ref:style_totale.png"
+   ]
   }
  },
  "shots": [
@@ -94,10 +101,17 @@
    "acting": "proud"
   },
   {
+   "id": "03a",
+   "kind": "still",
+   "still": "k_hof",
+   "sec": "0.9",
+   "zoom": "in"
+  },
+  {
    "id": "03",
    "kind": "talk",
    "who": "s1",
-   "still": "k_hof",
+   "still": "k_s1",
    "line": "[curious] Und du, Max?",
    "acting": "the blond turns to the quiet one"
   },
@@ -105,15 +119,22 @@
    "id": "04",
    "kind": "talk",
    "who": "held",
-   "still": "k_hof",
+   "still": "k_held_hof",
    "line": "[calm] Fachinformatiker. Bei der Bundeswehr.",
    "acting": "calm"
+  },
+  {
+   "id": "05a",
+   "kind": "still",
+   "still": "k_lachen",
+   "sec": "0.9",
+   "zoom": "in"
   },
   {
    "id": "05",
    "kind": "talk",
    "who": "s1",
-   "still": "k_lachen",
+   "still": "k_s1",
    "line": "[laughing] Bundeswehr? Programmierst du Panzer?",
    "acting": "laughing, pointing"
   },
