@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.82,49,480x832,4,53,ok,quelle=2026-12-11-07h48m16s_seed42_Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a smal.mp4
+02,talk,infinitetalk,2.65,69,480x832,4,39,ok,quelle=2026-12-11-07h48m56s_seed42_Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small.mp4
+04,talk,infinitetalk,2.43,65,480x832,4,36,ok,quelle=2026-12-11-07h49m33s_seed42_Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage unifo.mp4
+07,talk,infinitetalk,2.31,61,480x832,4,33,ok,quelle=2026-12-11-07h50m06s_seed42_Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German.mp4
+08,talk,infinitetalk,1.82,49,480x832,4,26,ok,quelle=2026-12-11-07h50m33s_seed42_Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage unifo.mp4
+11,talk,infinitetalk,2.49,65,480x832,4,36,ok,quelle=2026-12-11-07h51m10s_seed42_Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a smal.mp4
+12,talk,infinitetalk,1.81,49,480x832,4,26,ok,quelle=2026-12-11-07h51m38s_seed42_Close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small German.mp4
+13,talk,infinitetalk,4.17,109,480x832,4,67,ok,quelle=2026-12-11-07h52m45s_seed42_Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a smal.mp4
+06,motion,i2v,4.00,65,480x832,4,60,ok,"quelle=2026-12-11-07h53m57s_seed42_Both soldiers slowly slide down the wall until they sit on the floor, one of them keeps wiping the s.mp4"
