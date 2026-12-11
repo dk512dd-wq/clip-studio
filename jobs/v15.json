@@ -1,6 +1,6 @@
 {
  "id": "v15",
- "title": "Notfall-Appell",
+ "title": "Notfall-Antreten",
  "hook": "Wichtige Durchsage",
  "hook_sec": 3.0,
  "cast": {
@@ -85,7 +85,7 @@
    "kind": "talk",
    "who": "chef",
    "still": "k_chef",
-   "line": "[grave, dramatic] Ich habe diesen Appell aus einem ernsten Grund einberufen.",
+   "line": "[grave, dramatic] Ich habe dieses Antreten befohlen, weil es um etwas Großes geht.",
    "acting": "grave, both hands on the lectern"
   },
   {
@@ -116,7 +116,7 @@
    "kind": "talk",
    "who": "chef",
    "still": "k_chef",
-   "line": "[proud] Wir verlosen zehn Stubenbuddy-Shirts.",
+   "line": "[proud] Die sauberste Stube gewinnt zehn Stubenbuddy-Shirts.",
    "acting": "proudly holds up the shirt"
   },
   {
@@ -132,7 +132,7 @@
    "kind": "talk",
    "who": "rekrut",
    "still": "k_rekrut",
-   "line": "[excited] Was müssen wir tun?",
+   "line": "[excited] Und wer entscheidet das?",
    "acting": "excited, leaning forward"
   },
   {
@@ -140,31 +140,31 @@
    "kind": "talk",
    "who": "chef",
    "still": "k_chef_cta",
-   "line": "[commanding] Liken. Folgen. Drei Kameraden markieren.",
-   "acting": "commanding, counts on his fingers"
+   "line": "[commanding] Der Spieß. Morgen früh, sechs Uhr.",
+   "acting": "commanding, points to the sergeant"
   },
   {
    "id": "09",
    "kind": "talk",
    "who": "hfw",
    "still": "k_hfw",
-   "line": "[dry] Wer nicht markiert, macht Revierreinigen.",
-   "acting": "dry, arms crossed"
+   "line": "[dry, smug] Mit weißem Handschuh.",
+   "acting": "dry, arms crossed, slight smirk"
   },
   {
    "id": "10",
    "kind": "talk",
    "who": "chef",
    "still": "k_chef_cta",
-   "line": "[firm] Wegtreten.",
+   "line": "[firm] Wegtreten. Folgt für Teil zwei.",
    "acting": "firm nod"
   }
  ],
  "endcard": {
   "still": "k_shirt",
   "lines": [
-   "3 KAMERADEN",
-   "MARKIEREN"
+   "FOLG FÜR",
+   "TEIL 2"
   ],
   "outro": [
    "STUBENBUDDY"
