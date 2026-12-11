@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+02,talk,infinitetalk,3.45,89,480x832,4,98,ok,quelle=2026-12-11-13h56m13s_seed42_Medium close-up of the serious company commander with short grey hair in Flecktarn uniform at a wood.mp4
+03,talk,infinitetalk,2.08,53,480x832,4,31,ok,"quelle=2026-12-11-13h56m45s_seed42_Medium close-up of the young recruit in Flecktarn uniform standing in a line in a corridor, raising.mp4"
+04,talk,infinitetalk,2.69,69,480x832,4,41,ok,quelle=2026-12-11-13h57m28s_seed42_Medium close-up of the serious company commander with short grey hair in Flecktarn uniform at a wood.mp4
+05,talk,infinitetalk,2.90,77,480x832,4,46,ok,quelle=2026-12-11-13h58m15s_seed42_Medium close-up of the serious company commander with short grey hair in Flecktarn uniform at a wood.mp4
+07,talk,infinitetalk,1.37,37,480x832,4,22,ok,"quelle=2026-12-11-13h58m38s_seed42_Medium close-up of the young recruit in Flecktarn uniform standing in a line in a corridor, raising.mp4"
+08,talk,infinitetalk,3.41,89,480x832,4,67,ok,quelle=2026-12-11-13h59m46s_seed42_Medium close-up of the serious company commander in Flecktarn uniform at a lectern pointing directly.mp4
+09,talk,infinitetalk,2.54,65,480x832,4,39,ok,"quelle=2026-12-11-14h00m27s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform next to a lectern, arms crossed, dry face.mp4"
+10,talk,infinitetalk,1.01,29,480x832,4,18,ok,quelle=2026-12-11-14h00m46s_seed42_Medium close-up of the serious company commander in Flecktarn uniform at a lectern pointing directly.mp4
+06,motion,i2v,4.00,65,480x832,4,61,ok,"quelle=2026-12-11-14h01m59s_seed42_The recruits cheer loudly and throw their arms in the air. GTA San Andreas PS2 cutscene style, low-p.mp4"
