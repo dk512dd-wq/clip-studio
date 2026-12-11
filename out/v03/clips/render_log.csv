@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+02,talk,infinitetalk,2.60,69,480x832,4,194,ok,"quelle=2026-12-11-12h58m22s_seed42_Medium shot of the stern sergeant in Flecktarn uniform standing in the open door of a barracks room,.mp4"
+03,talk,infinitetalk,2.72,69,480x832,4,38,ok,quelle=2026-12-11-12h59m03s_seed42_Medium shot of the young recruit in Flecktarn uniform standing relaxed next to his open metal locker.mp4
+05,talk,infinitetalk,2.01,53,480x832,4,28,ok,"quelle=2026-12-11-12h59m32s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform inspecting a locker, suspicious squinting.mp4"
+06,talk,infinitetalk,1.12,29,480x832,4,16,ok,"quelle=2026-12-11-12h59m49s_seed42_Medium close-up of the young recruit in Flecktarn uniform in a barracks room, calm dry expression, s.mp4"
+07,talk,infinitetalk,2.35,61,480x832,4,33,ok,"quelle=2026-12-11-13h00m22s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform inspecting a locker, suspicious squinting.mp4"
+08,talk,infinitetalk,1.43,37,480x832,4,20,ok,"quelle=2026-12-11-13h00m43s_seed42_Medium close-up of the young recruit in Flecktarn uniform in a barracks room, calm dry expression, s.mp4"
+10,talk,infinitetalk,1.59,41,480x832,4,22,ok,"quelle=2026-12-11-13h01m06s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform inspecting a locker, suspicious squinting.mp4"
+11,talk,infinitetalk,2.22,57,480x832,4,31,ok,quelle=2026-12-11-13h01m38s_seed42_Medium close-up of the young recruit in Flecktarn uniform next to his perfect locker looking directl.mp4
+01,motion,i2v,4.00,65,480x832,4,60,ok,quelle=2026-12-11-13h02m50s_seed42_The stern sergeant marches quickly down the corridor toward the camera with an angry face. GTA San A.mp4
+12,motion,i2v,4.00,65,480x832,4,32,ok,quelle=2026-12-11-13h03m24s_seed42_The sergeant on the bed nods and writes eagerly in his notebook while the recruit points at the lock.mp4
