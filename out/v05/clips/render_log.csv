@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.73,45,480x832,4,55,ok,"quelle=2026-12-11-13h12m27s_seed42_Medium close-up of the serious military doctor with glasses and white coat holding a clipboard, grav.mp4"
+02,talk,infinitetalk,2.05,53,480x832,4,28,ok,"quelle=2026-12-11-13h12m56s_seed42_Medium close-up of the nervous young man in a grey hoodie sitting on an examination couch, swallowin.mp4"
+03,talk,infinitetalk,1.89,49,480x832,4,26,ok,"quelle=2026-12-11-13h13m23s_seed42_Close-up of the serious military doctor taking off his glasses slowly, dramatic grave face. The pers.mp4"
+04,talk,infinitetalk,2.44,65,480x832,4,35,ok,quelle=2026-12-11-13h13m59s_seed42_Medium close-up of the worried mother with dark curly hair and red cardigan sitting in an examinatio.mp4
+06,talk,infinitetalk,2.54,65,480x832,4,36,ok,"quelle=2026-12-11-13h14m36s_seed42_Close-up of the serious military doctor taking off his glasses slowly, dramatic grave face. The pers.mp4"
+07,talk,infinitetalk,1.81,49,480x832,4,26,ok,"quelle=2026-12-11-13h15m04s_seed42_Medium close-up of the young man in a grey hoodie on an examination couch with a huge happy grin, fi.mp4"
+10,talk,infinitetalk,3.54,93,480x832,4,58,ok,"quelle=2026-12-11-13h16m03s_seed42_Medium close-up of the serious military doctor with glasses and white coat holding a clipboard, grav.mp4"
+11,talk,infinitetalk,2.87,73,480x832,4,40,ok,quelle=2026-12-11-13h16m44s_seed42_Medium close-up of the young man in a grey hoodie in an examination room looking into the camera wit.mp4
+08,motion,i2v,4.00,65,480x832,4,58,ok,"quelle=2026-12-11-13h17m54s_seed42_The young man jumps off the couch and throws both arms in the air in triumph, the doctor smiles. GTA.mp4"
