@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.29,85,480x832,4,160,ok,"quelle=2026-12-11-13h30m09s_seed42_Medium close-up of the blonde woman in a pink top on a sofa, bragging, flipping her hair. The person.mp4"
+02,talk,infinitetalk,3.21,85,480x832,4,66,ok,"quelle=2026-12-11-13h31m16s_seed42_Medium close-up of the woman with black bob and beige blazer on a sofa, arrogant smile, holding a co.mp4"
+03,talk,infinitetalk,1.28,33,480x832,4,21,ok,"quelle=2026-12-11-13h31m38s_seed42_Medium close-up of the blonde woman in a pink top on a sofa, bragging, flipping her hair. The person.mp4"
+04,talk,infinitetalk,1.65,45,480x832,4,28,ok,"quelle=2026-12-11-13h32m07s_seed42_Medium close-up of the quiet woman with brown braid and black sweater on a sofa, calm modest smile..mp4"
+05,talk,infinitetalk,3.72,97,480x832,4,68,ok,"quelle=2026-12-11-13h33m16s_seed42_Medium close-up of the woman with black bob and beige blazer on a sofa, arrogant smile, holding a co.mp4"
+08,talk,infinitetalk,4.19,109,480x832,4,72,ok,quelle=2026-12-11-13h34m29s_seed42_Medium close-up of the athletic soldier in Flecktarn uniform standing in the doorway of a living roo.mp4
+11,talk,infinitetalk,3.71,97,480x832,4,68,ok,"quelle=2026-12-11-13h35m38s_seed42_Medium close-up of the quiet woman with brown braid standing up from the sofa, looking back into the.mp4"
+06,motion,i2v,4.00,65,480x832,4,67,ok,"quelle=2026-12-11-13h36m59s_seed42_A military helicopter slowly lands on the meadow, rotor spinning, grass blowing wildly. GTA San Andr.mp4"
+07,motion,i2v,4.00,65,480x832,4,38,ok,"quelle=2026-12-11-13h37m39s_seed42_The soldier walks confidently across the meadow toward the camera, helicopter behind him. GTA San An.mp4"
