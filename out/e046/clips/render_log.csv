@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.86,73,480x832,4,117,ok,quelle=2026-12-11-08h25m42s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+03,talk,infinitetalk,2.44,65,480x832,4,39,ok,quelle=2026-12-11-08h26m22s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+04,talk,infinitetalk,3.00,77,480x832,4,48,ok,quelle=2026-12-11-08h27m11s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a.mp4
+07,talk,infinitetalk,2.37,61,480x832,4,36,ok,quelle=2026-12-11-08h27m47s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+10,talk,infinitetalk,2.42,65,480x832,4,39,ok,quelle=2026-12-11-08h28m27s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a.mp4
+11,talk,infinitetalk,1.59,41,480x832,4,24,ok,quelle=2026-12-11-08h28m52s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+13,talk,infinitetalk,3.25,85,480x832,4,61,ok,quelle=2026-12-11-08h29m54s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a.mp4
+14,talk,infinitetalk,3.65,93,480x832,4,64,ok,quelle=2026-12-11-08h30m58s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+02,motion,i2v,3.50,57,480x832,4,51,ok,"quelle=2026-12-11-08h32m01s_seed42_The three soldiers trudge through the gate in slow motion in the rain, dragging their feet, one bag.mp4"
+08,motion,i2v,3.50,57,480x832,4,31,ok,"quelle=2026-12-11-08h32m33s_seed42_The barrier lifts and the three soldiers sprint out through the gate at full speed with flying bags,.mp4"
