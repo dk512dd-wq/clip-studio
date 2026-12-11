@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.18,57,480x832,4,60,ok,quelle=2026-12-11-08h34m35s_seed42_Medium close-up of the young man in a grey hoodie sitting at a school style desk in a plain barracks.mp4
+03,talk,infinitetalk,2.55,65,480x832,4,38,ok,quelle=2026-12-11-08h35m14s_seed42_Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a s.mp4
+06,talk,infinitetalk,2.43,65,480x832,4,38,ok,quelle=2026-12-11-08h35m54s_seed42_Medium close-up of the young man in a grey hoodie sitting at a school style desk in a plain barracks.mp4
+08,talk,infinitetalk,2.70,69,480x832,4,41,ok,quelle=2026-12-11-08h36m36s_seed42_Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a s.mp4
+09,talk,infinitetalk,1.92,49,480x832,4,28,ok,quelle=2026-12-11-08h37m05s_seed42_Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a s.mp4
+12,talk,infinitetalk,1.70,45,480x832,4,26,ok,quelle=2026-12-11-08h37m32s_seed42_Medium close-up of the young man in a grey hoodie at the classroom desk holding up a black tactical.mp4
+13,talk,infinitetalk,1.14,33,480x832,4,19,ok,quelle=2026-12-11-08h37m51s_seed42_Medium close-up of the soldier with short brown hair and light stubble in Flecktarn uniform with a s.mp4
+14,talk,infinitetalk,3.76,97,480x832,4,66,ok,quelle=2026-12-11-08h38m58s_seed42_Medium close-up of the young man in a grey hoodie at the classroom desk holding up a black tactical.mp4
+04,motion,i2v,4.00,65,480x832,4,58,ok,"quelle=2026-12-11-08h40m08s_seed42_The tall stack of forms drops onto the desk with a thud, the top sheets flutter, dust puffs up, the.mp4"
+11,motion,i2v,4.00,65,480x832,4,37,ok,"quelle=2026-12-11-08h40m46s_seed42_The young man pats all his pockets faster and faster, then slowly pulls a black tactical flashlight.mp4"
