@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.19,57,480x832,4,59,ok,"quelle=2026-12-11-13h05m22s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, hands behind his back.mp4"
+02,talk,infinitetalk,2.27,61,480x832,4,32,ok,quelle=2026-12-11-13h05m56s_seed42_Medium close-up of the blond recruit with undercut in Flecktarn uniform standing at attention in a b.mp4
+03,talk,infinitetalk,1.98,53,480x832,4,28,ok,quelle=2026-12-11-13h06m25s_seed42_Medium close-up of the recruit with glasses in Flecktarn uniform standing at attention in a barracks.mp4
+04,talk,infinitetalk,0.78,21,480x832,4,12,ok,"quelle=2026-12-11-13h06m38s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, hands behind his back.mp4"
+05,talk,infinitetalk,2.13,57,480x832,4,30,ok,quelle=2026-12-11-13h07m09s_seed42_Medium close-up of the quiet young recruit in Flecktarn uniform standing at attention in a barracks.mp4
+06,talk,infinitetalk,3.93,101,480x832,4,61,ok,quelle=2026-12-11-13h08m10s_seed42_Medium close-up of the blond recruit with undercut in Flecktarn uniform standing at attention in a b.mp4
+11,talk,infinitetalk,2.21,57,480x832,4,30,ok,"quelle=2026-12-11-13h08m42s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, hands behind his back.mp4"
+12,talk,infinitetalk,2.69,69,480x832,4,38,ok,"quelle=2026-12-11-13h09m21s_seed42_Medium close-up of the quiet young recruit in Flecktarn uniform standing up at a shooting range, rif.mp4"
+07,motion,i2v,4.00,65,480x832,4,58,ok,"quelle=2026-12-11-13h10m32s_seed42_The recruit lying in prone position fires the rifle calmly, small recoil, the others behind him lean.mp4"
