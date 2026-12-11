@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.67,69,480x832,4,61,ok,quelle=2026-12-11-08h09m01s_seed42_Medium close-up from head to chest of the young recruit from the reference in an olive green army t-.mp4
+03,talk,infinitetalk,3.58,93,480x832,4,58,ok,quelle=2026-12-11-08h10m00s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head in an.mp4
+04,talk,infinitetalk,2.70,69,480x832,4,39,ok,quelle=2026-12-11-08h10m40s_seed42_Medium close-up from head to chest of a German soldier in his early twenties with short dark hair an.mp4
+05,talk,infinitetalk,2.30,61,480x832,4,33,ok,quelle=2026-12-11-08h11m13s_seed42_Medium close-up from head to chest of the young recruit from the reference in an olive green army t-.mp4
+10,talk,infinitetalk,4.29,109,480x832,4,66,ok,quelle=2026-12-11-08h12m20s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair in an.mp4
+12,talk,infinitetalk,3.55,93,480x832,4,59,ok,quelle=2026-12-11-08h13m20s_seed42_Medium close-up from head to chest of the young recruit from the reference in an olive green army t-.mp4
+13,talk,infinitetalk,2.76,73,480x832,4,42,ok,quelle=2026-12-11-08h14m03s_seed42_Medium close-up from head to chest of the young recruit from the reference in an olive green army t-.mp4
+14,talk,infinitetalk,4.13,105,480x832,4,65,ok,quelle=2026-12-11-08h15m08s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair in an.mp4
+06,motion,i2v,3.50,57,480x832,4,53,ok,"quelle=2026-12-11-08h16m14s_seed42_The three soldiers tiptoe slowly toward the bunk bed in exaggerated sneaking steps, the sleeping sol.mp4"
