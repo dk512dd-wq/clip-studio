@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.32,61,480x832,4,100,ok,"quelle=2026-12-11-08h48m20s_seed42_Medium close-up of the young man in a grey hoodie on a sunny train platform, a huge travel bag over.mp4"
+02,talk,infinitetalk,2.16,57,480x832,4,31,ok,"quelle=2026-12-11-08h48m53s_seed42_Medium close-up of the blond young man in a black t-shirt on a sunny train platform, hands in his po.mp4"
+03,talk,infinitetalk,3.23,85,480x832,4,58,ok,"quelle=2026-12-11-08h49m51s_seed42_Medium close-up of the young man in a grey hoodie on a sunny train platform, a huge travel bag over.mp4"
+07,talk,infinitetalk,2.87,73,480x832,4,41,ok,quelle=2026-12-11-08h50m33s_seed42_Medium close-up of the young recruit in soaking wet Flecktarn uniform with a small German flag patch.mp4
+08,talk,infinitetalk,2.78,73,480x832,4,41,ok,quelle=2026-12-11-08h51m16s_seed42_Medium close-up of the soldier with longer dark hair in wet Flecktarn uniform with a small German fl.mp4
+11,talk,infinitetalk,4.42,113,480x832,4,68,ok,quelle=2026-12-11-08h52m25s_seed42_Medium close-up of the soldier with longer dark hair in wet Flecktarn uniform with a small German fl.mp4
+12,talk,infinitetalk,1.95,53,480x832,4,28,ok,quelle=2026-12-11-08h52m54s_seed42_Medium close-up of the young recruit in soaking wet Flecktarn uniform with a small German flag patch.mp4
+13,talk,infinitetalk,3.81,97,480x832,4,60,ok,quelle=2026-12-11-08h53m55s_seed42_Medium close-up of the soldier with longer dark hair in wet Flecktarn uniform with a small German fl.mp4
+04,motion,i2v,4.00,65,480x832,4,53,ok,"quelle=2026-12-11-08h55m01s_seed42_The young man in the hoodie hops into the train and waves with a bag of crisps, the doors close, the.mp4"
+10,motion,i2v,4.00,65,480x832,4,33,ok,"quelle=2026-12-11-08h55m35s_seed42_The recruit holds the open bag of crisps out to the soldier next to him, both take a handful and che.mp4"
