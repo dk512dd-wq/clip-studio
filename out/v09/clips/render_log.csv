@@ -1,0 +1,7 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,3.86,101,480x832,4,89,ok,quelle=2026-12-11-13h20m16s_seed42_Medium close-up of the chubby military policeman with moustache and red beret in front of a pin boar.mp4
+02,talk,infinitetalk,3.97,101,480x832,4,61,ok,"quelle=2026-12-11-13h21m18s_seed42_Medium close-up of the thin nervous military policeman with red beret holding a file folder, sweatin.mp4"
+07,talk,infinitetalk,2.50,65,480x832,4,35,ok,quelle=2026-12-11-13h21m55s_seed42_Medium close-up of the chubby military policeman with moustache and red beret in front of a pin boar.mp4
+09,talk,infinitetalk,2.47,65,480x832,4,35,ok,"quelle=2026-12-11-13h22m31s_seed42_Medium close-up of the thin nervous military policeman with red beret holding a file folder, sweatin.mp4"
+10,talk,infinitetalk,1.21,33,480x832,4,18,ok,quelle=2026-12-11-13h22m50s_seed42_Medium close-up of the chubby military policeman with moustache and red beret in front of a pin boar.mp4
+11,talk,infinitetalk,5.02,129,480x832,4,76,ok,"quelle=2026-12-11-13h24m06s_seed42_Medium close-up of the young recruit in Flecktarn uniform sitting on a perfectly made barracks bed,.mp4"
