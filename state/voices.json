@@ -80,7 +80,8 @@
  "entspannter": {
   "description": "German speaking young man around twenty one, laid back lazy stoner-like drawl but bright and high pitched, exaggerated anime dub style, cheerful, comedic yawning",
   "stability": 0.5,
-  "fallback": "mann_c"
+  "fallback": "mann_c",
+  "voice_id": "kRInRpoyktNZFTx3Jc1v"
  },
  "familienvater": {
   "description": "German speaking man in his mid thirties, warm hearted dad voice, bright, slightly high pitched and exaggerated like an anime dub, emotional, lively, gentle laugh",
