@@ -6,3 +6,4 @@ id,mode,model,audio_s,frames,res,steps,render_s,status,note
 09,talk,infinitetalk,4.37,113,480x832,4,71,ok,quelle=2026-12-11-14h17m51s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room doorway holding a smal.mp4
 11,talk,infinitetalk,2.93,77,480x832,4,46,ok,"quelle=2026-12-11-14h18m38s_seed42_Medium close-up of the young recruit in Flecktarn uniform in bed with a scarf, looking into the came.mp4"
 08,motion,i2v,4.00,65,480x832,4,94,ok,quelle=2026-12-11-14h20m27s_seed42_The sergeant pushes the door open and steps into the room holding up a small sick note slip. GTA San.mp4
+05,talk,infinitetalk,2.43,65,480x832,4,86,ok,"quelle=2026-12-11-14h45m45s_seed42_Medium close-up of the young recruit in Flecktarn uniform lying in a bunk bed under a green blanket,.mp4"
