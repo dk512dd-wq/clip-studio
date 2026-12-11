@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.76,45,480x832,4,75,ok,quelle=2026-12-11-09h10m00s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+05,talk,infinitetalk,2.46,65,480x832,4,36,ok,quelle=2026-12-11-09h10m37s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+06,talk,infinitetalk,1.23,33,480x832,4,18,ok,quelle=2026-12-11-09h10m56s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+08,talk,infinitetalk,2.63,69,480x832,4,38,ok,quelle=2026-12-11-09h11m35s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+09,talk,infinitetalk,1.59,41,480x832,4,22,ok,quelle=2026-12-11-09h11m58s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+11,talk,infinitetalk,2.69,69,480x832,4,38,ok,quelle=2026-12-11-09h12m37s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+12,talk,infinitetalk,2.25,61,480x832,4,33,ok,quelle=2026-12-11-09h13m11s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+13,talk,infinitetalk,2.90,77,480x832,4,44,ok,quelle=2026-12-11-09h13m56s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+14,talk,infinitetalk,3.05,81,480x832,4,48,ok,quelle=2026-12-11-09h14m44s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+07,motion,i2v,3.50,57,480x832,4,57,ok,"quelle=2026-12-11-09h15m54s_seed42_The recruit pats all his pockets one after another in front of the vending machine, turns them insid.mp4"
