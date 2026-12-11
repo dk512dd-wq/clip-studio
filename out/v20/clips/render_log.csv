@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.61,69,480x832,4,89,ok,"quelle=2026-12-11-14h07m00s_seed42_Medium close-up of the smug blond teenager in a polo shirt in a school yard, bragging. The person sp.mp4"
+02,talk,infinitetalk,2.86,73,480x832,4,41,ok,"quelle=2026-12-11-14h07m43s_seed42_Medium close-up of the confident red-haired girl in a denim jacket in a school yard, proud. The pers.mp4"
+03,talk,infinitetalk,1.30,37,480x832,4,20,ok,"quelle=2026-12-11-14h08m04s_seed42_Medium close-up of the smug blond teenager in a polo shirt in a school yard, bragging. The person sp.mp4"
+04,talk,infinitetalk,2.64,69,480x832,4,39,ok,"quelle=2026-12-11-14h08m43s_seed42_Medium close-up of the quiet young man in a plain grey t-shirt in a sunny German school yard, brick.mp4"
+05,talk,infinitetalk,3.45,89,480x832,4,63,ok,"quelle=2026-12-11-14h09m47s_seed42_Medium close-up of the smug blond teenager in a polo shirt in a school yard, bragging. The person sp.mp4"
+07,talk,infinitetalk,4.16,105,480x832,4,65,ok,"quelle=2026-12-11-14h10m53s_seed42_Medium close-up of the young soldier in Flecktarn uniform in a server room with blue lights, confide.mp4"
+09,talk,infinitetalk,1.75,45,480x832,4,24,ok,"quelle=2026-12-11-14h11m18s_seed42_Medium close-up of the confident red-haired girl in a denim jacket in a school yard, proud. The pers.mp4"
+10,talk,infinitetalk,2.33,61,480x832,4,33,ok,quelle=2026-12-11-14h11m52s_seed42_Medium close-up of the young soldier in Flecktarn uniform in a server room looking into the camera w.mp4
+06,motion,i2v,4.00,65,480x832,4,52,ok,"quelle=2026-12-11-14h12m54s_seed42_Slow camera push-in through the server room toward the soldier typing on a laptop, blue lights blink.mp4"
