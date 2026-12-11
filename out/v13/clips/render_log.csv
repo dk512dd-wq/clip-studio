@@ -1,0 +1,8 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+03,talk,infinitetalk,2.10,57,480x832,4,67,ok,quelle=2026-12-11-13h39m55s_seed42_Medium close-up of the chubby military policeman with moustache and red beret at a crime scene at ni.mp4
+04,talk,infinitetalk,1.16,33,480x832,4,20,ok,"quelle=2026-12-11-13h40m18s_seed42_Medium close-up of the thin military policeman with red beret at a crime scene at night, holding a n.mp4"
+05,talk,infinitetalk,3.96,101,480x832,4,68,ok,quelle=2026-12-11-13h41m26s_seed42_Medium close-up of the chubby military policeman with moustache and red beret at a crime scene at ni.mp4
+11,talk,infinitetalk,4.11,105,480x832,4,70,ok,"quelle=2026-12-11-13h42m37s_seed42_Medium close-up of the young soldier in Flecktarn uniform with beret at sunset in front of a tank, l.mp4"
+06,motion,i2v,4.00,65,480x832,4,62,ok,quelle=2026-12-11-13h43m53s_seed42_The soldier walks confidently out of the barracks gate toward the camera at sunrise. GTA San Andreas.mp4
+07,motion,i2v,4.00,65,480x832,4,36,ok,"quelle=2026-12-11-13h44m31s_seed42_The soldier puts on his beret with both hands and adjusts it, proud smile. GTA San Andreas PS2 cutsc.mp4"
+10,motion,i2v,4.00,65,480x832,4,37,ok,"quelle=2026-12-11-13h45m09s_seed42_Slow camera orbit around the soldier standing on the tank at sunset, wind in the flag. GTA San Andre.mp4"
