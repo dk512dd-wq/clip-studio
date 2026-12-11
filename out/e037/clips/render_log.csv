@@ -1,0 +1,12 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.45,41,480x832,4,72,ok,quelle=2026-12-11-08h00m06s_seed42_Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a smal.mp4
+03,talk,infinitetalk,2.72,73,480x832,4,41,ok,quelle=2026-12-11-08h00m49s_seed42_Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small.mp4
+04,talk,infinitetalk,2.19,57,480x832,4,31,ok,quelle=2026-12-11-08h01m20s_seed42_Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage unifo.mp4
+05,talk,infinitetalk,2.01,53,480x832,4,28,ok,quelle=2026-12-11-08h01m49s_seed42_Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage unifor.mp4
+07,talk,infinitetalk,2.53,65,480x832,4,36,ok,quelle=2026-12-11-08h02m26s_seed42_Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small.mp4
+09,talk,infinitetalk,2.42,65,480x832,4,36,ok,quelle=2026-12-11-08h03m03s_seed42_Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a smal.mp4
+10,talk,infinitetalk,2.40,65,480x832,4,36,ok,quelle=2026-12-11-08h03m39s_seed42_Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small.mp4
+11,talk,infinitetalk,2.48,65,480x832,4,36,ok,quelle=2026-12-11-08h04m16s_seed42_Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a smal.mp4
+13,talk,infinitetalk,2.35,61,480x832,4,33,ok,quelle=2026-12-11-08h04m50s_seed42_Medium close-up of the soldier around twenty one with longer dark hair in Flecktarn camouflage unifo.mp4
+14,talk,infinitetalk,4.03,105,480x832,4,65,ok,quelle=2026-12-11-08h05m55s_seed42_Medium close-up of the stern sergeant from the reference in Flecktarn camouflage uniform with a smal.mp4
+12,motion,i2v,4.00,65,480x832,4,56,ok,"quelle=2026-12-11-08h07m04s_seed42_The three soldiers scramble in panic for rucksacks and boots, a blanket flies through the air, the s.mp4"
