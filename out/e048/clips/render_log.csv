@@ -1,0 +1,12 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.71,69,480x832,4,61,ok,quelle=2026-12-11-08h57m39s_seed42_Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red car.mp4
+03,talk,infinitetalk,2.74,73,480x832,4,41,ok,"quelle=2026-12-11-08h58m21s_seed42_Medium close-up from head to chest of the young man from the reference in a grey hoodie, face toward.mp4"
+04,talk,infinitetalk,2.30,61,480x832,4,33,ok,quelle=2026-12-11-08h58m55s_seed42_Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red car.mp4
+05,talk,infinitetalk,1.20,33,480x832,4,18,ok,"quelle=2026-12-11-08h59m14s_seed42_Medium close-up from head to chest of the young man from the reference in a grey hoodie, face toward.mp4"
+07,talk,infinitetalk,1.66,45,480x832,4,24,ok,quelle=2026-12-11-08h59m38s_seed42_Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red car.mp4
+08,talk,infinitetalk,1.15,33,480x832,4,18,ok,"quelle=2026-12-11-08h59m57s_seed42_Medium close-up from head to chest of the young man from the reference in a grey hoodie, face toward.mp4"
+09,talk,infinitetalk,1.36,37,480x832,4,20,ok,quelle=2026-12-11-09h00m17s_seed42_Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red car.mp4
+12,talk,infinitetalk,2.75,73,480x832,4,41,ok,quelle=2026-12-11-09h00m59s_seed42_Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red car.mp4
+14,talk,infinitetalk,2.27,61,480x832,4,33,ok,quelle=2026-12-11-09h01m33s_seed42_Medium close-up from head to chest of a German mother around fifty with dark curly hair in a red car.mp4
+15,talk,infinitetalk,3.19,81,480x832,4,47,ok,"quelle=2026-12-11-09h02m21s_seed42_Medium close-up from head to chest of the young man from the reference in a grey hoodie, face toward.mp4"
+10,motion,i2v,3.50,57,480x832,4,47,ok,"quelle=2026-12-11-09h03m19s_seed42_The young man sprints through the front garden with the two garbage bags, knees high, drops them int.mp4"
