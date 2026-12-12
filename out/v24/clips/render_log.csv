@@ -5,3 +5,4 @@ id,mode,model,audio_s,frames,res,steps,render_s,status,note
 07,talk,infinitetalk,3.31,85,480x832,4,57,ok,quelle=2026-12-12-10h33m01s_seed42_Medium close-up of the recruit with messy dark hair in Flecktarn uniform standing at attention in a.mp4
 08,talk,infinitetalk,2.81,73,480x832,4,41,ok,"quelle=2026-12-12-10h33m43s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, wearing a white glove.mp4"
 10,talk,infinitetalk,3.65,93,480x832,4,59,ok,quelle=2026-12-12-10h34m42s_seed42_Medium close-up of the young recruit in Flecktarn uniform sitting on the floor of a messy barracks r.mp4
+08,talk,infinitetalk,3.23,85,480x832,4,112,ok,"quelle=2026-12-12-10h58m58s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, wearing a white glove.mp4"
