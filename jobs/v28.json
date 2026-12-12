@@ -1,0 +1,148 @@
+{
+ "id": "v28",
+ "title": "Der Marsch",
+ "hook": "POV: Der Ausbilder sagt, nur ein kleiner Spaziergang",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_start": {
+   "prompt": "Group of recruits in Flecktarn uniform with heavy backpacks and helmets standing on a country road at sunrise, ready to march, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a backpack on a country road at sunrise, relaxed dry smile, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with helmet and heavy backpack on a country road, motivated, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_schild": {
+   "prompt": "Simple wooden road sign at the edge of a German country road pointing ahead, an empty long road behind it disappearing into the hills, no readable text",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the recruit with messy dark hair in Flecktarn uniform with helmet and backpack, completely exhausted and sweaty, walking on a country road in the afternoon, alone in the picture, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the recruit with messy dark hair in Flecktarn uniform with helmet, sweaty, eyes wide open in shock, alone in the picture",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_fuesse": {
+   "prompt": "Close-up of two tired feet in grey wool socks next to military boots on the grass at the side of a road, funny exaggeration, evening light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting on his backpack at the side of a country road at sunset, looking into the camera with a tired smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_start",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[relaxed] Heute nur ein kleiner Spaziergang. Locker bleiben.",
+   "acting": "relaxed, dry smile"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[motivated] Klingt doch entspannt.",
+   "acting": "motivated"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_schild",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[exhausted] Herr Hauptfeldwebel, wie weit noch?",
+   "acting": "exhausted, panting"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Fast geschafft. Noch zwanzig Kilometer.",
+   "acting": "dry"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "still",
+   "still": "k_fuesse",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[tired, calm] Beim Bund ist jeder Spaziergang ein Marsch. Folgt für mehr.",
+   "acting": "tired smile"
+  }
+ ]
+}

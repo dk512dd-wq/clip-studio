@@ -1,0 +1,127 @@
+{
+ "id": "v29",
+ "title": "Freitag in der Truppenküche",
+ "hook": "POV: Freitag in der Truppenküche",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_kueche": {
+   "prompt": "Military canteen in a German barracks at lunchtime, long tables, recruits in Flecktarn uniform with trays waiting at the food counter, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform holding an empty food tray in a canteen queue, hopeful hungry look, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the recruit with messy dark hair in Flecktarn uniform in a canteen queue, sniffing the air with a disgusted face, alone in the picture, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_teller": {
+   "prompt": "Close-up of a food tray with a grey piece of fish, pale boiled potatoes and a spoon of spinach on a canteen table, funny unappetizing, warm light",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_shock": {
+   "prompt": "Close-up of the young recruit in Flecktarn uniform staring at his food tray, eyes wide open in disbelief, alone in the picture",
+   "refs": [
+    "@rekrut"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform sitting at a canteen table happily eating the grey fish, satisfied look, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform at a canteen table holding a chocolate bar from his pocket, looking into the camera with a sly smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_kueche",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[hopeful] Bitte Schnitzel. Bitte Schnitzel.",
+   "acting": "hopeful"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[disgusted] Riecht nach Freitag.",
+   "acting": "sniffing, disgusted"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_teller",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_rekrut_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[happy] Herrlich. Fisch. Wie jeden Freitag seit neunzehnhundertneunzig.",
+   "acting": "happy, chewing"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[sly, calm] Freitags lebt der Soldat vom Spind. Folgt für mehr.",
+   "acting": "sly smile"
+  }
+ ]
+}
