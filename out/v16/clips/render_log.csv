@@ -1,0 +1,9 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.78,49,480x832,4,84,ok,"quelle=2026-12-12-08h10m40s_seed42_Medium close-up of the career advisor officer with glasses in Flecktarn uniform holding a form, puzz.mp4"
+02,talk,infinitetalk,4.13,105,480x832,4,64,ok,"quelle=2026-12-12-08h11m45s_seed42_Medium close-up of the relaxed older man with grey buzz cut, moustache and sunglasses in an office c.mp4"
+03,talk,infinitetalk,4.25,109,480x832,4,66,ok,"quelle=2026-12-12-08h12m52s_seed42_Medium close-up of the career advisor officer with glasses in Flecktarn uniform holding a form, puzz.mp4"
+04,talk,infinitetalk,2.13,57,480x832,4,31,ok,"quelle=2026-12-12-08h13m24s_seed42_Medium close-up of the relaxed older man with grey buzz cut, moustache and sunglasses in an office c.mp4"
+06,talk,infinitetalk,2.14,57,480x832,4,31,ok,"quelle=2026-12-12-08h13m56s_seed42_Medium close-up of the career advisor officer with glasses in Flecktarn uniform holding a form, puzz.mp4"
+09,talk,infinitetalk,2.65,69,480x832,4,39,ok,"quelle=2026-12-12-08h14m35s_seed42_Medium close-up of the nervous young man in a blue hoodie in an office chair, shy smile. The person.mp4"
+10,talk,infinitetalk,2.60,69,480x832,4,38,ok,quelle=2026-12-12-08h15m15s_seed42_Medium close-up of the relaxed older man with moustache lowering his sunglasses and looking into the.mp4
+05,motion,i2v,4.00,65,480x832,4,53,ok,"quelle=2026-12-12-08h16m20s_seed42_The uncle and the nephew give each other a loud high five. GTA San Andreas PS2 cutscene style, low-p.mp4"
