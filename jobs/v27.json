@@ -1,0 +1,129 @@
+{
+ "id": "v27",
+ "title": "Das Paket von Mama",
+ "hook": "POV: Mama schickt ein Paket in die Kaserne",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_poststelle": {
+   "prompt": "Small mail counter in a German barracks, a big cardboard package with a red heart sticker on the counter, recruits in Flecktarn uniform in the background, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform holding a big cardboard package with a red heart sticker, happy proud smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the recruit with messy dark hair in Flecktarn uniform in a barracks room, hungry excited look, alone in the picture, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_paket_offen": {
+   "prompt": "Close-up of an opened cardboard package on a barracks table, full of homemade cookies, chocolate bars, wool socks and a handwritten note with a heart, warm light, no text readable",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube_voll": {
+   "prompt": "Crowded barracks room, many recruits in Flecktarn uniform suddenly standing around a table with an open package, all reaching for cookies, funny exaggeration, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform standing in the doorway of a barracks room, eating a cookie, dry look, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform holding an empty cardboard package, looking into the camera with a resigned smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_poststelle",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[happy] Paket von Mama. Das teile ich mit niemandem.",
+   "acting": "happy, hugs the package"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_paket_offen",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[excited] Riecht das hier nach Keksen?",
+   "acting": "sniffing, excited"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_stube_voll",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry, chewing] Gute Kekse. Grüßen Sie Ihre Mutter.",
+   "acting": "dry, chewing"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[resigned, calm] Beim Bund gehört dein Paket der ganzen Kompanie. Folgt für mehr.",
+   "acting": "resigned smile"
+  }
+ ]
+}

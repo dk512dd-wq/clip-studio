@@ -1,0 +1,137 @@
+{
+ "id": "v26",
+ "title": "Weckdienst um fünf",
+ "hook": "POV: Du hast Weckdienst und willst nett sein",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_flur_nacht": {
+   "prompt": "Dark barracks corridor at five in the morning, only emergency lights on, closed doors of the rooms, medium wide shot, no people",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform standing in a dark barracks corridor at dawn, friendly careful smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_stube_dunkel": {
+   "prompt": "Dark barracks room at dawn with metal bunk beds, several recruits sleeping under green blankets, medium wide shot",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_bett": {
+   "prompt": "Close-up of the recruit with messy dark hair lying in a bunk bed under a green blanket, half asleep, annoyed squinting eyes, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a dark barracks corridor at dawn, holding a whistle, dry strict look, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_licht": {
+   "prompt": "The barracks room suddenly bright with all ceiling lights on, recruits jumping out of their bunk beds in panic, blankets flying, funny exaggeration, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform in a bright barracks corridor, looking into the camera with a guilty smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_flur_nacht",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[whispering, friendly] Ich mach das heute ganz sanft.",
+   "acting": "friendly, careful"
+  },
+  {
+   "id": "03",
+   "kind": "still",
+   "still": "k_stube_dunkel",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "04",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[soft, whispering] Kameraden, es ist fünf Uhr. Aufstehen, bitte.",
+   "acting": "soft voice"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2_bett",
+   "line": "[sleepy] Noch fünf Minuten, Mama.",
+   "acting": "sleepy, turns around"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Sanft. Interessant. Ich zeig dir mal, wie das geht.",
+   "acting": "dry, raises the whistle"
+  },
+  {
+   "id": "07",
+   "kind": "still",
+   "still": "k_licht",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[guilty, calm] Beim Bund gibt es nur eine Weckmethode. Folgt für mehr.",
+   "acting": "guilty smile"
+  }
+ ]
+}
