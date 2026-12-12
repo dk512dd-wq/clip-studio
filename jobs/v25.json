@@ -1,0 +1,150 @@
+{
+ "id": "v25",
+ "title": "Tarnen beim Gefechtsdienst",
+ "hook": "POV: Der Ausbilder sagt, tarnt euch richtig",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_wald": {
+   "prompt": "Forest clearing in Germany during a military training exercise, several recruits in Flecktarn uniform with camouflage face paint kneel at the edge of the trees, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a boonie hat standing in a forest, dry strict look, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with green and brown camouflage face paint kneeling in a forest, focused, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_busch": {
+   "prompt": "A big green bush at the edge of a forest with a pair of human eyes and the tip of a Flecktarn helmet barely visible between the leaves, funny, medium shot",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_search": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform with a boonie hat in a forest, looking around confused with one hand over his eyes, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Close-up of the recruit with messy dark hair completely covered in leaves, twigs and grass, camouflage face paint, only his face visible, proud grin, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw_shock": {
+   "prompt": "Close-up of the stern sergeant in Flecktarn uniform with a boonie hat in a forest, jumping back in shock, eyes wide open, alone in the picture",
+   "refs": [
+    "@hfw"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform with camouflage face paint kneeling in a forest, looking into the camera with an amused smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_wald",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[strict] Tarnen. Ich will in fünf Minuten keinen von euch mehr sehen.",
+   "acting": "strict"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[whispering] Wo ist eigentlich der Neue hin?",
+   "acting": "looks around"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_busch",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw_search",
+   "line": "[confused] Wo ist Kamerad Becker? Becker!",
+   "acting": "searching, confused"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[proud, whispering] Hier, Herr Hauptfeldwebel. Seit zwanzig Minuten.",
+   "acting": "proud grin"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_hfw_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Gut getarnt. Trotzdem zu spät zum Antreten.",
+   "acting": "dry"
+  },
+  {
+   "id": "09",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[amused, calm] Beim Bund kannst du nur verlieren. Folgt für mehr.",
+   "acting": "amused smile"
+  }
+ ]
+}

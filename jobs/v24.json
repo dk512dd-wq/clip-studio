@@ -1,0 +1,156 @@
+{
+ "id": "v24",
+ "title": "Stubendurchgang",
+ "hook": "POV: Stubendurchgang, du hast drei Stunden geputzt",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_stube": {
+   "prompt": "Spotless barracks room with metal bunk beds, perfectly folded blankets and open grey lockers, two recruits in Flecktarn uniform stand at attention next to the door, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform standing at attention in a spotless barracks room, proud confident look, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform in a barracks room, wearing a white glove on one hand, dry unimpressed look, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_finger": {
+   "prompt": "Extreme close-up of a white glove finger sliding along the top edge of a grey metal locker, a tiny grey speck of dust on the fingertip, dramatic lighting",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the recruit with messy dark hair in Flecktarn uniform standing at attention in a barracks room, nervous sweating, alone in the picture, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the recruit with messy dark hair in Flecktarn uniform, eyes wide open in panic, sweat on his forehead, alone in the picture",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_chaos": {
+   "prompt": "The same barracks room now in total chaos, all blankets pulled off the bunk beds, lockers emptied onto the floor, clothes everywhere, funny exaggeration, medium wide shot, no people",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting on the floor of a messy barracks room between clothes and blankets, looking into the camera with a tired smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_stube",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[proud, whispering] Drei Stunden geputzt. Heute klappt das.",
+   "acting": "proud, confident"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Stubendurchgang. Mal sehen.",
+   "acting": "dry, pulls on the glove"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_finger",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[calm] Staub. Auf dem Spind. Das ist ja ein Biotop.",
+   "acting": "calm, holds up the finger"
+  },
+  {
+   "id": "07",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[nervous] Herr Hauptfeldwebel, da oben kommt doch keiner hin.",
+   "acting": "nervous"
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Ich schon. Nachstube um zwanzig Uhr.",
+   "acting": "dry"
+  },
+  {
+   "id": "09",
+   "kind": "still",
+   "still": "k_chaos",
+   "sec": 1.4,
+   "zoom": "in"
+  },
+  {
+   "id": "10",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[resigned, calm] Sauber ist, wenn der Spieß nichts findet. Folgt für mehr.",
+   "acting": "tired smile"
+  }
+ ]
+}
