@@ -1,0 +1,5 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+02,talk,infinitetalk,3.11,81,480x832,4,94,ok,quelle=2026-12-12-11h27m04s_seed42_Medium close-up of the young recruit in Flecktarn uniform holding a big cardboard package with a red.mp4
+04,talk,infinitetalk,1.73,45,480x832,4,24,ok,"quelle=2026-12-12-11h27m29s_seed42_Medium close-up of the recruit with messy dark hair in Flecktarn uniform in a barracks room, hungry.mp4"
+06,talk,infinitetalk,3.43,89,480x832,4,57,ok,quelle=2026-12-12-11h28m27s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform standing in the doorway of a barracks roo.mp4
+07,talk,infinitetalk,3.67,93,480x832,4,59,ok,"quelle=2026-12-12-11h29m26s_seed42_Medium close-up of the young recruit in Flecktarn uniform holding an empty cardboard package, lookin.mp4"
