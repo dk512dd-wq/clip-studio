@@ -1,0 +1,142 @@
+{
+ "id": "v23",
+ "title": "Die Hälfte seines Lebens",
+ "hook": "POV: Kleiderkammer, Ausgabe ab 8 Uhr",
+ "hook_sec": 3.5,
+ "cast": {
+  "rekrut": {
+   "voice": "rekrut",
+   "ref": "rekrut.png",
+   "soldier": true
+  },
+  "r2": {
+   "voice": "mann_c",
+   "soldier": true,
+   "look": "German recruit around twenty, messy dark hair, confused face, a bit clumsy"
+  },
+  "hfw": {
+   "voice": "hfw",
+   "ref": "hfw.png",
+   "soldier": true
+  }
+ },
+ "stills": {
+  "k_schlange": {
+   "prompt": "Long line of recruits in Flecktarn uniform waiting in a grey corridor in front of a closed counter window of a military clothing store, early morning, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_rekrut": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform waiting in a corridor, leaning against the wall, patient look, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2": {
+   "prompt": "Medium close-up of the recruit with messy dark hair in Flecktarn uniform waiting in a corridor, bored and annoyed, alone in the picture, mouth closed",
+   "refs": [
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_uhr": {
+   "prompt": "Close-up of a simple wall clock in a grey military corridor showing a few minutes before twelve",
+   "refs": [
+    "ref:style_totale.png"
+   ]
+  },
+  "k_skelett": {
+   "prompt": "The same corridor in front of the closed counter window, the recruits in Flecktarn uniform now sit exhausted on the floor, one has fallen asleep on his backpack, cobwebs in the corner, funny exaggeration, medium wide shot",
+   "refs": [
+    "@rekrut",
+    "@r2",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_hfw": {
+   "prompt": "Medium close-up of the stern sergeant in Flecktarn uniform behind the opened counter window of a military clothing store, shelves with uniforms behind him, dry look, alone in the picture, mouth closed",
+   "refs": [
+    "@hfw",
+    "ref:style_totale.png"
+   ]
+  },
+  "k_r2_shock": {
+   "prompt": "Close-up of the recruit with messy dark hair in Flecktarn uniform, jaw dropped, eyes wide open in disbelief",
+   "refs": [
+    "@r2"
+   ]
+  },
+  "k_rekrut_cta": {
+   "prompt": "Medium close-up of the young recruit in Flecktarn uniform sitting on the corridor floor, looking into the camera with a tired wise smile, alone in the picture, mouth closed",
+   "refs": [
+    "@rekrut",
+    "ref:style_totale.png"
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "01",
+   "kind": "still",
+   "still": "k_schlange",
+   "sec": 1.6,
+   "zoom": "in"
+  },
+  {
+   "id": "02",
+   "kind": "talk",
+   "who": "r2",
+   "still": "k_r2",
+   "line": "[annoyed] Wie lange stehen wir hier schon?",
+   "acting": "annoyed"
+  },
+  {
+   "id": "03",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut",
+   "line": "[calm] Seit sieben. Gleich kommt bestimmt wer.",
+   "acting": "calm, patient"
+  },
+  {
+   "id": "04",
+   "kind": "still",
+   "still": "k_uhr",
+   "sec": 1.2,
+   "zoom": "in"
+  },
+  {
+   "id": "05",
+   "kind": "still",
+   "still": "k_skelett",
+   "sec": 1.8,
+   "zoom": "in"
+  },
+  {
+   "id": "06",
+   "kind": "talk",
+   "who": "hfw",
+   "still": "k_hfw",
+   "line": "[dry] Mittagspause. Kommen Sie nach dreizehn Uhr wieder.",
+   "acting": "dry, closing the window"
+  },
+  {
+   "id": "07",
+   "kind": "react",
+   "still": "k_r2_shock",
+   "sec": 1.0
+  },
+  {
+   "id": "08",
+   "kind": "talk",
+   "who": "rekrut",
+   "still": "k_rekrut_cta",
+   "line": "[wise, calm] Die Hälfte seines Lebens wartet der Soldat vergebens. Folgt für mehr.",
+   "acting": "tired wise smile"
+  }
+ ]
+}
