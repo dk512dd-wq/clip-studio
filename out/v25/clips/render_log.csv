@@ -1,0 +1,7 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+02,talk,infinitetalk,3.84,101,480x832,4,137,ok,"quelle=2026-12-12-10h50m26s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform with a boonie hat standing in a forest, d.mp4"
+03,talk,infinitetalk,1.65,45,480x832,4,26,ok,quelle=2026-12-12-10h50m53s_seed42_Medium close-up of the young recruit in Flecktarn uniform with green and brown camouflage face paint.mp4
+05,talk,infinitetalk,2.56,65,480x832,4,38,ok,"quelle=2026-12-12-10h51m32s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform with a boonie hat in a forest, looking ar.mp4"
+06,talk,infinitetalk,3.28,85,480x832,4,63,ok,"quelle=2026-12-12-10h52m36s_seed42_Close-up of the recruit with messy dark hair completely covered in leaves, twigs and grass, camoufla.mp4"
+08,talk,infinitetalk,3.15,81,480x832,4,50,ok,"quelle=2026-12-12-10h53m27s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform with a boonie hat standing in a forest, d.mp4"
+09,talk,infinitetalk,3.36,85,480x832,4,62,ok,quelle=2026-12-12-10h54m30s_seed42_Medium close-up of the young recruit in Flecktarn uniform with camouflage face paint kneeling in a f.mp4
