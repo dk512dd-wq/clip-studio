@@ -1,0 +1,6 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+02,talk,infinitetalk,1.99,53,480x832,4,81,ok,quelle=2026-12-12-11h16m14s_seed42_Medium close-up of the young recruit in Flecktarn uniform standing in a dark barracks corridor at da.mp4
+04,talk,infinitetalk,3.34,85,480x832,4,60,ok,quelle=2026-12-12-11h17m17s_seed42_Medium close-up of the young recruit in Flecktarn uniform standing in a dark barracks corridor at da.mp4
+05,talk,infinitetalk,2.12,57,480x832,4,31,ok,"quelle=2026-12-12-11h17m49s_seed42_Close-up of the recruit with messy dark hair lying in a bunk bed under a green blanket, half asleep,.mp4"
+06,talk,infinitetalk,3.88,101,480x832,4,62,ok,"quelle=2026-12-12-11h18m51s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform in a dark barracks corridor at dawn, hold.mp4"
+08,talk,infinitetalk,3.55,93,480x832,4,59,ok,"quelle=2026-12-12-11h19m51s_seed42_Medium close-up of the young recruit in Flecktarn uniform in a bright barracks corridor, looking int.mp4"
