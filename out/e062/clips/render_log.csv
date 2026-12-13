@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.37,61,480x832,4,94,ok,"quelle=2026-12-13-09h35m18s_seed42_Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoo.mp4"
+02,talk,infinitetalk,2.86,73,480x832,4,42,ok,quelle=2026-12-13-09h36m01s_seed42_Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red.mp4
+03,talk,infinitetalk,3.22,85,480x832,4,56,ok,"quelle=2026-12-13-09h36m58s_seed42_Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoo.mp4"
+05,talk,infinitetalk,2.67,69,480x832,4,39,ok,quelle=2026-12-13-09h37m38s_seed42_Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hai.mp4
+06,talk,infinitetalk,2.30,61,480x832,4,33,ok,quelle=2026-12-13-09h38m12s_seed42_Medium close-up from head to chest of the friendly soldier in his late twenties with short brown hai.mp4
+11,talk,infinitetalk,1.69,45,480x832,4,24,ok,"quelle=2026-12-13-09h38m37s_seed42_Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie in.mp4"
+12,talk,infinitetalk,2.21,57,480x832,4,31,ok,quelle=2026-12-13-09h39m09s_seed42_Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red.mp4
+13,talk,infinitetalk,2.63,69,480x832,4,39,ok,"quelle=2026-12-13-09h39m48s_seed42_Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoo.mp4"
+14,talk,infinitetalk,3.05,81,480x832,4,47,ok,quelle=2026-12-13-09h40m37s_seed42_Medium close-up from head to chest of the German mother around fifty with dark curly hair and a red.mp4
+04,motion,i2v,4.00,65,480x832,4,51,ok,"quelle=2026-12-13-09h41m38s_seed42_The soldier at the grill slowly turns around with the tongs in his hand, the mother crosses her arms.mp4"
