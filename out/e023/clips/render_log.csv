@@ -1,0 +1,10 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.85,49,480x832,4,75,ok,quelle=2026-12-13-08h13m47s_seed42_Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small.mp4
+02,talk,infinitetalk,2.61,69,480x832,4,38,ok,quelle=2026-12-13-08h14m27s_seed42_Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage unifor.mp4
+04,talk,infinitetalk,3.35,85,480x832,4,55,ok,quelle=2026-12-13-08h15m23s_seed42_Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Fleck.mp4
+09,talk,infinitetalk,3.31,85,480x832,4,56,ok,quelle=2026-12-13-08h16m20s_seed42_Medium close-up of the soldier in his mid twenties with a shaved head in Flecktarn camouflage unifor.mp4
+10,talk,infinitetalk,3.09,81,480x832,4,47,ok,quelle=2026-12-13-08h17m07s_seed42_Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Fleck.mp4
+11,talk,infinitetalk,2.12,57,480x832,4,31,ok,quelle=2026-12-13-08h17m39s_seed42_Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small.mp4
+13,talk,infinitetalk,3.06,81,480x832,4,47,ok,quelle=2026-12-13-08h18m26s_seed42_Medium close-up of the soldier in his late twenties with short brown hair and light stubble in Fleck.mp4
+14,talk,infinitetalk,3.26,85,480x832,4,55,ok,quelle=2026-12-13-08h19m22s_seed42_Medium close-up of the young recruit from the reference in Flecktarn camouflage uniform with a small.mp4
+03,motion,i2v,4.00,65,480x832,4,53,ok,"quelle=2026-12-13-08h20m27s_seed42_The recruit and the shaved-head soldier lean over the table and argue wildly waving their forks, the.mp4"
