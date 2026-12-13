@@ -140,7 +140,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_tuer",
-      "line": "[nervous, fast] Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen.",
+      "line": "[nervous, fast] Herr Hauptfeldwebel, Schütze Schulz, ich melde mich wie befohlen.",
       "acting": "rushed, mumbling, eyes on the floor"
     },
     {
@@ -164,7 +164,7 @@
       "kind": "talk",
       "who": "rekrut",
       "still": "k_rekrut_stramm",
-      "line": "[loud, confident] Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen.",
+      "line": "[loud, confident] Herr Hauptfeldwebel, Schütze Schulz, ich melde mich wie befohlen.",
       "acting": "loud and clear, eyes straight ahead, perfectly still"
     },
     {
@@ -218,7 +218,7 @@
     "wissenskern": "Fehler gehören zur Grundausbildung. Du wiederholst es, bis es sitzt, dafür heißt es Ausbildung.",
     "cta": "Check, Link in der Bio",
     "fakten_status": "geprüft",
-    "fakten_hinweis": "Wortlaut der Meldung (Herr Hauptfeldwebel, Schütze Schulz meldet sich wie befohlen) und die Dienstgradbezeichnung Schütze vor dem Dreh mit einem Ausbilder abgleichen, je nach Truppengattung heißt der unterste Dienstgrad anders.",
+    "fakten_hinweis": "Wortlaut der Meldung (Herr Hauptfeldwebel, Schütze Schulz, ich melde mich wie befohlen) und die Dienstgradbezeichnung Schütze vor dem Dreh mit einem Ausbilder abgleichen, je nach Truppengattung heißt der unterste Dienstgrad anders.",
     "neue_stimmen": [],
     "caption": "Erster Fehler, und im Kopf steht er schon mit Koffer vor dem Tor. In echt heißt es: noch mal rein.",
     "aenderung": "Der Ort ist jetzt das Büro des Hauptfeldwebels, das Kopfkino läuft als ein kurzes Standbild und die Meldung wird dreimal sichtbar besser.",
