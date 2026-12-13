@@ -1,0 +1,12 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.75,73,480x832,4,64,ok,"quelle=2026-12-13-09h08m43s_seed42_Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoo.mp4"
+03,talk,infinitetalk,2.85,73,480x832,4,42,ok,"quelle=2026-12-13-09h09m27s_seed42_Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoo.mp4"
+06,talk,infinitetalk,3.06,81,480x832,4,48,ok,quelle=2026-12-13-09h10m15s_seed42_Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt sitting.mp4
+07,talk,infinitetalk,2.93,77,480x832,4,45,ok,"quelle=2026-12-13-09h11m01s_seed42_Medium close-up from head to chest of the young man from the reference in civilian clothes, grey hoo.mp4"
+10,talk,infinitetalk,1.59,41,480x832,4,22,ok,quelle=2026-12-13-09h11m24s_seed42_Medium close-up from head to chest of a friendly German woman around forty with short blond hair and.mp4
+12,talk,infinitetalk,2.81,73,480x832,4,42,ok,quelle=2026-12-13-09h12m07s_seed42_Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt sitting.mp4
+13,talk,infinitetalk,3.00,77,480x832,4,45,ok,"quelle=2026-12-13-09h12m52s_seed42_Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie jol.mp4"
+14,talk,infinitetalk,2.77,73,480x832,4,42,ok,quelle=2026-12-13-09h13m35s_seed42_Medium close-up from head to chest of the blond young man with messy hair in a black t-shirt sitting.mp4
+15,talk,infinitetalk,3.36,85,480x832,4,56,ok,"quelle=2026-12-13-09h14m32s_seed42_Close-up from head to chest of the young man from the reference in civilian clothes, grey hoodie jol.mp4"
+04,motion,i2v,4.00,65,480x832,4,53,ok,"quelle=2026-12-13-09h15m35s_seed42_The young man scrolls faster and faster, grabs an energy drink can, drinks it in one go, crushes it.mp4"
+11,motion,i2v,4.00,65,480x832,4,34,ok,"quelle=2026-12-13-09h16m10s_seed42_He keeps sleeping sitting up, his head slowly tips to the side, the folder slides off his lap, an el.mp4"
