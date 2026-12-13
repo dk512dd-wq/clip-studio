@@ -1,0 +1,12 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.82,49,480x832,4,76,ok,quelle=2026-12-13-09h00m14s_seed42_Medium close-up from head to chest of a German officer around thirty with short blond hair and an en.mp4
+03,talk,infinitetalk,2.95,77,480x832,4,45,ok,quelle=2026-12-13-09h01m01s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+04,talk,infinitetalk,2.09,57,480x832,4,31,ok,quelle=2026-12-13-09h01m33s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+06,talk,infinitetalk,2.68,69,480x832,4,39,ok,quelle=2026-12-13-09h02m13s_seed42_Medium close-up from head to chest of a German officer around thirty with short blond hair and an en.mp4
+07,talk,infinitetalk,2.11,57,480x832,4,31,ok,quelle=2026-12-13-09h02m45s_seed42_Medium close-up from head to chest of a German officer around thirty with short blond hair and an en.mp4
+09,talk,infinitetalk,2.13,57,480x832,4,31,ok,quelle=2026-12-13-09h03m17s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a.mp4
+11,talk,infinitetalk,1.98,53,480x832,4,29,ok,quelle=2026-12-13-09h03m47s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+12,talk,infinitetalk,2.11,57,480x832,4,31,ok,quelle=2026-12-13-09h04m18s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+13,talk,infinitetalk,2.18,57,480x832,4,31,ok,quelle=2026-12-13-09h04m50s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+14,talk,infinitetalk,3.47,89,480x832,4,58,ok,quelle=2026-12-13-09h05m49s_seed42_Medium close-up from head to chest of a German soldier around twenty one with longer dark hair and a.mp4
+05,motion,i2v,3.50,57,480x832,4,46,ok,quelle=2026-12-13-09h06m46s_seed42_The recruit slowly raises his trembling hand all the way up while the soldiers next to him keep star.mp4
