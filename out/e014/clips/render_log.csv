@@ -9,3 +9,5 @@ id,mode,model,audio_s,frames,res,steps,render_s,status,note
 13,talk,infinitetalk,1.43,37,480x832,4,20,ok,quelle=2026-12-13-08h36m23s_seed42_Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the uppe.mp4
 14,talk,infinitetalk,3.75,97,480x832,4,60,ok,quelle=2026-12-13-08h37m23s_seed42_Medium close-up of the stern sergeant in Flecktarn uniform with a small German flag patch on the upp.mp4
 06,motion,i2v,4.00,65,480x832,4,57,ok,"quelle=2026-12-13-08h38m32s_seed42_The recruit hurries out and pulls the door shut, a knock is heard, the door opens again and he steps.mp4"
+07,talk,infinitetalk,3.53,93,480x832,4,402,ok,quelle=2026-12-13-10h30m44s_seed42_Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the uppe.mp4
+10,talk,infinitetalk,3.73,97,480x832,4,62,ok,quelle=2026-12-13-10h31m47s_seed42_Medium close-up of the young recruit in Flecktarn uniform with a small German flag patch on the uppe.mp4
