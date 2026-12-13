@@ -1,0 +1,12 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.13,57,480x832,4,51,ok,quelle=2026-12-13-09h43m23s_seed42_Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage.mp4
+02,talk,infinitetalk,2.54,65,480x832,4,36,ok,quelle=2026-12-13-09h44m01s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+04,talk,infinitetalk,2.66,69,480x832,4,39,ok,quelle=2026-12-13-09h44m40s_seed42_Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage.mp4
+05,talk,infinitetalk,1.91,49,480x832,4,26,ok,quelle=2026-12-13-09h45m07s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+07,talk,infinitetalk,2.87,73,480x832,4,42,ok,quelle=2026-12-13-09h45m49s_seed42_Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage.mp4
+08,talk,infinitetalk,2.73,73,480x832,4,42,ok,quelle=2026-12-13-09h46m31s_seed42_Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage.mp4
+11,talk,infinitetalk,1.81,49,480x832,4,26,ok,quelle=2026-12-13-09h46m58s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+12,talk,infinitetalk,2.79,73,480x832,4,42,ok,quelle=2026-12-13-09h47m41s_seed42_Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage.mp4
+14,talk,infinitetalk,2.38,61,480x832,4,33,ok,quelle=2026-12-13-09h48m14s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+15,talk,infinitetalk,4.10,105,480x832,4,64,ok,quelle=2026-12-13-09h49m19s_seed42_Medium close-up from head to chest of the stern sergeant from the reference in Flecktarn camouflage.mp4
+09,motion,i2v,3.50,57,480x832,4,46,ok,"quelle=2026-12-13-09h50m15s_seed42_Both men stand completely still, dry leaves drift slowly across the parade ground, the recruit's rai.mp4"
