@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,1.85,49,480x832,4,47,ok,quelle=2026-12-13-09h51m56s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+02,talk,infinitetalk,2.15,57,480x832,4,31,ok,quelle=2026-12-13-09h52m28s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+03,talk,infinitetalk,2.67,69,480x832,4,39,ok,quelle=2026-12-13-09h53m07s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a.mp4
+05,talk,infinitetalk,3.49,89,480x832,4,57,ok,quelle=2026-12-13-09h54m05s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+07,talk,infinitetalk,3.62,93,480x832,4,59,ok,quelle=2026-12-13-09h55m05s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+09,talk,infinitetalk,2.27,61,480x832,4,33,ok,quelle=2026-12-13-09h55m38s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a.mp4
+12,talk,infinitetalk,2.80,73,480x832,4,41,ok,quelle=2026-12-13-09h56m20s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+13,talk,infinitetalk,2.63,69,480x832,4,39,ok,quelle=2026-12-13-09h57m00s_seed42_Medium close-up from head to chest of a German soldier in his mid twenties with a shaved head and a.mp4
+14,talk,infinitetalk,3.49,89,480x832,4,57,ok,quelle=2026-12-13-09h57m58s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+10,motion,i2v,3.50,57,480x832,4,46,ok,"quelle=2026-12-13-09h58m54s_seed42_The recruit taps on his phone again and again with growing determination, his horrified face slowly.mp4"
