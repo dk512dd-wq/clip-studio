@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.85,73,480x832,4,66,ok,quelle=2026-12-13-08h40m33s_seed42_Medium close-up of the mother with dark curly hair in a red cardigan in a teenage bedroom in warm ev.mp4
+02,talk,infinitetalk,2.63,69,480x832,4,38,ok,"quelle=2026-12-13-08h41m13s_seed42_Medium close-up of the young man in a grey hoodie kneeling next to an open suitcase on his bed, a fo.mp4"
+03,talk,infinitetalk,2.53,65,480x832,4,36,ok,quelle=2026-12-13-08h41m50s_seed42_Medium close-up of the mother with dark curly hair in a red cardigan in a teenage bedroom in warm ev.mp4
+05,talk,infinitetalk,3.27,85,480x832,4,55,ok,"quelle=2026-12-13-08h42m46s_seed42_Medium close-up of the young man in a grey hoodie kneeling next to an open suitcase on his bed, a fo.mp4"
+06,talk,infinitetalk,2.41,65,480x832,4,36,ok,quelle=2026-12-13-08h43m23s_seed42_Medium close-up of the mother with dark curly hair in a red cardigan in a teenage bedroom in warm ev.mp4
+11,talk,infinitetalk,1.95,53,480x832,4,28,ok,quelle=2026-12-13-08h43m52s_seed42_Medium close-up of the young man in a grey hoodie leaning back into the bedroom through the door fra.mp4
+12,talk,infinitetalk,2.75,73,480x832,4,41,ok,"quelle=2026-12-13-08h44m34s_seed42_Medium close-up of the mother in a red cardigan standing next to the suitcase, both hands resting on.mp4"
+14,talk,infinitetalk,4.04,105,480x832,4,64,ok,"quelle=2026-12-13-08h45m38s_seed42_Medium close-up of the mother in a red cardigan standing next to the suitcase, both hands resting on.mp4"
+08,motion,i2v,4.00,65,480x832,4,57,ok,"quelle=2026-12-13-08h46m48s_seed42_The young man walks out of the room with the laundry basket, the mother stays alone next to the open.mp4"
+10,motion,i2v,4.00,65,480x832,4,33,ok,"quelle=2026-12-13-08h47m22s_seed42_The hand slowly slides the small folded note between the shirts, smooths the top shirt flat and rest.mp4"
