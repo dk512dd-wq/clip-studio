@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.57,69,480x832,4,61,ok,quelle=2026-12-13-09h18m05s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+02,talk,infinitetalk,1.39,37,480x832,4,20,ok,quelle=2026-12-13-09h18m27s_seed42_Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat s.mp4
+04,talk,infinitetalk,2.68,69,480x832,4,39,ok,quelle=2026-12-13-09h19m07s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+05,talk,infinitetalk,2.93,77,480x832,4,45,ok,quelle=2026-12-13-09h19m53s_seed42_Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat s.mp4
+09,talk,infinitetalk,2.02,53,480x832,4,29,ok,quelle=2026-12-13-09h20m23s_seed42_Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat s.mp4
+10,talk,infinitetalk,2.52,65,480x832,4,37,ok,quelle=2026-12-13-09h21m00s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+11,talk,infinitetalk,3.02,77,480x832,4,45,ok,quelle=2026-12-13-09h21m46s_seed42_Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat s.mp4
+13,talk,infinitetalk,2.21,57,480x832,4,32,ok,quelle=2026-12-13-09h22m19s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+14,talk,infinitetalk,4.02,105,480x832,4,65,ok,quelle=2026-12-13-09h23m25s_seed42_Medium close-up from head to chest of a German recruit around twenty with round glasses and a neat s.mp4
+08,motion,i2v,3.50,57,480x832,4,53,ok,"quelle=2026-12-13-09h24m29s_seed42_The queue shuffles forward one step, the recruit with glasses hands a small item over the locker doo.mp4"
