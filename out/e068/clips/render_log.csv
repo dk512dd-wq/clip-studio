@@ -1,0 +1,11 @@
+id,mode,model,audio_s,frames,res,steps,render_s,status,note
+01,talk,infinitetalk,2.38,61,480x832,4,95,ok,quelle=2026-12-13-07h58m41s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+02,talk,infinitetalk,2.54,65,480x832,4,36,ok,quelle=2026-12-13-07h59m19s_seed42_Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair i.mp4
+04,talk,infinitetalk,2.69,69,480x832,4,39,ok,quelle=2026-12-13-07h59m59s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+06,talk,infinitetalk,1.64,45,480x832,4,24,ok,quelle=2026-12-13-08h00m24s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+07,talk,infinitetalk,3.64,93,480x832,4,60,ok,quelle=2026-12-13-08h01m25s_seed42_Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair i.mp4
+10,talk,infinitetalk,2.46,65,480x832,4,36,ok,quelle=2026-12-13-08h02m02s_seed42_Close-up from head to chest of the young recruit from the reference in Flecktarn camouflage uniform.mp4
+12,talk,infinitetalk,3.00,77,480x832,4,45,ok,quelle=2026-12-13-08h02m48s_seed42_Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair i.mp4
+13,talk,infinitetalk,2.23,57,480x832,4,32,ok,quelle=2026-12-13-08h03m21s_seed42_Medium close-up from head to chest of the young recruit from the reference in Flecktarn camouflage u.mp4
+14,talk,infinitetalk,3.24,85,480x832,4,59,ok,quelle=2026-12-13-08h04m20s_seed42_Medium close-up from head to chest of the soldier around twenty one with slightly longer dark hair i.mp4
+11,motion,i2v,4.00,65,480x832,4,61,ok,quelle=2026-12-13-08h05m34s_seed42_The relaxed soldier pushes the big plate of pasta into the middle of the table and slides a second f.mp4
